@@ -1,670 +1,881 @@
 {
-  "date": "Saturday, November 28, 2026",
-  "edition": "BEST WEEK, HARD WINTER",
-  "tldr_label": "TL;DR: Wall Street caps its best week since 2022, Russia pounds Ukraine's grid and rail as Trump calls victory over Iran 'at hand', and EU leaders leave Brussel",
+  "date": "Sunday, November 29, 2026",
+  "edition": "MINES AND BALLOTS",
+  "tldr_label": "TL;DR: Spain votes on Sánchez, Iran claims two more tankers hit Hormuz mines, OPEC+ is set to hold output, and Taiwan's ruling party gains in local polls",
   "tldr_bullets": [
     {
-      "label": "Markets",
-      "body": "The Dow rose 592 points and the Nasdaq 2.3% on Black Friday. All three indexes gained more than 5% for the week, and Brent posted its first weekly rise in November ahead of Sunday's OPEC+ meeting. [[TAG:success:best week]]"
+      "label": "Spain",
+      "body": "Spaniards vote today in an early general election. Pre-election polls suggested the conservative PP and far-right Vox could together win a majority and end Pedro Sánchez's eight years in power. [[TAG:info:vote today]]"
     },
     {
-      "label": "Ukraine",
-      "body": "Russian strikes hit energy, rail and civilian sites in nine regions, killing seven at an enterprise in Nizhyn. Russia said Ukraine launched hundreds of drones at the Moscow region. [[TAG:danger:grid war]]"
+      "label": "Hormuz",
+      "body": "Iran's Revolutionary Guards claimed two more tankers hit mines in the Strait of Hormuz, one carrying over 2 million barrels. The claims are not independently confirmed. [[TAG:danger:unverified]]"
     },
     {
-      "label": "Iran",
-      "body": "Trump told troops that victory over Iran is 'at hand' and offered Tehran a deal. Kuwait summoned Iran's ambassador after the deaths of two Italians, which Iran denies causing. [[TAG:warning:rhetoric]]"
+      "label": "Oil",
+      "body": "OPEC+ meets today and is expected to keep output targets unchanged for the first quarter of 2027, as rifts over capacity persist. [[TAG:warning:hold expected]]"
     },
     {
-      "label": "Europe",
-      "body": "An EU summit ended without agreement on the 2028-2034 budget or a €45 billion Ukraine loan. Spain votes Sunday, and polls favor the right. [[TAG:warning:deadlock]]"
+      "label": "Taiwan",
+      "body": "The DPP won 10 of 22 local leadership posts, up from five, including Taichung. The KMT kept Taipei and New Taipei and won 11. [[TAG:success:DPP gains]]"
     },
     {
-      "label": "Gaza",
-      "body": "An Israeli strike killed two MSF staff outside a Gaza clinic. Israel said the men were Hamas members, and MSF said its site was clearly marked. [[TAG:danger:aid workers]]"
+      "label": "Week Ahead",
+      "body": "Friday's US jobs report lands before the Fed's December 8–9 meeting, where previews say a rate hike is expected. [[TAG:info:jobs Friday]]"
     }
   ],
   "sections": [
     {
-      "title": "Markets: Best Week Since 2022",
-      "icon": "📈",
-      "summary": "Dow adds 592 on Black Friday; indexes up over 5% on week; Brent rises before OPEC+",
+      "title": "Europe: Spain Votes, Tirana Clashes",
+      "icon": "🗳️",
+      "summary": "Spain picks between Sánchez and the right; Albanian protesters clash with police",
       "paragraphs": [
-        {
-          "heading": "Black Friday",
-          "body": "Kiplinger reported the Dow added 592 points on Black Friday as AI fears faded. JBizNews reported the Dow up 1.18%, the S&P 500 up 1.6% and the Nasdaq up 2.31% in the shortened session. TradingView said US equities closed on top. BigGo Finance reported the Nasdaq gained 6.7% for the week, and reports said the Dow logged its biggest weekly advance since October 2022. [[TAG:success:rebound]]"
-        },
-        {
-          "heading": "Oil and OPEC+",
-          "body": "Forbes Middle East reported Brent gained 3% for its first weekly rise in November ahead of Sunday's OPEC+ meeting. Trading and Investment News said Brent was near $97 before the 2027 quota talks, while FinanceFeeds put Thursday's level at $95.58. Reports said producers are expected to keep targets unchanged for the first quarter of 2027. [[TAG:info:OPEC+ Sunday]]"
-        }
-      ],
-      "sources": "Kiplinger, JBizNews, TradingView, BigGo Finance, Forbes Middle East, Trading and Investment News, FinanceFeeds",
-      "citations": [
-        {
-          "outlet": "Kiplinger",
-          "title": "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today",
-          "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
-        },
-        {
-          "outlet": "JBizNews",
-          "title": "U.S. Stocks Close Sharply Higher in Shortened Black Friday Session and Post Big Weekly Gains",
-          "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
-        },
-        {
-          "outlet": "TradingView",
-          "title": "U.S. equities close on top on Black Friday",
-          "url": "https://www.tradingview.com/news/seekingalpha:e521c5511094b:0-u-s-equities-close-on-top-on-black-friday/"
-        },
-        {
-          "outlet": "BigGo Finance",
-          "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week",
-          "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d"
-        },
-        {
-          "outlet": "Forbes Middle East",
-          "title": "Brent Crude Gains 3% In First Weekly Rise In November Ahead Of OPEC+ Meeting",
-          "url": "https://www.forbesmiddleeast.com/industry/energy/brent-crude-gains-3-in-first-weekly-rise-in-november-ahead-of-opec-meeting"
-        },
-        {
-          "outlet": "Trading and Investment News",
-          "title": "OPEC Meeting Preview: Brent Near $97 Before 2027 Quota Talks",
-          "url": "https://www.tradingandinvestmentnews.co.uk/opec-meeting-2027-quotas-preview/"
-        },
-        {
-          "outlet": "FinanceFeeds",
-          "title": "Brent Crude Price $95.58: Three-Day Rally Into OPEC+ Sunday",
-          "url": "https://financefeeds.com/brent-crude-oil-price-95-58-thursday-three-day-rally-before-opec-plus-sunday-bull-100-bear-91/"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: Grid and Rail Hit",
-      "icon": "⚡",
-      "summary": "Strikes hit nine regions and kill seven in Nizhyn; Moscow reports mass drone attack",
-      "paragraphs": [
-        {
-          "heading": "Russian Strikes",
-          "body": "Euronews reported Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure in nine regions, causing deaths. Ukrinform and h.ua reported seven people were killed at an enterprise in Nizhyn as the rescue operation concluded. NewsLantern reported Zelensky said Russia launched more than 400 drones and 40 missiles, while the Boston Report, citing Ukraine's Air Force, put one overnight wave at 162 drones. The figures may cover different time windows. Zelensky had warned of the attack a day earlier, Manila Times reported, carrying AP. [[TAG:danger:energy]]"
-        },
-        {
-          "heading": "Cross-Border",
-          "body": "The Boston Report said Moscow's mayor reported 460 drones targeting the region overnight into Saturday. This is an unverified Russian claim. The Japan Times reported a Russian naval flotilla bound for Libya turned around after the sinking of a warship there. [[TAG:warning:claims]]"
-        }
-      ],
-      "sources": "Euronews, Ukrinform, h.ua, NewsLantern, Boston Report, Manila Times, Japan Times",
-      "citations": [
-        {
-          "outlet": "Euronews",
-          "title": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths",
-          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
-        },
-        {
-          "outlet": "Ukrinform",
-          "title": "Seven killed as rescue operation concludes after Russian attack on Nizhyn",
-          "url": "https://www.ukrinform.net/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html"
-        },
-        {
-          "outlet": "h.ua",
-          "title": "Seven killed in Russian strike on Nizhyn enterprise",
-          "url": "https://en.h.ua/2026/11/28/russian-strike-nizhyn-enterprise-seven-killed"
-        },
-        {
-          "outlet": "NewsLantern",
-          "title": "Russia Launches Massive Combined Strikes on Ukraine Amid Vows of Retaliation",
-          "url": "https://newslantern.com/news/25762/2026-11-28/russia-launches-massive-combined-strikes-on-ukraine-amid-vows-of"
-        },
-        {
-          "outlet": "Boston Report",
-          "title": "460 Drones Target Moscow; Nizhyn Strike Kills 7",
-          "url": "https://thebostonreport.com/2026/11/28/moscow-460-drones-nizhyn-strike-kills-7/"
-        },
-        {
-          "outlet": "Manila Times",
-          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
-          "url": "https://www.manilatimes.net/2026/11/27/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid/2478802"
-        },
-        {
-          "outlet": "Japan Times",
-          "title": "Russian military flotilla bound for Libya turns around after sinking of warship",
-          "url": "https://japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around"
-        }
-      ]
-    },
-    {
-      "title": "Iran: 'Victory at Hand'",
-      "icon": "🛢️",
-      "summary": "Trump tells troops victory is near and offers a deal; Kuwait summons Iran's envoy",
-      "paragraphs": [
-        {
-          "heading": "Trump's Message",
-          "body": "WMAL, ANI and Middle East Eye reported Trump told troops on Thanksgiving that victory over Iran is at hand, that Tehran will never have a nuclear weapon, and that Iran has every chance to make a deal. ByteWire reported he warned of a strike on Pickaxe Mountain, a suspected enrichment site. He did not formally declare the war over. [[TAG:warning:rhetoric]]"
-        },
-        {
-          "heading": "Kuwait and Hormuz",
-          "body": "Gulf News reported Iran offered to join a probe of the Kuwait drone attack that killed two Italian technicians. Latin Times and HNGN reported Iran denies responsibility. Reports said Kuwait summoned Iran's ambassador. The Tribune reported Iranian MP Esmaeil Kowsari claimed Iran has full control of the Strait of Hormuz and will break the US blockade; Washington has disputed such claims. [[TAG:danger:Gulf]]"
-        }
-      ],
-      "sources": "WMAL, ANI, Middle East Eye, ByteWire, Gulf News, Latin Times, HNGN, The Tribune",
-      "citations": [
-        {
-          "outlet": "WMAL",
-          "title": "‘We Have a Victory at Hand’ Over Iran, Trump Says",
-          "url": "https://www.wmal.com/2026/11/27/we-have-a-victory-at-hand-over-iran-trump-says/"
-        },
-        {
-          "outlet": "ANI",
-          "title": "Trump says US has \"victory at hand\" in Iran war, offers Tehran chance for deal",
-          "url": "https://www.aninews.in/news/world/us/trump-says-us-has-victory-at-hand-in-iran-war-offers-tehran-chance-for-deal20261127061105/"
-        },
-        {
-          "outlet": "Middle East Eye",
-          "title": "Trump says victory over Iran 'at hand', stress that Tehran will 'never have a nuclear weapon'",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-victory-over-iran-hand-stress-tehran-will-never-have-nuclear"
-        },
-        {
-          "outlet": "ByteWire",
-          "title": "Trump Claims U.S. Victory Over Iran, Warns of Pickaxe Mountain Strike at Thanksgiving Briefing",
-          "url": "https://bytewire.news/trump-claims-u-s-victory-over-iran-warns-of-pickaxe-mountain-strike-at-thanksgiving-briefing/"
-        },
-        {
-          "outlet": "Gulf News",
-          "title": "Middle East Tensions Escalate: Trump Declares Victory as Iran Offers Kuwait Drone Probe",
-          "url": "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
-        },
-        {
-          "outlet": "Latin Times",
-          "title": "Two Italian defense contractors were killed in Kuwait by debris from intercepted Iranian drones",
-          "url": "https://latintimes.com/italian-technicians-killed-kuwait-iranian-drone-debris-601925"
-        },
-        {
-          "outlet": "HNGN",
-          "title": "Iran Denies Kuwait Drone Attack That Killed Two Italians",
-          "url": "https://www.hngn.com/articles/273970/20261127/two-italians-killed-kuwait-iran-claims-hormuz-mine-strikes.htm"
-        },
-        {
-          "outlet": "The Tribune",
-          "title": "Iran vows to break US naval blockade, claims full control over Strait of Hormuz: MP Esmaeil Kowsari",
-          "url": "https://www.tribuneindia.com/news/world/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari"
-        }
-      ]
-    },
-    {
-      "title": "Europe: Summit Fails, Spain Votes",
-      "icon": "🇪🇺",
-      "summary": "No deal on EU budget or €45bn Ukraine loan; Spain votes Sunday with right favored",
-      "paragraphs": [
-        {
-          "heading": "Brussels",
-          "body": "Euronews reported the EU budget summit collapsed, and The Intelligent reported leaders left Brussels without agreement on the long-term budget or a Ukraine loan. AOL called it a summit that ended in disarray as leaders clung to red lines. Euronews' live coverage said Macron threatened to end budget talks if there is no deal in December. Talks were pushed to the December summit. [[TAG:warning:deadlock]]"
-        },
         {
           "heading": "Spain",
-          "body": "The Rio Times reported Spain votes Sunday in an early general election, with polls favoring the conservatives. Seat projections for the People's Party and Vox vary by poll. [[TAG:info:Sunday vote]]"
+          "body": "Anadolu reported polls opened Sunday with the conservative Popular Party and far-right Vox seeking a majority to end Pedro Sánchez's eight-year rule, with more than 38.6 million eligible to vote for the 350-seat Congress. Wikipedia's election page says Sánchez called the vote after PP, Vox and Junts defeated his housing relief plans. Politpro's poll trend put PP ahead of PSOE and Vox third, though its figures for Vox are not consistent across the page. A majority requires 176 seats; results are expected after polls close tonight. [[TAG:info:176 to win]]"
+        },
+        {
+          "heading": "Albania",
+          "body": "Al Jazeera, Euronews and AP via ABC News reported thousands rallied in Tirana on Independence Day demanding Prime Minister Edi Rama resign, and the protest turned violent. US News, carrying Reuters, described it as a student-led protest. Reports said 30 people were injured, with police using tear gas and water cannon against protesters throwing rocks and Molotov cocktails. [[TAG:warning:unrest]]"
         }
       ],
-      "sources": "Euronews, The Intelligent, AOL, Rio Times",
+      "sources": "Anadolu, Wikipedia, Politpro, Al Jazeera, Euronews, ABC News, US News",
       "citations": [
-        {
-          "outlet": "Euronews",
-          "title": "Europe Tonight: EU budget summit collapses as Spain braces for vote and UK unveils deal",
-          "url": "https://www.euronews.com/2026/11/27/europe-tonight-eu-budget-summit-collapses-as-spain-braces-for-vote-and-uk-unveils-deal"
-        },
-        {
-          "outlet": "The Intelligent",
-          "title": "EU leaders end Brussels summit without agreement on long-term budget or Ukraine loan",
-          "url": "https://theintelligent.co.uk/international/2026/eu-leaders-end-brussels-summit-without-agreement-long-term-budget-or-ukraine"
-        },
-        {
-          "outlet": "AOL",
-          "title": "'A lot of political theatre': EU summit ends in disarray as leaders cling to red lines",
-          "url": "https://www.aol.co.uk/articles/lot-political-theatre-eu-summit-001605000.html"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Live - EU summit: Macron threatens to end budget talks if no deal in December",
-          "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
-        },
-        {
-          "outlet": "Rio Times",
-          "title": "Spain Votes Sunday as Polls Favour the Conservatives",
-          "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
-        }
-      ]
-    },
-    {
-      "title": "Israel: Eight-Day Pledge",
-      "icon": "⚖️",
-      "summary": "Eisenkot accuses Likud of stalling, vows government within eight days",
-      "paragraphs": [
-        {
-          "heading": "Coalition",
-          "body": "Al Jazeera reported Eisenkot accused Netanyahu's Likud of stalling coalition talks to force new elections, and Anadolu reported he vowed to form a government within eight days. The Jewish Chronicle and Manila Times reported his coalition deal with Yair Golan's Democrats. Reported seat totals for his bloc vary, from about 36 to 48 depending on which partners are counted, all well short of 61. A separate Al Jazeera analysis examined Eisenkot testing a power-sharing arrangement with Netanyahu. [[TAG:info:short of 61]]"
-        }
-      ],
-      "sources": "Al Jazeera, Anadolu, Jewish Chronicle, Manila Times",
-      "citations": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Israel’s Eisenkot accuses Netanyahu’s party of stalling coalition talks",
-          "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks"
-        },
         {
           "outlet": "Anadolu",
-          "title": "Israel’s Eisenkot vows to form government within 8 days despite deadlock with Likud",
-          "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-vows-to-form-government-within-8-days-despite-deadlock-with-likud/4140764"
+          "title": "Spain votes as conservatives, far right seek to end Sanchez’s rule",
+          "url": "https://www.aa.com.tr/en/europe/spain-votes-as-conservatives-far-right-seek-to-end-sanchez-s-rule/4141842"
         },
         {
-          "outlet": "Jewish Chronicle",
-          "title": "Israel elections: Eisenkot secures coalition deal with Yair Golan's Democrats",
-          "url": "https://www.thejc.com/news/israel/elections-2026/israel-elections-eisenkot-secures-coalition-deal-with-yair-golans-democrats-affbm77h"
+          "outlet": "Wikipedia",
+          "title": "2026 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
         },
         {
-          "outlet": "Manila Times",
-          "title": "Israel's Eisenkot and left-wing party agree coalition deal",
-          "url": "https://www.manilatimes.net/2026/11/27/world/americas-emea/israels-eisenkot-and-left-wing-party-agree-coalition-deal/2478906"
+          "outlet": "Politpro",
+          "title": "Parliamentary election 2026 Spain: polls, coalitions and Election Trend",
+          "url": "https://politpro.eu/en/spain/parliamentary-election"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Eisenkot navigates tricky waters as he tests power-sharing with Netanyahu",
-          "url": "https://aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu"
-        }
-      ]
-    },
-    {
-      "title": "Gaza: MSF Staff Killed",
-      "icon": "🕊️",
-      "summary": "Israeli strike kills two MSF guards outside clinic; Israel says they were Hamas",
-      "paragraphs": [
-        {
-          "heading": "The Strike",
-          "body": "The National, RTE and US News, carrying Reuters, reported an Israeli strike killed two MSF staff outside a Gaza clinic. MSF said it was outraged and that its premises were clearly marked and known to the Israeli military. ABC Australia reported Israel said the men were Hamas members posing as aid workers, which MSF disputes, and Israel did not provide evidence. [[TAG:danger:disputed]]"
+          "title": "Albania police, protesters clash as thousands rally against the government",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
         },
         {
-          "heading": "Other Strikes",
-          "body": "Al Jazeera reported Israeli attacks killed four people in Gaza as a son of Hamas leader Khalil al-Hayya survived a strike targeting his family. [[TAG:warning:truce strained]]"
-        }
-      ],
-      "sources": "The National, RTE, US News, ABC Australia, Al Jazeera",
-      "citations": [
-        {
-          "outlet": "The National",
-          "title": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/"
+          "outlet": "Euronews",
+          "title": "Albania: Protesters call for PM resignation amid clashs",
+          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs"
         },
         {
-          "outlet": "RTE",
-          "title": "MSF 'devastated' after two staff killed in Israeli strike",
-          "url": "https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-gaza/"
+          "outlet": "ABC News",
+          "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
+          "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276"
         },
         {
           "outlet": "US News",
-          "title": "Israeli Strike Killed Two Staff Outside Gaza Clinic, MSF Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-11-28/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says"
-        },
-        {
-          "outlet": "ABC Australia",
-          "title": "Two killed in Israeli air strike on Doctors Without Borders building in Gaza",
-          "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-          "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike"
+          "title": "Student-Led Protest Against Government Turns Violent in Albania",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-28/student-led-protest-in-albania-turns-violent"
         }
       ]
     },
     {
-      "title": "Asia and Africa",
-      "icon": "🧭",
-      "summary": "Taiwan local elections split early; Seoul watches for Kim trip; Badme fighting",
+      "title": "Iran: Mines in Hormuz",
+      "icon": "🛢️",
+      "summary": "Iran claims two tankers hit mines; Trump sets early-2027 window for a deal",
       "paragraphs": [
         {
-          "heading": "Taiwan",
-          "body": "The Japan Times described Taiwan's local elections as tight and watched by Beijing, and Dhaka Tribune reported polls closed Saturday. SCMP and Focus Taiwan reported early KMT wins in Kinmen and Lienchiang, while Kaohsiung Times reported the DPP keeping Kaohsiung. Results were preliminary at the time of reporting. [[TAG:info:early count]]"
+          "heading": "Tanker Claims",
+          "body": "ABC News reported Iran's IRGC Navy claimed two more oil tankers hit mines in the Strait of Hormuz, one north of the Omani port of Khasab and one in the strait's east. JBizNews reported the Guards said one was carrying over 2 million barrels. The Guards did not name the ships, and the claims have not been independently confirmed. Al Jazeera's live blog reported a tanker on fire in Hormuz, and Business Upturn reported Iran warned that US escorts cannot guarantee safe passage. [[TAG:danger:unverified]]"
         },
         {
-          "heading": "Korea and the Horn",
-          "body": "The Japan Times reported Seoul is monitoring signs of a possible visit to China by North Korea's Kim Jong Un. News Minimalist reported clashes between Ethiopian and Eritrean forces near the border town of Badme. [[TAG:warning:watch]]"
+          "heading": "Diplomacy",
+          "body": "Alhurra reported Trump has given Iran until early 2027 to strike a deal, and CBS News reported he wants a permanent agreement and said his next move may not come until 2027. Iran International reported he is deploying an extra aircraft carrier and said Iran is making big mistakes. American Tribune reported he told troops victory is close while Tehran still has a chance to deal. [[TAG:warning:deadline]]"
         }
       ],
-      "sources": "Japan Times, Dhaka Tribune, SCMP, Focus Taiwan, Kaohsiung Times, News Minimalist",
+      "sources": "ABC News, JBizNews, Al Jazeera, Business Upturn, Alhurra, CBS News, Iran International, American Tribune",
       "citations": [
         {
-          "outlet": "Japan Times",
-          "title": "Taiwan goes to polls in tight local elections as China watches",
-          "url": "https://japantimes.co.jp/news/2026/11/28/asia-pacific/politics/taiwan-local-elections-china"
+          "outlet": "ABC News",
+          "title": "Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
         },
         {
-          "outlet": "Dhaka Tribune",
-          "title": "Polls close in Taiwan’s closely watched local elections",
-          "url": "https://www.dhakatribune.com/world/asia/425979/polls-close-in-taiwan%E2%80%99s-closely-watched-local"
+          "outlet": "JBizNews",
+          "title": "Iran's Guards Say Two Tankers Hit Mines in Hormuz, One Carrying Over 2 Million Barrels",
+          "url": "https://jbiznews.com/irans-guards-say-two-tankers-hit-mines-in-hormuz-one-carrying-over-2-million-barrels/"
         },
         {
-          "outlet": "SCMP",
-          "title": "KMT claims first win of Taiwan local elections as Chen Yu-jen takes Quemoy",
-          "url": "https://www.scmp.com/news/china/politics/article/3376134/kmt-claims-first-win-taiwan-local-elections-chen-yu-jen-takes-quemoy"
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+          "url": "https://aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?update=5194709"
+        },
+        {
+          "outlet": "Business Upturn",
+          "title": "Iran warns US escorts cannot guarantee safe passage after two tankers reportedly hit mines",
+          "url": "https://businessupturn.com/asia/middle-east-asia/iran/iran-warns-us-escorts-cannot-guarantee-safe-passage-after-two-tankers-reportedly-hit-mines/"
+        },
+        {
+          "outlet": "Alhurra",
+          "title": "Trump Gives Iran Until Early 2027 to Strike Deal",
+          "url": "https://alhurra.com/en/57025"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Trump says he wants \"permanent\" deal with Iran; says next move may not come until 2027",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
+        },
+        {
+          "outlet": "Iran International",
+          "title": "Trump deploys extra aircraft carrier, says Iran is making ‘big mistakes’",
+          "url": "https://iranintl.com/en/202611270476"
+        },
+        {
+          "outlet": "American Tribune",
+          "title": "Trump tells troops Iran victory is close while Tehran still gets a chance to deal",
+          "url": "https://americantribune.com/trump-tells-troops-iran-victory-is-close-while-tehran-still-gets-a-chance-to-deal"
+        }
+      ]
+    },
+    {
+      "title": "Middle East: Yemen and Israel",
+      "icon": "⚖️",
+      "summary": "Houthis threaten Saudi ports; Eisenkot's coalition talks with Likud stall",
+      "paragraphs": [
+        {
+          "heading": "Yemen",
+          "body": "RTE reported the Houthis threatened Saudi Red Sea ports as the Saudi-led coalition mounted a response. Anadolu's morning briefing said the coalition reported intercepting three ballistic missiles fired by the Houthis. Al Jazeera reported earlier Houthi strikes on Saudi ports, coalition air raids on Hodeidah that killed at least eight, and Saudi Arabia's dismissal of its coalition commander. Strike and casualty figures from the two sides conflict. [[TAG:danger:escalation]]"
+        },
+        {
+          "heading": "Israel",
+          "body": "Al Jazeera reported unity government talks between Eisenkot and Netanyahu have stalled. Times of Israel and France 24 reported Eisenkot's party agreed a coalition deal with the Democrats. Fox News reported Netanyahu offered a rotating premiership, and reports said Eisenkot has until December 6 before he must seek an extension. His bloc remains short of a 61-seat majority. [[TAG:info:Dec 6]]"
+        }
+      ],
+      "sources": "RTE, Anadolu, Al Jazeera, Times of Israel, France 24, Fox News",
+      "citations": [
+        {
+          "outlet": "RTE",
+          "title": "Houthis threaten Saudi ports as coalition mounts response",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
+        },
+        {
+          "outlet": "Anadolu",
+          "title": "Morning Briefing Nov. 29, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate",
+          "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "At least eight killed in Yemen air raids on Houthi-held Hodeidah",
+          "url": "https://www.aljazeera.com/news/2026/11/23/at-least-eight-killed-in-yemen-air-raids-on-houthi-held-hodeidah"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Saudi Arabia dismisses commander of coalition forces fighting Houthis",
+          "url": "https://www.aljazeera.com/news/2026/11/16/saudi-arabia-dismisses-commander-of-coalition-forces-fighting-houthis"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel unity government talks stall: What happens now?",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Eisenkot edges closer to government as his party announces coalition deal with Democrats",
+          "url": "https://www.timesofisrael.com/eisenkot-edges-closer-to-government-as-his-party-announces-coalition-deal-with-democrats/"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
+          "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Netanyahu offers to yield PM post to Gadi Eisenkot in rotating government",
+          "url": "https://foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine and Russia",
+      "icon": "⚡",
+      "summary": "Strikes kill three in Ukraine; Moscow claims 1,017 drones; Putin unveils submarine",
+      "paragraphs": [
+        {
+          "heading": "Strikes",
+          "body": "Al Jazeera reported Russian aerial attacks killed at least three people in Ukraine as Moscow claimed to capture a village in Dnipropetrovsk region, and reported Russia's Defence Ministry said it downed 1,017 Ukrainian drones, a Russian claim not independently verified. Al Jazeera reported a day earlier that both sides struck energy infrastructure and attacks killed 10. Ukrinform reported Russian strikes in Odesa region killed one and injured five. [[TAG:danger:energy war]]"
+        },
+        {
+          "heading": "Submarine",
+          "body": "Al Jazeera and EurAsian Times reported Putin unveiled the Perm, a Yasen-M class nuclear-powered submarine that Moscow says is the first armed with Zircon hypersonic missiles. Al Jazeera reported Putin said five more submarines would join the fleet by 2030. [[TAG:warning:Zircon]]"
+        }
+      ],
+      "sources": "Al Jazeera, Ukrinform, EurAsian Times",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "url": "https://aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+        },
+        {
+          "outlet": "Ukrinform",
+          "title": "Russian strikes on house, toy warehouse and farm in Odesa region kill one, injure five",
+          "url": "https://ukrinform.net/rubric-ato/4189709-russian-strikes-on-house-toy-warehouse-and-farm-in-odesa-region-kill-one-injure-five.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+          "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons"
+        },
+        {
+          "outlet": "EurAsian Times",
+          "title": "Putin Unveils Russia’s First Hypersonic Armed Nuclear-Powered Submarine: Perm Joins Fleet With Zircon",
+          "url": "https://www.eurasiantimes.com/putin-unveils-russias-first-hypersonic-armed-nuclear-powered-submarine-perm-joins-fleet-with-zircon/"
+        }
+      ]
+    },
+    {
+      "title": "Markets: OPEC+ and Jobs Week",
+      "icon": "📈",
+      "summary": "OPEC+ expected to hold output; US jobs report and Fed meeting loom",
+      "paragraphs": [
+        {
+          "heading": "OPEC+",
+          "body": "Business Today and Business Recorder reported OPEC+ is expected to keep output targets unchanged for the first quarter of 2027 as the Iran war and rifts over capacity persist. Malay Mail reported the group braced for difficult 2027 talks, and Discovery Alert said the capacity dispute has deepened. A final decision had not been announced at the time of reporting. FinanceFeeds put Brent at $95.44 on Saturday. [[TAG:info:hold expected]]"
+        },
+        {
+          "heading": "Week Ahead",
+          "body": "TalkMarkets, Rio Times and Around Prague previewed a week centered on Friday's November jobs report and the Fed's December 8–9 meeting, with Around Prague also flagging Nvidia CEO Jensen Huang's congressional hearing. Reports said consensus expects about 90,000 jobs and 4.1% unemployment, and that markets price a quarter-point Fed hike, with prediction-market odds cited between 94.5% and 99%. [[TAG:warning:rate hike]]"
+        }
+      ],
+      "sources": "Business Today, Business Recorder, Malay Mail, Discovery Alert, FinanceFeeds, TalkMarkets, Rio Times, Around Prague",
+      "citations": [
+        {
+          "outlet": "Business Today",
+          "title": "OPEC+ Expected To Hold Oil Output Targets Steady For First Quarter Of 2027",
+          "url": "https://www.businesstoday.com.my/2026/11/29/opec-expected-to-hold-oil-output-targets-steady-for-first-quarter-of-2027/"
+        },
+        {
+          "outlet": "Business Recorder",
+          "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+          "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+        },
+        {
+          "outlet": "Malay Mail",
+          "title": "Opec+ braces for difficult 2027 oil output talks",
+          "url": "https://www.malaymail.com/news/money/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks/245247"
+        },
+        {
+          "outlet": "Discovery Alert",
+          "title": "OPEC+ Set to Hold Production Targets as Capacity Dispute Deepens",
+          "url": "https://discoveryalert.com/news/opec-plus-production-targets-capacity-dispute-november-2026/"
+        },
+        {
+          "outlet": "FinanceFeeds",
+          "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
+          "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
+        },
+        {
+          "outlet": "TalkMarkets",
+          "title": "Week Ahead: US Jobs Take Centre Stage",
+          "url": "https://talkmarkets.com/article/week-ahead-us-jobs-take-centre-stage"
+        },
+        {
+          "outlet": "Rio Times",
+          "title": "Key Market Events: Week of Nov 30 to Dec 4, 2026",
+          "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+        },
+        {
+          "outlet": "Around Prague",
+          "title": "Stocks After the Big Rebound: Jobs Report, Fed Meeting and Nvidia Hearing Ahead",
+          "url": "https://aroundprague.cz/en/news/us/stocks-after-the-big-rebound-jobs-report-fed-meeting-and-nvidia-hearing-ahead"
+        }
+      ]
+    },
+    {
+      "title": "Asia: Taiwan Swings Toward DPP",
+      "icon": "🧭",
+      "summary": "DPP flips Taichung and doubles its local posts; KMT holds Taipei",
+      "paragraphs": [
+        {
+          "heading": "Taiwan Results",
+          "body": "Focus Taiwan reported the DPP flipped Taichung and five other seats while the KMT held Taipei, and Taiwan News reported the KMT also kept New Taipei. Nacionale put the tally at KMT 11, DPP 10, with Chiang Wan-an keeping Taipei. Focus Taiwan separately reported the DPP leads council seats in the major cities while the KMT stays ahead nationwide. Bloomberg framed the result as a setback to Xi's unification ambitions. Reports said recounts were pending in close races. [[TAG:success:DPP gains]]"
+        },
+        {
+          "heading": "Korea",
+          "body": "The Taipei Times reported South Korea is monitoring signs of a possible visit to China by Kim Jong-un. Business Recorder reported China, Japan, South Korea and ASEAN launched talks on cross-border digital payments. [[TAG:info:watch]]"
+        }
+      ],
+      "sources": "Focus Taiwan, Taiwan News, Nacionale, Bloomberg, Taipei Times, Business Recorder",
+      "citations": [
+        {
+          "outlet": "Focus Taiwan",
+          "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+          "url": "https://focustaiwan.tw/politics/202611290003"
+        },
+        {
+          "outlet": "Taiwan News",
+          "title": "KMT loses Taichung but holds on to Taipei, New Taipei",
+          "url": "https://www.taiwannews.com.tw/news/6482209"
+        },
+        {
+          "outlet": "Nacionale",
+          "title": "Who won Taiwan's local elections? Chiang Wan-an keeps Taipei as Puma Shen concedes; KMT 11, DPP 10",
+          "url": "https://www.nacionale.com/en/articles/taiwan-local-elections-2026-results-who-won-taipei-mayor-chiang-wan-an-puma-shen"
         },
         {
           "outlet": "Focus Taiwan",
-          "title": "Taiwan local elections live results",
-          "url": "https://focustaiwan.tw/politics/202611285002"
+          "title": "DPP leads in major cities' council seats, KMT ahead nationwide",
+          "url": "https://focustaiwan.tw/politics/202611290010"
         },
         {
-          "outlet": "Kaohsiung Times",
-          "title": "Early results: DPP keeps control of Kaohsiung City Hall",
-          "url": "https://www.kaohsiungtimes.com/early-results-dpp-keeps-control-of-kaohsiung-city-hall/"
+          "outlet": "Bloomberg",
+          "title": "Taiwan Election Results: DPP Wins Deal Setback to Xi’s Unification Ambitions",
+          "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/"
         },
         {
-          "outlet": "Japan Times",
-          "title": "Seoul monitoring signs of possible visit to China by North Korea’s Kim",
-          "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china/"
+          "outlet": "Taipei Times",
+          "title": "S Korea monitoring signs of Kim Jong-un visit to China",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592"
         },
         {
-          "outlet": "News Minimalist",
-          "title": "Ethiopia and Eritrea Clash Near Badme Border Town",
-          "url": "https://www.newsminimalist.com/articles/ethiopia-and-eritrea-clash-near-badme-border-town-7c972949"
+          "outlet": "Business Recorder",
+          "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders",
+          "url": "https://www.brecorder.com/news/40450841"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Quake and Ebola",
+      "icon": "🌍",
+      "summary": "Magnitude 5.0 quake damages LAX terminal; Uganda starts mRNA Ebola vaccine trial",
+      "paragraphs": [
+        {
+          "heading": "Los Angeles",
+          "body": "CNN reported a preliminary magnitude 5.0 earthquake struck off the coast near Los Angeles on Saturday, followed by numerous aftershocks. Euronews showed shattered windows and glass at Los Angeles airport, and KTLA showed water pouring from an LAX ceiling. Reports said officials described no major damage. [[TAG:warning:aftershocks]]"
+        },
+        {
+          "heading": "Uganda",
+          "body": "Al Jazeera, Euronews and CP24 reported Uganda began Africa's first trial of an mRNA vaccine against Bundibugyo Ebola, the strain behind the outbreak in Congo. CASRAI reported the trial includes children. [[TAG:success:vaccine trial]]"
+        }
+      ],
+      "sources": "CNN, Euronews, KTLA, Al Jazeera, CP24, CASRAI",
+      "citations": [
+        {
+          "outlet": "CNN",
+          "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+          "url": "https://www.cnn.com/2026/11/28/us/earthquake-california"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Shattered windows and scattered glass at Los Angeles airport after 5.0 earthquake",
+          "url": "https://www.euronews.com/video/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake"
+        },
+        {
+          "outlet": "KTLA",
+          "title": "Video shows water pouring from LAX ceiling after 5.0 Manhattan Beach earthquake",
+          "url": "https://ktla.com/news/local-news/video-shows-water-pouring-from-lax-ceiling-after-5-0-manhattan-beach-earthquake/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
+        },
+        {
+          "outlet": "CP24",
+          "title": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
+          "url": "https://www.cp24.com/news/world/2026/11/27/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/"
+        },
+        {
+          "outlet": "CASRAI",
+          "title": "Uganda Starts Africa’s First mRNA Bundibugyo Ebola Vaccine Trial, Including Children",
+          "url": "https://casrai.org/news/uganda-first-mrna-bundibugyo-ebola-vaccine-trial-moderna-2026"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "stock market November 27 2026 Black Friday close Dow S&P Nasdaq",
+      "query": "world news November 29 2026",
       "results": [
         {
-          "title": "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today",
-          "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
+          "title": "The World Today (TV news programme)",
+          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
         },
         {
-          "title": "U.S. equities close on top on Black Friday — TradingView News",
-          "url": "https://www.tradingview.com/news/seekingalpha:e521c5511094b:0-u-s-equities-close-on-top-on-black-friday/"
+          "title": "Morning Briefing Nov. 29, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"
         },
         {
-          "title": "U.S. Stocks Close Sharply Higher in Shortened Black Friday Session and Post Big Weekly Gains: Dow Jones Industrial Average Up 1.18%, S&P 500 Up 1.60%, Nasdaq Composite Up 2.31% - JBizNews",
-          "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday"
         },
         {
-          "title": "U.S. Stocks Rise Across All Four Major Indexes in Black Friday Half-Day Session; SanDisk Surges Over 6%, Taiwan Semiconductor ADR Up Nearly 3% — BigGo Finance",
-          "url": "https://finance.biggo.com/news/96a6dd9c-dfde-447d-9fba-83a4a62a0c21"
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-morning"
         },
         {
-          "title": "US Stock Market Adds $1 Trillion on Black Friday to Hit Highest Close Since Nov. 18",
-          "url": "https://huggingnews.com/us-markets/us-stock-market-adds-1-trillion-on-black-friday-to-hit-highest-close-sin-e192e3c7"
+          "title": "www.euronews.com",
+          "url": "https://www.euronews.com/tag/news?p=16"
         },
         {
-          "title": "Stock Market Today — JournalArta Global",
-          "url": "https://journalarta.com/en/2026/11/28/nasdaq-jumps-2-31-and-sp-500-gains-1-61-as-chipmakers-lead-black-friday-rally/"
+          "title": "todays news november 26 29 2024",
+          "url": "https://larrys.substack.com/p/todays-news-november-26-29-2024"
         },
         {
-          "title": "Wall Street Surges on Black Friday as Dow Jumps 592 Points, Nasdaq Gains 2.3% in Best Week in Months",
-          "url": "https://yournews.com/2026/11/27/7285206/wall-street-surges-on-black-friday-as-dow-jumps-592/"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=5"
         },
         {
-          "title": "Dow Jumps 591 Points as Black Friday Shopping Season Lifts Stocks; Nasdaq Surges 6.7% for the Week — BigGo Finance",
-          "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d"
+          "title": "world news",
+          "url": "https://euronews.com/tag/world-news"
         },
         {
-          "title": "Stock Market News For Nov 27, 2017",
-          "url": "https://investing.com/analysis/stock-market-news-for-nov-27-2017-200268448"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
         }
       ]
     },
     {
-      "query": "Ukraine Russia news November 27 2026 attack power grid",
+      "query": "Spain election November 29 2026 results PP Vox Sánchez",
       "results": [
         {
-          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
-          "url": "https://www.manilatimes.net/2026/11/27/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid/2478802"
+          "title": "2026 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
         },
         {
-          "title": "Zelenskyy Warns of Imminent Major Russian Attack on Ukraine's Power Grid",
-          "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/11/27/zelenskyy-warns-imminent-major-power"
+          "title": "Parliamentary election 2026 Spain: polls, coalitions and Election Trend",
+          "url": "https://politpro.eu/en/spain/parliamentary-election"
         },
         {
-          "title": "17 November 2024 Russian strikes on Ukraine",
-          "url": "https://en.wikipedia.org/wiki/17_November_2024_Russian_strikes_on_Ukraine"
+          "title": "Spain votes as conservatives, far right seek to end Sanchez’s rule",
+          "url": "https://www.aa.com.tr/en/europe/spain-votes-as-conservatives-far-right-seek-to-end-sanchez-s-rule/4141842"
         },
         {
-          "title": "Russian strikes against Ukrainian infrastructure",
-          "url": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure"
+          "title": "2026 Aragonese regional election",
+          "url": "https://en.wikipedia.org/wiki/2026_Aragonese_regional_election"
         },
         {
-          "title": "Ukrainian energy crisis",
-          "url": "https://en.wikipedia.org/wiki/Ukrainian_energy_crisis"
+          "title": "2023 Spanish government formation",
+          "url": "https://en.wikipedia.org/wiki/2023_Spanish_government_formation"
         },
         {
-          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid - Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/nov/27/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid/"
+          "title": "2026 Andalusian regional election",
+          "url": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election"
         },
         {
-          "title": "Russian overnight strikes on Ukrainian power grid and industry…",
-          "url": "https://hamerintel.com/data/articles/24770"
+          "title": "2023 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/2023_Spanish_general_election"
         },
         {
-          "title": "Russian strikes on Ukrainian grid and fuel sites signal renewed…",
-          "url": "https://hamerintel.com/data/articles/24728"
+          "title": "Leadership opinion polling for the next Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_next_Spanish_general_election"
         },
         {
-          "title": "Russian Strikes Hit Ukrainian Power and Rail Sites Across 13…",
-          "url": "https://hamerintel.com/data/articles/24708"
+          "title": "November 2019 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election"
         }
       ]
     },
     {
-      "query": "Iran Gulf news November 27 2026 Kuwait Italy",
+      "query": "OPEC+ meeting November 29 2026 decision output",
       "results": [
         {
-          "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
-          "url": "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl"
+          "title": "Opec+ braces for difficult 2027 oil output talks",
+          "url": "https://www.malaymail.com/news/money/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks/245247"
         },
         {
-          "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-          "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait"
+          "title": "OPEC+ Expected To Hold Oil Output Targets Steady For First Quarter Of 2027",
+          "url": "https://www.businesstoday.com.my/2026/11/29/opec-expected-to-hold-oil-output-targets-steady-for-first-quarter-of-2027/"
         },
         {
-          "title": "Gulf Today",
-          "url": "https://en.wikipedia.org/wiki/Gulf_Today"
+          "title": "OPEC+ may roll over current oil output targets at its Sunday meeting",
+          "url": "https://www.business-standard.com/amp/world-news/opec-may-roll-over-current-oil-output-targets-at-its-sunday-meeting-126112601024_1.html"
         },
         {
-          "title": "Iran Accused of Drone Strike in Kuwait That Killed Two Italian Technicians - NewsLantern",
-          "url": "https://newslantern.com/news/25761/2026-11-28/iran-accused-of-drone-strike-in-kuwait-that-killed-two-italian"
+          "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
+          "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
         },
         {
-          "title": "Two Italian defense contractors were killed in Kuwait by debris from intercepted Iranian drones, intensifying pressure on Tehran and deepening Europe's involvement in the Gulf conflict.",
-          "url": "https://latintimes.com/italian-technicians-killed-kuwait-iranian-drone-debris-601925"
+          "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Markets - Business Recorder",
+          "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
         },
         {
-          "title": "Middle East Tensions Escalate: Trump Declares Victory as Iran Offers Kuwait Drone Probe",
-          "url": "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
+          "title": "OPEC+ Set to Hold Production Targets as Capacity Dispute Deepens",
+          "url": "https://discoveryalert.com/news/opec-plus-production-targets-capacity-dispute-november-2026/"
         },
         {
-          "title": "Iran Denies Kuwait Drone Attack That Killed Two Italians",
-          "url": "https://www.hngn.com/articles/273970/20261127/two-italians-killed-kuwait-iran-claims-hormuz-mine-strikes.htm"
+          "title": "UAE energy minister says OPEC+ meeting 'will take the right decision'",
+          "url": "https://gulfnews.com/amp/business/energy/uae-energy-minister-says-opec-meeting-will-take-the-right-decision-1.1664954947982"
         },
         {
-          "title": "Italy 'shares Qatar's concerns over Iran'",
-          "url": "https://gulfnews.com/news/gulf/qatar/italy-shares-qatar-s-concerns-over-iran-1.212340"
+          "title": "UAE energy minister says OPEC+ meeting 'will take the right decision'",
+          "url": "https://gulfnews.com/business/energy/uae-energy-minister-says-opec-meeting-will-take-the-right-decision-1.1664954947982"
         },
         {
           "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2026/03/02/smoke-rises-from-us-embassy-us-warplanes-crash-in-kuwait/211050"
+          "url": "https://www.malaymail.com/news/money/2024/05/24/opec-to-meet-virtually-on-june-2/136251"
         }
       ]
     },
     {
-      "query": "Israel Eisenkot coalition news November 27 2026",
+      "query": "Taiwan local elections final results KMT DPP November 2026",
       "results": [
         {
-          "title": "Israel elections: Eisenkot secures coalition deal with Yair Golan's Democrats - The Jewish Chronicle",
-          "url": "https://www.thejc.com/news/israel/elections-2026/israel-elections-eisenkot-secures-coalition-deal-with-yair-golans-democrats-affbm77h"
+          "title": "KMT loses Taichung but holds on to Taipei, New Taipei",
+          "url": "https://www.taiwannews.com.tw/news/6482209"
         },
         {
-          "title": "Israel’s Eisenkot accuses Netanyahu’s party of stalling coalition talks",
-          "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks"
+          "title": "Who won Taiwan's local elections? Chiang Wan-an keeps Taipei as Puma Shen concedes; KMT 11, DPP 10",
+          "url": "https://www.nacionale.com/en/articles/taiwan-local-elections-2026-results-who-won-taipei-mayor-chiang-wan-an-puma-shen"
         },
         {
-          "title": "Israel’s Eisenkot vows to form government within 8 days despite deadlock with Likud",
-          "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-vows-to-form-government-within-8-days-despite-deadlock-with-likud/4140764"
+          "title": "Taiwan Election Results: DPP Wins Deal Setback to Xi’s Unification Ambitions",
+          "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/"
         },
         {
-          "title": "Nov. 27: US activist detained after police stop bus returning from West Bank tour; grounds for arrest unclear",
-          "url": "https://www.timesofisrael.com/liveblog-november-27-2026/"
+          "title": "2026 Taiwanese local elections",
+          "url": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
         },
         {
-          "title": "Israel's Eisenkot and left-wing party agree coalition deal",
-          "url": "https://www.manilatimes.net/2026/11/27/world/americas-emea/israels-eisenkot-and-left-wing-party-agree-coalition-deal/2478906"
+          "title": "Party leaders respond to Taiwan local election results",
+          "url": "https://www.taiwannews.com.tw/news/6482261"
+        },
+        {
+          "title": "2022 Taiwanese local elections",
+          "url": "https://en.wikipedia.org/wiki/2022_Taiwanese_local_elections"
+        },
+        {
+          "title": "2010 Taiwanese local elections",
+          "url": "https://en.wikipedia.org/wiki/2010_Taiwanese_local_elections"
+        },
+        {
+          "title": "DPP leads in major cities' council seats, KMT ahead nationwide - Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202611290010"
+        },
+        {
+          "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei - Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202611290003"
+        }
+      ]
+    },
+    {
+      "query": "Ukraine Russia attack November 29 2026",
+      "results": [
+        {
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "url": "https://aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "title": "The Kyiv Independent — News from Ukraine, Eastern Europe",
+          "url": "https://kyivindependent.com/"
+        },
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+        },
+        {
+          "title": "Russian strikes on house, toy warehouse and farm in Odesa region kill one, injure five",
+          "url": "https://ukrinform.net/rubric-ato/4189709-russian-strikes-on-house-toy-warehouse-and-farm-in-odesa-region-kill-one-injure-five.html"
+        },
+        {
+          "title": "russia launches aerial attack on ukraine with missiles drones",
+          "url": "https://newsonair.gov.in/russia-launches-aerial-attack-on-ukraine-with-missiles-drones"
+        },
+        {
+          "title": "December 27, 2025 6:27 PM",
+          "url": "https://www.newsonair.gov.in/massive-russian-attack-hits-ukrainian-capital-kyiv-one-killed-and-27-injured"
+        },
+        {
+          "title": "Russo-Ukraine War - 14 September 2025 - Day 1299",
+          "url": "https://www.globalsecurity.org/military/world/war/russo-ukraine-2025-09-14.htm"
+        },
+        {
+          "title": "Russo-Ukraine War - 10 October 2024 - Day 960",
+          "url": "https://www.globalsecurity.org/military/world/war/russo-ukraine-2024-10-10.htm"
+        },
+        {
+          "title": "russo ukraine 2025 04 01",
+          "url": "https://www.globalsecurity.org/military/world/war/russo-ukraine-2025-04-01.htm"
+        }
+      ]
+    },
+    {
+      "query": "Iran Hormuz tanker mine November 29 2026",
+      "results": [
+        {
+          "title": "Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz - Good Morning America",
+          "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+        },
+        {
+          "title": "Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz - ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+        },
+        {
+          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+          "url": "https://aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?update=5194709"
+        },
+        {
+          "title": "Two tankers reportedly hit naval mines in Strait of Hormuz - USO News",
+          "url": "https://rallies.ai/news/two-tankers-reportedly-hit-naval-mines-in-strait-of-hormuz-4146024f9b8124c4"
+        },
+        {
+          "title": "Iran's Guards Say Two Tankers Hit Mines in Hormuz, One Carrying Over 2 Million Barrels - JBizNews",
+          "url": "https://jbiznews.com/irans-guards-say-two-tankers-hit-mines-in-hormuz-one-carrying-over-2-million-barrels/"
+        },
+        {
+          "title": "Yet another oil tanker strikes mine in Strait of Hormuz - Mehr News Agency",
+          "url": "https://en.mehrnews.com/news/249755/Yet-another-oil-tanker-strikes-mine-in-Strait-of-Hormuz"
+        },
+        {
+          "title": "Iran's Navy Says Tanker Hit Mine in Hormuz",
+          "url": "https://houseofsaud.com/iran-navy-tanker-mine-hormuz-nov28/"
+        },
+        {
+          "title": "Iran warns US escorts cannot guarantee safe passage after two tankers reportedly hit mines · Business Upturn",
+          "url": "https://businessupturn.com/asia/middle-east-asia/iran/iran-warns-us-escorts-cannot-guarantee-safe-passage-after-two-tankers-reportedly-hit-mines/"
+        },
+        {
+          "title": "Iran seizes an oil tanker in the Strait of Hormuz",
+          "url": "https://www.yahoo.com/news/articles/iran-seizes-oil-tanker-strait-100642857.html"
+        }
+      ]
+    },
+    {
+      "query": "Trump Iran deal talks November 28 2026",
+      "results": [
+        {
+          "title": "Trump signals progress on Iran deal as Tehran pushes faster ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/11/2/iran-pushing-accelerated-plan-for-ceasefire-talks-with-us"
+        },
+        {
+          "title": "Trump Gives Iran Until Early 2027 to Strike Deal",
+          "url": "https://alhurra.com/en/57025"
+        },
+        {
+          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
+          "url": "https://aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops"
+        },
+        {
+          "title": "Trump deploys extra aircraft carrier, says Iran is making ‘big mistakes’",
+          "url": "https://iranintl.com/en/202611270476"
+        },
+        {
+          "title": "Prelude to the 2026 Iran war",
+          "url": "https://en.wikipedia.org/wiki/Prelude_to_the_2026_Iran_war"
+        },
+        {
+          "title": "Trump says he wants \"permanent\" deal with Iran; says next move may not come until 2027",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
+        },
+        {
+          "title": "Islamabad Talks",
+          "url": "https://en.wikipedia.org/wiki/Islamabad_Talks"
+        },
+        {
+          "title": "Trump Demands ‘Real Deal’ with Iran, Slams 51 Years of ‘Bullsh–ting’",
+          "url": "https://www.breitbart.com/politics/2026/11/20/trump-iran-wants-deal-but-not-one-hell-accept-demands-real-deal-slams-51-years-of-bullsh-ting/"
+        },
+        {
+          "title": "Trump tells troops Iran victory is close while Tehran still gets a chance to deal",
+          "url": "https://americantribune.com/trump-tells-troops-iran-victory-is-close-while-tehran-still-gets-a-chance-to-deal"
+        }
+      ]
+    },
+    {
+      "query": "Israel Eisenkot coalition government November 29 2026",
+      "results": [
+        {
+          "title": "Eisenkot edges closer to government as his party announces coalition deal with Democrats",
+          "url": "https://www.timesofisrael.com/eisenkot-edges-closer-to-government-as-his-party-announces-coalition-deal-with-democrats/"
         },
         {
           "title": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats - France 24",
           "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats"
         },
         {
-          "title": "Eisenkot navigates tricky waters as he tests power-sharing with Netanyahu",
-          "url": "https://aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu"
+          "title": "Israel unity government talks stall: What happens now?",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
         },
         {
-          "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam - France 24",
-          "url": "https://www.france24.com/en/video/20261127-israel-s-eisenkot-reaches-deal-with-left-wing-faction-as-coalition-talks-gain-steam"
+          "title": "Netanyahu and Eisenkot Discuss Unity Government Amid Coalition Challenges",
+          "url": "https://gulfnews.com/world/mena/israeli-coalition-talks-netanyahu-and-eisenkot-discuss-unity-government-1.500764892"
+        },
+        {
+          "title": "Netanyahu offers to yield PM post to Gadi Eisenkot in rotating government",
+          "url": "https://foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
+        },
+        {
+          "title": "National Unity (Israel)",
+          "url": "https://en.wikipedia.org/wiki/National_Unity_(Israel)"
         },
         {
           "title": "2026 Israeli legislative election",
           "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        },
+        {
+          "title": "Netanyahu And Eisenkot Meet For Israeli Coalition Talks After Election Deadlock - World Today News",
+          "url": "https://www.world-today-news.com/netanyahu-and-eisenkot-meet-for-israeli-coalition-talks-after-election-deadlock/"
+        },
+        {
+          "title": "Netanyahu discusses coalition with Eisenkot — France 24",
+          "url": "https://ua.news/en/dovkolo-svitu/premier-netaniagu-obgovoriv-koalitsiiu-z-liderom-iashar-eizenkotom-france-24"
         }
       ]
     },
     {
-      "query": "EU leaders summit Brussels November 27 2026 outcome Iran Ukraine",
+      "query": "Yemen Houthi Saudi coalition fighting November 2026",
       "results": [
         {
-          "title": "Live - EU summit: Macron threatens to end budget talks if no deal in December",
-          "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
+          "title": "2026 Yemen offensives",
+          "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
         },
         {
-          "title": "2029 European Parliament election",
-          "url": "https://en.wikipedia.org/wiki/2029_European_Parliament_election"
+          "title": "Saudi coalition hits 60 Houthi military sites; Taiz sees ‘fierce battles’",
+          "url": "https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites"
         },
         {
-          "title": "Europe Tonight: EU budget summit collapses as Spain braces for vote and UK unveils deal",
-          "url": "https://www.euronews.com/2026/11/27/europe-tonight-eu-budget-summit-collapses-as-spain-braces-for-vote-and-uk-unveils-deal"
+          "title": "Saudi Arabia dismisses commander of coalition forces fighting Houthis",
+          "url": "https://www.aljazeera.com/news/2026/11/16/saudi-arabia-dismisses-commander-of-coalition-forces-fighting-houthis"
         },
         {
-          "title": "EU leaders end Brussels summit without agreement on long-term budget or Ukraine loan",
-          "url": "https://theintelligent.co.uk/international/2026/eu-leaders-end-brussels-summit-without-agreement-long-term-budget-or-ukraine"
+          "title": "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate",
+          "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
         },
         {
-          "title": "'A lot of political theatre': EU summit ends in disarray as leaders cling to red lines - AOL",
-          "url": "https://www.aol.co.uk/articles/lot-political-theatre-eu-summit-001605000.html"
+          "title": "Houthis threaten Saudi ports as coalition mounts response",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
         },
         {
-          "title": "Europe Today: EU leaders unable to find an agreement on EU's budget",
-          "url": "https://www.euronews.com/2026/11/27/europe-today-eu-leaders-unable-to-find-an-agreement-on-eus-budget"
+          "title": "Al-Hudaydah offensive",
+          "url": "https://en.wikipedia.org/wiki/Al-Hudaydah_offensive"
         },
         {
-          "title": "Euro summit",
-          "url": "https://en.wikipedia.org/wiki/Euro_summit"
+          "title": "At least eight killed in Yemen air raids on Houthi-held Hodeidah",
+          "url": "https://www.aljazeera.com/news/2026/11/23/at-least-eight-killed-in-yemen-air-raids-on-houthi-held-hodeidah"
         },
         {
-          "title": "EU leaders conclude Brussels summit without agreement on long-term budget or Ukraine loan",
-          "url": "https://theintelligent.us/international/2026/eu-leaders-conclude-brussels-summit-without-agreement-long-term-budget-or"
+          "title": "Houthi forces advance in Yemen after Saudi-backed forces retreat from western coast",
+          "url": "https://www.washingtontimes.com/news/2026/nov/16/houthi-forces-advance-yemen-saudi-backed-forces-retreat-western-coast/"
         },
         {
-          "title": "9th European Political Community Summit",
-          "url": "https://en.wikipedia.org/wiki/9th_European_Political_Community_Summit"
+          "title": "2025%E2%80%932026 Southern Yemen campaign",
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Southern_Yemen_campaign"
+        },
+        {
+          "title": "2022 Southern Yemen offensive",
+          "url": "https://en.wikipedia.org/wiki/2022_Southern_Yemen_offensive"
         }
       ]
     },
     {
-      "query": "Trump declares victory Iran war November 27 2026",
+      "query": "Albania protests prime minister resignation November 2026",
       "results": [
         {
-          "title": "Middle East Tensions Escalate: Trump Declares Victory as Iran Offers Kuwait Drone Probe",
-          "url": "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
+          "title": "Albania police, protesters clash as thousands rally against the government",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
         },
         {
-          "title": "Trump says US has \"victory at hand\" in Iran war, offers Tehran chance for deal - The Tribune",
-          "url": "https://www.tribuneindia.com/news/diplomatic-efforts/trump-says-us-has-victory-at-hand-in-iran-war-offers-tehran-chance-for-deal"
+          "title": "Albania: Protesters call for PM resignation amid clashs",
+          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs"
         },
         {
-          "title": "Trump says US has \"victory at hand\" in Iran war, offers Tehran chance for deal",
-          "url": "https://www.aninews.in/news/world/us/trump-says-us-has-victory-at-hand-in-iran-war-offers-tehran-chance-for-deal20261127061105/"
+          "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign - ABC News",
+          "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276"
         },
         {
-          "title": "‘We Have a Victory at Hand’ Over Iran, Trump Says",
-          "url": "https://www.wmal.com/2026/11/27/we-have-a-victory-at-hand-over-iran-trump-says/"
+          "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
+          "url": "https://www.local10.com/business/2026/11/28/clashes-erupt-in-albanias-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign/"
         },
         {
-          "title": "Trump says victory over Iran 'at hand', stress that Tehran will 'never have a nuclear weapon'",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-victory-over-iran-hand-stress-tehran-will-never-have-nuclear"
+          "title": "Student-Led Protest Against Government Turns Violent in Albania",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-28/student-led-protest-in-albania-turns-violent"
         },
         {
-          "title": "Trump Says Victory Over Iran Is ‘at Hand’ in Calls to Troops",
-          "url": "https://en.yenisafak.com/world/trump-says-victory-over-iran-is-at-hand-in-calls-to-troops-3726057"
+          "title": "Clashes Erupt in Albania's Capital as Protesters Call for Prime Minister Edi Rama to Resign",
+          "url": "https://www.usnews.com/news/business/articles/2026-11-28/clashes-erupt-in-albanias-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign"
         },
         {
-          "title": "Trump says ‘victory at hand’ in Iran, urges Tehran to reach deal",
-          "url": "https://www.anews.com.tr/world/2026/11/27/trump-says-victory-at-hand-in-iran-urges-tehran-to-reach-deal"
+          "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
+          "url": "https://www.wsls.com/business/2026/11/28/clashes-erupt-in-albanias-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign/"
         },
         {
-          "title": "Trump Claims U.S. Victory Over Iran, Warns of Pickaxe Mountain Strike at Thanksgiving Briefing - ByteWire News",
-          "url": "https://bytewire.news/trump-claims-u-s-victory-over-iran-warns-of-pickaxe-mountain-strike-at-thanksgiving-briefing/"
+          "title": "2025%E2%80%932026 Albanian opposition protests",
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Albanian_opposition_protests"
         },
         {
-          "title": "Trump: Victory Over Iran Within Reach, Deal Offered",
-          "url": "https://capitalisminstitute.org/victory-over-iran-is-within-reach-trump-tells-troops-as-tehran-gets-every-chance-at-a-deal/"
+          "title": "2022 Albanian protests",
+          "url": "https://en.wikipedia.org/wiki/2022_Albanian_protests"
         },
         {
-          "title": "President Trump Just Told Deployed Troops Victory Is At Hand — Tehran Still Has A Chance To Take A Deal",
-          "url": "https://www.blabber.buzz/conservative-news/1080418-president-trump-just-told-deployed-troops-victory-is-at-hand-tehran-still-has-a-chance-to-take-a-deal"
+          "title": "2023 in Albania",
+          "url": "https://en.wikipedia.org/wiki/2023_in_Albania"
         }
       ]
     },
     {
-      "query": "OPEC+ meeting Sunday November 29 2026 preview Brent weekly",
+      "query": "Putin new nuclear submarine unveiled November 2026",
       "results": [
         {
-          "title": "Brent Crude Gains 3% In First Weekly Rise In November Ahead Of OPEC+ Meeting",
-          "url": "https://www.forbesmiddleeast.com/industry/energy/brent-crude-gains-3-in-first-weekly-rise-in-november-ahead-of-opec-meeting"
+          "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+          "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons"
         },
         {
-          "title": "Brent Crude Price $92.57: 8 Days to OPEC+ 2027 Quota Call",
-          "url": "https://financefeeds.com/brent-crude-oil-price-92-57-saturday-week-ahead-opec-plus-29-november-bull-96-bear-89/"
+          "title": "Putin unveils new nuclear submarine",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine"
         },
         {
-          "title": "Brent Crude Price $95.58: Three-Day Rally Into OPEC+ Sunday",
-          "url": "https://financefeeds.com/brent-crude-oil-price-95-58-thursday-three-day-rally-before-opec-plus-sunday-bull-100-bear-91/"
+          "title": "Putin unveils new nuclear submarine",
+          "url": "https://www.nst.com.my/amp/world/world/2026/11/1587341/putin-unveils-new-nuclear-submarine&gsessionid=mdc2x1_9-Ph4uFRdpj-Zh9CxUtcH4j3Ka9LB1qQqoQq05jP07c80YQ"
         },
         {
-          "title": "Brent crude price analysis: is November's oil sell-off nearing an end?",
-          "url": "https://invezz.com/news/2026/11/27/brent-crude-oil-price-forecast-100-opec-meeting/"
+          "title": "Putin unveils new nuclear submarine - The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-11-28/global/putin-unveils-new-nuclear-submarine/"
         },
         {
-          "title": "Is There an OPEC Meeting Today? Next: Sunday, November 29, 2026",
-          "url": "https://crudesignal.io/is-there-an-opec-meeting-today"
+          "title": "Video. Putin unveils Russia's newest nuclear-powered submarine",
+          "url": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine"
         },
         {
-          "title": "Next OPEC+ Meeting — Schedule & Recent Decisions",
-          "url": "https://worldoilmonitor.com/opec-meeting-schedule"
+          "title": "Putin unveils new nuclear submarine",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/putin-unveils-new-nuclear-submarine"
         },
         {
-          "title": "Crude Oil Price Outlook: Brent Eyes OPEC+ After Three Weekly Losses",
-          "url": "https://discoveryalert.com/analysis/crude-oil-price-outlook-brent-opec-november-2026/"
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/world/putin-unveils-new-nuclear-submarine-3014309"
         },
         {
-          "title": "OPEC Meeting Preview: Brent Near $97 Before 2027 Quota Talks",
-          "url": "https://www.tradingandinvestmentnews.co.uk/opec-meeting-2027-quotas-preview/"
+          "title": "Putin Unveils Russia’s First Hypersonic Armed Nuclear-Powered Submarine: Perm Joins Fleet With Zircon",
+          "url": "https://www.eurasiantimes.com/putin-unveils-russias-first-hypersonic-armed-nuclear-powered-submarine-perm-joins-fleet-with-zircon/"
         },
         {
-          "title": "Oil Price Forecast: Can Brent Crude Reclaim $100 Ahead of OPEC+ Meeting?",
-          "url": "https://coinpaper.com/39451/oil-price-forecast-can-brent-crude-reclaim-100-ahead-of-opec-meeting"
+          "title": "Russian submarine Imperator Aleksandr III",
+          "url": "https://en.wikipedia.org/wiki/Russian_submarine_Imperator_Aleksandr_III"
+        },
+        {
+          "title": "Russia says new nuclear submarine is first to carry Zircon hypersonic missiles",
+          "url": "https://www.themarysue.com/russia-claims-its-new-nuclear-submarine-is-the-first-to-carry-zircon-hypersonic-missiles-then-the-kremlin-confirms-what-is-coming-next/"
         }
       ]
     },
     {
-      "query": "Gaza news November 27 2026",
+      "query": "Gaza news November 29 2026",
       "results": [
         {
-          "title": "situation in Gaza - UN News - the United Nations",
+          "title": "Gaza Strip - UN News - the United Nations",
           "url": "https://news.un.org/en/tags/gaza"
         },
         {
@@ -696,348 +907,196 @@
           "url": "https://israelpalestine.liveuamap.com/"
         },
         {
-          "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-          "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike"
+          "title": "Gaza",
+          "url": "https://www.aljazeera.com/tag/gaza/"
         }
       ]
     },
     {
-      "query": "Russia massive attack Ukraine overnight November 28 2026",
+      "query": "Los Angeles earthquake 5.0 airport November 2026",
       "results": [
         {
-          "title": "Russia kills 8 in massive Ukraine attack as missiles enter Poland",
-          "url": "https://www.foxnews.com/world/putin-launches-ukraine-barrage-hours-after-trump-meeting-amid-alleged-russian-missile-breach-nato-airspace"
+          "title": "Video. Shattered windows and scattered glass at Los Angeles airport after 5.0 earthquake",
+          "url": "https://www.euronews.com/video/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake"
         },
         {
-          "title": "3 Kyiv bridges struck in massive Russian aerial assault on Ukraine, at least 9 dead",
-          "url": "https://kyivindependent.com/russia-launches-mass-missile-attack-against-ukraine-after-putin-vows-revenge/"
+          "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+          "url": "https://www.cnn.com/2026/11/28/us/earthquake-california"
         },
         {
-          "title": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths",
-          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
+          "title": "Momentary panic in Los Angeles area after 5.0 magnitude quake, multiple aftershocks",
+          "url": "https://ktla.com/news/local-news/momentary-panic-in-los-angeles-area-after-5-0-magnitude-quake-multiple-aftershocks/"
         },
         {
-          "title": "Putin describes nuclear-powered sub Perm as weapon of global scale - Military & Defense - TASS",
-          "url": "https://tass.com/defense/2226109"
+          "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+          "url": "https://www.yahoo.com/news/weather-news/articles/los-angeles-residents-travelers-react-212330035.html"
         },
         {
-          "title": "Russia attacks Ukraine overnight with ballistic missiles and 113 drones · h.ua",
-          "url": "https://en.h.ua/2026/11/26/russia-attacks-ukraine-ballistic-missiles-113-drones"
+          "title": "Magnitude 5 earthquake rocks Los Angeles, triggering multiple aftershocks",
+          "url": "https://www.yahoo.com/news/weather-news/articles/magnitude-5-earthquake-rocks-los-223702852.html"
         },
         {
-          "title": "Russia Launches Massive Combined Strikes on Ukraine Amid Vows of Retaliation - NewsLantern",
-          "url": "https://newslantern.com/news/25762/2026-11-28/russia-launches-massive-combined-strikes-on-ukraine-amid-vows-of"
+          "title": "Video shows water pouring from LAX ceiling after 5.0 Manhattan Beach earthquake",
+          "url": "https://ktla.com/news/local-news/video-shows-water-pouring-from-lax-ceiling-after-5-0-manhattan-beach-earthquake/"
         },
         {
-          "title": "460 Drones Target Moscow; Nizhyn Strike Kills 7",
-          "url": "https://thebostonreport.com/2026/11/28/moscow-460-drones-nizhyn-strike-kills-7/"
+          "title": "Shaking rattles Los Angeles as chain of earthquakes hits Saturday - Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/shaking-rattles-los-angeles-chain-004500940.html"
         },
         {
-          "title": "Russian forces launch massive overnight attack on Ukraine-Xinhua",
-          "url": "https://english.news.cn/20261120/6b8e592ced984d259e0d4e0f332c59ab/c.html"
+          "title": "Strong earthquake strikes off the coast near Los Angeles - WSVN 7News",
+          "url": "https://wsvn.com/news/us-world/magnitude-5-earthquake-los-angeles/"
         },
         {
-          "title": "Russian overnight strikes hit Kyiv and Kharkiv civilians as…",
-          "url": "https://hamerintel.com/data/articles/24588"
+          "title": "Magnitude 5 earthquake rocks Los Angeles, triggering multiple aftershocks - TheGrio",
+          "url": "https://thegrio.com/2026/11/28/los-angeles-earthquake/"
+        },
+        {
+          "title": "A 5.0-magnitude earthquake shakes the Los Angeles area, causing damage at the airport and triggering alerts at a refinery - VOZ",
+          "url": "https://voz.us/en/updates/261128/1000980/a-5-0-magnitude-earthquake-shakes-the-los-angeles-area-causing-damage-at-the-airport-and-t.html"
         }
       ]
     },
     {
-      "query": "Spain election vote November 2026",
+      "query": "Uganda mRNA Ebola vaccine trial November 2026",
       "results": [
         {
-          "title": "2026 Spanish general election",
-          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+          "title": "Uganda Launches Africa's First mRNA Ebola Vaccine Trial",
+          "url": "https://www.pulse.ug/story/uganda-launches-africas-first-mrna-ebola-vaccine-trial-2026112904553752817"
         },
         {
-          "title": "Spanish elections 2026: dates, voting rights and what foreigners need to know — idealista/news",
-          "url": "https://www.idealista.com/en/news/legal-advice-in-spain/2026/10/21/919998-spain-s-2026-general-election-what-foreigners-need-to-know"
+          "title": "Uganda Starts Africa’s First mRNA Bundibugyo Ebola Vaccine Trial, Including Children",
+          "url": "https://casrai.org/news/uganda-first-mrna-bundibugyo-ebola-vaccine-trial-moderna-2026"
         },
         {
-          "title": "2026 Andalusian regional election",
-          "url": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election"
+          "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa"
         },
         {
-          "title": "2026 Aragonese regional election",
-          "url": "https://en.wikipedia.org/wiki/2026_Aragonese_regional_election"
+          "title": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola",
+          "url": "https://3news.com/news/health/uganda-mrna-vaccine-trial-bundibugyo-ebola"
         },
         {
-          "title": "Spain Votes Sunday as Polls Favour the Conservatives",
-          "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+          "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
+          "url": "https://www.yahoo.com/news/science/articles/uganda-launches-africas-first-trial-160854919.html"
         },
         {
-          "title": "2023 Spanish general election",
-          "url": "https://en.wikipedia.org/wiki/2023_Spanish_general_election"
+          "title": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
+          "url": "https://www.cp24.com/news/world/2026/11/27/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/"
         },
         {
-          "title": "Nationwide opinion polling for the 2023 Spanish general election (2019%E2%80%932021)",
-          "url": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2023_Spanish_general_election_(2019%E2%80%932021)"
+          "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
         },
         {
-          "title": "Spain Election 2026, Polls, Odds and Key Dates",
-          "url": "https://www.riotimesonline.com/spain-election-2026/"
+          "title": "mRNA Ebola vaccine trial starts in Uganda: Institute",
+          "url": "https://medicalxpress.com/news/2026-11-mrna-ebola-vaccine-trial-uganda.html"
         },
         {
-          "title": "2026 Spanish regional elections",
-          "url": "https://en.wikipedia.org/wiki/2026_Spanish_regional_elections"
+          "title": "Uganda has begun Africa’s first trial of an mRNA vaccine against Ebola",
+          "url": "https://unn.ua/en/news/uganda-has-begun-africas-first-trial-of-an-mrna-vaccine-against-ebola"
+        },
+        {
+          "title": "Uganda launches Africa's 1st trial of mRNA vaccine against Bundibugyo Ebola-Xinhua",
+          "url": "https://english.news.cn/20261129/5e1bfc4b4a084e1a8ac67c3240ec870a/c.html"
         }
       ]
     },
     {
-      "query": "Iran claims full control Strait of Hormuz November 27 2026 Pickaxe Mountain",
+      "query": "markets week ahead December 2026 jobs report Fed",
       "results": [
         {
-          "title": "IRGC claims full control over Hormuz as US contemplates fresh strikes on Iran",
-          "url": "https://www.aninews.in/news/world/middle-east/irgc-claims-full-control-over-hormuz-as-us-contemplates-fresh-strikes-on-iran20261024141932/"
+          "title": "December 2026 US Calendar Sets Jobs, Fed and Inflation Dates",
+          "url": "https://www.tokenpost.com/news/investing/63938"
         },
         {
-          "title": "Iran vows to break US naval blockade, claims full control over Strait of Hormuz: MP Esmaeil Kowsari - The Tribune",
-          "url": "https://www.tribuneindia.com/news/world/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari"
+          "title": "Key Market Events: Week of Nov 30 to Dec 4, 2026",
+          "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
         },
         {
-          "title": "Strait of Hormuz",
-          "url": "https://www.crisisgroup.org/trigger-list/iran-usisrael-trigger-list/flashpoints/strait-hormuz"
+          "title": "Wall St week ahead: Volatile stock market confronts jobs data, rate view as next tests - SPY News",
+          "url": "https://rallies.ai/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-f93ec612201cf973"
         },
         {
-          "title": "Iran claims full control of Hormuz, vows to break US blockade",
-          "url": "https://www.newsband.in/article_detail/iran-claims-full-control-of-hormuz-vows-to-break-us-blockade"
+          "title": "Stocks After the Big Rebound: Jobs Report, Fed Meeting and Nvidia Hearing Ahead",
+          "url": "https://aroundprague.cz/en/news/us/stocks-after-the-big-rebound-jobs-report-fed-meeting-and-nvidia-hearing-ahead"
         },
         {
-          "title": "Iran claims it controls the Strait of Hormuz, but oil export data show otherwise",
-          "url": "https://justthenews.com/government/diplomacy/iran-claims-it-controls-strait-regional-oil-exports-say-otherwise"
+          "title": "Week Ahead: US Jobs Take Centre Stage - TalkMarkets",
+          "url": "https://talkmarkets.com/article/week-ahead-us-jobs-take-centre-stage"
         },
         {
-          "title": "Iran live updates: 2 MSF workers killed in Israeli strike in Gaza - ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+          "title": "November Jobs Report Before the Fed Hike",
+          "url": "https://global-view.com/gv-radar-november-jobs-report-fed-hike/"
         },
         {
-          "title": "Iran's Guards claim full control of Strait of Hormuz after blast",
-          "url": "https://africa.dailynewsegypt.com/strait-of-hormuz-iran-control/"
+          "title": "US Jobs Data and Inflation Reports to Shape Rate Expectations · Matrix News",
+          "url": "https://web.matrixnews.in/news/onuw4ppujpnkk/us-jobs-data-and-inflation-reports-to-shape-rate-expectations"
         },
         {
-          "title": "Iran claims control over waters from Hormuz to Indian Ocean",
-          "url": "https://www.awazthevoice.in/world-news/iran-claims-control-over-waters-from-hormuz-to-indian-ocean-71589.html"
+          "title": "Fed Rate Decision December 9: 5 Reports This Week Could Shake BTC?",
+          "url": "https://www.coingabbar.com/en/fed-rate-decision-december-jobs-data-week-bitcoin-watch"
         },
         {
-          "title": "Iran warns it has full control of Persian Gulf",
-          "url": "https://www.foxnews.com/world/iran-claims-it-controls-strait-of-hormuz-prompting-pompeo-denial"
+          "title": "The Week Ahead - 1/4/25",
+          "url": "https://neilsethi.substack.com/p/the-week-ahead-1425"
         }
       ]
     },
     {
-      "query": "Asia news November 28 2026 China Japan Korea",
+      "query": "China Japan Korea news November 29 2026",
       "results": [
         {
-          "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-          "url": "https://asia.nikkei.com/"
+          "title": "The Korea Daily News",
+          "url": "https://en.wikipedia.org/wiki/The_Korea_Daily_News"
         },
         {
-          "title": "Seoul monitoring signs of possible visit to China by North Korea’s Kim - The Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china/"
+          "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders By Reuters",
+          "url": "https://www.investing.com/news/economy-news/china-japan-south-korea-and-asean-launch-talks-on-digital-payments-across-borders-5052024"
         },
         {
-          "title": "List of programmes broadcast by CNA",
-          "url": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_CNA"
+          "title": "Korean News",
+          "url": "https://en.wikipedia.org/wiki/Korean_News"
         },
         {
-          "title": "Asia News Network",
-          "url": "https://en.wikipedia.org/wiki/Asia_News_Network"
+          "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders - World - Business Recorder",
+          "url": "https://www.brecorder.com/news/40450841"
         },
         {
-          "title": "Organization of Asia-Pacific News Agencies",
-          "url": "https://en.wikipedia.org/wiki/Organization_of_Asia-Pacific_News_Agencies"
+          "title": "China Today (TV program)",
+          "url": "https://en.wikipedia.org/wiki/China_Today_(TV_program)"
         },
         {
-          "title": "Taiwan goes to polls in tight local elections as China watches - The Japan Times",
-          "url": "https://japantimes.co.jp/news/2026/11/28/asia-pacific/politics/taiwan-local-elections-china"
+          "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/china-japan-south-korea-asean-050137701.html"
         },
         {
-          "title": "Japan, South Korea Hedge With China as US Fights Iran",
-          "url": "https://ajsignalnotnoise.substack.com/p/japan-and-south-korea-are-hedging"
+          "title": "China-Japan relations: Latest News and Updates",
+          "url": "https://www.scmp.com/topics/china-japan-relations"
         },
         {
-          "title": "The Asia Auto Week: Europe caps China's hybrids",
-          "url": "https://autonewsasia.substack.com/p/the-asia-auto-week-europe-caps-chinas"
+          "title": "Japan: Latest News and Updates",
+          "url": "https://www.scmp.com/topics/japan?module=inline&amp=&pgtype=article"
         },
         {
-          "title": "Russian military flotilla bound for Libya turns around after sinking of warship - The Japan Times",
-          "url": "https://japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around"
-        }
-      ]
-    },
-    {
-      "query": "Nizhyn strike Ukraine November 27 2026 Ternopil Lutsk Russian missiles drones",
-      "results": [
-        {
-          "title": "Missile War Monitor: Russia extends its jet fuel export ban as Novak admits a deficit",
-          "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russia-extends-103626633.html"
+          "title": "S Korea monitoring signs of Kim Jong-un visit to China - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592"
         },
         {
-          "title": "2025 Ternopil strike",
-          "url": "https://en.wikipedia.org/wiki/2025_Ternopil_strike"
-        },
-        {
-          "title": "Seven killed as rescue operation concludes after Russian attack on Nizhyn",
-          "url": "https://www.ukrinform.net/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html"
-        },
-        {
-          "title": "Russian Strikes on November 27: 4 Dead and Over 13 Injured in Chernihiv, Nizhyn, Lozova",
-          "url": "https://112.ua/en/rosijski-udari-po-cernigovu-nizinu-ta-lozovij-27-listopada-zaginulo-4-ludini-ponad-13-poranenih-201125"
-        },
-        {
-          "title": "Russia strikes enterprise in Nizhyn: three killed, seven injured",
-          "url": "https://glavnoe.in.ua/en/news-en/russia-strikes-enterprise-in-nizhyn-three-killed-seven-injured"
-        },
-        {
-          "title": "460 Drones Target Moscow; Nizhyn Strike Kills 7",
-          "url": "https://thebostonreport.com/2026/11/28/moscow-460-drones-nizhyn-strike-kills-7/"
-        },
-        {
-          "title": "Russians struck a facility in Nizhyn: three dead; people may be trapped under the rubble",
-          "url": "https://shelter.in.ua/en/war-in-ukraine/russians-struck-a-facility-in-nizhyn-three-killed-people-feared-trapped-under-the-rubble"
-        },
-        {
-          "title": "Seven killed in Russian strike on Nizhyn enterprise · h.ua",
-          "url": "https://en.h.ua/2026/11/28/russian-strike-nizhyn-enterprise-seven-killed"
-        },
-        {
-          "title": "Seven people were killed in Nizhyn as a result of a Russian attack on a business",
-          "url": "https://shelter.in.ua/en/war-in-ukraine/seven-people-were-killed-in-nizhyn-as-a-result-of-a-russian-attack-on-a-factory"
-        }
-      ]
-    },
-    {
-      "query": "Taiwan local elections results November 28 2026 DPP KMT",
-      "results": [
-        {
-          "title": "Taiwan local elections live results - Focus Taiwan",
-          "url": "https://focustaiwan.tw/politics/202611285002"
-        },
-        {
-          "title": "2009 Taiwanese local elections",
-          "url": "https://en.wikipedia.org/wiki/2009_Taiwanese_local_elections"
-        },
-        {
-          "title": "2014 Taiwanese local elections",
-          "url": "https://en.wikipedia.org/wiki/2014_Taiwanese_local_elections"
-        },
-        {
-          "title": "Polls close in Taiwan’s closely watched local elections",
-          "url": "https://www.dhakatribune.com/world/asia/425979/polls-close-in-taiwan%E2%80%99s-closely-watched-local"
-        },
-        {
-          "title": "2010 Taiwanese local elections",
-          "url": "https://en.wikipedia.org/wiki/2010_Taiwanese_local_elections"
-        },
-        {
-          "title": "KMT's Wang Chung-ming declares reelection win as Lienchiang County magistrate - Focus Taiwan",
-          "url": "https://focustaiwan.tw/politics/202611280008"
-        },
-        {
-          "title": "KMT claims first win of Taiwan local elections as Chen Yu-jen takes Quemoy",
-          "url": "https://www.scmp.com/news/china/politics/article/3376134/kmt-claims-first-win-taiwan-local-elections-chen-yu-jen-takes-quemoy"
-        },
-        {
-          "title": "Early results: DPP keeps control of Kaohsiung City Hall    - Kaohsiung Times",
-          "url": "https://www.kaohsiungtimes.com/early-results-dpp-keeps-control-of-kaohsiung-city-hall/"
-        },
-        {
-          "title": "Taiwan Election Results 2026: Chiang Wan-an Leads Taipei Mayoral Race as Vote Counting Continues",
-          "url": "https://aktualita.co/en/world/taiwan-election-results-2026-chiang-wan-an-leads-taipei-mayoral-race-as-vote-counting-continues"
-        }
-      ]
-    },
-    {
-      "query": "MSF workers killed Israeli strike Gaza November 2026",
-      "results": [
-        {
-          "title": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/"
-        },
-        {
-          "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-          "url": "https://tribune.com.pk/story/2642801/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza"
-        },
-        {
-          "title": "MSF 'devastated' after two staff killed in Israeli strike",
-          "url": "https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-gaza/"
-        },
-        {
-          "title": "Israeli Strike Killed Two Staff Outside Gaza Clinic, MSF Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-11-28/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says"
-        },
-        {
-          "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-          "url": "https://www.thejournal.ie/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza-7241297-Nov2026/"
-        },
-        {
-          "title": "Israeli strike kills two Doctors Without Borders staff",
-          "url": "https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-strike-gaza/"
-        },
-        {
-          "title": "Two killed in Israeli air strike on Doctors Without Borders building in Gaza - ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266"
-        },
-        {
-          "title": "Killing of health workers in the Gaza war",
-          "url": "https://en.wikipedia.org/wiki/Killing_of_health_workers_in_the_Gaza_war"
-        },
-        {
-          "title": "Two MSF Workers Killed in Israeli Strike on Gaza Clinic - SSBCrack News",
-          "url": "https://news.ssbcrack.com/two-msf-workers-killed-in-israeli-strike-on-gaza-clinic/"
-        }
-      ]
-    },
-    {
-      "query": "Africa news November 27 2026",
-      "results": [
-        {
-          "title": "Ethiopia and Eritrea Clash Near Badme Border Town",
-          "url": "https://www.newsminimalist.com/articles/ethiopia-and-eritrea-clash-near-badme-border-town-7c972949"
-        },
-        {
-          "title": "News - Daily news, hot news and breaking news in Africa",
-          "url": "https://www.africanews.com/news/"
-        },
-        {
-          "title": "Africa News",
-          "url": "https://www.aljazeera.com/africa/"
-        },
-        {
-          "title": "Today News Africa",
-          "url": "https://todaynewsafrica.com/"
-        },
-        {
-          "title": "allafrica.com",
-          "url": "https://allafrica.com/list/aans/post/af/pubkey/publisher:editorial:00010437.html?page=3"
-        },
-        {
-          "title": "Top allafrica.com competitors & alternatives",
-          "url": "https://ahrefs.com/websites/allafrica.com/competitors"
-        },
-        {
-          "title": "the latest news from africa",
-          "url": "https://www.npr.org/2003/12/23/1566996/the-latest-news-from-africa"
-        },
-        {
-          "title": "latest news headlines from africa",
-          "url": "https://www.npr.org/2004/06/28/3021273/latest-news-headlines-from-africa"
-        },
-        {
-          "title": "allafrica.com",
-          "url": "https://allafrica.com/view/newsletter/main/main/cat/latest.html"
+          "title": "us japan and south korea condemn chinas dangerous and aggressive actions in south china sea",
+          "url": "https://newsonair.gov.in/us-japan-and-south-korea-condemn-chinas-dangerous-and-aggressive-actions-in-south-china-sea"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-11-28",
-    "generated_at": "2026-11-28T11:24:25.505Z",
+    "id": "2026-11-29",
+    "generated_at": "2026-11-29T11:24:17.134Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 143,
-    "cited_count": 44
+    "results_count": 150,
+    "cited_count": 51
   }
 }
