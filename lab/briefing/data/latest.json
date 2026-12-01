@@ -1,837 +1,575 @@
 {
-  "date": "Monday, November 30, 2026",
-  "edition": "SPAIN TURNS RIGHT",
-  "tldr_label": "TL;DR: Spain's right wins a majority and Sánchez concedes, Kim Jong Un heads to Beijing on a first state visit, OPEC+ punts on 2027 quotas, and Israel's unity t",
+  "date": "Tuesday, December 1, 2026",
+  "edition": "KIM IN BEIJING",
+  "tldr_label": "TL;DR: Xi hosts Kim Jong Un on a first state visit, a UN report accuses Israel of war crimes in Lebanon, Estonia seals its Russian border, and a Houthi strike r",
   "tldr_bullets": [
     {
-      "label": "Spain",
-      "body": "The PP and Vox won a combined majority in Spain's snap election, and Sánchez conceded to Alberto Núñez Feijóo. Reported seat totals for the PP differ slightly. [[TAG:warning:new government]]"
+      "label": "China–Korea",
+      "body": "Xi Jinping held a welcome ceremony and summit for Kim Jong Un in Beijing on Kim's first state visit to China. No outcomes have been released. [[TAG:info:summit]]"
     },
     {
-      "label": "Korea",
-      "body": "Chinese and North Korean state media announced Kim Jong Un's first official state visit to China at Xi Jinping's invitation, with no dates or agenda given. [[TAG:info:Beijing]]"
+      "label": "Lebanon",
+      "body": "A UN Human Rights Office report found reasonable grounds to believe Israel committed war crimes in Lebanon. Israel rejected it as biased. [[TAG:danger:war crimes]]"
     },
     {
-      "label": "Oil",
-      "body": "OPEC+ kept first-quarter 2027 output steady and deferred 2027 baseline decisions to June, publishing no quotas. [[TAG:warning:deferred]]"
+      "label": "Estonia",
+      "body": "Estonia closed its road border with Russia, blaming Moscow for sabotage and arson plots. Russia warned of a growing risk of war. [[TAG:warning:border shut]]"
     },
     {
-      "label": "Israel",
-      "body": "Netanyahu and Eisenkot ended unity talks without a deal, and Israel approved a pilot deployment of the international force in Gaza. [[TAG:info:Dec 6]]"
+      "label": "Yemen",
+      "body": "Yemeni military sources told AFP a Houthi missile strike killed 60 Yemeni soldiers just across the Saudi border. The toll is not independently confirmed. [[TAG:danger:unverified]]"
     },
     {
       "label": "Markets",
-      "body": "Asian stocks extended Wall Street's rally, led by a 6% jump in South Korea's Kospi, as US futures rose. [[TAG:success:risk on]]"
+      "body": "US stocks ended November's final session higher, led by a 1.45% Nasdaq gain, but the S&P 500 still fell about 3% for the month. [[TAG:warning:monthly loss]]"
     }
   ],
   "sections": [
     {
-      "title": "Europe: Spain Turns Right",
-      "icon": "🗳️",
-      "summary": "PP and Vox win majority as Sánchez concedes; tens of thousands rally in Tbilisi",
-      "paragraphs": [
-        {
-          "heading": "Spain",
-          "body": "CNBC reported Spain's conservative Popular Party won Sunday's election and that Trump and Meloni hailed Sánchez's defeat. Pollar reported the PP and Vox secured a majority as Sánchez conceded, ending his eight years in office. CNBC and Pollar put the PP at 132 seats and Vox at 52, while Poliwave's live tally showed the PP at 134, PSOE at 116 and Vox at 52; either way the bloc clears the 176 needed in the 350-seat Congress. Reports said Feijóo and Vox have yet to agree terms, with Vox seeking a bigger role in government. [[TAG:warning:coalition terms]]"
-        },
-        {
-          "heading": "Georgia",
-          "body": "Euronews, The Intelligent and ByteWire reported tens of thousands rallied in Tbilisi to demand Georgia return to its EU path, marking two years since the government froze accession talks. News USA Today reported protesters also demanded new elections as a court hears a case to ban opposition parties. [[TAG:info:protest]]"
-        }
-      ],
-      "sources": "CNBC, Pollar, Poliwave, Euronews, The Intelligent, ByteWire, News USA Today",
-      "citations": [
-        {
-          "outlet": "CNBC",
-          "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
-        },
-        {
-          "outlet": "Pollar",
-          "title": "PP and Vox secure majority as Sánchez concedes defeat",
-          "url": "https://pollar.news/en/event/spain-election-right-wins-majority"
-        },
-        {
-          "outlet": "Pollar",
-          "title": "PP and Vox win majority, ending Sánchez's eight years",
-          "url": "https://pollar.news/en/event/right-wins-spain-election"
-        },
-        {
-          "outlet": "Poliwave",
-          "title": "Spain Election Results 2026: PP 134, PSOE 116, VOX 52",
-          "url": "https://www.poliwave.com/es/live/general-election-2026"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Tens of thousands rally in Georgia to demand return to EU path",
-          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
-        },
-        {
-          "outlet": "The Intelligent",
-          "title": "Tens of thousands rally in Tbilisi to demand resumption of Georgia's EU accession path",
-          "url": "https://theintelligent.us/international/2026/tens-thousands-rally-tbilisi-demand-resumption-georgias-eu-accession-path"
-        },
-        {
-          "outlet": "ByteWire",
-          "title": "Tens of Thousands Rally in Tbilisi Marking Two Years Since EU Accession Freeze",
-          "url": "https://bytewire.news/tens-of-thousands-rally-in-tbilisi-marking-two-years-since-eu-accession-freeze/"
-        },
-        {
-          "outlet": "News USA Today",
-          "title": "Tens of Thousands Rally in Tbilisi Demanding EU Talks, New Elections as Court Hears Opposition Ban Case",
-          "url": "https://news-usa.today/tens-of-thousands-rally-in-tbilisi-demanding-eu-talks-new-elections-as-court-hears-opposition-ban-case/"
-        }
-      ]
-    },
-    {
-      "title": "Asia: Kim Heads to Beijing",
+      "title": "Asia: Kim Meets Xi",
       "icon": "🧭",
-      "summary": "Kim announces first state visit to China; China factory PMI stays below 50",
+      "summary": "Xi hosts Kim on first state visit; Beijing courts KMT after election losses",
       "paragraphs": [
         {
-          "heading": "Kim's Visit",
-          "body": "CNBC and France 24 reported Chinese and North Korean state media announced Kim Jong Un will make his first official state visit to China at Xi Jinping's invitation, with no dates or agenda disclosed. Yahoo News reported Kim was expected to leave Monday. SBS reported South Korea's spy agency said the trip aims to coordinate economic cooperation and messages to the United States. [[TAG:info:state visit]]"
+          "heading": "Beijing Summit",
+          "body": "SBS reported Xi Jinping held a welcome ceremony and summit for Kim Jong Un at the Great Hall of the People, and that further one-on-one talks are possible on Wednesday. UPI reported Kim arrived in Beijing for his first state visit to China, and Korea JoongAng Daily called it North Korea's first state visit in 44 years. Malay Mail reported Kim is meeting Xi before Trump does, putting Beijing at the center of North Korea diplomacy. Outcomes of the talks have not been released. [[TAG:info:summit]]"
         },
         {
-          "heading": "China Economy",
-          "body": "CGTN and Xinhua reported China's official manufacturing PMI edged up to 49.4 in November, with production returning to expansion. The China-Global South Project called it a second month of contraction, and EBC reported new orders stalled and prices fell. The reading remains below the 50 line that separates growth from contraction. [[TAG:warning:sub-50]]"
+          "heading": "Taiwan",
+          "body": "New Straits Times reported China hosted Taiwan's opposition KMT after its local election setback and repeated its call for reunification. Xinhua reported the mainland's top Taiwan affairs official met the KMT vice chairman. Modern Diplomacy examined why Beijing is courting the KMT after its defeat. Reports said the KMT's own statement on the meeting did not mention reunification. [[TAG:warning:cross-strait]]"
         }
       ],
-      "sources": "CNBC, France 24, Yahoo News, SBS, CGTN, Xinhua, China-Global South Project, EBC",
+      "sources": "SBS, UPI, Korea JoongAng Daily, Malay Mail, New Straits Times, Xinhua, Modern Diplomacy",
       "citations": [
         {
-          "outlet": "CNBC",
-          "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-        },
-        {
-          "outlet": "France 24",
-          "title": "North Korea’s Kim to meet with Xi on first official state visit to China",
-          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "Kim Jong Un expected to leave Monday for China state visit",
-          "url": "https://www.yahoo.com/news/world/articles/kim-jong-un-expected-leave-064036273.html"
+          "outlet": "SBS",
+          "title": "Xi Jinping Holds Welcome Ceremony and Summit for Kim Jong-un in Beijing",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872729"
         },
         {
           "outlet": "SBS",
-          "title": "Kim Jong-un's First State Visit to China... NIS: \"Coordinating North Korea-China Economic Cooperation and Messages to the U.S.\"",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008870516"
+          "title": "North Korea-China Summit Held on First Day of Kim's Visit... Possibility of Additional One-on-One Talks Tomorrow",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872821"
         },
         {
-          "outlet": "CGTN",
-          "title": "China's manufacturing PMI edges up to 49.4 in November, production returns to expansion",
-          "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+          "outlet": "UPI",
+          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/01/Kim-Jong-Un-Xi-Jinping-North-Korea-China-state-visit/5191796110679/"
+        },
+        {
+          "outlet": "Korea JoongAng Daily",
+          "title": "Kim Jong-un meets Xi Jinping in Beijing on North Korea’s first state visit in 44 years",
+          "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949"
+        },
+        {
+          "outlet": "Malay Mail",
+          "title": "Kim Jong Un to meet Xi Jinping before Trump does, putting Beijing at the heart of North Korea diplomacy",
+          "url": "https://www.malaymail.com/news/world/2026/12/01/kim-jong-un-to-meet-xi-jinping-before-trump-does-putting-beijing-at-the-heart-of-north-korea-diplomacy/245519"
+        },
+        {
+          "outlet": "New Straits Times",
+          "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
+          "url": "https://www.nst.com.my/world/world/2026/12/1589733/china-hosts-taiwan-opposition-after-election-setback-repeats-call"
         },
         {
           "outlet": "Xinhua",
-          "title": "China's manufacturing PMI edges up as production returns to expansion",
-          "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
+          "title": "Mainland's top Taiwan affairs official meets KMT vice chairman",
+          "url": "https://english.news.cn/20261130/dd8becb5505f4ef78adb0b2adfb59ca8/c.html"
         },
         {
-          "outlet": "China-Global South Project",
-          "title": "China Sees Second Month of Contraction in Factory Activity",
-          "url": "https://chinaglobalsouth.com/2026/11/29/china-manufacturing-pmi-november-2026/"
-        },
-        {
-          "outlet": "EBC",
-          "title": "China Manufacturing PMI at 49.4: Production Recovers, Orders Stall and Prices Fall",
-          "url": "https://www.ebc.com/forex/china-manufacturing-pmi-november-2026"
+          "outlet": "Modern Diplomacy",
+          "title": "Why Is China Courting Taiwan’s Opposition After Its Election Defeat?",
+          "url": "https://moderndiplomacy.eu/2026/12/01/why-is-china-courting-taiwans-opposition-after-its-election-defeat/"
         }
       ]
     },
     {
-      "title": "Markets: OPEC+ Punts, Asia Rallies",
-      "icon": "📈",
-      "summary": "OPEC+ holds Q1 output and defers 2027 quotas; Asian stocks extend rally",
-      "paragraphs": [
-        {
-          "heading": "OPEC+",
-          "body": "Quantum Commodity Intelligence and Yahoo Finance reported OPEC+ held output steady for the first quarter of 2027 and deferred decisions on 2027 baseline allocations. Upstox and GSM Global News reported the group failed to agree 2027 output levels, pushed the decision to June 2027 and published no quotas. News USA Today reported a capacity review was delayed to March. [[TAG:warning:deferred]]"
-        },
-        {
-          "heading": "Asia and Futures",
-          "body": "The Washington Post reported Asian markets advanced following last week's rally on Wall Street, and Investing.com, carrying Reuters, reported Asian shares extended gains while Nvidia remains a risk. Swissinfo, carrying Bloomberg, reported Asian stocks and Nasdaq futures rose as AI rebounded. Reports said South Korea's Kospi jumped more than 6% after authorities expanded a market stabilization fund. Reported Brent prices ranged from about $92 to $96 depending on source and timing. [[TAG:success:risk on]]"
-        }
-      ],
-      "sources": "Quantum Commodity Intelligence, Yahoo Finance, Upstox, GSM Global News, News USA Today, Washington Post, Investing.com, Swissinfo",
-      "citations": [
-        {
-          "outlet": "Quantum Commodity Intelligence",
-          "title": "OPEC+ holds output, defers decision on 2027 baseline allocations",
-          "url": "https://www.qcintel.com/article/opec-holds-output-defers-decision-on-2027-baseline-allocations-78467.html"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "OPEC+ holds oil output steady, agrees capacity mechanism",
-          "url": "https://finance.yahoo.com/news/opec-set-hold-oil-output-102114025.html"
-        },
-        {
-          "outlet": "Upstox",
-          "title": "OPEC+ fails to agree on 2027 output levels, defers decision to June",
-          "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/&gsessionid=TSUEEzKtdaExPxs2y5bhTZ1pnzfAqSk_GqiruVLi9SI24nxa3prd8w"
-        },
-        {
-          "outlet": "GSM Global News",
-          "title": "OPEC+ Defers 2027 Output Decision to June 2027, Endorses Capacity Assessment as Baseline Reference, Publishes No Quotas",
-          "url": "https://gsmglobalnews.com/article/d20261129-opec1.html"
-        },
-        {
-          "outlet": "News USA Today",
-          "title": "OPEC+ Keeps Q1 2027 Output Targets, Delays Capacity Review to March",
-          "url": "https://news-usa.today/opec-keeps-q1-2027-output-targets-delays-capacity-review-to-march/"
-        },
-        {
-          "outlet": "Washington Post",
-          "title": "Asian markets advance following last week's rally on Wall Street",
-          "url": "https://www.washingtonpost.com/business/2026/11/29/stocks-markets-oil/97e210b2-ec74-11f1-9a60-dca748881cec_story.html"
-        },
-        {
-          "outlet": "Investing.com",
-          "title": "Asia shares extend rally, Nvidia remains a risk",
-          "url": "https://investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
-        },
-        {
-          "outlet": "Swissinfo",
-          "title": "Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap",
-          "url": "https://swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
-        }
-      ]
-    },
-    {
-      "title": "Israel: Talks Fail, Gaza Force Approved",
+      "title": "Israel: UN Report and Coalition",
       "icon": "⚖️",
-      "summary": "Netanyahu-Eisenkot talks end without deal; pilot Gaza force cleared",
+      "summary": "UN finds grounds for Israeli war crimes in Lebanon; Eisenkot nears Bennett deal",
       "paragraphs": [
+        {
+          "heading": "UN Findings",
+          "body": "RTE, NPR and NBC News reported the UN Human Rights Office found reasonable grounds to believe Israel committed war crimes in Lebanon, and that some acts may amount to crimes against humanity. HuffPost reported the investigation cited murder and forcible transfer. Reports said the findings also cited Hezbollah attacks on northern Israel that could amount to war crimes, and that Israel's Foreign Ministry rejected the report as biased. [[TAG:danger:war crimes]]"
+        },
         {
           "heading": "Coalition",
-          "body": "Euronews and NPR reported Netanyahu and Eisenkot ended unity government talks without agreement, and Bloomberg reported the talks were halted over major gaps. ABC Australia said a unity government now appears doubtful. Reports said the two disagreed over how to rotate the premiership, and that Eisenkot then met Naftali Bennett as his December 6 deadline nears. [[TAG:info:Dec 6]]"
-        },
-        {
-          "heading": "Gaza Force",
-          "body": "Al Jazeera, France 24 and Dawn reported Israel approved a pilot deployment of the International Stabilization Force in Gaza, which Israel says is aimed at disarming Hamas. Axios said the approval came under US pressure. Middle East Monitor reported Hamas said the deployment must not overshadow ceasefire obligations. [[TAG:warning:disarmament]]"
+          "body": "Ynet reported Eisenkot is nearing a coalition deal with Naftali Bennett, with talks snagged on ultra-Orthodox draft exemptions. Yahoo News reported Bennett said 90% of issues were agreed. Times of Israel reported Bennett told Eisenkot he would not sign before reviewing Eisenkot's deal with the ultra-Orthodox UTJ. JNS reported Eisenkot said there was no progress on a unity government with Netanyahu's bloc. His mandate expires December 6. [[TAG:info:Dec 6]]"
         }
       ],
-      "sources": "Euronews, NPR, Bloomberg, ABC Australia, Al Jazeera, France 24, Dawn, Axios, Middle East Monitor",
+      "sources": "RTE, NPR, NBC News, HuffPost, Ynet, Yahoo News, Times of Israel, JNS",
       "citations": [
         {
-          "outlet": "Euronews",
-          "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
+          "outlet": "RTE",
+          "title": "UN says Israel likely behind 'war crimes' in Lebanon",
+          "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/"
         },
         {
           "outlet": "NPR",
-          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
         },
         {
-          "outlet": "Bloomberg",
-          "title": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears"
+          "outlet": "NBC News",
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.nbcnews.com/world/israel/un-says-believes-israel-may-committed-crimes-humanity-lebanon-rcna612146"
         },
         {
-          "outlet": "ABC Australia",
-          "title": "Israeli 'unity government' doubtful after Benjamin Netanyahu and Gadi Eisenkot meet",
-          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
+          "outlet": "HuffPost",
+          "title": "Israel Committed War Crimes Of Murder And Forcible Transfer In Lebanon, U.N. Investigation Says",
+          "url": "https://huffpost.com/entry/un-investigation-israel-lebanon_n_6b0e8f72e4b0d91a1804105e"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-        },
-        {
-          "outlet": "Dawn",
-          "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
-          "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-          "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
-        },
-        {
-          "outlet": "Middle East Monitor",
-          "title": "Hamas says international force deployment to Gaza must not overshadow ceasefire obligations",
-          "url": "https://www.middleeastmonitor.com/20261130-hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/"
-        }
-      ]
-    },
-    {
-      "title": "Gulf: Blockade and Red Sea Threats",
-      "icon": "🛢️",
-      "summary": "IRGC vows to break US blockade; Houthis threaten Jeddah after Ras Isa strike",
-      "paragraphs": [
-        {
-          "heading": "Iran",
-          "body": "The Jerusalem Post reported senior IRGC officials vowed to break the US blockade of the Strait of Hormuz and claimed Iran's ports are open. Fox News reported Iran has staged forces on islands near the strait. Shipping Herald reported US forces disabled a ship trying to leave Iran. Each side's account of shipping through the strait conflicts with the other's. [[TAG:danger:blockade]]"
-        },
-        {
-          "heading": "Yemen",
-          "body": "The Arab Weekly reported the Houthis threatened Jeddah after an alleged Saudi strike on the Houthi-held port of Ras Isa, and Sentinel Assam reported they threatened strikes on all Saudi Red Sea ports. Yahoo News reported the Houthis said they targeted Saudi gas facilities and Jeddah port; there was no Saudi confirmation of those attacks. [[TAG:warning:unverified]]"
-        }
-      ],
-      "sources": "Jerusalem Post, Fox News, Shipping Herald, The Arab Weekly, Sentinel Assam, Yahoo News",
-      "citations": [
-        {
-          "outlet": "Jerusalem Post",
-          "title": "Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open'",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-916347"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Iran stages forces near Strait of Hormuz, warns it may break US blockade",
-          "url": "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order"
-        },
-        {
-          "outlet": "Shipping Herald",
-          "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
-          "url": "https://www.shippingherald.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
-        },
-        {
-          "outlet": "The Arab Weekly",
-          "title": "Houthis threaten Jeddah after alleged Saudi strike on Ras Isa",
-          "url": "https://thearabweekly.com/houthis-threaten-jeddah-after-alleged-saudi-strike-ras-isa"
-        },
-        {
-          "outlet": "Sentinel Assam",
-          "title": "Houthis Threaten Strikes on Saudi Red Sea Ports Amid Escalating Tensions",
-          "url": "https://www.sentinelassam.com/more-news/international/houthis-threaten-strikes-on-saudi-red-sea-ports-amid-escalating-tensions"
+          "outlet": "Ynet",
+          "title": "The remaining 10%: Eisenkot nears coalition deal with Bennett as ultra-Orthodox draft exemption talks hit snag",
+          "url": "https://www.ynetnews.com/article/byodzbnyxl"
         },
         {
           "outlet": "Yahoo News",
-          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "url": "https://www.yahoo.com/news/world/articles/houthis-targeted-saudi-gas-facilities-212554731.html"
+          "title": "Bennett says '90% of issues' agreed on ahead of potential coalition agreement with Eisenkot",
+          "url": "https://www.yahoo.com/news/politics/articles/bennett-says-90-issues-agreed-185625693.html"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Bennett said to tell Eisenkot he won’t agree to coalition before reviewing Yashar-UTJ deal",
+          "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/"
+        },
+        {
+          "outlet": "JNS",
+          "title": "Eisenkot: No progress on unity government with Netanyahu bloc",
+          "url": "https://www.jns.org/news/israel-news/eisenkot-no-progress-on-unity-government-with-netanyahu-bloc"
         }
       ]
     },
     {
-      "title": "Ukraine: Strikes on Both Sides",
-      "icon": "⚡",
-      "summary": "Russian attacks kill at least three; Zaporizhzhia strike injures 10",
+      "title": "Gulf: Houthi Strike, Hormuz Mines",
+      "icon": "🛢️",
+      "summary": "Houthi strike reportedly kills 60 Yemeni troops; US hits Iranian mine-laying boat",
       "paragraphs": [
         {
-          "heading": "Attacks",
-          "body": "ABC News, carrying AP, reported Russian attacks killed at least three people in Ukraine as Moscow said it downed more than 1,000 drones, a figure that is not independently verified. France 24 reported Russia continued deadly strikes while Kyiv pressed on with drone attacks. Kyiv Post reported Russian strikes on Zaporizhzhia injured 10, including two children, and destroyed a residential building. Daily Beirut reported Russia said it struck Ukrainian arms plants and energy sites. Telangana Today reported both sides escalated drone strikes amid US-mediated peace talks. [[TAG:danger:escalation]]"
+          "heading": "Yemen",
+          "body": "Times of Israel, L'Orient Today and Bangkok Post, citing Yemeni military sources speaking to AFP, reported a Houthi missile strike killed 60 Yemeni soldiers and wounded about 150 across the Saudi border. The toll comes from unnamed sources and is not independently confirmed. CBS News reported the Houthis killed dozens of Yemeni soldiers. Reports said the coalition intercepted two cruise missiles fired at Riyadh. [[TAG:danger:unverified]]"
+        },
+        {
+          "heading": "Hormuz",
+          "body": "PBS reported, citing a US official speaking to AP, that the US struck Iranian targets in the Strait of Hormuz, and Ynet reported the US said it destroyed an Iranian vessel attempting to lay mines. The Hill reported a top Iranian official said Iran is preparing to break the US blockade. [[TAG:warning:blockade]]"
         }
       ],
-      "sources": "ABC News, France 24, Kyiv Post, Daily Beirut, Telangana Today",
+      "sources": "Times of Israel, L'Orient Today, Bangkok Post, CBS News, PBS, Ynet, The Hill",
       "citations": [
         {
-          "outlet": "ABC News",
-          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
-          "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552"
+          "outlet": "Times of Israel",
+          "title": "60 Yemeni soldiers killed, 150 wounded in Houthi missile attack, sources say",
+          "url": "https://www.timesofisrael.com/liveblog_entry/60-yemeni-soldiers-killed-150-wounded-in-houthi-missile-attack-sources-say/"
         },
         {
-          "outlet": "France 24",
-          "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-          "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+          "outlet": "L'Orient Today",
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border, Yemeni military sources say",
+          "url": "https://today.lorientlejour.com/article/1556181/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-say.html"
         },
         {
-          "outlet": "Kyiv Post",
-          "title": "Russian Strikes on Zaporizhzhia Injure 10, Including 2 Children, as Residential Building Is Destroyed",
-          "url": "https://kyivpost.com/post/91560"
+          "outlet": "Bangkok Post",
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "url": "https://www.bangkokpost.com/world/3364470/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
         },
         {
-          "outlet": "Daily Beirut",
-          "title": "Russia Strikes Ukraine Arms Plants and Energy Sites",
-          "url": "https://dailybeirut.com/en/world/russia-strikes-ukrainian-arms-plants-and-energy-sites/"
+          "outlet": "CBS News",
+          "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
         },
         {
-          "outlet": "Telangana Today",
-          "title": "Ukraine, Russia escalate drone strikes amid US-mediated peace talks",
-          "url": "https://telanganatoday.com/ukraine-russia-escalate-drone-strikes-amid-us-mediated-peace-talks"
+          "outlet": "PBS",
+          "title": "U.S. strikes Iranian targets in Strait of Hormuz, U.S. official tells AP",
+          "url": "https://www.pbs.org/newshour/world/u-s-strikes-iranian-targets-in-strait-of-hormuz-u-s-official-tells-ap"
+        },
+        {
+          "outlet": "Ynet",
+          "title": "US says it destroyed Iranian vessel attempting to lay mines in Strait of Hormuz",
+          "url": "https://www.ynetnews.com/article/symr5p91ql"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Iran preparing to break US blockade, top official says",
+          "url": "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/"
         }
       ]
     },
     {
-      "title": "Also Notable",
-      "icon": "🌍",
-      "summary": "Alaska quake prompts brief tsunami alert; India crash kills 26; Congo rejects Kabila",
+      "title": "Europe: Estonia Shuts Border",
+      "icon": "🇪🇺",
+      "summary": "Estonia closes Russian road border; Sarkozy sentence upheld; PP-Vox talks open",
       "paragraphs": [
         {
-          "heading": "Alaska",
-          "body": "The Anchorage Daily News reported a magnitude 7.4 earthquake shook Alaska's western Aleutian islands and prompted tsunami alerts. Newsweek reported the warning was downgraded to an advisory, and CNN reported the advisory was brief. Some agencies put the magnitude at 7.5. [[TAG:warning:quake]]"
+          "heading": "Estonia",
+          "body": "Al Jazeera, ABC Australia and AP via WTOP reported Estonia closed its land border with Russia, blaming Moscow for sabotage and arson plots against defense firms. CNBC reported officials said other countries may follow. Reports said rail traffic remains open, the closure is for at least six months, and Russia's foreign ministry warned of a growing risk of war. [[TAG:warning:border shut]]"
         },
         {
-          "heading": "India",
-          "body": "Dawn and US News, carrying AP, reported a truck slammed into a bus in India, killing 26 and injuring 12. Gulf News reported the crash happened in Madhya Pradesh. [[TAG:danger:crash]]"
-        },
-        {
-          "heading": "Africa and Brazil",
-          "body": "Daily News Egypt reported DR Congo's government rejected an order attributed to former president Joseph Kabila that would set up rival institutions in rebel-held areas. The Rio Times reported storms killed eight people in Brazil. [[TAG:info:watch]]"
+          "heading": "France and Spain",
+          "body": "CBC, Al Jazeera and SFGate reported a Paris appeals court upheld Nicolas Sarkozy's five-year sentence for criminal conspiracy in the Libya funding case; reports said he will not return to prison immediately and will appeal to the Court of Cassation. In Spain, Pollar reported the PP and Vox opened talks on Feijóo's investiture, and urgent.news quoted the PP saying a good agreement is better than a quick one. Particle reported Sánchez resigned as PSOE leader. [[TAG:info:new government]]"
         }
       ],
-      "sources": "Anchorage Daily News, Newsweek, CNN, Dawn, US News, Gulf News, Daily News Egypt, Rio Times",
+      "sources": "Al Jazeera, ABC Australia, WTOP, CNBC, CBC, SFGate, Pollar, urgent.news, Particle",
       "citations": [
         {
-          "outlet": "Anchorage Daily News",
-          "title": "7.4 earthquake shakes Alaska’s western Aleutian islands, prompts tsunami alerts",
-          "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/"
+          "outlet": "Al Jazeera",
+          "title": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
         },
         {
-          "outlet": "Newsweek",
-          "title": "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska",
-          "url": "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
+          "outlet": "ABC Australia",
+          "title": "Estonia closes land borders with Russia after sabotage attack",
+          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
         },
         {
-          "outlet": "CNN",
-          "title": "Strong 7.4 magnitude earthquake near Alaska prompts brief tsunami advisory",
-          "url": "https://edition.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk"
+          "outlet": "WTOP",
+          "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+          "url": "https://wtop.com/world/2026/12/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/"
         },
         {
-          "outlet": "Dawn",
-          "title": "26 killed, 12 injured as truck overturns onto bus in India",
-          "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india"
+          "outlet": "CNBC",
+          "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+        },
+        {
+          "outlet": "CBC",
+          "title": "Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy",
+          "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+        },
+        {
+          "outlet": "SFGate",
+          "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+          "url": "https://www.sfgate.com/news/world/article/french-ex-president-sarkozy-faces-return-to-22555936.php"
+        },
+        {
+          "outlet": "Pollar",
+          "title": "PP and Vox open talks on Feijóo's investiture",
+          "url": "https://pollar.news/en/event/spain-pp-vox-talks-begin"
+        },
+        {
+          "outlet": "urgent.news",
+          "title": "PP starts negotiations with Vox from scratch: ‘A good agreement is better than a quick one’",
+          "url": "https://urgent.news/2026/12/01/pp-starts-negotiations-with-vox-from-scratch-a-good-agreement-is"
+        },
+        {
+          "outlet": "Particle",
+          "title": "Right Bloc Wins Majority as Sánchez Resigns and PSOE Faces Leadership Crisis",
+          "url": "https://particle.news/story/right-bloc-wins-majority-as-snchez-resigns-and-psoe-faces-leadership-crisis"
+        }
+      ]
+    },
+    {
+      "title": "US: Markets, Huang and Shutdown",
+      "icon": "📈",
+      "summary": "Stocks end November higher on the day; Huang questioned; Dec 11 funding deadline",
+      "paragraphs": [
+        {
+          "heading": "Markets",
+          "body": "Fox Business reported stocks ended November's final session higher, with the Dow up 48.79 points to 50,823.73, the S&P 500 up 0.65% and the Nasdaq up 1.45%. StockMarketWatch and STL News reported matching closes, and STL News, citing Reuters, put the S&P 500's November loss at 3.1%. Vista P Global said the AI trade rebounded ahead of Friday's jobs data. Some outlets reported different closing figures. [[TAG:warning:monthly loss]]"
+        },
+        {
+          "heading": "Washington",
+          "body": "Fortune reported Nvidia CEO Jensen Huang faces two days of questioning in Congress over chips reaching China. Axios and CNBC reported Democrats objected after Republicans cut the House Intelligence Committee out of Huang's closed-door interview. US News reported lawmakers returned for a lame-duck session focused on government funding, and Congress Countdown put the shutdown deadline at December 11. [[TAG:info:Dec 11]]"
+        }
+      ],
+      "sources": "Fox Business, StockMarketWatch, STL News, Vista P Global, Fortune, Axios, CNBC, US News, Congress Countdown",
+      "citations": [
+        {
+          "outlet": "Fox Business",
+          "title": "Stocks end final trading session of November higher",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+        },
+        {
+          "outlet": "StockMarketWatch",
+          "title": "Market Digest — Monday, November 30, 2026",
+          "url": "https://stockmarketwatch.com/digest/2026-11-30"
+        },
+        {
+          "outlet": "STL News",
+          "title": "Stock Market Today: Nasdaq Leads November 30 Rally",
+          "url": "https://www.stl.news/stock-market-today-november-30-2026/"
+        },
+        {
+          "outlet": "Vista P Global",
+          "title": "Stocks Rally Into Month End - November 30, 2026",
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+        },
+        {
+          "outlet": "Fortune",
+          "title": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress",
+          "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+          "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
         },
         {
           "outlet": "US News",
-          "title": "A Truck Slams Into a Bus in India, Killing 26 and Injuring 12",
-          "url": "https://www.usnews.com/news/world/articles/2026-11-30/a-truck-slams-into-a-bus-in-india-killing-26-and-injuring-12"
+          "title": "What’s on Congress’ Lame-Duck Agenda? Government Funding, Defense and More",
+          "url": "https://www.usnews.com/news/national-news/articles/2026-11-30/whats-on-congress-lame-duck-agenda-government-funding-defense-and-more"
         },
         {
-          "outlet": "Gulf News",
-          "title": "India Highway Tragedy: 26 Dead in Devastating Truck-Bus Collision in Madhya Pradesh",
-          "url": "https://gulfnews.com/world/asia/india/india-highway-tragedy-26-dead-after-truck-crashes-onto-passenger-bus-1.500766164"
+          "outlet": "Congress Countdown",
+          "title": "Government Shutdown Deadline: Funding Runs Out Dec. 11, 2026",
+          "url": "https://www.congresscountdown.com/info/government-shutdown"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine: Drones on Kyiv",
+      "icon": "⚡",
+      "summary": "Russia launches drones at Kyiv after Zelensky warns of ballistic missile attack",
+      "paragraphs": [
+        {
+          "heading": "Overnight Attack",
+          "body": "Telangana Today reported explosions were heard in Kyiv as Russian drones struck Ukraine hours after Zelensky issued an alert. Stuff reported Russia fired drones at Ukraine as Zelensky warned of a possible ballistic missile attack. Monitor the Situation reported the drone attack targeted Kyiv and other cities. Reports said strikes cut power in several regions. Casualty figures were not yet available at the time of reporting. [[TAG:danger:air raid]]"
+        }
+      ],
+      "sources": "Telangana Today, Stuff, Monitor the Situation",
+      "citations": [
+        {
+          "outlet": "Telangana Today",
+          "title": "Explosions heard in Kyiv as Russian drones strike Ukraine hours after Zelenskyy issues alert",
+          "url": "https://telanganatoday.com/explosions-heard-in-kyiv-as-russian-drones-strike-ukraine-hours-after-zelenskyy-issues-alert"
         },
         {
-          "outlet": "Daily News Egypt",
-          "title": "Africa news today, 30 Nov: DR Congo rejects Kabila order",
-          "url": "https://africa.dailynewsegypt.com/africa-news-today-kabila-order"
+          "outlet": "Stuff",
+          "title": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
+          "url": "https://stuff.co.nz/world-news/361066164/russia-fires-drones-ukraine-zelenskyy-warns-possi"
         },
         {
-          "outlet": "Rio Times",
-          "title": "Palmeiras Win Cup as Storms Kill 8 in Brazil",
-          "url": "https://www.riotimesonline.com/the-big-read-brazil-29-november-2026/"
+          "outlet": "Monitor the Situation",
+          "title": "Russia Launches Drone Attack on Kyiv and Other Ukrainian Cities",
+          "url": "https://monitor-the-situation.com/eastern-europe/russia-launches-drone-attack-on-03fc1aff"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Ebola and Cyber",
+      "icon": "🌍",
+      "summary": "Congo Ebola deaths pass 6,000; Canada detects suspected AI-enabled intrusion",
+      "paragraphs": [
+        {
+          "heading": "Ebola",
+          "body": "Al Jazeera, Euronews and STAT reported Ebola deaths in DR Congo have passed 6,000 in the country's worst outbreak, and SCMP reported attacks on health workers are disrupting the response. Reports said government data put deaths at 6,025 among 12,254 confirmed cases, and that there is no approved vaccine for the Bundibugyo strain. [[TAG:danger:outbreak]]"
+        },
+        {
+          "heading": "Canada",
+          "body": "NPR reported the Canadian government detected a suspected AI-assisted cyberattack on its networks, and The Star reported some public websites may be taken offline. Daily Excelsior reported an export controls portal was breached. The government did not name the attackers or say whether data was taken. [[TAG:warning:cyber]]"
+        }
+      ],
+      "sources": "Al Jazeera, Euronews, STAT, SCMP, NPR, The Star, Daily Excelsior",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+          "url": "https://www.aljazeera.com/amp/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
+          "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+        },
+        {
+          "outlet": "STAT",
+          "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/"
+        },
+        {
+          "outlet": "SCMP",
+          "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
+          "url": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline"
+        },
+        {
+          "outlet": "Daily Excelsior",
+          "title": "Canada's government networks hit by suspected AI-enabled cyberattacks, export controls portal breached",
+          "url": "https://www.dailyexcelsior.com/canadas-government-networks-hit-by-suspected-ai-enabled-cyberattacks-export-controls-portal-breached"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "Spain election results PP Vox majority Feijóo",
+      "query": "world news December 1 2026",
       "results": [
         {
-          "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+          "title": "Today's Major News (December 1, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
         },
         {
-          "title": "2020 Galician regional election",
-          "url": "https://en.wikipedia.org/wiki/2020_Galician_regional_election"
+          "title": "Tuesday morning news: December 1, 2026",
+          "url": "https://wng.org/podcasts/tuesday-morning-news-december-1-2026-1796067186"
         },
-        {
-          "title": "2023 Spanish general election",
-          "url": "https://en.wikipedia.org/wiki/2023_Spanish_general_election"
-        },
-        {
-          "title": "Spain Election Results 2026: PP 134, PSOE 116, VOX 52",
-          "url": "https://www.poliwave.com/es/live/general-election-2026"
-        },
-        {
-          "title": "PP and Vox secure majority as Sánchez concedes defeat · Pollar",
-          "url": "https://pollar.news/en/event/spain-election-right-wins-majority"
-        },
-        {
-          "title": "PP and Vox win majority, ending Sánchez's eight years · Pollar",
-          "url": "https://pollar.news/en/event/right-wins-spain-election"
-        },
-        {
-          "title": "spains conservative peoples party secures majority in andalusia",
-          "url": "https://www.aljazeera.com/amp/news/2022/6/20/spains-conservative-peoples-party-secures-majority-in-andalusia"
-        },
-        {
-          "title": "mil 230724 pdo01",
-          "url": "https://www.globalsecurity.org/military/library/news/2023/07/mil-230724-pdo01.htm"
-        },
-        {
-          "title": "specter of right wing entering spanish government fades after inconclusive national election 528552",
-          "url": "https://www.tribuneindia.com/news/world/specter-of-right-wing-entering-spanish-government-fades-after-inconclusive-national-election-528552"
-        }
-      ]
-    },
-    {
-      "query": "OPEC+ decision November 29 2026 output 2027",
-      "results": [
-        {
-          "title": "OPEC+ holds output, defers decision on 2027 baseline allocations",
-          "url": "https://www.qcintel.com/article/opec-holds-output-defers-decision-on-2027-baseline-allocations-78467.html"
-        },
-        {
-          "title": "OPEC+ fails to agree on 2027 output levels, defers decision to June",
-          "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/&gsessionid=TSUEEzKtdaExPxs2y5bhTZ1pnzfAqSk_GqiruVLi9SI24nxa3prd8w"
-        },
-        {
-          "title": "Particle: OPEC+ Defers 2027 Capacity Baselines and Will Hold Q1 Output Steady",
-          "url": "https://particle.news/story/opec-defers-2027-capacity-baselines-and-will-hold-q1-output-steady"
-        },
-        {
-          "title": "OPEC+ Defers 2027 Output Decision to June 2027, Endorses Capacity Assessment as Baseline Reference, Publishes No Quotas",
-          "url": "https://gsmglobalnews.com/article/d20261129-opec1.html"
-        },
-        {
-          "title": "OPEC+ Postpones 2027 Production Baseline Decision Amid Internal Disputes and Regional Conflict",
-          "url": "https://api.finexus.net/api/news/events/f7c79d25-ebaf-4c1b-927f-457bd02bdcaa/html"
-        },
-        {
-          "title": "OPEC+ delays 2027 output decisions as internal divisions deepen",
-          "url": "https://tradersunion.com/news/geopolitics-trade/show/4464923-opec-delays-2027/"
-        },
-        {
-          "title": "OPEC+ Keeps Q1 2027 Output Targets, Delays Capacity Review to March - News Usa Today",
-          "url": "https://news-usa.today/opec-keeps-q1-2027-output-targets-delays-capacity-review-to-march/"
-        },
-        {
-          "title": "OPEC+ holds oil output steady, agrees capacity mechanism",
-          "url": "https://finance.yahoo.com/news/opec-set-hold-oil-output-102114025.html"
-        },
-        {
-          "title": "opec set to hold oil output policy steady sources say ce7d51dbde8bf225",
-          "url": "https://uk.marketscreener.com/news/opec-set-to-hold-oil-output-policy-steady-sources-say-ce7d51dbde8bf225"
-        }
-      ]
-    },
-    {
-      "query": "world news November 30 2026",
-      "results": [
         {
           "title": "News: U.S. and World News Headlines : NPR",
           "url": "https://www.npr.org/sections/news/"
         },
         {
-          "title": "Today's Major News (November 30, 2026)",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915"
-        },
-        {
-          "title": "Morning Briefing Nov. 30, 2026",
-          "url": "https://aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
-        },
-        {
-          "title": "World News Headlines - US News and World Report",
-          "url": "https://www.usnews.com/news/world"
+          "title": "Newsquawk Daily US Opening News - 1st December 2026",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---1st-december-2026"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning"
+          "url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-midday"
         },
         {
-          "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-1st-060032922.html"
         },
         {
-          "title": "The World Today (TV news programme)",
-          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
+          "title": "Headlines · 1 December 2026 — Global Watch",
+          "url": "https://news.theater-strategy.org/en/headlines/2026-12-01"
         },
         {
-          "title": "10 Things Global News - 30th November 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-30th-november"
+          "title": "10 Things Global News - 1st December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "todays news december 6 2023",
-          "url": "https://larrys.substack.com/p/todays-news-december-6-2023"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
         }
       ]
     },
     {
-      "query": "stock market futures oil Asia markets November 30 2026",
+      "query": "Wall Street stocks close November 30 2026 Dow S&P Nasdaq",
       "results": [
         {
-          "title": "Stock market today: Live updates",
-          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          "title": "The Close: Monday, November 30, 2026",
+          "url": "https://theweekendspread.substack.com/p/the-close-monday-november-30-2026"
         },
         {
-          "title": "Stock Market Today, Nasdaq Futures Rise 1% as AI Rebounds",
-          "url": "https://www.heygotrade.com/en/news/stock-market-today-nasdaq-futures-rise-ai-rebound/"
+          "title": "Mon, Nov 30, 2026: The Market Today - by James Emanuel",
+          "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
         },
         {
-          "title": "Asian markets advance following last week's rally on Wall Street - The Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/11/29/stocks-markets-oil/97e210b2-ec74-11f1-9a60-dca748881cec_story.html"
+          "title": "Closing Look — Monday, November 30, 2026",
+          "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
         },
         {
-          "title": "Asia shares extend rally, Nvidia remains a risk By Reuters",
-          "url": "https://investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
+          "title": "Stocks end final trading session of November higher",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
         },
         {
-          "title": "Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap - SWI swissinfo.ch",
-          "url": "https://swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
+          "title": "S&P 500 Closes November With Its Strongest Single-Day Gain in Weeks",
+          "url": "https://247wallst.com/cards/risk-appetite-came-roaring-back-on-the-last-day-of-november-gspc-market-bell-01m8q4atrn1ey29c6ex5dbxwpv"
         },
         {
-          "title": "Asian Markets Rally on Tech Stocks, Oil Prices Climb - The Express Gazette",
-          "url": "https://www.express-gazette.com/business-markets/asian-markets-rally-on-tech-stocks-oil-prices-climb-254364"
+          "title": "Market Digest — Monday, November 30, 2026",
+          "url": "https://stockmarketwatch.com/digest/2026-11-30"
         },
         {
-          "title": "Asia And Europe Markets Recover While Crude Oil Slides - Global Markets Today While US Slept",
-          "url": "https://benzinga.com/amp/content/38309995"
+          "title": "Stocks Rally Into Month End - November 30, 2026 : Nasdaq Jumps 1.45% as AI Trade Rebounds, Summit Therapeutics Soars and Cybersecurity Climbs On Way To Jobs Data -( $ANT $EPRX $GOOGL $MODD $MU $NFLX $NVDA $PANW $SER $SMMT $SPCX $TSLA )",
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
         },
         {
-          "title": "Crude oil futures take Asian cues, firm up",
-          "url": "https://www.business-standard.com/article/pti-stories/crude-oil-futures-take-asian-cues-firm-up-115061700151_1.html"
+          "title": "Stock Market Today: Nasdaq Leads November 30 Rally",
+          "url": "https://www.stl.news/stock-market-today-november-30-2026/"
         },
         {
-          "title": "Crude oil futures go up on a positive Asia",
-          "url": "https://www.business-standard.com/amp/article/pti-stories/crude-oil-futures-go-up-on-a-positive-asia-117071000280_1.html"
+          "title": "U.S. Stock Market Today, November 30, 2026: Nasdaq Leads as Tech Rally Rolls On, Oil at $84 and Gold at $ 3,665",
+          "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/"
         }
       ]
     },
     {
-      "query": "Kim Jong Un state visit China announced November 30 2026",
+      "query": "Kim Jong Un Xi Jinping Beijing summit December 2026",
       "results": [
+        {
+          "title": "Xi Jinping Holds Welcome Ceremony and Summit for Kim Jong-un in Beijing",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872729"
+        },
+        {
+          "title": "Kim Jong Un to meet Xi Jinping before Trump does, putting Beijing at the heart of North Korea diplomacy",
+          "url": "https://www.malaymail.com/news/world/2026/12/01/kim-jong-un-to-meet-xi-jinping-before-trump-does-putting-beijing-at-the-heart-of-north-korea-diplomacy/245519"
+        },
+        {
+          "title": "Xi Jinping Holds Welcome Ceremony and Summit with Kim Jong-un in Beijing",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872791"
+        },
         {
           "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
           "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
         },
         {
-          "title": "Kim Jong-un's First State Visit to China... NIS: \"Coordinating North Korea-China Economic Cooperation and Messages to the U.S.\"",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008870516"
+          "title": "Kim Jong Un arrives in Beijing for first state visit to China - UPI.com",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/01/Kim-Jong-Un-Xi-Jinping-North-Korea-China-state-visit/5191796110679/"
         },
         {
-          "title": "North Korea’s Kim to meet with Xi on first official state visit to China - France 24",
-          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+          "title": "Kim Jong Un and Xi Jinping Begin North Korea-China Summit... Ri Sol-ju and Kim Yo Jong Accompany Him to the Great Hall of the People - First-Class Business Newspaper Financial News",
+          "url": "https://en.fnnews.com/news/202612011837520224"
         },
         {
-          "title": "Kim Jong Un expected to leave Monday for China state visit",
-          "url": "https://www.yahoo.com/news/world/articles/kim-jong-un-expected-leave-064036273.html"
+          "title": "Kim%E2%80%93Xi meetings",
+          "url": "https://en.wikipedia.org/wiki/Kim%E2%80%93Xi_meetings"
         },
         {
-          "title": "Kim Jong Un to Make First State Visit to China's Xi Jinping - ASEAN & Beyond En.tempo.co",
-          "url": "https://en.tempo.co/read/2124714/kim-jong-un-to-make-first-state-visit-to-chinas-xi-jinping"
+          "title": "North Korea-China Summit Held on First Day of Kim's Visit... Possibility of Additional One-on-One Talks Tomorrow",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872821"
         },
         {
-          "title": "Kim Jong Un to Make First State Visit to China as Xi Plays Intermediary",
-          "url": "https://global1.news/kim-jong-un-first-state-visit-china-xi-intermediary"
+          "title": "2026 visit by Vladimir Putin to China",
+          "url": "https://en.wikipedia.org/wiki/2026_visit_by_Vladimir_Putin_to_China"
         },
         {
-          "title": "Kim Jong Un’s expected China visit puts ties with Xi in focus",
-          "url": "https://news.linxi.com.au/news/kims-beijing-visit-puts-china-north-korea-ties-in-focus"
-        },
-        {
-          "title": "Kim Jong Un Plans State Visit to China, State Media Confirm - Time News",
-          "url": "https://time.news/kim-jong-un-plans-state-visit-to-china-state-media-confirm"
-        },
-        {
-          "title": "china north korea state visit xi jinping kim jong un",
-          "url": "https://www.foxnews.com/world/china-north-korea-state-visit-xi-jinping-kim-jong-un"
-        },
-        {
-          "title": "Kim visits China for third time this year",
-          "url": "https://www.pressreader.com/oman/times-of-oman/20180620/281694025499331"
+          "title": "Kim Jong-un meets Xi Jinping in Beijing on North Korea’s first state visit in 44 years",
+          "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949"
         }
       ]
     },
     {
-      "query": "Alaska Aleutian 7.4 earthquake tsunami warning",
+      "query": "Iran US news December 1 2026 Hormuz",
       "results": [
         {
-          "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning",
-          "url": "https://www.yahoo.com/news/weather-news/articles/magnitude-7-4-earthquake-near-034651442.html"
+          "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
         },
         {
-          "title": "7.4 earthquake shakes Alaska’s western Aleutian islands, prompts tsunami alerts - Anchorage Daily News",
-          "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/"
+          "title": "Iran War: Latest News, Live Coverage and Video",
+          "url": "https://www.nbcnews.com/world/iran-war"
         },
         {
-          "title": "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska - Newsweek",
-          "url": "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
+          "title": "U.S. strikes Iranian targets in Strait of Hormuz, U.S. official tells AP",
+          "url": "https://www.pbs.org/newshour/world/u-s-strikes-iranian-targets-in-strait-of-hormuz-u-s-official-tells-ap"
         },
         {
-          "title": "7.4 magnitude earthquake strikes Alaska’s Aleutian Islands; no tsunami threat for California",
-          "url": "https://www.sfchronicle.com/california/article/earthquake-alaska-tsunami-22383804.php"
+          "title": "IRGC Navy claims 2 tankers hit mines in Strait of Hormuz - ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
         },
         {
-          "title": "Strong 7.4 magnitude earthquake near Alaska prompts brief tsunami advisory",
-          "url": "https://edition.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk"
+          "title": "Iran preparing to break US blockade, top official says",
+          "url": "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/"
         },
         {
-          "title": "Alaska Rocked by Powerful 7.4 Earthquake as Tsunami Alert Triggers Urgent Coastal Warning Despite Downgrade",
-          "url": "https://www.ibtimes.co.uk/alaska-aleutian-islands-earthquake-tsunami-advisory-1835584"
+          "title": "US says it destroyed Iranian vessel attempting to lay mines in Strait of Hormuz",
+          "url": "https://www.ynetnews.com/article/symr5p91ql"
         },
         {
-          "title": "Magnitude 7.4 quake off Alaska's Aleutians triggers a tsunami warning",
-          "url": "https://mlq.ai/news/magnitude-74-quake-off-alaskas-aleutians-triggers-a-tsunami-warning/"
+          "title": "Hormuz News Today",
+          "url": "https://www.newsnow.com/us/World/Middle+East/Iran/Strait+of+Hormuz"
         },
         {
-          "title": "7.3 Magnitude Earthquake Shakes Alaska's Aleutian Islands; Tsunami Warning Expired",
-          "url": "https://www.yahoo.com/news/tsunami-warning-issued-southern-alaska-213053751.html"
-        },
-        {
-          "title": "tsunami warning cancelled for coastal areas of alaskas aleutian islands after 7 2 earthquake",
-          "url": "https://globalnews.ca/news/132186/tsunami-warning-cancelled-for-coastal-areas-of-alaskas-aleutian-islands-after-7-2-earthquake"
-        },
-        {
-          "title": "7.2-magnitude earthquake recorded in Alaska, triggering brief tsunami warning",
-          "url": "https://www.cbsnews.com/amp/minnesota/news/alaska-earthquake-aleutian-islands-alaskan-peninsula-cook-inlet-tsunami-warning"
-        }
-      ]
-    },
-    {
-      "query": "Israel International Stabilization Force Gaza trial deployment Hamas ceasefire November 2026",
-      "results": [
-        {
-          "title": "International Stabilization Force",
-          "url": "https://en.wikipedia.org/wiki/International_Stabilization_Force"
-        },
-        {
-          "title": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
-        },
-        {
-          "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’ - France 24",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-        },
-        {
-          "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire - World - DAWN.COM",
-          "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire"
-        },
-        {
-          "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-          "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
-        },
-        {
-          "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-        },
-        {
-          "title": "Hamas says Israel's ISF approval must not distract from ceasefire",
-          "url": "https://en.yenisafak.com/world/hamas-says-israels-isf-approval-must-not-distract-from-ceasefire-3726169"
-        },
-        {
-          "title": "Hamas says international force deployment to Gaza must not overshadow ceasefire obligations",
-          "url": "https://www.middleeastmonitor.com/20261130-hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/"
-        },
-        {
-          "title": "Israel’s Gaza stabilization plan stalls as it approves foreign…",
-          "url": "https://hamerintel.com/data/articles/25179"
-        }
-      ]
-    },
-    {
-      "query": "Netanyahu Eisenkot meeting no deal government November 29 2026",
-      "results": [
-        {
-          "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
-        },
-        {
-          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
-        },
-        {
-          "title": "No sign of unity deal in Israel as Netanyahu-Eisenkot talks end",
-          "url": "https://www.inquirer.com/politics/israel-election-talks-netanyahu-eisenkot-no-agreement-20261129.html"
-        },
-        {
-          "title": "Israeli 'unity government' doubtful after Benjamin Netanyahu and Gadi Eisenkot meet - ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
-        },
-        {
-          "title": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears"
-        },
-        {
-          "title": "Israel’s Netanyahu and Eisenkot End Unity Government Talks Without Agreement",
-          "url": "https://political.org/2026/11/29/israels-netanyahu-and-eisenkot-end-unity-government-talks-without-agreement/"
-        },
-        {
-          "title": "No agreement after Netanyahu, Livni meeting",
-          "url": "https://www.nbcnews.com/id/wbna29334500"
-        },
-        {
-          "title": "Eisenkot accuses Netanyahu of buying time in Gaza, says gov't 'unworthy' of fallen son",
-          "url": "https://www.yahoo.com/news/articles/eisenkot-accuses-netanyahu-buying-time-192702829.html"
-        },
-        {
-          "title": "Israeli unity gov't talks falter after Netanyahu rival rejects meeting",
-          "url": "https://news.yahoo.com/israeli-unity-govt-talks-falter-174313897.html"
-        }
-      ]
-    },
-    {
-      "query": "Ukraine Russia strikes November 30 2026",
-      "results": [
-        {
-          "title": "Ukraine, Russia escalate drone strikes amid US-mediated peace talks - Telangana Today",
-          "url": "https://telanganatoday.com/ukraine-russia-escalate-drone-strikes-amid-us-mediated-peace-talks"
-        },
-        {
-          "title": "Russian Strikes on Zaporizhzhia Injure 10, Including 2 Children, as Residential Building Is Destroyed",
-          "url": "https://kyivpost.com/post/91560"
-        },
-        {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
-        },
-        {
-          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
-        },
-        {
-          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones - ABC News",
-          "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552"
-        },
-        {
-          "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks - France 24",
-          "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
-        },
-        {
-          "title": "The Kyiv Independent — News from Ukraine, Eastern Europe",
-          "url": "https://kyivindependent.com/"
-        },
-        {
-          "title": "Russia Strikes Ukraine Arms Plants and Energy Sites · Daily Beirut",
-          "url": "https://dailybeirut.com/en/world/russia-strikes-ukrainian-arms-plants-and-energy-sites/"
-        },
-        {
-          "title": "Russia and Ukraine Strike Energy Infrastructure, as Attacks Kill 10 - Time News",
-          "url": "https://time.news/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
-        },
-        {
-          "title": "russia launches aerial attack on ukraine with missiles drones",
-          "url": "https://newsonair.gov.in/russia-launches-aerial-attack-on-ukraine-with-missiles-drones"
-        }
-      ]
-    },
-    {
-      "query": "Iran Hormuz US blockade news November 30 2026",
-      "results": [
-        {
-          "title": "Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open'",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-916347"
-        },
-        {
-          "title": "Iran live updates: Strait of Hormuz closed until US accepts terms, army chief says",
-          "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-tehran-says-093556900.html"
-        },
-        {
-          "title": "Iran stages forces near Strait of Hormuz, warns it may break US blockade",
-          "url": "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order"
-        },
-        {
-          "title": "Live - Iran threatens US with economic crisis as US destroys IRGC vessel in Hormuz",
-          "url": "https://www.iranintl.com/en/liveblog/202611214578"
-        },
-        {
-          "title": "Iran developing chemical weapons, Israeli defense minister says",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/"
-        },
-        {
-          "title": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-        },
-        {
-          "title": "Iran vows to open blockade of its ports",
-          "url": "https://www.newsbytesapp.com/news/world/iranian-officials-challenge-us-blockade-in-hormuz/story"
-        },
-        {
-          "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Shipping Herald",
-          "url": "https://www.shippingherald.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
-        },
-        {
-          "title": "trump calls for hormuz coalition",
-          "url": "https://www.cfr.org/article/trump-calls-for-hormuz-coalition"
+          "title": "Full Episode",
+          "url": "https://www.pbs.org/newshour/tag/strait-of-hormuz/page/3"
         },
         {
           "title": "president trump further extends deadline for iran to open strait of hormuz",
@@ -840,256 +578,518 @@
       ]
     },
     {
-      "query": "Georgia Tbilisi rally EU tens of thousands November 29 2026",
+      "query": "UN human rights Israel war crimes Lebanon report December 2026",
       "results": [
         {
-          "title": "Tens of thousands rally in Georgia to demand return to EU path",
-          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
+          "title": "UN says Israel likely behind 'war crimes' in Lebanon",
+          "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/"
         },
         {
-          "title": "Tens of thousands attend pro-EU rally in Georgia",
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/tens-of-thousands-attend-pro-eu-rally-in-georgia"
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon : NPR",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
         },
         {
-          "title": "Tens of thousands rally in Tbilisi on anniversary of protests over suspended EU accession — tafs uz",
-          "url": "https://tafs.uz/en/2026/11/29/tens-of-thousands-rally-in-tbilisi-on-anniversary-of-protests-over-suspended-eu-accession"
+          "title": "Israel Committed War Crimes Of Murder And Forcible Transfer In Lebanon, U.N. Investigation Says",
+          "url": "https://huffpost.com/entry/un-investigation-israel-lebanon_n_6b0e8f72e4b0d91a1804105e"
         },
         {
-          "title": "Tens of thousands rally in Tbilisi to demand resumption of Georgia's EU accession path",
-          "url": "https://theintelligent.us/international/2026/tens-thousands-rally-tbilisi-demand-resumption-georgias-eu-accession-path"
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.nbcnews.com/world/israel/un-says-believes-israel-may-committed-crimes-humanity-lebanon-rcna612146"
         },
         {
-          "title": "Tens of Thousands Rally in Georgia's Capital to Demand Return to EU Membership Path - NewsLantern",
-          "url": "https://newslantern.com/news/26061/2026-11-29/tens-of-thousands-rally-in-georgia-s-capital-to-demand-return-to-eu"
+          "title": "UN report finds ‘reasonable grounds’ to believe Israel committed war crimes in Lebanon since March 2026",
+          "url": "https://www.nation.com.pk/01-Dec-2026/un-report-finds-reasonable-grounds-believe-israel-committed-war-crimes-lebanon-since-march-2026"
         },
         {
-          "title": "Tens of Thousands Rally in Tbilisi Marking Two Years Since EU Accession Freeze - ByteWire News",
-          "url": "https://bytewire.news/tens-of-thousands-rally-in-tbilisi-marking-two-years-since-eu-accession-freeze/"
+          "title": "Israeli attacks on Lebanon may amount to war crimes, UN rights office says",
+          "url": "https://www.aljazeera.com/news/2026/3/17/israeli-attacks-on-lebanon-may-amount-to-war-crimes-un-rights-office-says"
         },
         {
-          "title": "Tens of Thousands Rally in Georgia to Demand Return to EU Path - Time News",
-          "url": "https://time.news/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path/"
+          "title": "UN Report Condemns Israel's Actions in Lebanon",
+          "url": "https://journals.law.harvard.edu/ilj/2006/12/un-report-condemns-israels-actions-in-lebanon"
         },
         {
-          "title": "Tens of Thousands Rally in Tbilisi Demanding EU Talks, New Elections as Court Hears Opposition Ban Case - News Usa Today",
-          "url": "https://news-usa.today/tens-of-thousands-rally-in-tbilisi-demanding-eu-talks-new-elections-as-court-hears-opposition-ban-case/"
+          "title": "Israel accused of war crimes in Lebanon",
+          "url": "https://www.nbcnews.com/news/amp/wbna14473312"
         },
         {
-          "title": "Georgians Rally in Tbilisi on Anniversary of EU Path Suspension Protests - News Usa Today",
-          "url": "https://news-usa.today/georgians-rally-in-tbilisi-on-anniversary-of-eu-path-suspension-protests/"
+          "title": "Lebanon: Israel systematic attacks and killings threaten peace efforts, UN expert warns",
+          "url": "https://www.globalsecurity.org/military/library/news/2025/11/mil-251121-ohchr01.htm"
         }
       ]
     },
     {
-      "query": "China manufacturing PMI November 2026 contraction",
+      "query": "Eisenkot Bennett coalition deal government November 30 2026",
       "results": [
         {
-          "title": "China Sees Second Month of Contraction in Factory Activity - The China-Global South Project",
-          "url": "https://chinaglobalsouth.com/2026/11/29/china-manufacturing-pmi-november-2026/"
+          "title": "The remaining 10%: Eisenkot nears coalition deal with Bennett as ultra-Orthodox draft exemption talks hit snag",
+          "url": "https://www.ynetnews.com/article/byodzbnyxl"
         },
         {
-          "title": "China PMI Nov 2026",
-          "url": "https://www.rsa-tax.com/single-post/china-pmi-nov-2026"
+          "title": "Eisenkot and Golan reach coalition agreement in bid to replace Netanyahu",
+          "url": "https://www.ynetnews.com/article/bkkxw6hjml"
         },
         {
-          "title": "China's manufacturing PMI edges up to 49.4 in November, production returns to expansion",
-          "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+          "title": "Bennett, Eisenkot Parties Could Strike Coalition Deal by Monday - Israel Political News",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/bennet-eisenkot-parties-could-strike-deal-by-monday-sources-say/000001a2-272a-d662-a5ab-3ffeb5190000"
         },
         {
-          "title": "China Manufacturing PMI at 49.4: Production Recovers, Orders Stall and Prices Fall",
-          "url": "https://www.ebc.com/forex/china-manufacturing-pmi-november-2026"
+          "title": "Bennett says '90% of issues' agreed on ahead of potential coalition agreement with Eisenkot",
+          "url": "https://www.yahoo.com/news/politics/articles/bennett-says-90-issues-agreed-185625693.html"
         },
         {
-          "title": "China's manufacturing PMI edges up as production returns to expansion-Xinhua",
-          "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
+          "title": "Bennett said to tell Eisenkot he won’t agree to coalition before reviewing Yashar-UTJ deal",
+          "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/"
         },
         {
-          "title": "China’s Manufacturing Slips Further as Weak Demand and High Costs Keep PMI in Contraction",
-          "url": "https://api.finexus.net/api/news/events/61de9754-e8d2-4f92-bfd8-6e931af6c15a/html"
+          "title": "Eisenkot vows to form government within 8 days, accuses Likud of stalling unity talks",
+          "url": "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
         },
         {
-          "title": "China's manufacturing PMI edges up in November, while high-tech manufacturing sector expands for 22nd consecutive month - Global Times",
-          "url": "https://www.globaltimes.cn/page/202611/1375316.shtml"
+          "title": "Bennett, Eisenkot make progress in lengthy coalition talks, but fail to reach deal",
+          "url": "https://www.yahoo.com/news/politics/articles/bennett-eisenkot-progress-lengthy-coalition-165732604.html"
         },
         {
-          "title": "China manufacturing PMI stays below 50 for second month · Pollar",
-          "url": "https://pollar.news/en/event/china-factories-contract-again"
+          "title": "Eisenkot: No progress on unity government with Netanyahu bloc - Israel & Jewish News - JNS",
+          "url": "https://www.jns.org/news/israel-news/eisenkot-no-progress-on-unity-government-with-netanyahu-bloc"
         },
         {
-          "title": "China Manufacturing PMI Hits 4-Month Low",
-          "url": "https://tradingeconomics.com/china/manufacturing-pmi/news/506065"
+          "title": "Bennett and Eisenkot advance coalition talks, eye Monday swearing-in",
+          "url": "https://www.israel.com/news/bennett-and-eisenkot-advance-coalition-talks-eye-monday-swearing-in"
         }
       ]
     },
     {
-      "query": "Yemen Houthi Saudi Ras Isa Jeddah November 30 2026",
+      "query": "Sarkozy prison sentence upheld court November 30 2026",
       "results": [
         {
-          "title": "Houthis threaten Jeddah after alleged Saudi strike on Ras Isa",
-          "url": "https://thearabweekly.com/houthis-threaten-jeddah-after-alleged-saudi-strike-ras-isa"
+          "title": "Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy",
+          "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554"
         },
         {
-          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "url": "https://www.yahoo.com/news/world/articles/houthis-targeted-saudi-gas-facilities-212554731.html"
+          "title": "Former French president’s conviction, prison sentence upheld by Paris court",
+          "url": "https://www.yahoo.com/news/articles/former-french-president-conviction-prison-162429284.html"
         },
         {
-          "title": "Video: Saudi Serang ke Yaman, Houthi Ancam Serang Pelabuhan Jeddah",
-          "url": "https://www.cnbcindonesia.com/news/20261130081759-8-789566/video-saudi-serang-ke-yaman-houthi-ancam-serang-pelabuhan-jeddah"
+          "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says - France 24",
+          "url": "https://france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says"
         },
         {
-          "title": "Houthis Threaten Strikes on Saudi Red Sea Ports Amid Escalating Tensions",
-          "url": "https://www.sentinelassam.com/more-news/international/houthis-threaten-strikes-on-saudi-red-sea-ports-amid-escalating-tensions"
+          "title": "Former French President Nicolas Sarkozy sentenced to five years in prison: What is the Libya funding case? - The Statesman",
+          "url": "https://www.thestatesman.com/world/former-french-president-nicolas-sarkozy-sentenced-to-five-years-in-prison-what-is-the-libya-funding-case-1503669051.html"
         },
         {
-          "title": "Houthi Forces Threaten Jeddah Port, Spokesman Says",
-          "url": "https://archyde.com/houthi-forces-threaten-jeddah-port-spokesman-says"
+          "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
         },
         {
-          "title": "Saudi Defence Ministry says it destroyed ‘hostile air target’ fired towards Jeddah",
-          "url": "https://gulfnews.com/world/gulf/saudi/saudi-defence-ministry-says-it-destroyed-hostile-air-target-fired-towards-jeddah-1.78891877"
+          "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+          "url": "https://www.sfgate.com/news/world/article/french-ex-president-sarkozy-faces-return-to-22555936.php"
         },
         {
-          "title": "Saudi Defence Ministry says it destroyed ‘hostile air target’ fired towards Jeddah",
-          "url": "https://gulfnews.com/amp/world/gulf/saudi/saudi-defence-ministry-says-it-destroyed-hostile-air-target-fired-towards-jeddah-1.78891877"
+          "title": "French Appeals Court Upholds Sarkozy’s Five-Year Libya Campa — Shorty News",
+          "url": "https://shorty-news.com/world/french-appeals-court-upholds-sarkozy-s-five-year/"
         },
         {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2020/11/24/yemeni-houthis-say-they-fired-missile-at-saudi-aramco-site-in-jeddah/1925648"
+          "title": "france court upholds sarkozy conviction",
+          "url": "https://www.newsonair.gov.in/france-court-upholds-sarkozy-conviction"
         },
         {
-          "title": "Yemen’s Houthis say they fired missile at Saudi Aramco site in Jeddah",
-          "url": "https://www.pressreader.com/china/global-times/20210305/281762746993596"
+          "title": "Paris street filled with mattresses amid bedbug outbreak",
+          "url": "https://foxnews.com/world/former-french-president-sarkozys-guilty-verdict-illegal-campaign-financing-upheld"
+        },
+        {
+          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
+          "url": "https://www.euronews.com/2023/05/17/french-ex-president-nicolas-sarkozys-prison-sentence-for-corruption-upheld"
         }
       ]
     },
     {
-      "query": "India bus truck collision 26 killed November 2026",
+      "query": "Estonia closes border Russia security December 2026",
       "results": [
         {
-          "title": "26 killed, 12 injured as truck overturns onto bus in India - World - DAWN.COM",
-          "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india"
+          "title": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
         },
         {
-          "title": "A truck slams into a bus in India, killing 26 and injuring 12 - KIRO 7 News Seattle",
-          "url": "https://www.kiro7.com/news/world/truck-slams-into-bus/4S6NNQYYZQ32NA67FYJ62BUT7E/"
+          "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
         },
         {
-          "title": "India Highway Tragedy: 26 Dead in Devastating Truck-Bus Collision in Madhya Pradesh",
-          "url": "https://gulfnews.com/world/asia/india/india-highway-tragedy-26-dead-after-truck-crashes-onto-passenger-bus-1.500766164"
+          "title": "Estonia closes land borders with Russia after sabotage attack - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
         },
         {
-          "title": "Arab News",
-          "url": "https://www.arabnews.com/world/dozens-killed-as-lorry-slams-into-bus-in-india-3014582"
+          "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+          "url": "https://wtop.com/world/2026/12/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/"
         },
         {
-          "title": "A Truck Slams Into a Bus in India, Killing 26 and Injuring 12",
-          "url": "https://www.usnews.com/news/world/articles/2026-11-30/a-truck-slams-into-a-bus-in-india-killing-26-and-injuring-12"
+          "title": "Families say farewell as Estonia closes border with Russia - France 24",
+          "url": "https://france24.com/en/video/20261201-families-say-farewell-as-estonia-closes-border-with-russia"
         },
         {
-          "title": "A truck slams into a bus in India, killing 26 and injuring 12",
-          "url": "https://panow.com/2026/11/30/a-truck-slams-into-a-bus-in-india-killing-26-and-injuring-12/"
+          "title": "Estonia closes border crossing with Russia over unusual military activity",
+          "url": "https://www.yahoo.com/news/articles/estonia-closes-border-crossing-russia-141200443.html"
         },
         {
-          "title": "2025 Medina bus crash",
-          "url": "https://en.wikipedia.org/wiki/2025_Medina_bus_crash"
+          "title": "Estonia announces possibility of closing borders with Russia after increase in passenger traffic from Finland",
+          "url": "https://news.yahoo.com/estonia-announces-possibility-closing-borders-175500427.html"
         },
         {
-          "title": "Bus-truck collision in India kills 26",
-          "url": "https://www.24newshd.tv/30-Nov-2026/bus-truck-collision-india-kills-26"
+          "title": "baltic nations close borders to russian citizens over ukraine war",
+          "url": "https://www.pbs.org/newshour/amp/world/baltic-nations-close-borders-to-russian-citizens-over-ukraine-war"
         },
         {
-          "title": "2022 Palakkad bus accident",
-          "url": "https://en.wikipedia.org/wiki/2022_Palakkad_bus_accident"
+          "title": "Lines at Border With Russia Prompt Estonia to Halt Crossings",
+          "url": "https://www.bloomberg.com/news/articles/2024-06-21/lines-at-border-with-russia-leave-estonia-mulling-halt-to-travel"
         }
       ]
     },
     {
-      "query": "Africa news November 29 2026 Sudan Congo Ethiopia",
+      "query": "Ukraine Russia December 1 2026 attack peace talks",
       "results": [
         {
-          "title": "Home - allAfrica.com",
-          "url": "https://allafrica.com/"
+          "title": "Explosions heard in Kyiv as Russian drones strike Ukraine hours after Zelenskyy issues alert - Telangana Today",
+          "url": "https://telanganatoday.com/explosions-heard-in-kyiv-as-russian-drones-strike-ukraine-hours-after-zelenskyy-issues-alert"
         },
         {
-          "title": "ENA - ENA English - ENA",
-          "url": "https://www.ena.et/web/eng"
+          "title": "Ukraine-Russia war latest: Russian soldier confronts commander in extraordinary intercepted recording - Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-051647837.html"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Ethiopia, Sudan, Democratic Republic of the Congo",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-ethiopia-sudan-democratic-republic-congo"
+          "title": "Russia-Ukraine War News: Updates, Video from Zelenskyy-Putin Conflict",
+          "url": "https://www.nbcnews.com/world/russia-ukraine-news"
         },
         {
-          "title": "Africa news today, 27 Nov: Ethiopia Badme fighting",
-          "url": "https://africa.dailynewsegypt.com/africa-news-today-badme-lubero/"
+          "title": "Russia and Ukraine hold nearly 4 hours of U.S.-mediated talks in Abu Dhabi",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-hold-nearly-4-hours-of-u-s-mediated-talks-in-abu-dhabi"
         },
         {
-          "title": "Africa news today, 30 Nov: DR Congo rejects Kabila order",
-          "url": "https://africa.dailynewsegypt.com/africa-news-today-kabila-order"
+          "title": "Five updates from the Ukraine-Russia war this morning",
+          "url": "https://www.inkl.com/news/five-updates-from-the-ukraine-russia-war-this-morning"
         },
         {
-          "title": "January 08",
-          "url": "https://allafrica.com/latest/?page=270"
+          "title": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
+          "url": "https://stuff.co.nz/world-news/361066164/russia-fires-drones-ukraine-zelenskyy-warns-possi"
         },
         {
-          "title": "Africa: All of Africa Today - July 4, 2025",
-          "url": "https://allafrica.com/stories/202507040141.html"
+          "title": "Russia Launches Drone Attack on Kyiv and Other Ukrainian Cities",
+          "url": "https://monitor-the-situation.com/eastern-europe/russia-launches-drone-attack-on-03fc1aff"
         },
         {
-          "title": "allafrica.com",
-          "url": "https://allafrica.com/list/aans/post/af/pubkey/publisher:editorial:00010437.html?page=4"
+          "title": "russia unleashes major drone missile attack ukraine us diplomatic talks continue",
+          "url": "https://www.foxnews.com/world/russia-unleashes-major-drone-missile-attack-ukraine-us-diplomatic-talks-continue"
         },
         {
-          "title": "africa in the news ethiopias sidama republic of congos debt and ebola and hiv updates",
-          "url": "https://www.brookings.edu/articles/africa-in-the-news-ethiopias-sidama-republic-of-congos-debt-and-ebola-and-hiv-updates/"
+          "title": "russia strikes ukraine zelenskyy putin stalling peace talks trump rcna228169",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-zelenskyy-putin-stalling-peace-talks-trump-rcna228169?rand=223"
+        },
+        {
+          "title": "russia continues overnight air strikes",
+          "url": "https://www.newsonair.gov.in/russia-continues-overnight-air-strikes"
         }
       ]
     },
     {
-      "query": "Latin America news November 29 2026 Venezuela Brazil Mexico",
+      "query": "Congress government shutdown deadline December 2026",
       "results": [
         {
-          "title": "Latin America News",
-          "url": "https://www.aljazeera.com/latin-america/"
+          "title": "Why a Government Shutdown Can Happen: Dec. 11 Deadline",
+          "url": "https://www.myfederalretirement.com/why-government-shutdown-happens/"
         },
         {
-          "title": "Latin America Defense Monitor — November 22–28, 2026",
-          "url": "https://www.riotimesonline.com/latin-america-defense-monitor-november-22-28-2026/"
+          "title": "Beyond the Midterms: Congress Faces Converging Year-End Deadlines",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/10/beyond-the-midterms-congress-faces-converging-year-end-deadlines"
         },
         {
-          "title": "Latin America - Latest News",
-          "url": "https://www.breitbart.com/latin-america/"
+          "title": "What’s on Congress’ Lame-Duck Agenda? Government Funding, Defense and More",
+          "url": "https://www.usnews.com/news/national-news/articles/2026-11-30/whats-on-congress-lame-duck-agenda-government-funding-defense-and-more"
         },
         {
-          "title": "Latin American Pulse for Monday, November 30, 2026",
-          "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-november-30-2026"
+          "title": "Government Shutdown Deadline: Funding Runs Out Dec. 11, 2026",
+          "url": "https://www.congresscountdown.com/info/government-shutdown"
         },
         {
-          "title": "Palmeiras Libertadores Final: Latin America Sports, 29 Nov",
-          "url": "https://www.riotimesonline.com/latin-america-sports-daily-sunday-november-29-2026"
+          "title": "When Will the Government Shutdown? Next U.S. Deadline",
+          "url": "https://shutdownstracker.com/will-the-government-shut-down/"
         },
         {
-          "title": "Latin America Sports Daily for Monday, November 30, 2026",
-          "url": "https://www.riotimesonline.com/latin-america-sports-daily-monday-november-30-2026"
+          "title": "Government Shutdown 2026 Tracker: Status & Dec. 11 Deadline",
+          "url": "https://governmentshutdowntracker.com/"
         },
         {
-          "title": "LatAm and Africa Prediction Markets, Week of 30 Nov",
-          "url": "https://www.riotimesonline.com/latam-africa-prediction-markets-week-of-30-nov-2026"
+          "title": "Government Shutdown Deadline Dec. 11, 2026: Lame-Duck Calendar",
+          "url": "https://freshcalendars.com/news/government-funding-deadline-december-11-2026-shutdown/"
         },
         {
-          "title": "Palmeiras Win Cup as Storms Kill 8 in Brazil",
-          "url": "https://www.riotimesonline.com/the-big-read-brazil-29-november-2026/"
+          "title": "US Government Shutdown December 2026: December 11 Deadline, Congress Updates & What Americans Should Know? - Govtschemes.org",
+          "url": "https://govtschemes.org/us-government-shutdown-december-2026-updates/"
         },
         {
-          "title": "LatAm Expat & Nomad Daily Guide for Sunday, November 29, 2026",
-          "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-november-29-2026/"
+          "title": "Government shutdown December 2026: the December 11 funding deadline explained · GOV.HOUSE",
+          "url": "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/"
+        }
+      ]
+    },
+    {
+      "query": "Jensen Huang House committee chips China questioning December 2026",
+      "results": [
+        {
+          "title": "House Intelligence Committee dropped from Nvidia boss Jensen Huang's Congress grilling - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/nvidia-jensen-huang-committee-hearing-latest/107447468"
+        },
+        {
+          "title": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress",
+          "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+        },
+        {
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+        },
+        {
+          "title": "House Intelligence leaders no longer joining Nvidia's Jensen Huang briefing",
+          "url": "https://thehill.com/policy/technology/6249155-nvidia-ceo-house-briefings-update-intelligence/"
+        },
+        {
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+          "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+        },
+        {
+          "title": "Jensen Huang To Face House Questioning, Senate Democrats To Vote In Leadership Election: Live Updates",
+          "url": "https://www.huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480"
+        },
+        {
+          "title": "Congress Wants to Know What Jensen Huang Knew, and When — CitrixNews",
+          "url": "https://citrixnews.cz/article/congress-wants-to-know-what-jensen-huang-knew-and-when"
+        },
+        {
+          "title": "Chip Briefing",
+          "url": "https://chipbriefing.substack.com/p/daily-jensen-huang-walks-the-us-china/comments"
+        },
+        {
+          "title": "nvidia jensen huang china cybersecurity backdoor safety risks h20 chips",
+          "url": "https://dc.fortune.com/2025/08/01/nvidia-jensen-huang-china-cybersecurity-backdoor-safety-risks-h20-chips"
+        },
+        {
+          "title": "nvidia jensen huang china cybersecurity backdoor safety risks h20 chips",
+          "url": "https://www.fortune.com/2025/08/01/nvidia-jensen-huang-china-cybersecurity-backdoor-safety-risks-h20-chips"
+        }
+      ]
+    },
+    {
+      "query": "Congo Ebola deaths 6,000 conflict response December 2026",
+      "results": [
+        {
+          "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
+          "url": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response"
+        },
+        {
+          "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+          "url": "https://www.aljazeera.com/amp/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        },
+        {
+          "title": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
+          "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+        },
+        {
+          "title": "2026 Central Africa Ebola epidemic",
+          "url": "https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic"
+        },
+        {
+          "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/"
+        },
+        {
+          "title": "2025 Kasa%C3%AF Province Ebola outbreak",
+          "url": "https://en.wikipedia.org/wiki/2025_Kasa%C3%AF_Province_Ebola_outbreak"
+        },
+        {
+          "title": "Ebola deaths in DR Congo top 6,000: Health authorities",
+          "url": "https://medicalxpress.com/news/2026-11-ebola-deaths-dr-congo-health.html"
+        },
+        {
+          "title": "Ebola deaths in DR Congo top 6,000: health authorities",
+          "url": "https://www.yahoo.com/news/world/articles/ebola-deaths-dr-congo-top-024630021.html"
+        },
+        {
+          "title": "Ebola’s uncounted dead pile up around the goldfields of the Congo-DRC - World Socialist Web Site",
+          "url": "https://www.wsws.org/en/articles/2026/12/01/ilcq-d01.html"
+        }
+      ]
+    },
+    {
+      "query": "Houthis kill Yemeni soldiers Saudi coalition November 30 2026",
+      "results": [
+        {
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "url": "https://www.nst.com.my/world/world/2026/12/1590074/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+        },
+        {
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "url": "https://globalnation.inquirer.net/350865/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+        },
+        {
+          "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+        },
+        {
+          "title": "Bangkok Post - Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "url": "https://www.bangkokpost.com/world/3364470/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+        },
+        {
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border, Yemeni military sources say - L'Orient Today",
+          "url": "https://today.lorientlejour.com/article/1556181/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-say.html"
+        },
+        {
+          "title": "Al-Hudaydah offensive",
+          "url": "https://en.wikipedia.org/wiki/Al-Hudaydah_offensive"
+        },
+        {
+          "title": "2026 in Yemen",
+          "url": "https://en.wikipedia.org/wiki/2026_in_Yemen"
+        },
+        {
+          "title": "Houthi%E2%80%93Saudi Arabian conflict",
+          "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_Arabian_conflict"
+        },
+        {
+          "title": "60 Yemeni soldiers killed, 150 wounded in Houthi missile attack, sources say",
+          "url": "https://www.timesofisrael.com/liveblog_entry/60-yemeni-soldiers-killed-150-wounded-in-houthi-missile-attack-sources-say/"
+        },
+        {
+          "title": "Missile strike by Houthis kills 60 Yemeni soldiers near Saudi border — Briev",
+          "url": "https://briev.ai/story/missile-strike-by-houthis-kills-60-yemeni-soldiers-near-dae879e9"
+        }
+      ]
+    },
+    {
+      "query": "Spain Feijóo Vox government talks December 1 2026",
+      "results": [
+        {
+          "title": "Particle: Spain’s Right‑Wing Bloc Wins Parliament; Feijóo Begins Government Formation",
+          "url": "https://particle.news/story/spains-rightwing-bloc-wins-parliament-feijo-begins-government-formation"
+        },
+        {
+          "title": "Particle: Right Bloc Wins Majority as Sánchez Resigns and PSOE Faces Leadership Crisis",
+          "url": "https://particle.news/story/right-bloc-wins-majority-as-snchez-resigns-and-psoe-faces-leadership-crisis"
+        },
+        {
+          "title": "Feijoo to address PP board as coalition talks with Vox begin — Briev",
+          "url": "https://briev.ai/story/feijoo-to-address-pp-board-as-coalition-talks-with-7c926024"
+        },
+        {
+          "title": "Feijóo and Abascal in government talks",
+          "url": "https://mediabias.news/politics/feijoo-contacts-abascal-to-discuss-government-formation"
+        },
+        {
+          "title": "PP starts negotiations with Vox from scratch: ‘A good agreement is better than a quick one’ — urgent.news",
+          "url": "https://urgent.news/2026/12/01/pp-starts-negotiations-with-vox-from-scratch-a-good-agreement-is"
+        },
+        {
+          "title": "2023 Spanish government formation",
+          "url": "https://en.wikipedia.org/wiki/2023_Spanish_government_formation"
+        },
+        {
+          "title": "Spain's Feijoo to address party board after PP wins 134 seats",
+          "url": "https://piqmarkets.com/story/spain-s-feijoo-to-address-party-board-after-pp-wins-134-seats"
+        },
+        {
+          "title": "Feijóo convenes the PP's National Board of Directors this martes to design his roadmap called \"national reconstruction\"",
+          "url": "https://www.elconstitucional.es/en/national/feijoo-convenes-the-pp-national-board-of-directors-this-martes-to-design-his-roadmap-called-national-reconstruction_11016_102.html"
+        },
+        {
+          "title": "PP and Vox open talks on Feijóo's investiture · Pollar",
+          "url": "https://pollar.news/en/event/spain-pp-vox-talks-begin"
+        }
+      ]
+    },
+    {
+      "query": "China KMT delegation meeting Taiwan Affairs Office November 30 2026",
+      "results": [
+        {
+          "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
+          "url": "https://www.nst.com.my/world/world/2026/12/1589733/china-hosts-taiwan-opposition-after-election-setback-repeats-call"
+        },
+        {
+          "title": "Why Is China Courting Taiwan’s Opposition After Its Election Defeat? - Modern Diplomacy",
+          "url": "https://moderndiplomacy.eu/2026/12/01/why-is-china-courting-taiwans-opposition-after-its-election-defeat/"
+        },
+        {
+          "title": "China Hosts Taiwan’s Main Opposition Party - Domino Theory",
+          "url": "https://dominotheory.com/china-hosts-taiwans-main-opposition-party/"
+        },
+        {
+          "title": "China hosts Taiwan opposition after election setback, repeats call for ‘reunification’",
+          "url": "https://wncy.com/2026/11/30/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification/"
+        },
+        {
+          "title": "Chinese official meets KMT delegation after election losses, repeats reunification call",
+          "url": "https://mezha.net/eng/news/mezha-4fcc92510747d4615a02abe4_chinese_official_meets"
+        },
+        {
+          "title": "China's Song Tao meets KMT delegation, repeats reunification call",
+          "url": "https://piqmarkets.com/story/china-s-song-tao-meets-kmt-delegation-repeats-reunification-call"
+        },
+        {
+          "title": "China hosts Taiwan opposition after election setback, repeats call for ‘reunification’",
+          "url": "https://kwsn.com/2026/11/30/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification/"
+        },
+        {
+          "title": "Mainland's top Taiwan affairs official meets KMT vice chairman -Xinhua",
+          "url": "https://english.news.cn/20261130/dd8becb5505f4ef78adb0b2adfb59ca8/c.html"
+        },
+        {
+          "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification' - Quews News",
+          "url": "https://quews.news/china-hosts-taiwan-opposition/"
+        }
+      ]
+    },
+    {
+      "query": "Canada AI network intrusion unauthorized activity government December 2026",
+      "results": [
+        {
+          "title": "Canada detects unauthorized AI cyber intrusion across government networks",
+          "url": "https://www.am800cklw.com/news/canada-detects-unauthorized-ai-cyber-intrusion-across-government-networks/"
+        },
+        {
+          "title": "Canada's government networks hit by suspected AI-enabled cyberattacks, export controls portal breached - Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/canadas-government-networks-hit-by-suspected-ai-enabled-cyberattacks-export-controls-portal-breached"
+        },
+        {
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline"
+        },
+        {
+          "title": "Canada detects suspected AI-enabled cyberattack, some services may go offline",
+          "url": "https://pasqualepillitteri.it/en/news/38164/canada-suspected-ai-cyberattack-government-networks"
+        },
+        {
+          "title": "Canadian government detects suspected AI-assisted cyberattack : NPR",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        },
+        {
+          "title": "Canada detects suspected AI-driven intrusion in government networks - Startup Fortune",
+          "url": "https://startupfortune.com/canada-detects-suspected-ai-driven-intrusion-in-government-networks/"
+        },
+        {
+          "title": "Canada AI-enabled intrusion: what the government confirmed",
+          "url": "https://theterminal.space/security/canada-ai-enabled-intrusion-permit-portal-nov-30"
+        },
+        {
+          "title": "Canada Detects AI-Enabled Cyber Intrusion, May Take Public Websites Offline",
+          "url": "https://insideai.news/news/cybersecurity-ai/canada-ai-cyber-intrusion/16313/"
+        },
+        {
+          "title": "For immediate release",
+          "url": "https://www.canada.ca/en/news/archive/2014/07/statement-chief-information-officer-government-canada.html"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-11-30",
-    "generated_at": "2026-11-30T11:24:02.542Z",
+    "id": "2026-12-01",
+    "generated_at": "2026-12-01T11:24:32.098Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
