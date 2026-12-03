@@ -1,1071 +1,1090 @@
 {
-  "date": "Wednesday, December 2, 2026",
-  "edition": "BUFFETT DIES AT 96",
-  "tldr_label": "TL;DR: Warren Buffett dies at 96, Trump says he is not seeking an Iran deal as oil jumps, Kim and Xi pledge closer ties, and Eisenkot signs Bennett to his coali",
+  "date": "Thursday, December 3, 2026",
+  "edition": "HORMUZ HEATS UP",
+  "tldr_label": "TL;DR: US-Iran fighting around Hormuz reportedly hits its highest intensity since summer, Russian strikes kill dozens in Ukraine, Huang faces the Senate, and Mi",
   "tldr_bullets": [
     {
-      "label": "Buffett",
-      "body": "Berkshire Hathaway announced Warren Buffett died at 96, ending the life of the investor who built the company over six decades. [[TAG:info:obituary]]"
+      "label": "Hormuz",
+      "body": "Reports citing the New York Times said US-Iran fighting around the strait has reached its highest intensity since summer. Brent traded near $96. [[TAG:danger:escalation]]"
     },
     {
-      "label": "Iran",
-      "body": "Trump said the US is not looking for an agreement with Iran. Brent rose nearly 5% after Iran said tankers hit mines and threatened Gulf oil exports. [[TAG:danger:escalation]]"
+      "label": "Ukraine",
+      "body": "Russian attacks killed at least 21 people across Ukraine, then a strike on a Kyiv shopping center killed four. Ukraine answered with a mass drone attack on Russia. [[TAG:danger:Kyiv]]"
     },
     {
-      "label": "China–Korea",
-      "body": "Xi and Kim agreed to expand cooperation and jointly defend sovereignty and security. Neither side's account mentioned North Korea's nuclear program. [[TAG:warning:no nukes talk]]"
+      "label": "Nvidia",
+      "body": "Jensen Huang testifies publicly before the Senate Banking Committee today, after Nvidia shares fell on lawmakers' criticism of his closed-door testimony. [[TAG:warning:hearing]]"
     },
     {
-      "label": "Israel",
-      "body": "Eisenkot signed a coalition deal with Bennett, completing pacts with his bloc. The bloc holds 48 seats, short of 61, ahead of the December 6 deadline. [[TAG:info:Dec 6]]"
+      "label": "Sudan",
+      "body": "The UAE withdrew from the four-country Quad group working to end Sudan's war, and the UN chief warned of famine risk in Sudan, South Sudan and Somalia. [[TAG:warning:famine]]"
     },
     {
-      "label": "Washington",
-      "body": "Lawmakers said Jensen Huang acknowledged some Nvidia chips were diverted to China, and Senate Democrats re-elected Chuck Schumer as leader. [[TAG:warning:chips]]"
+      "label": "Culture",
+      "body": "Michael Caine, the Oscar-winning British actor, died at 93, his family said. [[TAG:info:obituary]]"
     }
   ],
   "sections": [
     {
-      "title": "Markets: The Oracle Is Gone",
-      "icon": "📈",
-      "summary": "Berkshire announces Buffett's death at 96; US stocks extend gains",
-      "paragraphs": [
-        {
-          "heading": "Warren Buffett",
-          "body": "Bloomberg, Fox Business and CBC reported Warren Buffett died at 96, as announced by Berkshire Hathaway, which gave no further details. NPR and Time ran obituaries; Time called him the rock star of capitalism. Yahoo Finance reported tributes from Berkshire chief Greg Abel and Apple's Tim Cook. Reports said he stepped down as CEO at the end of 2025 and as chair earlier this year. [[TAG:info:obituary]]"
-        },
-        {
-          "heading": "Stocks",
-          "body": "Trading Economics reported the Dow rose 0.22%, the S&P 500 0.81% and the Nasdaq 1.31% on Tuesday, led by AI-related chipmakers. Charles Schwab reported stocks rose as Nvidia's CEO testified on Capitol Hill. [[TAG:success:higher]]"
-        }
-      ],
-      "sources": "Bloomberg, Fox Business, CBC, NPR, Time, Yahoo Finance, Trading Economics, Charles Schwab",
-      "citations": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
-        },
-        {
-          "outlet": "Fox Business",
-          "title": "Warren Buffett dies at 96 as Berkshire Hathaway announces his death",
-          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
-        },
-        {
-          "outlet": "CBC",
-          "title": "Legendary investor Warren Buffett dead at 96",
-          "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Legendary investor Warren Buffett dies",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-        },
-        {
-          "outlet": "Time",
-          "title": "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies",
-          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-          "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
-        },
-        {
-          "outlet": "Trading Economics",
-          "title": "United States Stock Market Index",
-          "url": "https://tradingeconomics.com/united-states/stock-market"
-        },
-        {
-          "outlet": "Charles Schwab",
-          "title": "Huang on Hill: Stocks Up as Nvidia CEO Testifies",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-        }
-      ]
-    },
-    {
-      "title": "Iran: No Deal, Oil Jumps",
+      "title": "Iran: Hormuz Fighting Intensifies",
       "icon": "🛢️",
-      "summary": "Trump says no deal sought; Iran threatens Gulf exports; Brent jumps near 5%",
+      "summary": "Reports say US-Iran clashes at their fiercest since summer; Brent near $96",
       "paragraphs": [
         {
-          "heading": "Washington's Line",
-          "body": "Al Jazeera and India TV reported Trump said the US is not looking for an agreement with Iran. Reports said he added he is not seeking a change of leadership in Tehran but would consider one fine. Fox News reported the administration has weighed targeting Iran's top leaders in a bid to end the war; no decision has been reported. [[TAG:danger:escalation]]"
+          "heading": "The Strait",
+          "body": "Times of Israel and Kurdistan24, citing the New York Times, reported US-Iran fighting around Hormuz has reached its highest intensity since summer, and Time reported the fighting appears more intense than the US has disclosed. Reports said Iran has struck at least 15 merchant vessels trying to leave under US protection; these figures are not independently verified. Iran International reported Iran enters winter with two-thirds of its war-lost gas capacity still offline. [[TAG:danger:escalation]]"
         },
         {
           "heading": "Oil",
-          "body": "Unbiased Headlines reported Brent jumped nearly 5% to around $95 after Iran said three tankers hit mines and its parliament speaker threatened Gulf oil exports. FinScans put Brent at $95.03, and the Free Press Journal reported prices steadied after the surge. Trading and Investment News said the risk around Hormuz is rising. Iran's tanker claims are not independently verified. [[TAG:warning:risk premium]]"
+          "body": "EnergyNow reported Brent rose above $96 and WTI above $87 as Hormuz shipping attacks extended the rally, and Cryptorank reported Goldman Sachs raised its December Brent forecast. Coinglass showed Brent near $95.59 on Thursday morning. Quotes vary by contract and time. [[TAG:warning:rally]]"
         }
       ],
-      "sources": "Al Jazeera, India TV, Fox News, Unbiased Headlines, FinScans, Free Press Journal, Trading and Investment News",
+      "sources": "Times of Israel, Kurdistan24, Time, Iran International, EnergyNow, Cryptorank, Coinglass",
       "citations": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+          "outlet": "Times of Israel",
+          "title": "US-Iran fighting around Hormuz said to reach highest intensity since summer",
+          "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer"
         },
         {
-          "outlet": "India TV",
-          "title": "Trump rules out deal with Iran, says 'US is not looking for an agreement'",
-          "url": "https://www.indiatvnews.com/news/world/trump-rules-out-deal-with-iran-says-us-is-not-looking-for-an-agreement-latest-updates-2026-12-02-1060878"
+          "outlet": "Kurdistan24",
+          "title": "Hormuz Fighting Escalates, NYT Reports",
+          "url": "https://www.kurdistan24.net/en/story/957416"
         },
         {
-          "outlet": "Fox News",
-          "title": "Trump administration weighs targeting Iran's top regime leaders in bid to end war: report",
-          "url": "https://www.foxnews.com/world/trump-administration-weighs-targeting-irans-top-regime-leaders-bid-end-war-report"
+          "outlet": "Time",
+          "title": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
+          "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
         },
         {
-          "outlet": "Unbiased Headlines",
-          "title": "Brent Jumps Nearly 5% to Around $95 After Iran Says Three Tankers Hit Mines, Speaker Threatens Gulf Oil Exports",
-          "url": "https://unbiasedheadlines.com/article/brent-jumps-nearly-5-to-around-95-after-iran-says-three-tankers-hit-mines"
+          "outlet": "Iran International",
+          "title": "Live - Iran enters winter with two-thirds of war-lost gas capacity still offline",
+          "url": "https://www.iranintl.com/en/liveblog/202612032147"
         },
         {
-          "outlet": "FinScans",
-          "title": "Brent Hits $95.03 as Iranian Mine Attacks Disrupt Gulf Oil Shipments",
-          "url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
+          "outlet": "EnergyNow",
+          "title": "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96",
+          "url": "https://energynow.ca/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
         },
         {
-          "outlet": "Free Press Journal",
-          "title": "Crude Oil Prices Steady After Nearly 5% Surge As Hormuz Tanker Attacks Raise Supply Concerns",
-          "url": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
+          "outlet": "Cryptorank",
+          "title": "Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100?",
+          "url": "https://cryptorank.io/news/feed/497aa-crude-oil-prices-today-brent-nears-96-as-hormuz-tensions-trigger-fresh-rally-can-oil-cross-100"
         },
         {
-          "outlet": "Trading and Investment News",
-          "title": "Iran Threatens Gulf Exports, Oil Prices Hormuz Risk Rises",
-          "url": "https://www.tradingandinvestmentnews.co.uk/oil-prices-hormuz-iran-threatens-exports/"
+          "outlet": "Coinglass",
+          "title": "Brent Crude Oil Futures Price",
+          "url": "https://www.coinglass.com/currencies/BRENTOIL"
         }
       ]
     },
     {
-      "title": "Asia: Xi and Kim Close Ranks",
-      "icon": "🧭",
-      "summary": "Xi and Kim pledge to defend sovereignty jointly; Seoul agrees record budget",
-      "paragraphs": [
-        {
-          "heading": "Beijing Summit",
-          "body": "Yahoo News reported Xi and Kim agreed to expand cooperation during Kim's state visit, and The Express Tribune reported, citing KCNA, that they agreed to jointly defend sovereignty and security. EdNews reported the two discussed expanding cooperation over tea on Wednesday. Newsy Today reported Kim called ties with China his first strategic task. Reports said neither side's account mentioned North Korea's nuclear program or talks with Washington. [[TAG:warning:no nukes talk]]"
-        },
-        {
-          "heading": "Seoul",
-          "body": "Briefs reported South Korea's parties agreed to raise the 2027 budget to a record 825 trillion won. [[TAG:info:budget]]"
-        }
-      ],
-      "sources": "Yahoo News, The Express Tribune, EdNews, Newsy Today, Briefs",
-      "citations": [
-        {
-          "outlet": "Yahoo News",
-          "title": "Xi, Kim Jong Un agree to expand cooperation on state visit to China",
-          "url": "https://www.yahoo.com/news/world/articles/xi-kim-jong-un-agree-102843714.html"
-        },
-        {
-          "outlet": "The Express Tribune",
-          "title": "North Korea's Kim, China's Xi agree to jointly defend 'sovereignty, security'",
-          "url": "https://tribune.com.pk/story/2643501/north-koreas-kim-chinas-xi-agree-to-jointly-defend-sovereignty-security"
-        },
-        {
-          "outlet": "EdNews",
-          "title": "China’s Xi, North Korea’s Kim discuss expanding cooperation over tea in Beijing",
-          "url": "https://ednews.net/en/chinas-xi-north-koreas-kim-discuss-expanding-cooperation-over-tea/"
-        },
-        {
-          "outlet": "Newsy Today",
-          "title": "Kim Jong Un Tells Xi Jinping China Ties Are 'First Strategic Task'",
-          "url": "https://www.newsy-today.com/kim-jong-un-tells-xi-jinping-china-ties-are-first-strategic-task/"
-        },
-        {
-          "outlet": "Briefs",
-          "title": "South Korea Raises 2027 Budget to 825 Trillion Won",
-          "url": "https://briefs.co/news/south-korea-lifts-2027-budget-to-record-825-trillion-won-as"
-        }
-      ]
-    },
-    {
-      "title": "Washington: Huang and Schumer",
-      "icon": "🏛️",
-      "summary": "Lawmakers say Huang conceded chip diversion to China; Schumer wins leader vote",
-      "paragraphs": [
-        {
-          "heading": "Nvidia",
-          "body": "CNBC and Yahoo Finance reported lawmakers said Jensen Huang acknowledged under oath that some Nvidia chips had been diverted to China. NPR reported lawmakers described willful blindness by Huang on national security. Business Standard reported the questioning lasted 11 hours. The session was closed-door, so accounts come from lawmakers and Huang's prepared remarks, in which he said Nvidia had not sold to companies it believed were diverting chips. [[TAG:warning:chips]]"
-        },
-        {
-          "heading": "Senate",
-          "body": "Axios, CNBC and The Hill reported Senate Democrats re-elected Chuck Schumer as leader over Chris Van Hollen; Axios put the vote at 38 to 12. Al Jazeera called him the old-guard pick as Democrats prepare to take the Senate majority in January. [[TAG:info:leadership]]"
-        }
-      ],
-      "sources": "CNBC, Yahoo Finance, NPR, Business Standard, Axios, The Hill, Al Jazeera",
-      "citations": [
-        {
-          "outlet": "CNBC",
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-          "url": "https://uk.finance.yahoo.com/news/nvidias-huang-faces-us-congress-012254643.html"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-        },
-        {
-          "outlet": "Business Standard",
-          "title": "Five takeaways from Jensen Huang's 11-hour questioning in Washington",
-          "url": "https://www.business-standard.com/amp/world-news/five-takeaways-from-jensen-huang-s-11-hour-questioning-in-washington-126120200511_1.html"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Schumer reelected as Senate Dem leader",
-          "url": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Chuck Schumer defeats Chris Van Hollen in Senate leadership race",
-          "url": "https://thehill.com/homenews/senate/6251171-schumer-wins-senate-democrat-leader-van-hollen/"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
-          "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: Spillover Fears",
+      "title": "Ukraine: Deadly Days in Kyiv",
       "icon": "⚡",
-      "summary": "Russian strike damages UK envoy's Kyiv home; Rubio warns war could spread",
+      "summary": "Russian strikes kill dozens; Kyiv mall hit; Ukraine fires hundreds of drones",
       "paragraphs": [
         {
-          "heading": "Kyiv",
-          "body": "ABC News, ITV and KSL reported shrapnel from a major Russian attack on Kyiv damaged the British ambassador's residence; reports said no staff were hurt. Yahoo News UK reported Britain summoned a Russian diplomat. Reports said the attack killed several people in the capital, with tolls varying between accounts. Fox News reported Russia warned diplomats to leave Kyiv, a claim not widely corroborated. [[TAG:danger:Kyiv]]"
+          "heading": "Strikes",
+          "body": "Euromaidan Press reported Russia's daytime drone strikes killed at least nine people in Kyiv, and that a strike on a shopping center the next morning killed four. Deccan Herald, carrying Reuters, reported the mall strike came after days of deadly attacks; reports put the nationwide toll from Wednesday's strikes at 21 to 24, with the German embassy and National Opera damaged. France 24 and SBS reported Ukraine launched hundreds of drones at Russia in response. [[TAG:danger:Kyiv]]"
         },
         {
-          "heading": "NATO",
-          "body": "Stars and Stripes, SCMP and RTE reported Secretary of State Rubio told NATO foreign ministers in Brussels that the risk of the Ukraine war spreading to other countries has grown. CNBC reported he said the war is metastasizing across Europe as Russia's neighbors tighten borders. [[TAG:warning:spillover]]"
+          "heading": "Spillover",
+          "body": "ABC Australia reported Secretary of State Rubio warned Russia's war risks metastasizing into NATO, citing incidents across Europe. [[TAG:warning:NATO]]"
         }
       ],
-      "sources": "ABC News, ITV, KSL, Yahoo News UK, Fox News, Stars and Stripes, SCMP, RTE, CNBC",
+      "sources": "Euromaidan Press, Deccan Herald, France 24, SBS, ABC Australia",
       "citations": [
         {
-          "outlet": "ABC News",
-          "title": "British ambassador to Ukraine's home in Kyiv damaged by Russian shrapnel, UK prime minister says",
-          "url": "https://abcnews.com/International/british-ambassador-ukraines-home-kyiv-damaged-russian-shrapnel/story?id=138560869"
+          "outlet": "Euromaidan Press",
+          "title": "Russia's daytime drones killed at least nine in Kyiv—the next morning, a strike killed four at a shopping center",
+          "url": "https://euromaidanpress.com/2026/12/03/russias-daytime-drones-killed-at-least-nine-in-kyiv-the-next-morning-a-strike-killed-four-at-a-shopping-center/"
         },
         {
-          "outlet": "ITV",
-          "title": "UK ambassador’s residence hit by shrapnel from Russian attack in Ukraine",
-          "url": "https://www.itv.com/news/2026-12-01/uk-ambassadors-residence-hit-by-shrapnel-from-russian-attack-in-ukraine-pm"
+          "outlet": "Deccan Herald",
+          "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
+          "url": "https://www.deccanherald.com/world/russia/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks-4240468"
         },
         {
-          "outlet": "KSL",
-          "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-          "url": "https://www.ksl.com/article/51649047/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles"
+          "outlet": "France 24",
+          "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
         },
         {
-          "outlet": "Yahoo News UK",
-          "title": "Ukraine-Russia war latest: UK summons diplomat after ambassador’s residence hit in major daylight attack on Kyiv",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-uk-035521044.html"
+          "outlet": "SBS",
+          "title": "Russia and Ukraine Exchange Heavy Strikes on Kyiv and 918 Drones; Escalation Fears Grow",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008876843"
         },
         {
-          "outlet": "Fox News",
-          "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
-          "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
+          "outlet": "ABC Australia",
+          "title": "Marco Rubio warns Russia's war on Ukraine risks 'metastasising' into NATO",
+          "url": "https://abc.net.au/news/2026-12-03/rubio-ukraine-war-spreadng/107454582"
+        }
+      ]
+    },
+    {
+      "title": "Middle East: Riyadh Hit, Syria Cleared",
+      "icon": "🕊️",
+      "summary": "Houthi missile debris injures four in Riyadh; Trump clears Syria for military aid",
+      "paragraphs": [
+        {
+          "heading": "Riyadh",
+          "body": "SCMP, the Jerusalem Post and Arab News reported four people were injured when debris from an intercepted Houthi cruise missile hit an office tower in Riyadh. Al Jazeera's live blog also reported the IRGC said another tanker was hit in Hormuz. The National reported the attack alongside storms flooding tents in Gaza. [[TAG:danger:Houthis]]"
         },
         {
-          "outlet": "Stars and Stripes",
-          "title": "Rubio warns Ukraine war could spread into wider conflict",
-          "url": "https://www.stripes.com/theaters/europe/2026-12-02/rubio-ukraine-nato-security-23639740.html"
-        },
+          "heading": "Syria",
+          "body": "The National, Al Jazeera and US News, carrying Reuters, reported Trump declared Syria eligible to receive US military assistance, a step toward normalizing ties. Times of Israel reported the same. Reports said no specific aid package has been announced and any sale would still need congressional approval. [[TAG:info:normalization]]"
+        }
+      ],
+      "sources": "SCMP, Jerusalem Post, Arab News, Al Jazeera, The National, US News, Times of Israel",
+      "citations": [
         {
           "outlet": "SCMP",
-          "title": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil"
-        },
-        {
-          "outlet": "RTE",
-          "title": "Risk of Ukraine war spilling over has 'grown' - Rubio",
-          "url": "https://www.rte.ie/news/2026/1202/1601406-nato-alliance-meeting-brussels/"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
-        }
-      ]
-    },
-    {
-      "title": "Middle East: Coalition and Yemen",
-      "icon": "⚖️",
-      "summary": "Eisenkot signs Bennett deal; Houthi attacks on Saudi Arabia escalate",
-      "paragraphs": [
-        {
-          "heading": "Israel",
-          "body": "Haaretz, the Jerusalem Post and Al Jazeera reported Eisenkot signed a coalition deal with Naftali Bennett's party, and Times of Israel reported Eisenkot said he is closer than ever to ousting Netanyahu. Reports said the deal would make Bennett finance minister, and that Eisenkot's bloc now totals 48 seats, short of the 61-seat majority, with Bennett conditioning support on the ultra-Orthodox UTJ joining. The deadline to form a government is December 6. [[TAG:info:Dec 6]]"
-        },
-        {
-          "heading": "Yemen",
-          "body": "The Jerusalem Post and Middle East Eye, citing AFP, reported a Houthi missile killed 60 Yemeni troops on Saudi soil, a toll from unnamed sources that is not independently confirmed. Al Jazeera reported the Houthis attacked a Saudi gas station as fighting in Yemen displaced 370,000 people. [[TAG:danger:escalation]]"
-        }
-      ],
-      "sources": "Haaretz, Jerusalem Post, Al Jazeera, Times of Israel, Middle East Eye",
-      "citations": [
-        {
-          "outlet": "Haaretz",
-          "title": "Eisenkot, Bennett Sign Coalition Deal in Major Step Toward Forming a Government",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/eisenkot-bennett-parties-sign-agreement-in-major-step-toward-forming-govt/000001a2-3183-d839-a9bf-37abf8ec0000"
+          "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
         },
         {
           "outlet": "Jerusalem Post",
-          "title": "Gadi Eisenkot secures coalition agreement with Bennett's B'Yachad party",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727"
+          "title": "Four injured after Saudi forces intercept Houthi missile over Riyadh",
+          "url": "https://www.jpost.com/middle-east/article-916928"
+        },
+        {
+          "outlet": "Arab News",
+          "title": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
+          "url": "https://www.arabnews.jp/en/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3001731"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+          "title": "Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        },
+        {
+          "outlet": "The National",
+          "title": "Houthi attack damages Riyadh tower, storm floods Gaza tents and UAE withdraws from Sudan Quad group",
+          "url": "https://thenationalnews.com/podcasts/trending-middle-east/2026/12/03/houthi-attack-damages-riyadh-tower-storm-floods-gaza-tents-and-uae-withdraws-from-sudan-quad-group"
+        },
+        {
+          "outlet": "The National",
+          "title": "Trump paves way for Syria to receive US military assistance",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/02/trump-paves-way-for-syria-to-receive-us-military-assistance/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump declares Syria eligible to receive US military aid",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+        },
+        {
+          "outlet": "US News",
+          "title": "Trump Clears Syria to Receive US Military Assistance in Latest Step Towards Normalising Ties",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-02/trump-clears-syria-to-receive-us-military-assistance-in-latest-step-towards-normalising-ties"
         },
         {
           "outlet": "Times of Israel",
-          "title": "Eisenkot says 'closer than ever' to ousting Netanyahu after inking B'Yachad deal",
-          "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
-          "url": "https://www.jpost.com/middle-east/article-916735"
-        },
-        {
-          "outlet": "Middle East Eye",
-          "title": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia: AFP",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+          "title": "Trump clears Syria to receive US military aid in latest step toward normalization",
+          "url": "https://www.timesofisrael.com/trump-clears-syria-to-receive-us-military-aid-in-latest-step-toward-normalization/"
         }
       ]
     },
     {
-      "title": "Also Notable: UN Race, Migrants",
-      "icon": "🌍",
-      "summary": "UN chief race deadlocks as Espinosa quits; deadly migrant boat disaster off Mauritania",
+      "title": "Israel: Race to Sunday",
+      "icon": "⚖️",
+      "summary": "Eisenkot weighs minority government vote before mandate expires; UTJ raises demands",
       "paragraphs": [
         {
-          "heading": "UN Leadership",
-          "body": "Eastleigh Voice and Saudi Gazette reported Ecuador's María Fernanda Espinosa withdrew from the race to succeed UN Secretary-General António Guterres, and Saudi Gazette reported the UAE's Lana Nusseibeh is gaining ground. ByteWire reported the UN risks being leaderless in 2027 after a tenth Security Council straw poll failed, with Costa Rica's Rebeca Grynspan still leading. Guterres's term ends this month. [[TAG:warning:deadlock]]"
-        },
-        {
-          "heading": "Mauritania",
-          "body": "OkayAfrica reported at least 224 people were killed when a migrant boat capsized off Mauritania; other reports put the toll above 100. OkayAfrica also reported African governments are raising their own HIV budgets on World AIDS Day after US aid cuts. [[TAG:danger:migrants]]"
+          "heading": "Coalition",
+          "body": "Al-Monitor, carrying Reuters, reported Eisenkot is back on track in his bid to oust Netanyahu after a brief snag. Times of Israel reported he aims to swear in a government before his mandate expires Sunday, even without the ultra-Orthodox UTJ, and that UTJ is seeking to end criminal status for 100,000 Haredi draft evaders. The Jerusalem Post reported resistance to Arab party support is driving up UTJ's demands, and that some of Eisenkot's own MKs and the Knesset speaker oppose an Arab-backed government. Reports said his bloc holds 48 seats to 46 for Netanyahu's. [[TAG:info:Dec 6]]"
         }
       ],
-      "sources": "Eastleigh Voice, Saudi Gazette, ByteWire, OkayAfrica",
+      "sources": "Al-Monitor, Times of Israel, Jerusalem Post",
       "citations": [
         {
-          "outlet": "Eastleigh Voice",
-          "title": "Ecuador's Espinosa quits UN chief race as Security Council struggles to pick successor",
-          "url": "https://eastleighvoice.co.ke/world/430492/ecuadors-espinosa-quits-un-chief-race-as-security-council-struggles-to-pick-successor"
+          "outlet": "Al-Monitor",
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
         },
         {
-          "outlet": "Saudi Gazette",
-          "title": "Ecuador’s Maria Espinosa withdraws from UN race as UAE's Nusseibeh gains ground",
-          "url": "https://saudigazette.com.sa/article/666682/world/ecuadors-maria-espinosa-withdraws-from-un-race-as-uaes-nusseibeh-gains-ground"
+          "outlet": "Times of Israel",
+          "title": "Eisenkot aiming to swear in government before mandate expires Sunday, even without UTJ -- report",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/"
         },
         {
-          "outlet": "ByteWire",
-          "title": "UN Risks Leaderless 2027 After Tenth Straw Poll Fails; Grynspan Leads",
-          "url": "https://bytewire.news/un-risks-leaderless-2027-after-tenth-straw-poll-fails-grynspan-leads/"
+          "outlet": "Times of Israel",
+          "title": "In coalition talks, UTJ said to seek nixing of 100,000 Haredi draft dodgers' criminal status",
+          "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/"
         },
         {
-          "outlet": "OkayAfrica",
-          "title": "Today in Africa — December 1, 2026: African Nations Turn to Domestic Budgets to Counter U.S. HIV Aid Cuts; At Least 224 Killed in Atlantic Migrant Boat Tragedy Off Mauritania",
-          "url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
+          "outlet": "Jerusalem Post",
+          "title": "Resisting Arab support for Eisenkot drives up UTJ's demands, delays his swearing-in - analysis",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916932"
+        },
+        {
+          "outlet": "Jerusalem Post",
+          "title": "Yashar MKs, Knesset Speaker Kahana oppose Arab party-backed gov't, complicating Eisenkot's efforts",
+          "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-916867"
+        }
+      ]
+    },
+    {
+      "title": "US: Nvidia, Stocks and Guns",
+      "icon": "📈",
+      "summary": "Huang faces Senate as Nvidia slides; Dow extends streak; Justices weigh AR-15 bans",
+      "paragraphs": [
+        {
+          "heading": "Nvidia",
+          "body": "Investing.com reported Nvidia fell 3% as focus turned to Huang's public Senate Banking Committee hearing, and NBC News reported he is set to testify again as the Nvidia saga snowballs. Al Jazeera previewed what is at stake, and Yahoo Finance reported the chip inquiry is widening. Reports said the hearing examines how advanced Nvidia chips reached China despite export controls. [[TAG:warning:hearing]]"
+        },
+        {
+          "heading": "Markets and Court",
+          "body": "Nglobenews reported Wall Street split Wednesday as the Dow extended its winning streak to seven days while the Nasdaq fell on a chip sell-off, and Atlas and StockMarketWatch reported the S&P 500 roughly flat. NPR reported the Supreme Court heard arguments on Illinois and Connecticut bans on AR-15-style rifles, with no clear outcome; a decision is expected by summer. [[TAG:info:mixed]]"
+        }
+      ],
+      "sources": "Investing.com, NBC News, Al Jazeera, Yahoo Finance, Nglobenews, Atlas, StockMarketWatch, NPR",
+      "citations": [
+        {
+          "outlet": "Investing.com",
+          "title": "Nvidia falls 3% as focus turns to Huang’s public Senate Banking Committee hearing",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Jensen Huang is set to testify again as the Nvidia saga snowballs",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+          "url": "https://ca.finance.yahoo.com/news/nvidia-ceo-jensen-huang-testify-074548498.html"
+        },
+        {
+          "outlet": "Nglobenews",
+          "title": "Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off",
+          "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
+        },
+        {
+          "outlet": "Atlas",
+          "title": "United States (NYSE and Nasdaq) after-close brief: what happened on Wednesday, December 2, 2026",
+          "url": "https://www.atlas-stocks.com/calendar/market/us/after-close/2026-12-02"
+        },
+        {
+          "outlet": "StockMarketWatch",
+          "title": "Market Digest — Wednesday, December 2, 2026",
+          "url": "https://stockmarketwatch.com/digest/2026-12-02"
+        },
+        {
+          "outlet": "NPR",
+          "title": "In gun case, Supreme Court justices' final stance is unclear",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+        }
+      ]
+    },
+    {
+      "title": "Africa: Sudan Talks Fracture",
+      "icon": "🌍",
+      "summary": "UAE quits Sudan Quad; UN warns of famine risk; El Niño seen lasting through March",
+      "paragraphs": [
+        {
+          "heading": "Sudan Diplomacy",
+          "body": "Al Jazeera, News24 and Sudan Tribune reported the UAE withdrew from the Quad group set up to end Sudan's war, with Al Jazeera reporting the US urged a ceasefire. The Jerusalem Post reported the split was over differences on a ceasefire and civilian governance. Middle East Eye linked the timing to the UAE's Lana Nusseibeh's bid for UN secretary-general. [[TAG:warning:Quad split]]"
+        },
+        {
+          "heading": "Famine Risk",
+          "body": "UN News and TRT World reported Secretary-General Guterres warned of famine risk in Sudan, South Sudan and Somalia, and APP reported he sought $2.8 billion in aid. Unbiased Headlines reported the WMO said El Niño is near certain to last through March 2027; this figure comes from a secondary report. [[TAG:danger:famine]]"
+        }
+      ],
+      "sources": "Al Jazeera, News24, Sudan Tribune, Jerusalem Post, Middle East Eye, UN News, TRT World, APP, Unbiased Headlines",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+        },
+        {
+          "outlet": "News24",
+          "title": "UAE quits Quad group working to end war in Sudan",
+          "url": "https://www.news24.com/world/africa/uae-quits-quad-group-working-to-end-war-in-sudan-20261202-0918"
+        },
+        {
+          "outlet": "Sudan Tribune",
+          "title": "UAE withdraws from Sudan Quad mechanism with immediate effect",
+          "url": "https://sudantribune.com/article/321896"
+        },
+        {
+          "outlet": "Jerusalem Post",
+          "title": "UAE withdraws from four-country Sudan peace Quad over differences on ceasefire, civilian governance",
+          "url": "http://www.jpost.com/middle-east/article-916831"
+        },
+        {
+          "outlet": "Middle East Eye",
+          "title": "UAE withdraws from 'Quad group' to end Sudan war as Nusseibeh UN bid hits crunch time",
+          "url": "https://www.middleeasteye.net/news/uae-withdraws-quad-group-sudan-nusseibeh-un-bid-hits-crunch-time"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "url": "https://news.un.org/en/story/2026/12/1168919"
+        },
+        {
+          "outlet": "TRT World",
+          "title": "Millions face famine risk in Sudan, South Sudan and Somalia, UN chief warns",
+          "url": "https://www.trtworld.com/article/d715010355ef"
+        },
+        {
+          "outlet": "APP",
+          "title": "UN chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+          "url": "https://www.app.com.pk/global/un-chief-warns-of-famine-risk-in-horn-of-africa-seeks-2-8-billion-in-aid/"
+        },
+        {
+          "outlet": "Unbiased Headlines",
+          "title": "WMO Says El Niño Near Certain to Last Through March 2027 and Warns of 49 Million More Facing Acute Hunger",
+          "url": "https://unbiasedheadlines.com/article/wmo-says-el-nio-near-certain-to-last-through-march-2027-and-warns-of-49-million"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Caine and Spain",
+      "icon": "🎬",
+      "summary": "Michael Caine dies at 93; Europe's leaders and far right react to Spain's vote",
+      "paragraphs": [
+        {
+          "heading": "Michael Caine",
+          "body": "CBC, NPR, Al Jazeera and PBS reported Michael Caine, the Oscar-winning British actor, died at 93. Variety noted his long collaboration with Christopher Nolan. Reports said his family confirmed he died peacefully at home in London. [[TAG:info:obituary]]"
+        },
+        {
+          "heading": "Spain",
+          "body": "Euronews asked whether Spain's incoming prime minister, Alberto Núñez Feijóo, who does not speak English, will face problems in Brussels. Democrata reported Germany's Merz joined European congratulations to Feijóo, and The Korea Times reported far-right leaders across Europe cheered the result and looked ahead to 2027 elections. [[TAG:info:Europe]]"
+        }
+      ],
+      "sources": "CBC, NPR, Al Jazeera, PBS, Variety, Euronews, Democrata, The Korea Times",
+      "citations": [
+        {
+          "outlet": "CBC",
+          "title": "British actor Michael Caine dead at 93",
+          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402"
+        },
+        {
+          "outlet": "NPR",
+          "title": "British actor Michael Caine dies at 93",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6060494/british-actor-michael-caine-dies-at-93"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
+          "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, dies at 93",
+          "url": "https://www.pbs.org/newshour/arts/michael-caine-oscar-winning-actor-whose-career-spanned-nearly-8-decades-dies-at-93"
+        },
+        {
+          "outlet": "Variety",
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Spain's next prime minister can't speak English. Will it be a problem in Brussels?",
+          "url": "https://www.euronews.com/2026/12/01/spains-next-prime-minister-cant-speak-english-will-it-be-a-problem-in-brussels"
+        },
+        {
+          "outlet": "Democrata",
+          "title": "Rain of European aid for Feijóo after the elections",
+          "url": "https://www.democrata.es/en/politics/enlargement-merz-joins-european-congratulations-to-feijoo-after-his-election-victory/"
+        },
+        {
+          "outlet": "The Korea Times",
+          "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
+          "url": "https://www.koreatimes.co.kr/world/20261201/far-right-leaders-across-europe-cheer-results-of-election-in-spain-and-look-ahead-to-2027-elections"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 2 2026",
+      "query": "world news December 3 2026",
       "results": [
         {
-          "title": "Today's Major News (December 2, 2026)",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978"
+          "title": "Thursday morning news: December 3, 2026",
+          "url": "https://wng.org/podcasts/thursday-morning-news-december-3-2026-1796237806"
         },
         {
-          "title": "Newsquawk Daily US Opening News - 2nd December 2026",
-          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
+          "title": "The World and Everything in It: December 3, 2026",
+          "url": "https://wng.org/podcasts/the-world-and-everything-in-it-december-3-2026-1796237802"
         },
         {
-          "title": "World Today News Roundup: 2 December 2026",
-          "url": "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+          "title": "Morning Briefing: Dec. 3, 2026",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
         },
         {
-          "title": "10 Things Global News - 2nd December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-2nd-december-de3"
+          "title": "Today's Top 3 News: US-Iran Peace Deal, Michael Caine's Net Worth - World En.tempo.co",
+          "url": "https://en.tempo.co/read/2124932/todays-top-3-news-us-iran-peace-deal-michael-caines-net-worth"
+        },
+        {
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-midday"
+        },
+        {
+          "title": "World News Headlines - US News and World Report",
+          "url": "https://www.usnews.com/news/world"
+        },
+        {
+          "title": "10 Things Global News - 3rd December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
+        },
+        {
+          "title": "Top World News of the Day –December 3, 2026",
+          "url": "https://theindianawaaz.com/top-world-news-of-the-day-december-3-2026/"
         },
         {
           "title": "world news",
           "url": "https://www.euronews.com/tag/world-news?p=15"
-        },
-        {
-          "title": "top stories",
-          "url": "https://www.euronews.com/tag/top-stories?p=14"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=16"
-        },
-        {
-          "title": "todays news december 5 6 2024",
-          "url": "https://larrys.substack.com/p/todays-news-december-5-6-2024"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=7"
         }
       ]
     },
     {
-      "query": "Wall Street stocks close December 1 2026",
+      "query": "Wall Street stocks close December 2 2026",
       "results": [
         {
-          "title": "U.S. Stock Markets Today",
-          "url": "https://www.foxbusiness.com/stocks"
+          "title": "Stock Market News for Dec 2, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html"
         },
         {
-          "title": "benzinga.com",
-          "url": "https://benzinga.com/z/33261354"
+          "title": "Stock Market News for Dec 2, 2026",
+          "url": "https://uk.finance.yahoo.com/news/stock-market-news-dec-2-101500264.html"
         },
         {
-          "title": "United States Stock Market Index - Quote - Chart - Historical Data - News",
-          "url": "https://tradingeconomics.com/united-states/stock-market"
+          "title": "Closing Look — Wednesday, December 2, 2026",
+          "url": "https://cappnotes.substack.com/p/closing-look-wednesday-december-2"
         },
         {
-          "title": "Huang on Hill: Stocks Up as Nvidia CEO Testifies",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+          "title": "The Close: Wednesday, December 2, 2026",
+          "url": "https://theweekendspread.substack.com/p/the-close-wednesday-december-2-2026"
         },
         {
-          "title": "Dow, S&P 500 close at new records in New York",
-          "url": "https://www.business-standard.com/amp/article/pti-stories/dow-s-p-500-close-at-new-records-in-new-york-117091900049_1.html"
+          "title": "Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off｜N環球",
+          "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
         },
         {
-          "title": "wall street closes higher amid us government shutdown fears",
-          "url": "https://www.newsonair.gov.in/wall-street-closes-higher-amid-us-government-shutdown-fears"
+          "title": "United States (NYSE and Nasdaq) after-close brief: what happened on Wednesday, December 2, 2026",
+          "url": "https://www.atlas-stocks.com/calendar/market/us/after-close/2026-12-02"
         },
         {
-          "title": "Wall St. stocks slide away from 20,000 to a broadly lower close",
-          "url": "https://amp.cbc.ca/lite/story/1.3913937"
+          "title": "How major US stock indexes fared Wednesday 12/2/2026 - 96.5 KRMG",
+          "url": "https://krmg.com/2026/12/02/how-major-us-stock-indexes-fared-wednesday-12-2-2026/"
         },
         {
-          "title": "Wall St. closes higher with help from technology stocks",
-          "url": "https://www.business-standard.com/amp/article/reuters/wall-st-closes-higher-with-help-from-technology-stocks-119011000063_1.html"
+          "title": "Market Review: December 02, 2026 - Investrade",
+          "url": "https://investrade.com/market-review-december-02-2026/"
         },
         {
-          "title": "March 27, 2024 7:24 PM",
-          "url": "https://www.newsonair.gov.in/u-s-stocks-slip-as-wall-street-rally-pauses-dow-up-0-45-sp-500-dips-0-28-nasdaq-down-0-42"
+          "title": "Market Digest — Wednesday, December 2, 2026",
+          "url": "https://stockmarketwatch.com/digest/2026-12-02"
         }
       ]
     },
     {
-      "query": "Kim Jong Un Xi Jinping talks outcome December 2 2026",
+      "query": "Iran US Hormuz news December 3 2026",
       "results": [
         {
-          "title": "Xi, Kim Jong Un agree to expand cooperation on state visit to China",
-          "url": "https://www.yahoo.com/news/world/articles/xi-kim-jong-un-agree-102843714.html"
+          "title": "Hormuz News Today",
+          "url": "https://www.newsnow.co.uk/h/World+News/Middle+East/Iran/Strait+of+Hormuz"
         },
         {
-          "title": "North Korea's Kim, China's Xi agree to jointly defend 'sovereignty, security'",
-          "url": "https://tribune.com.pk/story/2643501/north-koreas-kim-chinas-xi-agree-to-jointly-defend-sovereignty-security"
+          "title": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
+          "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
         },
         {
-          "title": "China’s Xi, North Korea’s Kim discuss expanding cooperation over tea in Beijing",
-          "url": "https://ednews.net/en/chinas-xi-north-koreas-kim-discuss-expanding-cooperation-over-tea/"
+          "title": "US-Iran fighting around Hormuz said to reach highest intensity since summer",
+          "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer"
         },
         {
-          "title": "Kim Jong Un Tells Xi Jinping China Ties Are 'First Strategic Task' - Newsy Today",
-          "url": "https://www.newsy-today.com/kim-jong-un-tells-xi-jinping-china-ties-are-first-strategic-task/"
+          "title": "Live - Iran enters winter with two-thirds of war-lost gas capacity still offline",
+          "url": "https://www.iranintl.com/en/liveblog/202612032147"
         },
         {
-          "title": "Kim Jong Un and Xi Jinping Hold Strategic Talks in Beijing",
-          "url": "https://misryoum.com/kim-jong-un-meets-xi-jinping-beijing-strategic-talks"
+          "title": "Middle East conflict: US-Iran tensions rise as intercepted Houthi missile debris injures four in Riyadh",
+          "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
         },
         {
-          "title": "Eyes on ongoing N. Korea-China",
-          "url": "https://brunch.co.kr/@5e2432a1c7b443a/804"
+          "title": "Hormuz News Today",
+          "url": "https://www.newsnow.com/us/World/Middle+East/Iran/Strait+of+Hormuz"
         },
         {
-          "title": "kim meets xi wuhan style summit says hopeful about trump meeting 668946",
-          "url": "https://www.deccanherald.com/world/kim-meets-xi-wuhan-style-summit-says-hopeful-about-trump-meeting-668946.html"
+          "title": "Hormuz Fighting Escalates, NYT Reports",
+          "url": "https://www.kurdistan24.net/en/story/957416"
         },
         {
-          "title": "globalnews.ca",
-          "url": "https://globalnews.ca/news/4193780/north-korea-kim-jong-un-china-meeting-xi-jinping/amp/"
+          "title": "Strait of Hormuz Live Traffic Tracker — Real-Time Shipping & Oil Crisis Monitor",
+          "url": "https://hormuzstraitmonitor.com/"
         },
         {
-          "title": "www.cbc.ca",
-          "url": "https://www.cbc.ca/1.4652978"
-        }
-      ]
-    },
-    {
-      "query": "Jensen Huang Congress interview Nvidia chips China December 1 2026",
-      "results": [
-        {
-          "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-        },
-        {
-          "title": "Democrats pick Schumer as majority leader; Huang testifies to Congress",
-          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"
-        },
-        {
-          "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-          "url": "https://uk.finance.yahoo.com/news/nvidias-huang-faces-us-congress-012254643.html"
-        },
-        {
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        },
-        {
-          "title": "Five takeaways from Jensen Huang's 11-hour questioning in Washington",
-          "url": "https://www.business-standard.com/amp/world-news/five-takeaways-from-jensen-huang-s-11-hour-questioning-in-washington-126120200511_1.html"
-        },
-        {
-          "title": "Jensen Huang Faces Growing Congressional Hearing Scrutiny Over Nvidia National Security Controversy",
-          "url": "https://www.itechpost.com/articles/237941/20261202/jensen-huang-faces-growing-congressional-hearing-scrutiny-over-nvidia-national-security-controversy.htm"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/amp/news/money/2025/04/17/nvidia-boss-jensen-huang-says-china-very-important-market-as-us-restricts-sales-of-h20-chips/173431"
-        },
-        {
-          "title": "nvidia ceo jensen huang visits republicans as debate over intensifying ai race rages ce7d51ded08ef226",
-          "url": "https://ae.marketscreener.com/news/nvidia-ceo-jensen-huang-visits-republicans-as-debate-over-intensifying-ai-race-rages-ce7d51ded08ef226"
-        },
-        {
-          "title": "Nvidia's CEO says it's in talks with Trump administration on a new chip for China",
-          "url": "https://seekingalpha.com/pr/20208918-nvidias-ceo-says-its-in-talks-with-trump-administration-on-a-new-chip-for-china"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang visits Republicans as debate over intensifying AI race rages",
-          "url": "https://finance.yahoo.com/news/nvidia-ceo-jensen-huang-visits-004043302.html"
-        }
-      ]
-    },
-    {
-      "query": "Warren Buffett dies at 96",
-      "results": [
-        {
-          "title": "Legendary investor Warren Buffett dead at 96",
-          "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093"
-        },
-        {
-          "title": "Warren Buffett dies at 96 as Berkshire Hathaway announces his death",
-          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
-        },
-        {
-          "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
-        },
-        {
-          "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-          "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
-        },
-        {
-          "title": "Legendary investor Warren Buffett dies : NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-        },
-        {
-          "title": "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies",
-          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
-        },
-        {
-          "title": "Warren Buffett",
-          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-        },
-        {
-          "title": "Susan Buffett, 72, dies from stroke",
-          "url": "https://www.nbcnews.com/id/wbna5548008"
-        },
-        {
-          "title": "warren buffett resigning ceo remaining 172301275",
-          "url": "https://finance.yahoo.com/news/warren-buffett-resigning-ceo-remaining-172301275.html"
-        }
-      ]
-    },
-    {
-      "query": "Trump Iran leadership change acceptable attack option December 2026",
-      "results": [
-        {
-          "title": "Trump administration officials debating targeting Iran’s leaders, sources say",
-          "url": "https://ground.news/article/trump-administration-officials-debating-targeting-irans-leaders-sources-say"
-        },
-        {
-          "title": "Trump administration weighs targeting Iran's top regime leaders in bid to end war: report",
-          "url": "https://www.foxnews.com/world/trump-administration-weighs-targeting-irans-top-regime-leaders-bid-end-war-report"
-        },
-        {
-          "title": "Trump rules out deal with Iran, says 'US is not looking for an agreement' - India TV News",
-          "url": "https://www.indiatvnews.com/news/world/trump-rules-out-deal-with-iran-says-us-is-not-looking-for-an-agreement-latest-updates-2026-12-02-1060878"
-        },
-        {
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
-        },
-        {
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-          "url": "https://www.yahoo.com/news/politics/articles/iran-threatens-gulf-oil-exports-044415944.html"
-        },
-        {
-          "title": "Trump 'Not Looking' For A Deal With Iran, But Not Actively Seeking Regime Change Either<!-- -->",
-          "url": "https://www.zerohedge.com/energy/oil-surges-after-irgc-claims-three-new-tanker-blasts-alongside-houthi-barrages-ksa"
-        },
-        {
-          "title": "January 29, 2026 8:21 PM",
-          "url": "https://www.newsonair.gov.in/trump-weighs-military-and-political-options-against-iran"
-        },
-        {
-          "title": "Iran threatens Gulf oil exports as Trump seeks no deal · The Thursday Times",
-          "url": "https://thursdaytimes.com/2026/12/02/news/international/iran-threatens-gulf-oil-exports-trump-seeks-no-deal/"
+          "title": "president trump further extends deadline for iran to open strait of hormuz",
+          "url": "https://www.newsonair.gov.in/president-trump-further-extends-deadline-for-iran-to-open-strait-of-hormuz"
         },
         {
           "title": "Full Episode",
-          "url": "https://www.pbs.org/newshour/tag/iran-attacks/page/10"
+          "url": "https://www.pbs.org/newshour/tag/strait-of-hormuz/page/3"
         }
       ]
     },
     {
-      "query": "Russian strike Kyiv British ambassador residence damaged December 2026",
+      "query": "Ukraine Russia December 2 2026",
       "results": [
         {
-          "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
-          "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
+          "title": "Ukraine News Today",
+          "url": "https://en.wikipedia.org/wiki/Ukraine_News_Today"
         },
         {
-          "title": "British ambassador to Ukraine's home in Kyiv damaged by Russian shrapnel, UK prime minister says - ABC News",
-          "url": "https://abcnews.com/International/british-ambassador-ukraines-home-kyiv-damaged-russian-shrapnel/story?id=138560869"
+          "title": "Ukrainian National News",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_National_News"
         },
         {
-          "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-          "url": "https://www.ksl.com/article/51649047/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles"
+          "title": "Ukraine-Russia: Latest news about the invasion and conflict - CBS News",
+          "url": "https://www.cbsnews.com/ukraine-crisis/"
         },
         {
-          "title": "UK ambassador’s residence hit by shrapnel from Russian attack in Ukraine",
-          "url": "https://www.itv.com/news/2026-12-01/uk-ambassadors-residence-hit-by-shrapnel-from-russian-attack-in-ukraine-pm"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine"
         },
         {
-          "title": "Ukraine-Russia war latest: UK summons diplomat after ambassador’s residence hit in major daylight attack on Kyiv - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-uk-035521044.html"
+          "title": "Marco Rubio warns Russia's war on Ukraine risks 'metastasising' into NATO - ABC News",
+          "url": "https://abc.net.au/news/2026-12-03/rubio-ukraine-war-spreadng/107454582"
         },
         {
-          "title": "UK Ambassador Residence in Kyiv Damaged in Russia Strikes",
-          "url": "https://www.breitbart.com/europe/2026/12/01/uk-ambassador-residence-in-kyiv-damaged-in-russia-strikes/"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.com/us/World/Europe/Eastern+Europe/Ukraine"
         },
         {
-          "title": "UK Ambassador's Residence Struck By Missile Shrapnel In Massive Attack On Ukrainian Capital<!-- -->",
-          "url": "https://www.zerohedge.com/geopolitical/uk-ambassadors-residence-struck-missile-shrapnel-massive-attack-ukrainian-capital"
+          "title": "Full Episode",
+          "url": "https://www.pbs.org/newshour/tag/ukraine/page/52"
         },
         {
-          "title": "A major Russian attack on Kyiv kills 21 people and damages European offices",
-          "url": "https://www.npr.org/2025/08/28/nx-s1-5520503/russian-drone-attack-kills-ukraine-kyiv"
+          "title": "www.pbs.org",
+          "url": "https://www.pbs.org/newshour/classroom/tag/russia?page=4"
         },
         {
-          "title": "UK defence secretary visits British Council building damaged in Russian attack on Kyiv – photo",
-          "url": "https://www.yahoo.com/news/articles/uk-defence-secretary-visits-british-094904858.html"
+          "title": "Ukraine-Russia updates: Zelenskyy says ban on Russian oil could lead to peace",
+          "url": "https://www.foxnews.com/live-news/ukraine-russia-updates-zelenskyy-says-ban-on-russian-oil-could-lead-to-peace"
         }
       ]
     },
     {
-      "query": "UN secretary-general selection deadlock Espinosa withdraws Security Council ballot",
+      "query": "Russian strike Kyiv shopping mall killed December 2 2026",
       "results": [
         {
-          "title": "Ecuador's Espinosa quits UN chief race as Security Council struggles to pick successor",
-          "url": "https://eastleighvoice.co.ke/world/430492/ecuadors-espinosa-quits-un-chief-race-as-security-council-struggles-to-pick-successor"
+          "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack - France 24",
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
         },
         {
-          "title": "UN secretary-general race exposes deep divisions as leadership crisis deepens - Shafaqna English",
-          "url": "https://en.shafaqna.com/496420/un-secretary-general-race-deadlock/"
+          "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
+          "url": "https://www.deccanherald.com/world/russia/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks-4240468"
         },
         {
-          "title": "1991 United Nations Secretary-General selection",
-          "url": "https://en.wikipedia.org/wiki/1991_United_Nations_Secretary-General_selection"
+          "title": "Russia and Ukraine Exchange Heavy Strikes on Kyiv and 918 Drones; Escalation Fears Grow",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008876843"
         },
         {
-          "title": "Ecuador’s Maria Espinosa withdraws from UN race as UAE's Nusseibeh gains ground - Latest News from Saudi Arabia and the World",
-          "url": "https://saudigazette.com.sa/article/666682/world/ecuadors-maria-espinosa-withdraws-from-un-race-as-uaes-nusseibeh-gains-ground"
+          "title": "Russia's daytime drones killed at least nine in Kyiv—the next morning, a strike killed four at a shopping center",
+          "url": "https://euromaidanpress.com/2026/12/03/russias-daytime-drones-killed-at-least-nine-in-kyiv-the-next-morning-a-strike-killed-four-at-a-shopping-center/"
         },
         {
-          "title": "1981 United Nations Secretary-General selection",
-          "url": "https://en.wikipedia.org/wiki/1981_United_Nations_Secretary-General_selection"
+          "title": "29 December 2023 Russian strikes on Ukraine",
+          "url": "https://en.wikipedia.org/wiki/29_December_2023_Russian_strikes_on_Ukraine"
         },
         {
-          "title": "United Nations secretary-general selection",
-          "url": "https://en.wikipedia.org/wiki/United_Nations_secretary-general_selection"
+          "title": "Kyiv shopping centre bombing",
+          "url": "https://en.wikipedia.org/wiki/Kyiv_shopping_centre_bombing"
         },
         {
-          "title": "Ecuador’s Espinosa Withdraws from UN Secretary‑General Race Amid Security Council Deadlock",
-          "url": "https://kenya-today.com/report-ecuadors-espinosa-withdraws-from-un-secretarygeneral-race-amid-security-council-deadlock-36705/"
+          "title": "2024 Kostiantynivka supermarket strike",
+          "url": "https://en.wikipedia.org/wiki/2024_Kostiantynivka_supermarket_strike"
         },
         {
-          "title": "1996 United Nations Secretary-General selection",
-          "url": "https://en.wikipedia.org/wiki/1996_United_Nations_Secretary-General_selection"
+          "title": "2022 Kyiv shopping centre bombing",
+          "url": "https://en.wikipedia.org/wiki/2022_Kyiv_shopping_centre_bombing"
         },
         {
-          "title": "UN Risks Leaderless 2027 After Tenth Straw Poll Fails; Grynspan Leads - ByteWire News",
-          "url": "https://bytewire.news/un-risks-leaderless-2027-after-tenth-straw-poll-fails-grynspan-leads/"
+          "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks - Taylorville Daily News",
+          "url": "https://www.taylorvilledailynews.com/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks/"
         }
       ]
     },
     {
-      "query": "oil prices Brent December 2 2026 Iran tanker Gulf exports threat",
+      "query": "Michael Caine dies at 93",
       "results": [
         {
-          "title": "Attacks on tankers rocked the global oil market, but prices surprised by stabilizing",
-          "url": "https://unn.ua/en/news/attacks-on-tankers-rocked-the-global-oil-market-but-prices-surprised-by-stabilizing"
+          "title": "British actor Michael Caine dead at 93",
+          "url": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402"
         },
         {
-          "title": "Crude Oil Prices Steady After Nearly 5% Surge As Hormuz Tanker Attacks Raise Supply Concerns",
-          "url": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
+          "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+          "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
         },
         {
-          "title": "Brent Jumps Nearly 5% to Around $95 After Iran Says Three Tankers Hit Mines, Speaker Threatens Gulf Oil Exports",
-          "url": "https://unbiasedheadlines.com/article/brent-jumps-nearly-5-to-around-95-after-iran-says-three-tankers-hit-mines"
+          "title": "British actor Michael Caine dies at 93 : NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6060494/british-actor-michael-caine-dies-at-93"
         },
         {
-          "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
-          "url": "https://groundlevelnews.com/story/oil-prices-climb-as-iran-intensifies-threats-to-gulf-oil-exports-42a442/"
+          "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
+          "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
         },
         {
-          "title": "Brent Hits $95.03 as Iranian Mine Attacks Disrupt Gulf Oil Shipments — FinScans",
-          "url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
+          "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, dies at 93",
+          "url": "https://www.pbs.org/newshour/arts/michael-caine-oscar-winning-actor-whose-career-spanned-nearly-8-decades-dies-at-93"
         },
         {
-          "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
-          "url": "https://khanlist.com/story/oil-prices-climb-as-iran-intensifies-threats-to-gulf-oil-d9ce4331"
+          "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+          "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/"
         },
         {
-          "title": "Iran Threatens Gulf Exports, Oil Prices Hormuz Risk Rises",
-          "url": "https://www.tradingandinvestmentnews.co.uk/oil-prices-hormuz-iran-threatens-exports/"
+          "title": "Michael Caine dead at 93: Christopher Nolan, Hugh Jackman and more pay tribute to the Oscar-winning actor",
+          "url": "https://www.yahoo.com/entertainment/celebrity/live/michael-caine-dead-at-93-christopher-nolan-hugh-jackman-and-more-pay-tribute-to-the-oscar-winning-actor-213434861.html"
         },
         {
-          "title": "Brent Pulls Back on De-Escalation Hopes",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/537978"
+          "title": "Michael Caine Dead: 'Ipcress File,' 'Alfie,' 'Batman' Actor Was 93",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/"
         },
         {
-          "title": "Brent Crude Approaches $84",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/530151"
+          "title": "Latest Post About 93-Year-Old Michael Caine Triggers Wave of Panic",
+          "url": "https://www.aol.com/articles/latest-post-93-old-michael-022234289.html"
         }
       ]
     },
     {
-      "query": "Eisenkot Bennett coalition agreement signed December 2026",
+      "query": "Trump Syria eligible US military assistance December 2026",
       "results": [
         {
-          "title": "Eisenkot, Bennett Sign Coalition Deal in Major Step Toward Forming a Government - Israel Political News",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/eisenkot-bennett-parties-sign-agreement-in-major-step-toward-forming-govt/000001a2-3183-d839-a9bf-37abf8ec0000"
+          "title": "Trump paves way for Syria to receive US military assistance",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/02/trump-paves-way-for-syria-to-receive-us-military-assistance/"
         },
         {
-          "title": "Gadi Eisenkot secures coalition agreement with Bennett's B'Yachad party",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727"
+          "title": "Trump declares Syria eligible to receive US military aid",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
         },
         {
-          "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+          "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-03-trump-clears-syria-to-receive-us-military-assistance-in-latest-step-towards-normalising-ties/"
         },
         {
-          "title": "Eisenkot says 'closer than ever' to ousting Netanyahu after inking B'Yachad deal",
-          "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
+          "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-clears-syria-receive-us-155120243.html"
         },
         {
-          "title": "Particle: Eisenkot Signs Pact With Bennett as Change Bloc Readies Minority Government Bid",
-          "url": "https://particle.news/story/eisenkot-signs-pact-with-bennett-as-change-bloc-readies-minority-government-bid"
+          "title": "Trump Clears Syria to Receive US Military Assistance in Latest Step Towards Normalising Ties",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-02/trump-clears-syria-to-receive-us-military-assistance-in-latest-step-towards-normalising-ties"
         },
         {
-          "title": "Particle: Eisenkot Signs Deal With Bennett and Moves to Form Minority Government",
-          "url": "https://particle.news/story/eisenkot-signs-deal-with-bennett-and-moves-to-form-minority-government"
+          "title": "Trump clears Syria to receive US military aid in latest step toward normalization",
+          "url": "https://www.timesofisrael.com/trump-clears-syria-to-receive-us-military-aid-in-latest-step-toward-normalization/"
         },
         {
-          "title": "Together (Israel)",
-          "url": "https://en.wikipedia.org/wiki/Together_(Israel)"
+          "title": "Trump Clears Syria for US Military Aid After Assad's Fall",
+          "url": "https://www.khaama.com/trump-clears-way-for-us-military-aid-to-syria-in-major-policy-shift/"
         },
         {
-          "title": "2026 Israeli legislative election",
-          "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+          "title": "Trump clears Syria to receive U.S. military aid",
+          "url": "https://anewz.tv/world/world-news/27647/trump-clears-syria-to-receive-us-military-aid/news"
         },
         {
-          "title": "Thirty-third government of Israel",
-          "url": "https://en.wikipedia.org/wiki/Thirty-third_government_of_Israel"
+          "title": "Trump Clears Syria for US Military Aid, Advancing Normalization Nearly Two Years After Assad's Ouster - World Today Journal",
+          "url": "https://world-today-journal.com/trump-clears-syria-for-us-military-aid-advancing-normalization-nearly-two-years-after-assads-ouster/"
         }
       ]
     },
     {
-      "query": "Schumer majority leader Senate Democrats leadership election December 1 2026",
+      "query": "Eisenkot government Knesset vote UTJ December 2026",
       "results": [
         {
-          "title": "2026 Senate Democratic Caucus leadership election",
-          "url": "https://en.wikipedia.org/wiki/2026_Senate_Democratic_Caucus_leadership_election"
+          "title": "Resisting Arab support for Eisenkot drives up UTJ's demands, delays his swearing-in",
+          "url": "https://www.yahoo.com/news/politics/articles/resisting-arab-support-eisenkot-drives-055510846.html"
         },
         {
-          "title": "Schumer reelected as Senate Dem leader",
-          "url": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen"
+          "title": "In coalition talks, UTJ said to seek nixing of 100,000 Haredi draft dodgers' criminal status",
+          "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/"
         },
         {
-          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+          "title": "Eisenkot aiming to swear in government before mandate expires Sunday, even without UTJ -- report",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/"
         },
         {
-          "title": "Chuck Schumer defeats Chris Van Hollen in Senate leadership race",
-          "url": "https://thehill.com/homenews/senate/6251171-schumer-wins-senate-democrat-leader-van-hollen/"
+          "title": "Resisting Arab support for Eisenkot drives up UTJ's demands, delays his swearing-in - analysis",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916932"
         },
         {
-          "title": "Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+          "title": "Yashar said to tell party MKs to either support Arab-backed government or resign",
+          "url": "https://www.timesofisrael.com/yashar-said-to-tell-party-mks-to-either-support-arab-backed-government-or-resign"
         },
         {
-          "title": "Senate leadership fight tests Democrats’ vision for 2028 : NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir"
+          "title": "Yashar MKs, Knesset Speaker Kahana oppose Arab party-backed gov't, complicating Eisenkot's efforts",
+          "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-916867"
         },
         {
-          "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
-          "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
         },
         {
-          "title": "Schumer elected to lead Senate Democrats",
-          "url": "https://www.ms.now/news/schumer-elected-senate-majority-leader-democrats"
+          "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+          "url": "https://www.dailywaadaa.com/world/2026/12/03/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand"
         },
         {
-          "title": "Schumer reelected Senate Democratic leader as GOP prepares to take control",
-          "url": "https://www.cbsnews.com/amp/colorado/news/senate-democrats-leadership-elections-2024"
-        },
-        {
-          "title": "Watch CBS News",
-          "url": "https://www.cbsnews.com/news/senate-democrats-elect-chuck-schumer-as-their-new-leader"
+          "title": "Eisenkot Seeks ultra-Orthodox Support to Form Government by Sunday - ByteWire News",
+          "url": "https://bytewire.news/eisenkot-seeks-ultra-orthodox-support-to-form-government-by-sunday/"
         }
       ]
     },
     {
-      "query": "Rubio warns Ukraine war risk spreading NATO December 2026",
+      "query": "Houthi missile debris Riyadh office tower injured December 2026",
       "results": [
         {
-          "title": "Rubio warns Ukraine war could spread into wider conflict",
-          "url": "https://www.stripes.com/theaters/europe/2026-12-02/rubio-ukraine-nato-security-23639740.html"
+          "title": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
+          "url": "https://www.arabnews.jp/en/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3001731"
         },
         {
-          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+          "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
         },
         {
-          "title": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil"
+          "title": "Four injured after Saudi forces intercept Houthi missile over Riyadh",
+          "url": "https://www.jpost.com/middle-east/article-916928"
         },
         {
-          "title": "Rubio warns of growing threat of Ukraine war spilling over",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/02/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over"
+          "title": "Middle East conflict: US-Iran tensions rise as intercepted Houthi missile debris injures four in Riyadh",
+          "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
         },
         {
-          "title": "Risk of Ukraine war spilling over has 'grown' - Rubio",
-          "url": "https://www.rte.ie/news/2026/1202/1601406-nato-alliance-meeting-brussels/"
+          "title": "Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
         },
         {
-          "title": "Rubio urges 'bold diplomacy' to Ukrainian counterpart for ending war",
-          "url": "https://www.yahoo.com/news/rubio-urges-bold-diplomacy-ukrainian-211103607.html"
+          "title": "Houthi attack damages Riyadh tower, storm floods Gaza tents and UAE withdraws from Sudan Quad group",
+          "url": "https://thenationalnews.com/podcasts/trending-middle-east/2026/12/03/houthi-attack-damages-riyadh-tower-storm-floods-gaza-tents-and-uae-withdraws-from-sudan-quad-group"
         },
         {
-          "title": "Rubio says Ukraine conflict is part of US-Russia proxy war",
-          "url": "https://www.yahoo.com/news/rubio-says-ukraine-conflict-part-142635387.html"
+          "title": "Cruise Missile Debris Hits Office Tower in Riyadh: 4 Injured",
+          "url": "https://kantan.news/news/cruise-missile-debris-hits-office-tower-in-riyadh-4-injured"
         },
         {
-          "title": "Rubio labels Russia's all-out war against Ukraine 'proxy war' between Washington, Moscow",
-          "url": "https://www.yahoo.com/news/rubio-labels-russias-war-against-072315378.html"
+          "title": "Four injured as debris from intercepted Houthi missile hits Riyadh office tower - World - HUM News English",
+          "url": "https://www.humenglish.com/news/1000178/four-injured-as-debris-from-intercepted-houthi-missile-hits-riyadh-office-tower"
         },
         {
-          "title": "Rubio denies Trump is excluding Ukraine from Russia talks, pushes back on NATO criticism",
-          "url": "https://www.foxnews.com/media/rubio-denies-trump-excluding-ukraine-from-russia-talks-pushes-back-nato-criticism.amp"
+          "title": "Saudi-led coalition intercepts missiles over Riyadh, Jizan",
+          "url": "https://www.aljazeera.com/news/2020/03/rockets-intercepted-saudi-capital-riyadh-jazan-report-200328212702883.html"
         }
       ]
     },
     {
-      "query": "Houthi Saudi Arabia attack December 1 2026",
+      "query": "Supreme Court gun case arguments December 2 2026",
       "results": [
         {
-          "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
-          "url": "https://www.jpost.com/middle-east/article-916735"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.wgcu.org/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side"
         },
         {
-          "title": "2026 Houthi attacks on Saudi airports",
-          "url": "https://en.wikipedia.org/wiki/2026_Houthi_attacks_on_Saudi_airports"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.houstonpublicmedia.org/npr/2026/12/02/nx-s1-6061846/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side/"
         },
         {
-          "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.kuow.org/npr-news/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side"
         },
         {
-          "title": "2026 Yemen offensives",
-          "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+          "title": "In gun case, Supreme Court justices' final stance is unclear : NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
         },
         {
-          "title": "2026 Houthi strikes on Israel",
-          "url": "https://en.wikipedia.org/wiki/2026_Houthi_strikes_on_Israel"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.kgou.org/politics-and-government/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side"
         },
         {
-          "title": "2026 in Yemen",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Yemen"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.kpbs.org/news/politics/2026/12/02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side"
         },
         {
-          "title": "2022 Jeddah missile attack",
-          "url": "https://en.wikipedia.org/wiki/2022_Jeddah_missile_attack"
+          "title": "United States v. Hemani",
+          "url": "https://en.wikipedia.org/wiki/United_States_v._Hemani"
         },
         {
-          "title": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia: AFP",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia"
+          "title": "Wolford v. Lopez",
+          "url": "https://en.wikipedia.org/wiki/Wolford_v._Lopez"
         },
         {
-          "title": "Houthi%E2%80%93Saudi Arabian conflict",
-          "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_Arabian_conflict"
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.wosu.org/npr-news/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side"
+        },
+        {
+          "title": "Bondi v. VanDerStok",
+          "url": "https://en.wikipedia.org/wiki/Bondi_v._VanDerStok"
         }
       ]
     },
     {
-      "query": "Europe news December 1 2026 France Germany UK government",
+      "query": "El Niño forecast WMO through March Horn of Africa famine warning Guterres December 2026",
       "results": [
         {
-          "title": "Europe",
-          "url": "https://www.euronews.com/news/europe"
+          "title": "UN chief warns of famine risk in the Horn of Africa",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/un-chief-warns-of-famine-risk-in-the-horn-of-africa"
         },
         {
-          "title": "Europe news",
-          "url": "https://www.thenationalnews.com/news/europe/"
+          "title": "UN chief warns of famine threat in Horn of Africa as Kenya’s regional exposure comes into focus",
+          "url": "https://peopledaily.digital/news/un-chief-warns-of-famine-threat-in-horn-of-africa-as-kenyas-regional-exposure-comes-into-focus"
         },
         {
-          "title": "Latest breaking news available as free video on demand",
-          "url": "https://www.euronews.com/"
+          "title": "East Africa: Horn of Africa - 'Famine Is Never Inevitable': Guterres Calls for Immediate Action to Save Lives - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612030048.html"
         },
         {
-          "title": "pro.imdb.com",
-          "url": "https://pro.imdb.com/title/tt32862533/cast"
+          "title": "TRT World - Millions face famine risk in Sudan, South Sudan and Somalia, UN chief warns",
+          "url": "https://www.trtworld.com/article/d715010355ef"
+        },
+        {
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "url": "https://news.un.org/en/story/2026/12/1168919"
+        },
+        {
+          "title": "UN chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+          "url": "https://www.app.com.pk/global/un-chief-warns-of-famine-risk-in-horn-of-africa-seeks-2-8-billion-in-aid/"
+        },
+        {
+          "title": "WMO Says El Niño Near Certain to Last Through March 2027 and Warns of 49 Million More Facing Acute Hunger",
+          "url": "https://unbiasedheadlines.com/article/wmo-says-el-nio-near-certain-to-last-through-march-2027-and-warns-of-49-million"
+        },
+        {
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "url": "https://www.european.express/2026/12/03/horn-of-africa-famine-is-never-inevitable-guterres-calls-for-immediate-action-to-save-lives/"
+        },
+        {
+          "title": "El Niño Forecast to Contribute to Food Insecurity",
+          "url": "https://svs.gsfc.nasa.gov/31278"
+        }
+      ]
+    },
+    {
+      "query": "oil prices Brent December 3 2026",
+      "results": [
+        {
+          "title": "Brent Crude Oil Futures Price Today - Investing.com",
+          "url": "https://www.investing.com/commodities/brent-oil"
+        },
+        {
+          "title": "Brent Crude Oil Futures Price",
+          "url": "https://www.coinglass.com/currencies/BRENTOIL"
+        },
+        {
+          "title": "Brent Crude Price Live",
+          "url": "https://www.ifcmarkets.com/en/market-data/commodities-prices/brent"
+        },
+        {
+          "title": "Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100?",
+          "url": "https://cryptorank.io/news/feed/497aa-crude-oil-prices-today-brent-nears-96-as-hormuz-tensions-trigger-fresh-rally-can-oil-cross-100"
+        },
+        {
+          "title": "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - Canadian Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow",
+          "url": "https://energynow.ca/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
+        },
+        {
+          "title": "Oil Price Charts",
+          "url": "https://oilprice.com/oil-price-charts/"
+        },
+        {
+          "title": "oil prices rise as brent hits 75 wti nears 72",
+          "url": "https://newsonair.gov.in/oil-prices-rise-as-brent-hits-75-wti-nears-72"
+        },
+        {
+          "title": "crude oil prices rise brent at 67 73 wti at 63 68 per barrel",
+          "url": "https://www.newsonair.gov.in/crude-oil-prices-rise-brent-at-67-73-wti-at-63-68-per-barrel"
+        },
+        {
+          "title": "crude oil prices fall brent at 67 93 wti at 65 43",
+          "url": "https://www.newsonair.gov.in/crude-oil-prices-fall-brent-at-67-93-wti-at-65-43"
+        }
+      ]
+    },
+    {
+      "query": "Jensen Huang Senate banking hearing December 3 2026 Nvidia shares",
+      "results": [
+        {
+          "title": "Nvidia falls 3% as focus turns to Huang’s public Senate Banking Committee hearing By Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+          "url": "https://ca.finance.yahoo.com/news/nvidia-ceo-jensen-huang-testify-074548498.html"
+        },
+        {
+          "title": "Jensen Huang is set to testify again as the Nvidia saga snowballs",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+          "url": "https://uk.finance.yahoo.com/news/nvidia-ceo-jensen-huang-testify-074548834.html"
+        },
+        {
+          "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+        },
+        {
+          "title": "Nvidia CEO live updates: Jensen Huang arrives at GTC amid new subpoena news",
+          "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says he did not give ‘confidential information’ to alleged Chinese spy ahead of return to Congress tomorrow",
+          "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Testifies Before the Senate on Thursday — What to Watch - TipRanks.com",
+          "url": "https://www.tipranks.com/news/nvidia-ceo-jensen-huang-testifies-before-the-senate-today-what-to-watch"
+        },
+        {
+          "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+          "url": "https://www.jammin999fm.com/2026/12/03/sex-spies-and-ai-supremacy-senate-set-to-grill-nvidias-jensen-huang-in-first-public-testimony/"
+        }
+      ]
+    },
+    {
+      "query": "UAE withdraws Sudan Quad group December 2026",
+      "results": [
+        {
+          "title": "UAE withdraws from Quad grouping set up to end war in Sudan",
+          "url": "https://www.arabnews.jp/en/middle-east/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan-3001725"
+        },
+        {
+          "title": "UAE quits Quad group working to end war in Sudan",
+          "url": "https://www.news24.com/world/africa/uae-quits-quad-group-working-to-end-war-in-sudan-20261202-0918"
+        },
+        {
+          "title": "UAE withdraws from Sudan Quad mechanism with immediate effect - Sudan Tribune",
+          "url": "https://sudantribune.com/article/321896"
+        },
+        {
+          "title": "UAE withdraws from Quad on Sudan with immediate effect",
+          "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/2/uae-Sudan"
+        },
+        {
+          "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+        },
+        {
+          "title": "UAE pulls out of Sudan peace group as efforts to end war falter - Internazionale",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"
+        },
+        {
+          "title": "UAE withdraws from four-country Sudan peace Quad over differences on ceasefire, civilian governance",
+          "url": "http://www.jpost.com/middle-east/article-916831"
+        },
+        {
+          "title": "UAE withdraws from 'Quad group' to end Sudan war as Nusseibeh UN bid hits crunch time",
+          "url": "https://www.middleeasteye.net/news/uae-withdraws-quad-group-sudan-nusseibeh-un-bid-hits-crunch-time"
+        },
+        {
+          "title": "UAE Withdraws From Quad Mediation Group on Sudan Civil War",
+          "url": "https://www.archyde.com/uae-withdraws-from-quad-mediation-group-on-sudan-civil-war/"
+        },
+        {
+          "title": "UAE Withdraws From Sudan Quadripartite Group; Khartoum Welcomes Move, Demands End to Interference - World Today Journal",
+          "url": "https://world-today-journal.com/uae-withdraws-from-sudan-quadripartite-group-khartoum-welcomes-move-demands-end-to-interference/"
+        }
+      ]
+    },
+    {
+      "query": "Europe news December 2 2026 EU Spain Feijóo Germany Merz",
+      "results": [
+        {
+          "title": "Business News & Financial News",
+          "url": "https://thecorner.eu/"
+        },
+        {
+          "title": "News- Latest international news",
+          "url": "https://www.euronews.com/news"
+        },
+        {
+          "title": "Latest episodes and news",
+          "url": "https://www.euronews.com/programs/europe-news"
+        },
+        {
+          "title": "Europe Intelligence Brief for Wednesday, December 2, 2026",
+          "url": "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-2-2026/"
+        },
+        {
+          "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261201/far-right-leaders-across-europe-cheer-results-of-election-in-spain-and-look-ahead-to-2027-elections"
+        },
+        {
+          "title": "Europe Intelligence Brief — Wednesday, December 2, 2026",
+          "url": "https://globeverge.com/world/europe-intelligence-brief-wednesday-december-2-2026-dlnpw4"
+        },
+        {
+          "title": "Spain's next prime minister can't speak English. Will it be a problem in Brussels?",
+          "url": "https://www.euronews.com/2026/12/01/spains-next-prime-minister-cant-speak-english-will-it-be-a-problem-in-brussels"
+        },
+        {
+          "title": "Rain of European aid for Feijóo after the elections",
+          "url": "https://www.democrata.es/en/politics/enlargement-merz-joins-european-congratulations-to-feijoo-after-his-election-victory/"
+        },
+        {
+          "title": "germanys merz says russia ukraine talks fell short of expectations",
+          "url": "https://www.euronews.com/video/2025/05/17/germanys-merz-says-russia-ukraine-talks-fell-short-of-expectations"
+        },
+        {
+          "title": "Germany's Merz makes surprise trip to Paris for talks with Macron",
+          "url": "https://www.yahoo.com/news/germanys-merz-makes-surprise-trip-004831320.html"
+        }
+      ]
+    },
+    {
+      "query": "Asia news December 2 2026 China Japan Taiwan",
+      "results": [
+        {
+          "title": "Asia - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/asia-pacific/"
+        },
+        {
+          "title": "Asia News Network",
+          "url": "https://asianews.network/"
+        },
+        {
+          "title": "AsiaNews",
+          "url": "https://www.asianews.it/en"
+        },
+        {
+          "title": "Confrontation Over Taiwan",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan"
+        },
+        {
+          "title": "Asia Intelligence Brief for Wednesday, December 2, 2026",
+          "url": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-2-2026/"
+        },
+        {
+          "title": "Taiwan News - Voice of the People, Bridge to the World",
+          "url": "https://www.taiwannews.com.tw/"
+        },
+        {
+          "title": "www.mofa.go.jp",
+          "url": "https://www.mofa.go.jp/region/asia-paci/taiwan/index.html"
+        },
+        {
+          "title": "Chinese military exercises Conducted around Taiwan",
+          "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-251231-jp-mofa01.htm"
         },
         {
           "title": "www.euronews.com",
-          "url": "https://www.euronews.com/news/europe?p=273"
-        },
-        {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/index.php/tag/news?p=46"
-        },
-        {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/tag/news?p=128"
-        },
-        {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/profiles/1356?p=36"
-        },
-        {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/tag/government?p=3"
-        }
-      ]
-    },
-    {
-      "query": "Africa news December 1 2026",
-      "results": [
-        {
-          "title": "Today in Africa — December 1, 2026: African Nations Turn to Domestic Budgets to Counter U.S. HIV Aid Cuts; At Least 224 Killed in Atlantic Migrant Boat Tragedy Off Mauritania",
-          "url": "https://www.okayafrica.com/today-in-africa-december-1-2026-african-nations-turn-to-domestic-budgets-to-counter-us-hiv-aid-cuts-at-least-224-killed-in-atlantic-migrant-boat-tragedy-off-mauritania/1442449"
-        },
-        {
-          "title": "Africa News",
-          "url": "https://www.aljazeera.com/africa/"
-        },
-        {
-          "title": "2026 in the Central African Republic",
-          "url": "https://en.wikipedia.org/wiki/2026_in_the_Central_African_Republic"
-        },
-        {
-          "title": "2026 in Guinea",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Guinea"
-        },
-        {
-          "title": "2026 in Zimbabwe",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Zimbabwe"
-        },
-        {
-          "title": "africa.com — Africa's News & Information Platform",
-          "url": "https://africa.com/"
-        },
-        {
-          "title": "2026 in Zambia",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Zambia"
-        },
-        {
-          "title": "2026 in Gabon",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Gabon"
-        },
-        {
-          "title": "Top Stories",
-          "url": "https://www.enca.com/"
-        }
-      ]
-    },
-    {
-      "query": "South Korea budget Japan Takaichi news December 1 2026",
-      "results": [
-        {
-          "title": "Takaichi May Rework Budget If Yields Spike",
-          "url": "https://www.briefs.co/news/takaichi-says-government-would-rework-budget-plans-if-yields/"
-        },
-        {
-          "title": "Japan budget requests swell to pandemic-era scale under Takaichi",
-          "url": "https://www.streetinsider.com/Reuters/Japan+budget+requests+swell+to+pandemic-era+scale+under+Takaichi+agenda/27026661.html"
-        },
-        {
-          "title": "Takaichi faces criticism over ¥5.76 million in “visual” spending · Matrix News",
-          "url": "https://web.matrixnews.in/news/5nnfzvjrjqtfc/takaichi-faces-criticism-over-5-76-million-in-visual-spending"
-        },
-        {
-          "title": "South Korea Raises 2027 Budget to 825 Trillion Won",
-          "url": "https://briefs.co/news/south-korea-lifts-2027-budget-to-record-825-trillion-won-as"
-        },
-        {
-          "title": "South Korean parties agree on 825 trillion won budget",
-          "url": "https://ua.news/en/dovkolo-svitu/partiyi-pivdennoyi-koreyi-pogodili-biudzhet-na-blizko-825-trln-von-korea-herald"
-        },
-        {
-          "title": "Japan Defense Spending: ¥20 Trillion Gap Splits Tokyo",
-          "url": "https://meyka.com/blog/japan-defense-spending-security-documents/"
-        },
-        {
-          "title": "Japan's PM says no plan to renegotiate $550 billion investment package with US",
-          "url": "https://www.yahoo.com/news/articles/japans-pm-says-no-plan-104251776.html"
-        },
-        {
-          "title": "Japan's PM says no plan to renegotiate $550 billion investment package with US",
-          "url": "https://www.yahoo.com/news/articles/japans-pm-says-no-plan-102318258.html"
-        },
-        {
-          "title": "japan pm takaichi may call early election coalition partner says ce7e58dad98cf021",
-          "url": "https://sa.marketscreener.com/news/japan-pm-takaichi-may-call-early-election-coalition-partner-says-ce7e58dad98cf021"
+          "url": "https://www.euronews.com/tag/taiwan"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-02",
-    "generated_at": "2026-12-02T11:24:11.470Z",
+    "id": "2026-12-03",
+    "generated_at": "2026-12-03T11:24:40.608Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 146,
-    "cited_count": 48
+    "results_count": 147,
+    "cited_count": 51
   }
 }
