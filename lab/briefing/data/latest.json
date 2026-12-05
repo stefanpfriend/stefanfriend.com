@@ -1,1068 +1,1064 @@
 {
-  "date": "Friday, December 4, 2026",
-  "edition": "HUANG UNDER OATH",
-  "tldr_label": "TL;DR: Jensen Huang concedes chips were smuggled to China in a combative Senate hearing, US jobs data lands today, Iran claims more Hormuz mine strikes, and the",
+  "date": "Saturday, December 5, 2026",
+  "edition": "PAYROLLS SHRINK",
+  "tldr_label": "TL;DR: US payrolls unexpectedly fell in November, an AI sell-off sank Nvidia 8%, a US F-16 went down near Hormuz, and militants took hostages at Pakistan's Reko",
   "tldr_bullets": [
     {
-      "label": "Nvidia",
-      "body": "In his first public testimony, Huang acknowledged Nvidia chips were smuggled to China and admitted affairs, including with a suspected Chinese spy. Senators questioned whether he told the whole story. [[TAG:warning:hearing]]"
+      "label": "Jobs",
+      "body": "The US lost 6,000 jobs in November against forecasts of about 90,000 gains, while unemployment dipped to 4.0%. Markets still price a Fed hike on Wednesday. [[TAG:warning:weak data]]"
     },
     {
-      "label": "Jobs",
-      "body": "The November jobs report is due at 8:30 a.m. ET. Forecasts range from 80,000 to 92,000 jobs, ahead of the Fed's December 9 decision. [[TAG:info:data day]]"
+      "label": "AI Stocks",
+      "body": "Nvidia fell about 8% after a report that OpenAI's revenue stalled below target and concerns about a delayed filing. The S&P 500 dropped about 1.5%. [[TAG:danger:sell-off]]"
     },
     {
       "label": "Hormuz",
-      "body": "Iran's Revolutionary Guards said three more tankers hit mines, and the US said it struck Iranian minelaying vessels. Brent fell near $92 on supply-glut expectations. [[TAG:danger:unverified]]"
+      "body": "A US F-16 went down near the Strait of Hormuz and its pilot was rescued by a drone boat. The cause is disputed. [[TAG:danger:escalation]]"
+    },
+    {
+      "label": "Pakistan",
+      "body": "Baloch militants attacked the Reko Diq copper-gold project and took hostages, including Australians. Security forces launched a rescue operation. [[TAG:danger:hostages]]"
     },
     {
       "label": "Israel",
-      "body": "Six lawmakers broke from Naftali Bennett's party to back an Eisenkot-led government, two days before the December 6 deadline. [[TAG:info:Dec 6]]"
-    },
-    {
-      "label": "Climate",
-      "body": "The WMO said the current El Niño is the strongest on record and likely to peak around the turn of the year. [[TAG:danger:record]]"
+      "body": "Eisenkot's mandate to form a government expires Sunday, with a minority coalition and a possible extension in play. [[TAG:info:deadline]]"
     }
   ],
   "sections": [
     {
-      "title": "Washington: Huang Under Oath",
-      "icon": "🏛️",
-      "summary": "Huang concedes chip smuggling to China; senators doubt his account; Lutnick next",
-      "paragraphs": [
-        {
-          "heading": "The Hearing",
-          "body": "CNBC, NPR and PBS reported Jensen Huang was grilled by the Senate Banking Committee in his first public testimony. Engadget and NBC News reported he acknowledged Nvidia's advanced AI chips were smuggled into China. Reports said he admitted affairs, including with a Megaspeed executive suspected of being a Chinese spy, while denying he shared sensitive information. Reports said Chairman Tim Scott doubted Huang told the whole story, and that the panel may subpoena Nvidia board members. [[TAG:warning:hearing]]"
-        },
-        {
-          "heading": "Lutnick",
-          "body": "The Hill reported Commerce Secretary Howard Lutnick said he has nothing to hide and agreed to testify publicly. Al Jazeera, citing the White House, reported he would appear at a rescheduled Senate hearing, after Investing.com reported a senator said he had refused. Reports put the session on December 17, though accounts differ on whether it will be public or a closed interview. [[TAG:info:Dec 17]]"
-        }
-      ],
-      "sources": "CNBC, NPR, PBS, Engadget, NBC News, The Hill, Al Jazeera, Investing.com",
-      "citations": [
-        {
-          "outlet": "CNBC",
-          "title": "Jensen Huang hearing takeaways: Nvidia CEO grilled by Senate",
-          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Four takeaways from Nvidia CEO Jensen Huang’s Senate testimony",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-        },
-        {
-          "outlet": "PBS",
-          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
-          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
-        },
-        {
-          "outlet": "Engadget",
-          "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
-          "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
-        },
-        {
-          "outlet": "NBC News",
-          "title": "Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China",
-          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Lutnick says he ‘has nothing to hide,' agrees to public hearing",
-          "url": "https://thehill.com/policy/technology/6255549-lutnick-scheduled-nvidia-hearing/"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "White House: Lutnick to testify at ‘rescheduled’ US Senate panel hearing",
-          "url": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing"
-        },
-        {
-          "outlet": "Investing.com",
-          "title": "Lutnick refuses Senate testimony on Nvidia chip export controls, senator says",
-          "url": "https://www.investing.com/news/stock-market-news/lutnick-refuses-senate-testimony-on-nvidia-chip-export-controls-senator-says-93CH-5060144"
-        }
-      ]
-    },
-    {
-      "title": "Markets: Jobs Day",
+      "title": "Markets: Jobs Miss, AI Rout",
       "icon": "📈",
-      "summary": "Dow's streak ends; payrolls due with 80K–92K expected; Brent slips near $92",
+      "summary": "Payrolls fall 6,000; Fed hike still priced; S&P 500 drops about 1.5%",
       "paragraphs": [
+        {
+          "heading": "Jobs",
+          "body": "Morningstar reported US payrolls fell 6,000 in November, sharply below forecasts, and FinChannel and Around Prague reported unemployment dipped to 4.0%. Reports said October's gain was revised down to 144,000. ABC News reported markets still put roughly 97% odds on a quarter-point Fed hike next week, and Schwab quoted an analyst saying the report is unlikely to change the Fed's outlook. Real Estate News also reported a hike is still in play. [[TAG:warning:weak data]]"
+        },
         {
           "heading": "Stocks",
-          "body": "Nglobenews and NBC Palm Springs reported US stocks ended mixed Thursday, with the S&P 500 edging up, the Nasdaq gaining and the Dow's seven-day winning streak ending. The Motley Fool reported cybersecurity stocks soared as Nvidia faced Congress. [[TAG:info:mixed]]"
-        },
-        {
-          "heading": "Jobs and Oil",
-          "body": "Newsquawk, AskTraders, Unusual Whales and GazeWire previewed today's November jobs report, with consensus forecasts ranging from 80,000 to 92,000 jobs against 165,000 in October; reports said unemployment is expected at 4.1% ahead of the Fed's December 9 decision. WAM reported Brent settled at $92.94, and LB.ua, citing Reuters, reported it fell to about $92 on Friday. Bloomberg said traders weighed renewed attacks against a global glut. [[TAG:warning:Fed next]]"
+          "body": "Portfolio Terminal and Swingfolio reported the S&P 500 fell 1.47% to 7,297.07 on Friday as Nvidia dropped 7.81%. Globicus reported the S&P 500 was roughly flat for the week. Yahoo Finance reported Nvidia sank about 8% on a report that OpenAI's revenue stalled nearly 20% below target, and the Motley Fool tied the chip sell-off to fears of a delayed Nvidia SEC filing. GuruFocus reported AMD, Intel and Broadcom also fell. [[TAG:danger:sell-off]]"
         }
       ],
-      "sources": "Nglobenews, NBC Palm Springs, Motley Fool, Newsquawk, AskTraders, Unusual Whales, GazeWire, WAM, LB.ua, Bloomberg",
+      "sources": "Morningstar, FinChannel, Around Prague, ABC News, Schwab, Real Estate News, Portfolio Terminal, Swingfolio, Globicus, Yahoo Finance, Motley Fool, GuruFocus",
       "citations": [
         {
-          "outlet": "Nglobenews",
-          "title": "US stocks end mixed on Dec 3: S&P edges up, Dow's seven-day winning streak ends as cybersecurity shares jump",
-          "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+          "outlet": "Morningstar",
+          "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts",
+          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
         },
         {
-          "outlet": "NBC Palm Springs",
-          "title": "Wall Street Closes Mixed as Dow Falls 100 Points, Nasdaq Gains",
-          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+          "outlet": "FinChannel",
+          "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4%",
+          "url": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/"
         },
         {
-          "outlet": "Motley Fool",
-          "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
-        },
-        {
-          "outlet": "Newsquawk",
-          "title": "PREVIEW: US November 2026 jobs data is due on 4th December at 13:30GMT/08:30EST",
-          "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
-        },
-        {
-          "outlet": "AskTraders",
-          "title": "US Jobs Report Preview: 90K Estimate After October's 165K",
-          "url": "https://www.asktraders.com/analysis/us-jobs-report-preview-90k-estimate-after-octobers-165k/"
-        },
-        {
-          "outlet": "Unusual Whales",
-          "title": "November jobs report due Friday, December 4; economic calendar forecasts 80,000 payrolls",
-          "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
-        },
-        {
-          "outlet": "GazeWire",
-          "title": "US November Jobs Preview: 86K Payrolls Expected, Fed Rate Decision Looms",
-          "url": "https://gazewire.com/economy/macroeconomics/us-november-jobs-report-expected-to-show-steady-but-subdued-growth-ahead-of-fed-decision"
-        },
-        {
-          "outlet": "WAM",
-          "title": "Oil prices fall, Brent settles at $92.94 per barrel",
-          "url": "https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel"
-        },
-        {
-          "outlet": "LB.ua",
-          "title": "Reuters: Oil Prices Extend Losses as Brent Falls to 92 a Barrel",
-          "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "Oil Holds Decline as Traders Weigh Renewed Attacks, Global Glut",
-          "url": "https://bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
-        }
-      ]
-    },
-    {
-      "title": "Iran: More Mine Claims",
-      "icon": "🛢️",
-      "summary": "IRGC says three tankers hit mines; US says it struck Iranian minelaying vessels",
-      "paragraphs": [
-        {
-          "heading": "Hormuz",
-          "body": "Local10 and WSLS, carrying AP, reported Iran said three tankers struck mines in the Strait of Hormuz; the claims could not be independently verified. House of Saud reported the IRGC has made five mine-strike claims without naming any ships. Yahoo News reported the US struck Iranian minelaying vessels after the defense secretary warned of an intense day of bombing. Al Jazeera's live blog reported Iranian official Mohsen Rezaei said Trump lacks the courage to admit defeat. [[TAG:danger:unverified]]"
-        }
-      ],
-      "sources": "Local10, WSLS, House of Saud, Yahoo News, Al Jazeera",
-      "citations": [
-        {
-          "outlet": "Local10",
-          "title": "Iran says 3 tankers have struck mines in Strait of Hormuz, and other Mideast news",
-          "url": "https://www.local10.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
-        },
-        {
-          "outlet": "WSLS",
-          "title": "Iran says 3 tankers have struck mines in Strait of Hormuz, and other Mideast news",
-          "url": "https://www.wsls.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
-        },
-        {
-          "outlet": "House of Saud",
-          "title": "Iran Claims 5 Hormuz Mine Strikes, No Ships Named",
-          "url": "https://houseofsaud.com/irgc-mine-claims-hormuz-dec3/"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "US strikes minelaying ships in Iran after warning of 'intense' day of bombing",
-          "url": "https://www.yahoo.com/news/articles/defence-secretary-hegseth-warns-most-213749111.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Iran war live: Iran’s Rezaei says Trump ‘lacks the courage to admit defeat’",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
-        }
-      ]
-    },
-    {
-      "title": "Europe: Strikes and a Disputed Call",
-      "icon": "⚡",
-      "summary": "UN logs third day of Russian daytime drone strikes; Moscow summons UK, French envoys",
-      "paragraphs": [
-        {
-          "heading": "Ukraine",
-          "body": "The UN human rights mission in Ukraine reported large-scale Russian daytime drone attacks killing and injuring civilians across the country. Al Jazeera reported Russian attacks killed at least 24 people, and RTE reported a Kyiv shopping centre was hit after days of deadly strikes. The Manila Times reported Ukraine launched more than 900 drones at Russia; Russian and Ukrainian counts differ. [[TAG:danger:civilians]]"
-        },
-        {
-          "heading": "Disputed Call",
-          "body": "France 24 and CGTN reported Russia summoned the British and French ambassadors over a purported transcript of a call between Macron and UK Prime Minister Andy Burnham about Ukraine. France 24 reported Paris called it a crude forgery and London said it was fake; the Kremlin says it is genuine. [[TAG:warning:disinformation]]"
-        }
-      ],
-      "sources": "UN OHCHR, Al Jazeera, RTE, Manila Times, France 24, CGTN",
-      "citations": [
-        {
-          "outlet": "UN OHCHR",
-          "title": "Large-scale Russian Daytime Drone Attacks Kill and Injure Civilians Across Ukraine",
-          "url": "https://ukraine.ohchr.org/en/node/595"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Russian attacks across Ukraine kill at least 24",
-          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
-        },
-        {
-          "outlet": "RTE",
-          "title": "Kyiv shopping centre hit after days of deadly strikes",
-          "url": "https://rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike"
-        },
-        {
-          "outlet": "Manila Times",
-          "title": "Over 900 drones launched vs Russia",
-          "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/over-900-drones-launched-vs-russia/2483309"
-        },
-        {
-          "outlet": "France 24",
-          "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-        },
-        {
-          "outlet": "CGTN",
-          "title": "Russia summons UK, French ambassadors over purported phone transcript",
-          "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html"
-        }
-      ]
-    },
-    {
-      "title": "Israel and Gaza",
-      "icon": "⚖️",
-      "summary": "Six MKs quit Bennett to back Eisenkot; UN urges aid as storms flood Gaza",
-      "paragraphs": [
-        {
-          "heading": "Coalition",
-          "body": "The New Arab, the Jerusalem Post and Al Jazeera reported six lawmakers quit Naftali Bennett's party to pursue talks with Eisenkot and back an Eisenkot-led government. J-Wire reported Bennett was left alone after the defections. Reports said the split followed Bennett's refusal to sit in a government relying on the Arab-majority Joint List, and that Eisenkot can seek a two-week extension past Sunday's deadline. [[TAG:info:Dec 6]]"
-        },
-        {
-          "heading": "Gaza Flooding",
-          "body": "Al Jazeera reported Israel and Hamas were urged to remove obstacles to aid as storms battered Gaza. Middle East Monitor reported UN Secretary-General Guterres was alarmed by the flooding and urged Israel to let in supplies, and The Tribune reported he said Israeli aid obstacles are compounding the crisis. [[TAG:danger:humanitarian]]"
-        }
-      ],
-      "sources": "The New Arab, Jerusalem Post, Al Jazeera, J-Wire, Middle East Monitor, The Tribune",
-      "citations": [
-        {
-          "outlet": "The New Arab",
-          "title": "Six Israeli MPs quit Bennett’s party, pursue talks with Eisenkot",
-          "url": "https://www.newarab.com/news/six-israeli-mps-quit-bennetts-party-pursue-talks-eisenkot"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "title": "B'Yachad splits as MKs break with Naftali Bennett, back Eisenkot-led government",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916942"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
-          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"
-        },
-        {
-          "outlet": "J-Wire",
-          "title": "Bennett left alone as six MKs defect to back Eisenkot",
-          "url": "https://www.jwire.com.au/bennett-left-alone-as-six-mks-defect-to-back-eisenkot/"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
-        },
-        {
-          "outlet": "Middle East Monitor",
-          "title": "UN chief ‘alarmed’ by Gaza flooding, urges Israel to let in supplies",
-          "url": "https://middleeastmonitor.com/20261203-un-chief-alarmed-by-gaza-flooding-urges-israel-to-let-in-supplies"
-        },
-        {
-          "outlet": "The Tribune",
-          "title": "UN chief warns Israeli aid obstacles are compounding Gaza's catastrophic flooding crisis",
-          "url": "https://www.tribuneindia.com/news/antonio-guterres/un-chief-warns-israeli-aid-obstacles-are-compounding-gazas-catastrophic-flooding-crisis"
-        }
-      ]
-    },
-    {
-      "title": "Climate and Asia",
-      "icon": "🌏",
-      "summary": "WMO calls El Niño strongest on record; Japan stays alert after Chinese air patrols",
-      "paragraphs": [
-        {
-          "heading": "El Niño",
-          "body": "Phys.org reported the UN weather agency said the current El Niño is the strongest ever recorded, and the Japan Times reported it is fueling extremes as global heat rises. Nature World News reported the WMO expects it to last until at least March 2027. Reports said the WMO expects the peak around December and January. [[TAG:danger:record]]"
-        },
-        {
-          "heading": "Japan and China",
-          "body": "The Taipei Times, Rappler and Japan Today reported Japan said it will stay alert after China cited Japanese provocations to justify air patrols over the East China Sea. Reports said Japan scrambled jets after detecting a Chinese bomber and intelligence aircraft. [[TAG:warning:tensions]]"
-        }
-      ],
-      "sources": "Phys.org, Japan Times, Nature World News, Taipei Times, Rappler, Japan Today",
-      "citations": [
-        {
-          "outlet": "Phys.org",
-          "title": "El Niño warming spell is strongest ever recorded: UN",
-          "url": "https://phys.org/news/2026-12-el-nio-strongest.html"
-        },
-        {
-          "outlet": "Japan Times",
-          "title": "Record El Nino fuels extremes as global heat rises",
-          "url": "https://www.japantimes.co.jp/environment/2026/12/04/record-el-nino/"
-        },
-        {
-          "outlet": "Nature World News",
-          "title": "WMO Says the Record-Strength El Niño Will Last Until at Least March 2027",
-          "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm"
-        },
-        {
-          "outlet": "Taipei Times",
-          "title": "Japan staying alert after China patrols, Tokyo says",
-          "url": "https://taipeitimes.com/News/front/archives/2026/12/04/2003868852"
-        },
-        {
-          "outlet": "Rappler",
-          "title": "Japan remains on alert after Chinese air patrols",
-          "url": "https://rappler.com/world/asia-pacific/japan-alert-chinese-air-patrols"
-        },
-        {
-          "outlet": "Japan Today",
-          "title": "Japan says it will stay alert after China cites 'provocations' for air patrols",
-          "url": "https://japantoday.com/category/politics/japan-says-it-will-stay-alert-after-china-cites-'provocations'-for-air-patrols"
-        }
-      ]
-    },
-    {
-      "title": "Also Notable: Venezuela and Nobel",
-      "icon": "🌍",
-      "summary": "Edmundo González returns from exile; Nobel committee chair denied second term",
-      "paragraphs": [
-        {
-          "heading": "Venezuela",
-          "body": "UPI, Bloomberg and TRT World reported Venezuelan opposition figure Edmundo González returned home after more than two years in exile in Spain. NPR, via Delaware Public Media, described him as widely recognized as the winner of Venezuela's last presidential election. [[TAG:info:return]]"
-        },
-        {
-          "heading": "Nobel and Congo",
-          "body": "NPR and ABC News, carrying AP, reported the head of the Nobel Peace Prize committee will not get a second term, which they called a rare move. The Rio Times' Africa brief reported the first Bundibugyo Ebola vaccine doses were given in Congo's Ituri province as cases reached 12,254. [[TAG:info:watch]]"
-        }
-      ],
-      "sources": "UPI, Bloomberg, TRT World, Delaware Public Media, NPR, ABC News, Rio Times",
-      "citations": [
-        {
-          "outlet": "UPI",
-          "title": "Venezuela's Edmundo Gonzalez heads home after two years in exile",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "Venezuela Opposition Leader González Ends Exile to Return Home",
-          "url": "https://bloomberg.com/news/articles/2026-12-03/venezuela-opposition-leader-gonzalez-ends-exile-to-return-home"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Venezuela opposition figure Gonzalez returns after 27 months in exile",
-          "url": "https://trtworld.com/article/f0b852bb3fdd"
-        },
-        {
-          "outlet": "Delaware Public Media",
-          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-          "url": "https://www.delawarepublic.org/npr-headlines/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+          "outlet": "Around Prague",
+          "title": "November Jobs Report: US Lost 6,000 Jobs, Unemployment Dips to 4.0%",
+          "url": "https://aroundprague.cz/en/news/us/november-jobs-report-us-lost-6-000-jobs-unemployment-dips-to-4-0"
         },
         {
           "outlet": "ABC News",
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745"
+          "title": "What does the weak jobs report mean for interest rates? Experts weigh in",
+          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
         },
         {
-          "outlet": "Rio Times",
-          "title": "Africa Intelligence Brief — Thursday, December 3, 2026",
-          "url": "https://riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026"
+          "outlet": "Schwab",
+          "title": "Jobs Growth Sputters, but Fed Hike Still Expected",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+        },
+        {
+          "outlet": "Real Estate News",
+          "title": "Fed rate hike still in play despite disappointing jobs data",
+          "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+        },
+        {
+          "outlet": "Portfolio Terminal",
+          "title": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        },
+        {
+          "outlet": "Swingfolio",
+          "title": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81%",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        },
+        {
+          "outlet": "Globicus",
+          "title": "Markets on December 4, 2026: Stocks fall, 10-year yield down 5 bp; S&P 500 down 0.0% for the week",
+          "url": "https://globicus.com/daily-markets-2026-12-04/"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+        },
+        {
+          "outlet": "Motley Fool",
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+        },
+        {
+          "outlet": "GuruFocus",
+          "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
+          "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
+        }
+      ]
+    },
+    {
+      "title": "Iran: F-16 Down Near Hormuz",
+      "icon": "🛢️",
+      "summary": "US jet goes down, pilot rescued by drone boat; cause disputed; oil eases",
+      "paragraphs": [
+        {
+          "heading": "The Jet",
+          "body": "CBS News, The Hill and RTE reported a US F-16 went down near the Strait of Hormuz and its pilot was rescued. Axios reported the pilot was picked up by an unmanned drone boat. ABC Australia reported US officials are investigating the cause. Reports said a US official believes it was shot down by a surface-to-air missile, while Iran claimed it was hit by another US jet; neither account is confirmed. [[TAG:danger:escalation]]"
+        },
+        {
+          "heading": "Oil",
+          "body": "3News and TT News reported oil prices eased even as Iran said three more tankers hit mines in Hormuz, and Wisevoter reported the attack claims stirred doubts. Reports put Brent near $92 a barrel. [[TAG:info:easing]]"
+        }
+      ],
+      "sources": "CBS News, The Hill, RTE, Axios, ABC Australia, 3News, TT News, Wisevoter",
+      "citations": [
+        {
+          "outlet": "CBS News",
+          "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "U.S. F-16 fighter jet goes down near Strait of Hormuz; pilot rescued, source says",
+          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/"
+        },
+        {
+          "outlet": "RTE",
+          "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
+          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+        },
+        {
+          "outlet": "ABC Australia",
+          "title": "US officials investigating cause of F-16 crash over Strait of Hormuz",
+          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
+        },
+        {
+          "outlet": "3News",
+          "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
+          "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"
+        },
+        {
+          "outlet": "TT News",
+          "title": "Oil prices ease as traders assess fighting over Hormuz",
+          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+        },
+        {
+          "outlet": "Wisevoter",
+          "title": "Oil Falls as Hormuz Attack Claims Stir Doubts",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"
+        }
+      ]
+    },
+    {
+      "title": "Asia: Hostages and a Tunnel Fire",
+      "icon": "🧭",
+      "summary": "Militants seize hostages at Reko Diq mine; tunnel fire kills 26 in Fujian",
+      "paragraphs": [
+        {
+          "heading": "Pakistan",
+          "body": "Arab News and Bloomberg reported militants attacked Barrick's Reko Diq copper-gold mine in southwest Pakistan and took foreign hostages. The Federal reported at least 30 people were taken hostage, and TRT World reported a hostage situation was under way. Reports said Australia confirmed two of its citizens were among them; counts vary and casualty claims are unverified. [[TAG:danger:hostages]]"
+        },
+        {
+          "heading": "China",
+          "body": "ABC Australia, CBS News and the Washington Post reported a fire in a road tunnel in Fujian province killed 26 people, and SCMP reported it began when a truck caught fire. CBS called it the world's deadliest road tunnel fire in decades. [[TAG:danger:disaster]]"
+        }
+      ],
+      "sources": "Arab News, Bloomberg, The Federal, TRT World, ABC Australia, CBS News, Washington Post, SCMP",
+      "citations": [
+        {
+          "outlet": "Arab News",
+          "title": "Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages",
+          "url": "https://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/barrick-b-reports-attack-at-pakistan-s-reko-diq-copper-mine"
+        },
+        {
+          "outlet": "The Federal",
+          "title": "Militants take at least 30 hostage in attack on Pakistan’s Reko Diq mining project",
+          "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052"
+        },
+        {
+          "outlet": "TRT World",
+          "title": "Hostage situation underway as BLA terror group attacks Reko Diq project in Pakistan's Balochistan",
+          "url": "https://www.trtworld.com/article/24d30bab2c94"
+        },
+        {
+          "outlet": "ABC Australia",
+          "title": "Fire in Chinese traffic tunnel kills 26 people, CCTV reports",
+          "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades",
+          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
+        },
+        {
+          "outlet": "Washington Post",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.washingtonpost.com/world/2026/12/04/china-tunnel-fire-fujian/222069e0-f04e-11f1-9a60-dca748881cec_story.html"
+        },
+        {
+          "outlet": "SCMP",
+          "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
+        }
+      ]
+    },
+    {
+      "title": "Europe: Sarov Blast, Berlin Responds",
+      "icon": "⚡",
+      "summary": "Blast at Russian nuclear weapons centre kills five; Germany summons envoy",
+      "paragraphs": [
+        {
+          "heading": "Sarov",
+          "body": "CP24 and the Irish Times reported an explosion inside Russia's main nuclear weapons research centre killed five people, and the Kyiv Independent reported authorities called it a serious incident. Reports said Russian officials blamed a spontaneous gunpowder detonation in a non-nuclear munitions area and said there was no radiation threat; Kyiv denied any involvement. [[TAG:warning:incident]]"
+        },
+        {
+          "heading": "Germany",
+          "body": "France 24, The Local and Interfax-Ukraine reported Berlin summoned Russia's envoy after a strike damaged the German embassy in Kyiv, and announced a new supply of air defence missiles to Ukraine. Reports said Russia's embassy disputed that Russian forces were responsible. [[TAG:info:air defence]]"
+        }
+      ],
+      "sources": "CP24, Irish Times, Kyiv Independent, France 24, The Local, Interfax-Ukraine",
+      "citations": [
+        {
+          "outlet": "CP24",
+          "title": "Blast inside Russia’s main nuclear research centre kills 5",
+          "url": "https://www.cp24.com/news/world/2026/12/04/blast-inside-russias-main-nuclear-research-centre-kills-5/"
+        },
+        {
+          "outlet": "Irish Times",
+          "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-centre-officials-say/"
+        },
+        {
+          "outlet": "Kyiv Independent",
+          "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+          "url": "https://www.france24.com/en/live-news/20261203-berlin-summons-russian-envoy-after-strike-damages-kyiv-embassy"
+        },
+        {
+          "outlet": "The Local",
+          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+          "url": "https://www.thelocal.de/20261204/berlin-summons-russian-envoy-and-announces-new-missile-supply-to-kyiv"
+        },
+        {
+          "outlet": "Interfax-Ukraine",
+          "title": "Germany summons Russian ambassador following Russian strikes on Kyiv that damaged German Embassy",
+          "url": "https://en.interfax.com.ua/news/general/1246922.html"
+        }
+      ]
+    },
+    {
+      "title": "Economy: OECD Lifts Outlook",
+      "icon": "🌍",
+      "summary": "OECD raises 2026 global growth to 3.2% but warns buffers are wearing thin",
+      "paragraphs": [
+        {
+          "heading": "Forecast",
+          "body": "The OECD said growth is holding but buffers are wearing thin, and its Economic Outlook raised the 2026 global growth forecast to 3.2%. Yahoo Finance reported the upgrade came despite an energy shock, and Jiji Press reported the OECD flagged growing AI-related risks. Reports said the OECD put growth at 3.3% for 2027 and warned that a downside scenario could cut it. [[TAG:info:upgrade]]"
+        }
+      ],
+      "sources": "OECD, Yahoo Finance, Jiji Press",
+      "citations": [
+        {
+          "outlet": "OECD",
+          "title": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+        },
+        {
+          "outlet": "OECD",
+          "title": "OECD Economic Outlook, Volume 2026 Issue 2",
+          "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+          "url": "https://finance.yahoo.com/economy/articles/oecd-raises-2026-global-gdp-115354024.html"
+        },
+        {
+          "outlet": "Jiji Press",
+          "title": "OECD raises 2026 global growth forecast to 3.2% as economic buffers thin and AI risks grow",
+          "url": "https://jen.jiji.com/partners/nation/20261205NATION-40074292/"
+        }
+      ]
+    },
+    {
+      "title": "Israel: Deadline Day Nears",
+      "icon": "⚖️",
+      "summary": "Eisenkot's mandate expires Sunday; minority government and extension in play",
+      "paragraphs": [
+        {
+          "heading": "Coalition",
+          "body": "The Express Tribune and Al-Monitor, carrying Reuters, reported Eisenkot is back on track in his bid to oust Netanyahu after a brief coalition snag. The Jerusalem Post reported his Yashar party planned a minority government vote before December 6 if coalition talks failed. DNP India reported on the Sunday deadline. Reports said Eisenkot may aim to swear in a government as early as Monday, which would require an extension, and that a conscription deal with UTJ had not been approved. [[TAG:info:deadline]]"
+        }
+      ],
+      "sources": "The Express Tribune, Al-Monitor, Jerusalem Post, DNP India",
+      "citations": [
+        {
+          "outlet": "The Express Tribune",
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://tribune.com.pk/story/2643724/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag"
+        },
+        {
+          "outlet": "Al-Monitor",
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
+        },
+        {
+          "outlet": "Jerusalem Post",
+          "title": "Eisenkot's Yashar party plans minority government vote before December 6 if coalition talks fail",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915581"
+        },
+        {
+          "outlet": "DNP India",
+          "title": "Israel government talks: Eisenkot's Sunday deadline",
+          "url": "https://www.dnpindia.in/world/israel-government-talks-eisenkot-sunday-deadline/623118/"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Gambia and Waltz",
+      "icon": "🗳️",
+      "summary": "Gambia votes as Barrow seeks third term; Trump names Waltz press secretary",
+      "paragraphs": [
+        {
+          "heading": "Gambia",
+          "body": "US News and TimesLive, carrying Reuters, reported Gambians voted Saturday as incumbent Adama Barrow seeks a third term. IOL reported the vote, and the Washington Post reported Gambians cast ballots with marbles. Results are expected after counting. [[TAG:info:vote]]"
+        },
+        {
+          "heading": "Washington",
+          "body": "CBS News, France 24 and the Hollywood Reporter reported Trump named UN Ambassador Mike Waltz as White House press secretary. Reports said he will start in January. [[TAG:info:appointment]]"
+        }
+      ],
+      "sources": "US News, TimesLive, IOL, Washington Post, CBS News, France 24, Hollywood Reporter",
+      "citations": [
+        {
+          "outlet": "US News",
+          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+        },
+        {
+          "outlet": "TimesLive",
+          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Gambians vote in presidential poll as incumbent seeks third term",
+          "url": "https://iol.co.za/news/africa/2026-12-05-gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/"
+        },
+        {
+          "outlet": "Washington Post",
+          "title": "Gambians prepare to vote with marbles as president seeks a third term",
+          "url": "https://www.washingtonpost.com/world/2026/12/02/gambia-election-president-barrow/e6cd05ac-ee3f-11f1-9a60-dca748881cec_story.html"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Trump names Mike Waltz as White House press secretary",
+          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+          "url": "https://www.france24.com/en/live-news/20261205-trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+        },
+        {
+          "outlet": "Hollywood Reporter",
+          "title": "Trump Names Mike Waltz New White House Press Secretary",
+          "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 4 2026",
+      "query": "November jobs report results December 4 2026 payrolls unemployment",
       "results": [
         {
-          "title": "Morning Briefing: Dec. 4, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+          "title": "December 2026 US Jobs Report",
+          "url": "https://www.staffingindustry.com/research/research-reports/americas/december-2026-us-jobs-report"
         },
         {
-          "title": "Today's Major News (December 4, 2026)",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008877817"
+          "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts",
+          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
         },
         {
-          "title": "News: U.S. and World News Headlines : NPR",
-          "url": "https://www.npr.org/sections/news/"
+          "title": "November Jobs Report Expected to Show Slower, Steady Hiring",
+          "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
         },
+        {
+          "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4% - FINCHANNEL",
+          "url": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/"
+        },
+        {
+          "title": "November Jobs Report: US Lost 6,000 Jobs, Unemployment Dips to 4.0%",
+          "url": "https://aroundprague.cz/en/news/us/november-jobs-report-us-lost-6-000-jobs-unemployment-dips-to-4-0"
+        },
+        {
+          "title": "U.S. job growth loses momentum in November 2026",
+          "url": "https://quickmarketnews.com/news/us-jobs-report-november-2026"
+        },
+        {
+          "title": "US jobs report for November: payrolls fell 6,000, unemployment eased to 4.0%, and what it means for the Fed's 9 December decision and for India",
+          "url": "https://www.fistotex.com/blog/us-jobs-report-november-2026-payrolls-fall-6000-unemployment-4-percent-fed-9-december-india-explained"
+        },
+        {
+          "title": "U.S. Payrolls Dip by 6,000 in November 2026",
+          "url": "https://usreporter.com/us-payrolls-november-2026-jobs-report/"
+        },
+        {
+          "title": "Dec. Payrolls: A Happy Ending of 2024",
+          "url": "https://janjjgroen.substack.com/p/dec-payrolls-a-happy-ending-of-2024"
+        }
+      ]
+    },
+    {
+      "query": "Wall Street stocks close December 4 2026 week",
+      "results": [
+        {
+          "title": "Wall Street Ends Mixed as Cybersecurity Stocks Surge",
+          "url": "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/"
+        },
+        {
+          "title": "US Stock Market Today, December 4: Dow Jones Falls 100 Poin… — The Open Press",
+          "url": "https://theopenpress.in/article/us-stock-market-today-december-4-2026"
+        },
+        {
+          "title": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        },
+        {
+          "title": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81%",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        },
+        {
+          "title": "How major US stock indexes fared Friday 12/4/2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        },
+        {
+          "title": "Markets on December 4, 2026: Stocks fall, 10-year yield down 5 bp; S&P 500 down 0.0% for the week - Globicus",
+          "url": "https://globicus.com/daily-markets-2026-12-04/"
+        },
+        {
+          "title": "Stock Market Closing Report",
+          "url": "https://www.stl.news/stock-market-closing-report-december-4-2026/"
+        },
+        {
+          "title": "Closing Tape — 2026-12-04",
+          "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04"
+        },
+        {
+          "title": "Market Digest — Friday, December 4, 2026",
+          "url": "https://stockmarketwatch.com/digest/2026-12-04"
+        }
+      ]
+    },
+    {
+      "query": "world news December 5 2026",
+      "results": [
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning"
+          "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-4th-060032338.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-5th-110015156.html"
         },
         {
-          "title": "10 Things Global News - 4th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-4th-december-241"
+          "title": "The Daily Briefing, December 5, 2026 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2026-12-05"
         },
         {
-          "title": "Global News Today: 7 Major International Headlines December 4 - Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/international/global-news-today-six-mps-quit-bennett%E2%80%99s-party-trump-backs/article-48536"
-        },
-        {
-          "title": "todays news december 4 2024",
-          "url": "https://larrys.substack.com/p/todays-news-december-4-2024"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=19"
         },
         {
           "title": "world news",
           "url": "https://www.euronews.com/tag/world-news?p=15"
+        },
+        {
+          "title": "todays news december 5 6 2024",
+          "url": "https://larrys.substack.com/p/todays-news-december-5-6-2024"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=17"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=18"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=16"
         }
       ]
     },
     {
-      "query": "Jensen Huang Senate Banking hearing testimony December 3 2026 takeaways",
+      "query": "Eisenkot government confidence vote Knesset December 2026 deadline",
       "results": [
         {
-          "title": "Jensen Huang hearing takeaways: Nvidia CEO grilled by Senate",
-          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://tribune.com.pk/story/2643724/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag"
         },
         {
-          "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony - Engadget",
-          "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+          "title": "Yashar's Gadi Eisenkot vows to form Israeli government without delays",
+          "url": "https://www.jpost.com/israel-election-2026/article-915594"
         },
         {
-          "title": "Four takeaways from Nvidia CEO Jensen Huang’s Senate testimony : NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+          "title": "How Israel Will Choose Its Next Prime Minister, Explained",
+          "url": "https://time.com/article/2026/11/10/how-israel-will-choose-its-next-prime-minister-explained/"
         },
         {
-          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
-          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+          "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
         },
         {
-          "title": "Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China",
-          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
         },
         {
-          "title": "Nvidia CEO Jensen Huang Senate testimony recap",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          "title": "Eisenkot's Yashar party plans minority government vote before December 6 if coalition talks fail",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915581"
         },
         {
-          "title": "Nvidia CEO Jensen Huang says AI chips were likely smuggled into China in Senate testimony over affair, national security concerns — follow live updates",
-          "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
+          "title": "Israel government talks: Eisenkot's Sunday deadline",
+          "url": "https://www.dnpindia.in/world/israel-government-talks-eisenkot-sunday-deadline/623118/"
         },
         {
-          "title": "Jensen Huang Senate hearing takeaways: What Nvidia’s CEO said",
-          "url": "https://www.ms.now/liveblog/jensen-huang-hearing-senate-nvidia-live-updates"
+          "title": "2026 Israeli legislative election",
+          "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
         },
         {
-          "title": "nvidia ceo jensen huang visits republicans as debate over intensifying ai race rages",
-          "url": "https://www.barchart.com/story/news/36443847/nvidia-ceo-jensen-huang-visits-republicans-as-debate-over-intensifying-ai-race-rages"
+          "title": "Knesset",
+          "url": "https://en.wikipedia.org/wiki/Knesset"
         }
       ]
     },
     {
-      "query": "Wall Street stocks close December 3 2026",
+      "query": "US F-16 down Strait of Hormuz pilot rescued December 2026",
       "results": [
         {
-          "title": "Stock Market News for Dec 3, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
+          "title": "F-16 went down in Strait of Hormuz, pilot rescued by drone boat: Sources - ABC7 Los Angeles",
+          "url": "https://abc7.com/story/16-went-down-strait-hormuz-pilot-rescued-drone-boat-sources/20119396/"
         },
         {
-          "title": "The Close: Thursday, December 3, 2026",
-          "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+          "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
+          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
         },
         {
-          "title": "Wall Street Closes Mixed as Dow Falls 100 Points, Nasdaq Gains",
-          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+          "title": "F-16 downed near Strait of Hormuz, pilot rescued",
+          "url": "https://www.yahoo.com/news/world/articles/f-16-downed-near-strait-231935684.html"
         },
         {
-          "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+          "title": "Pilot rescued using sea drones after US F-16 fighter jet ‘shot down’ in Strait of Hormuz",
+          "url": "https://www.yahoo.com/news/us/articles/pilot-rescued-using-sea-drones-065807629.html"
         },
         {
-          "title": "Stock Market Outlook: US Warning Lifts Cybersecurity Stocks",
-          "url": "https://www.marketscholars.com/market-outlook-december-3-2026/"
+          "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz - CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         },
         {
-          "title": "US stocks end mixed on Dec 3: S&P edges up, Dow's seven-day winning streak ends as cybersecurity shares jump｜N環球",
-          "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+          "title": "US officials investigating cause of F-16 crash over Strait of Hormuz - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
         },
         {
-          "title": "US Close Dec 3, 2026: S&P 500 +0.06%, cyber stocks jump",
-          "url": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
         },
         {
-          "title": "Stock Market Closing Report",
-          "url": "https://www.stl.news/stock-market-closing-report-december-3-2026/"
+          "title": "U.S. F-16 fighter jet goes down near Strait of Hormuz; pilot rescued, source says",
+          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/"
         },
         {
-          "title": "Market Digest — Thursday, December 3, 2026",
-          "url": "https://stockmarketwatch.com/digest/2026-12-03"
+          "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
         }
       ]
     },
     {
-      "query": "November jobs report December 4 2026 payrolls preview",
+      "query": "Reko Diq mine attack hostages Balochistan December 2026",
       "results": [
         {
-          "title": "PREVIEW: US November 2026 jobs data is due on 4th December at 13:30GMT/08:30EST",
-          "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"
         },
         {
-          "title": "US Jobs Report Preview: 90K Estimate After October's 165K",
-          "url": "https://www.asktraders.com/analysis/us-jobs-report-preview-90k-estimate-after-octobers-165k/"
+          "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/barrick-b-reports-attack-at-pakistan-s-reko-diq-copper-mine"
         },
         {
-          "title": "November jobs report due Friday, December 4; economic calendar forecasts 80,000 payrolls",
-          "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
+          "title": "TRT World - Hostage situation underway as BLA terror group attacks Reko Diq project in Pakistan's Balochistan",
+          "url": "https://www.trtworld.com/article/24d30bab2c94"
         },
         {
-          "title": "PREVIEW: US November 2026 jobs…",
-          "url": "https://stocknow.ai/en/breaking-news/e8lelkii87uvdu3b080aiyqz/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-13-30gmt-08-30est"
+          "title": "Militants take at least 30 hostage in attack on Pakistan’s Reko Diq mining project",
+          "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052"
         },
         {
-          "title": "November Jobs Report Preview: What to Expect, Wage Growth & Fed Rate Hike Odds (2026)",
-          "url": "https://pilchardquay.com/article/november-jobs-report-preview-what-to-expect-wage-growth-fed-rate-hike-odds"
+          "title": "Baloch Militants Storm Pakistan’s Biggest Gold Mine, Kill 5 Workers and Take Foreigners, Including Australians, Hostage as Rescue Operation Begins",
+          "url": "https://www.newsx.com/world/baloch-militants-storm-pakistans-biggest-gold-mine-kill-5-workers-and-take-foreigners-including-australians-hostage-as-rescue-operation-begins-297190/"
         },
         {
-          "title": "US November Jobs Preview: 86K Payrolls Expected, Fed Rate Decision Looms — GazeWire",
-          "url": "https://gazewire.com/economy/macroeconomics/us-november-jobs-report-expected-to-show-steady-but-subdued-growth-ahead-of-fed-decision"
+          "title": "gunmen in southwest pakistan kill 21 miners injure 6 others ahead of major security summit",
+          "url": "https://www.pbs.org/newshour/world/gunmen-in-southwest-pakistan-kill-21-miners-injure-6-others-ahead-of-major-security-summit"
         },
         {
-          "title": "November US Nonfarm Payrolls forecast to increase",
-          "url": "https://www.tmgm.com/eng/analysis/market-news/article/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930"
+          "title": "Pakistani insurgents attack a train carrying hundreds of people and take hostages",
+          "url": "https://www.yahoo.com/news/insurgents-open-fire-passenger-train-105208516.html"
         },
         {
-          "title": "November jobs report is expected to show 86,000 new jobs and a steady 4.1% unemployment rate",
-          "url": "https://primexbt.com/news/november-jobs-report-is-expected-to-show-86000-new-jobs-and-a-steady-4-1-unemplo/"
-        },
-        {
-          "title": "US Jobs Report Expected to Show 90K November Hiring as Fed Evaluates Inflation - News Usa Today",
-          "url": "https://news-usa.today/us-jobs-report-expected-to-show-90k-november-hiring-as-fed-evaluates-inflation/"
-        }
-      ]
-    },
-    {
-      "query": "six MKs quit Bennett party Eisenkot government December 3 2026",
-      "results": [
-        {
-          "title": "Six Israeli MPs quit Bennett’s party, pursue talks with Eisenkot",
-          "url": "https://www.newarab.com/news/six-israeli-mps-quit-bennetts-party-pursue-talks-eisenkot"
-        },
-        {
-          "title": "B'Yachad splits as MKs break with Naftali Bennett, back Eisenkot-led government",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916942"
-        },
-        {
-          "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
-          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"
-        },
-        {
-          "title": "Bennett left alone as six MKs defect to back Eisenkot",
-          "url": "https://www.jwire.com.au/bennett-left-alone-as-six-mks-defect-to-back-eisenkot/"
-        },
-        {
-          "title": "Nir Orbach",
-          "url": "https://en.wikipedia.org/wiki/Nir_Orbach"
-        },
-        {
-          "title": "Six Bennett MKs Break Away, Meet Eisenkot as UTJ Talks Advance - ByteWire News",
-          "url": "https://bytewire.news/six-bennett-mks-break-away-meet-eisenkot-as-utj-talks-advance/"
-        },
-        {
-          "title": "Bennett’s Party Splinters as Six MKs Break and Back Gadi Eisenkot Coalition: how 16 outlets framed it",
-          "url": "https://newscord.org/article/bennetts-party-splinters-as-six-mks-break-and-back-gadi-eisenkot-coalition--Story_20261203_WhileBennettBecomesa76f5857d"
-        },
-        {
-          "title": "Six Lawmakers Quit Bennett Party to Pursue Eisenkot Coalition Talks - World Today News",
-          "url": "https://www.world-today-news.com/six-lawmakers-quit-bennett-party-to-pursue-eisenkot-coalition-talks/"
-        },
-        {
-          "title": "Six MKs Split From Bennett, Seek Government With Eisenkot · baba News",
-          "url": "https://news.itsbaba.com/story/471407/six-mks-split-from-bennett-seek-government-with-eisenkot-391052"
-        }
-      ]
-    },
-    {
-      "query": "Russia summons French British ambassadors Macron Burnham phone call fake",
-      "results": [
-        {
-          "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine - France 24",
-          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-        },
-        {
-          "title": "Russia summons UK, French ambassadors over purported phone transcript - CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html"
-        },
-        {
-          "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call",
-          "url": "https://www.news24.com.au/politics/uk-politics/russia-summons-uk-and-french-ambassadors-over-alleged-burnhammacron-call/news-story/c4bee31be673f88711ec0220ded18822?nk=4f4678bae4c3d7346f7ae82caea4eb61-1796366601"
-        },
-        {
-          "title": "Russia summons UK and French envoys over a call they say is fake",
-          "url": "https://mlq.ai/news/russia-summons-uk-and-french-envoys-over-a-call-they-say-is-fake/"
-        },
-        {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://www.euronews.com/2019/04/25/russian-pranksters-claim-they-tricked-france-s-macron-in-fake-call-with-ukraine-s-new-pres"
-        },
-        {
-          "title": "Macron tells of ‘threatening’ Russian call",
-          "url": "https://www.pressreader.com/uk/the-daily-telegraph/20240405/281509346205898"
-        },
-        {
-          "title": "russia summons british and french envoys to protest missile attack",
-          "url": "https://www.newsonair.gov.in/russia-summons-british-and-french-envoys-to-protest-missile-attack"
-        },
-        {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://www.euronews.com/2022/04/08/us-ukraine-crisis-france-russia"
-        },
-        {
-          "title": "Russia criticises ‘unilateral leak’ of Putin-Macron call",
-          "url": "https://www.aljazeera.com/news/2022/7/6/russia-criticises-unilateral-leak-of-putin-macron-call"
-        }
-      ]
-    },
-    {
-      "query": "Edmundo González returns Venezuela exile December 2026",
-      "results": [
-        {
-          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-          "url": "https://www.delawarepublic.org/npr-headlines/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
-        },
-        {
-          "title": "Venezuela's Edmundo Gonzalez heads home after two years in exile - UPI.com",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/"
-        },
-        {
-          "title": "Venezuela Opposition Leader González Ends Exile to Return Home",
-          "url": "https://bloomberg.com/news/articles/2026-12-03/venezuela-opposition-leader-gonzalez-ends-exile-to-return-home"
-        },
-        {
-          "title": "Venezuela opposition figure Gonzalez returns after 27 months in exile - TRT World",
-          "url": "https://trtworld.com/article/f0b852bb3fdd"
-        },
-        {
-          "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile - Breitbart",
-          "url": "https://www.breitbart.com/news/edmundo-gonzalez-widely-recognized-as-venezuelas-presidential-election-winner-returns-from-exile/"
-        },
-        {
-          "title": "Edmundo Gonzalez Returns to Venezuela: What We Know About His Homecoming",
-          "url": "https://aroundprague.cz/en/news/world/edmundo-gonzalez-returns-to-venezuela-what-we-know-about-his-homecoming"
-        },
-        {
-          "title": "Gonzalez Urrutia Returns to Venezuela After Exile",
-          "url": "https://wisevoter.com/world/2026/12/04/gonzalez-urrutia-returns-venezuela-after-exile"
-        },
-        {
-          "title": "globalnews.ca",
-          "url": "https://globalnews.ca/video/10740586/venezuela-opposition-leader-flees-into-exile-well-soon-continue-to-fight-for-liberty/amp"
+          "title": "gunmen kill miners southwest pakistan asian security summit",
+          "url": "https://www.npr.org/2024/10/11/g-s1-27670/gunmen-kill-miners-southwest-pakistan-asian-security-summit"
         },
         {
           "title": "Add Tribune As Your Trusted Source",
-          "url": "https://www.tribuneindia.com/news/world/venezuela-opposition-leader-flees-after-spain-grants-asylum/amp"
+          "url": "https://www.tribuneindia.com/news/world/major-attack-on-pakistani-forces-in-nokundi-as-suicide-bomber-breaches-fc-camp-blf-issues-claim/amp"
         }
       ]
     },
     {
-      "query": "Hormuz Iran US December 3 2026 tanker mine strike",
+      "query": "Russia nuclear research centre explosion munitions five killed December 2026",
       "results": [
         {
-          "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-says-u-doesnt-deal-100626731.html?fr=yhssrp_catchall"
+          "title": "Blast inside Russia’s main nuclear research centre kills 5",
+          "url": "https://www.cp24.com/news/world/2026/12/04/blast-inside-russias-main-nuclear-research-centre-kills-5/"
         },
         {
-          "title": "Iran says 3 tankers have struck mines in Strait of Hormuz, and other Mideast news",
-          "url": "https://www.wsbtv.com/news/world/iran-says-3-tankers/R34ADC7ZIU5X7HEK6TDCQ2VRWI/"
+          "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-centre-officials-say/"
         },
         {
-          "title": "Iran says 3 tankers have struck mines in Strait of Hormuz, and other Mideast news",
-          "url": "https://www.local10.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+          "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
         },
         {
-          "title": "Iran says 3 tankers have struck mines in Strait of Hormuz, and other Mideast news",
-          "url": "https://www.wsls.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+          "title": "Five Killed In Gunpowder Explosion at Russian Nuclear Weapons Center",
+          "url": "https://www.breitbart.com/national-security/2026/12/04/russian-nuclear-weapons-center-reports-spontaneous-deadly-gunpowder-explosion/"
         },
         {
-          "title": "Iran war live: Iran’s Rezaei says Trump ‘lacks the courage to admit defeat’",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+          "title": "Moscow, August 12",
+          "url": "https://www.tribuneindia.com/news/archive/world/russian-nuclear-engineers-killed-by-rocket-explosion-buried-816945"
         },
         {
-          "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz",
-          "url": "https://www.nationalheraldindia.com/international/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz"
+          "title": "Russia says small nuclear reactor blew up in deadly accident",
+          "url": "https://gulfnews.com/world/europe/russia-says-small-nuclear-reactor-blew-up-in-deadly-accident-1.1565611854731"
         },
         {
-          "title": "Three tankers strike mines in Strait of Hormuz: Iran",
-          "url": "https://www.awazthevoice.in/world-news/three-tankers-strike-mines-in-strait-of-hormuz-iran-72062.html"
+          "title": "Print Print    Close Close",
+          "url": "https://noticias.foxnews.com/world/russia-nuclear-agency-missile-test-explosion-5-dead.print"
         },
         {
-          "title": "Iran Claims 5 Hormuz Mine Strikes, No Ships Named",
-          "url": "https://houseofsaud.com/irgc-mine-claims-hormuz-dec3/"
+          "title": "russia radiation nuclear cruise missile accident evacuation",
+          "url": "https://noticias.foxnews.com/world/russia-radiation-nuclear-cruise-missile-accident-evacuation"
         },
         {
-          "title": "US strikes minelaying ships in Iran after warning of 'intense' day of bombing",
-          "url": "https://www.yahoo.com/news/articles/defence-secretary-hegseth-warns-most-213749111.html"
+          "title": "Five nuclear engineers buried after rocket explosion",
+          "url": "https://www.pressreader.com/jamaica/jamaica-gleaner/20190813/281767040859742"
         }
       ]
     },
     {
-      "query": "strongest El Niño on record peak coming weeks UN WMO December 2026",
+      "query": "China tunnel fire 26 killed December 2026",
       "results": [
         {
-          "title": "El Niño warming spell is strongest ever recorded: UN",
-          "url": "https://phys.org/news/2026-12-el-nio-strongest.html"
+          "title": "Fire in Chinese traffic tunnel kills 26 people, CCTV reports - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
         },
         {
-          "title": "Record El Nino fuels extremes as global heat rises - The Japan Times",
-          "url": "https://www.japantimes.co.jp/environment/2026/12/04/record-el-nino/"
+          "title": "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades - CBS News",
+          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
         },
         {
-          "title": "Particle: WMO Says 2026–27 El Niño Is Strongest on Record and Likely to Peak in December–January",
-          "url": "https://particle.news/story/wmo-says-202627-el-nio-is-strongest-on-record-and-likely-to-peak-in-decemberjanuary"
+          "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
         },
         {
-          "title": "Particle: WMO Says 2026 El Niño Is Strongest on Record and Will Peak This Winter",
-          "url": "https://particle.news/story/wmo-says-2026-el-nio-is-strongest-on-record-and-will-peak-this-winter"
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/04/china-tunnel-fire-fujian/222069e0-f04e-11f1-9a60-dca748881cec_story.html"
         },
         {
-          "title": "WMO Says the Record-Strength El Niño Will Last Until at Least March 2027",
-          "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm"
+          "title": "Deadly tunnel fire in China leaves 26 dead",
+          "url": "https://news.az/news/deadly-tunnel-fire-in-china-leaves-26-dead"
         },
         {
-          "title": "2023 Atlantic hurricane season",
-          "url": "https://en.wikipedia.org/wiki/2023_Atlantic_hurricane_season"
+          "title": "26 Dead In China Bar Fire",
+          "url": "https://www.cbsnews.com/news/26-dead-in-china-bar-fire-25-12-2005/"
         },
         {
-          "title": "2023%E2%80%932024 El Ni%C3%B1o event",
-          "url": "https://en.wikipedia.org/wiki/2023%E2%80%932024_El_Ni%C3%B1o_event"
+          "title": "26 killed in chinese coal company office fire 562893",
+          "url": "https://www.tribuneindia.com/news/world/26-killed-in-chinese-coal-company-office-fire-562893"
         },
         {
-          "title": "WMO Reports Strongest El Niño on Record, Planetary Pressure Cooker - Time News",
-          "url": "https://time.news/wmo-reports-strongest-el-nino-on-record-planetary-pressure-cooker/"
+          "title": "local officials say 26 killed 28 injured in china bus fire",
+          "url": "https://www.foxnews.com/world/local-officials-say-26-killed-28-injured-in-china-bus-fire"
         },
         {
-          "title": "The World Meteorological Organization Said Thursday That the 2026 El Niño Is the Strongest on Record",
-          "url": "https://www.archyde.com/the-world-meteorological-organization-said-thursday-that-the-2026-el-nino-is-the-strongest-on-record/"
+          "title": "26 dead dozens hospitalised in china building fire state media 1.1700110185384",
+          "url": "https://gulfnews.com/world/asia/26-dead-dozens-hospitalised-in-china-building-fire-state-media-1.1700110185384"
         }
       ]
     },
     {
-      "query": "Gaza flooding storm UN Guterres supplies December 3 2026",
+      "query": "Fed rate hike odds after jobs report December 4 2026",
       "results": [
         {
-          "title": "UN chief warns Israeli aid obstacles are compounding Gaza's catastrophic flooding crisis - The Tribune",
-          "url": "https://www.tribuneindia.com/news/antonio-guterres/un-chief-warns-israeli-aid-obstacles-are-compounding-gazas-catastrophic-flooding-crisis"
+          "title": "There's Now a 100% Chance of a Fed Rate Hike in December -- but That's Not the Worst News for Wall Street",
+          "url": "https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/"
         },
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+          "title": "Fed rate hike still in play despite disappointing jobs data",
+          "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
         },
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.yahoo.com/news/weather-news/articles/israel-hamas-urged-remove-obstacles-090916965.html"
+          "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/"
         },
         {
-          "title": "Severe Rain and Flooding in Gaza: Thousands of Shelters Submerged",
-          "url": "https://kantan.news/news/severe-rain-and-flooding-in-gaza-thousands-of-shelters-submerged"
+          "title": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News",
+          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
         },
         {
-          "title": "UN Calls for Gaza Aid Access During Storms",
-          "url": "https://ozarab.media/un-calls-for-gaza-aid-access-during-storms/"
+          "title": "Fed December rate decision hinges on November jobs report - TheStreet",
+          "url": "https://www.thestreet.com/fed/fed-december-interest-rate-decision-november-jobs-report"
         },
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://khanlist.com/story/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-718e34c4"
+          "title": "Jobs Growth Sputters, but Fed Hike Still Expected",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
         },
         {
-          "title": "Gaza aid access urged as storms flood displacement sites",
-          "url": "https://news.linxi.com.au/news/un-and-board-of-peace-press-for-gaza-aid-access-as-storms-flood-displacement-sites"
+          "title": "Will Weak US Jobs Data Force the Fed to Rethink Its Rate Hike Plan?",
+          "url": "https://www.coingabbar.com/en/us-jobs-data-fed-rate-decision-crypto-market-crash"
         },
         {
-          "title": "UN chief ‘alarmed’ by Gaza flooding, urges Israel to let in supplies",
-          "url": "https://middleeastmonitor.com/20261203-un-chief-alarmed-by-gaza-flooding-urges-israel-to-let-in-supplies"
+          "title": "Fed likely to raise rates",
+          "url": "https://thedailyscout.com/s/F4_UjWUSMV8"
         },
         {
-          "title": "UN Chief ’Alarmed’ by Gaza Flooding, Urges Israel to Admit Lifesaving Supplies - Bytes Europe",
-          "url": "https://www.byteseu.com/2566832/"
+          "title": "US Jobs Knowledge Shock: Will the Fed Rethink Its Hike? - Crypto World Headline",
+          "url": "https://cryptoworldheadline.com/us-jobs-knowledge-shock-will-the-fed-rethink-its-hike/"
         }
       ]
     },
     {
-      "query": "Ukraine Russia December 3 2026 strikes drones",
+      "query": "Ukraine Russia December 4 2026",
       "results": [
         {
-          "title": "Large-scale Russian Daytime Drone Attacks Kill and Injure Civilians Across Ukraine",
-          "url": "https://ukraine.ohchr.org/en/node/595"
+          "title": "Ukraine News Today",
+          "url": "https://en.wikipedia.org/wiki/Ukraine_News_Today"
         },
         {
-          "title": "Ukraine hits Russia with hundreds of drones",
-          "url": "https://tribune.net.ph/2026/12/03/ukraine-hits-russia-with-hundreds-of-drones"
+          "title": "Ukrainian National News",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_National_News"
         },
         {
-          "title": "Over 900 drones launched vs Russia",
-          "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/over-900-drones-launched-vs-russia/2483309"
+          "title": "Ukraine-Russia: Latest news about the invasion and conflict - CBS News",
+          "url": "https://www.cbsnews.com/ukraine-crisis/"
         },
         {
-          "title": "2025 Khorly strike",
-          "url": "https://en.wikipedia.org/wiki/2025_Khorly_strike"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine"
         },
         {
-          "title": "Kyiv shopping centre hit after days of deadly strikes",
-          "url": "https://rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine?type=ts"
         },
         {
-          "title": "Russian attacks across Ukraine kill at least 24",
-          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+          "title": "Ukraine war live map: front line and news today",
+          "url": "https://liveuamap.com/"
         },
         {
-          "title": "Russia attacks Ukraine with 71 drones overnight · h.ua",
-          "url": "https://en.h.ua/2026/12/04/russia-attacks-ukraine-with-71-drones"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.com/us/World/Europe/Eastern+Europe/Ukraine"
         },
         {
-          "title": "Russia turns to daytime drone strikes on Ukrainian cities - Newzino",
-          "url": "https://newzino.com/story/russia-ukraine-war"
+          "title": "Full Episode",
+          "url": "https://www.pbs.org/newshour/tag/ukraine/page/52"
         },
         {
-          "title": "Russian Missile and Drone Strikes Hit Kyiv Mall and Cities Across Ukraine, Killing Five Civilians",
-          "url": "https://azat.tv/en/russian-strikes-kyiv-mall-ukraine-december-2026/"
+          "title": "www.pbs.org",
+          "url": "https://www.pbs.org/newshour/classroom/tag/russia?page=4"
         }
       ]
     },
     {
-      "query": "Nobel Peace Prize committee chair Frydnes second term December 2026",
+      "query": "OECD economic outlook December 2026 global growth forecast",
       "results": [
         {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "url": "https://www.kpbs.org/news/international/2026/12/03/head-of-nobel-peace-prize-committee-wont-get-second-term-in-rare-move"
+          "title": "OECD raises its 2026 global growth forecast from 2.9% to 3.2%",
+          "url": "https://stockanalysis.com/news/oecd-raises-global-growth-forecast-december-2026/"
         },
         {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "url": "https://knpr.org/npr/2026-12-03/head-of-nobel-peace-prize-committee-wont-get-second-term-in-rare-move"
+          "title": "OECD Economic Outlook, Volume 2026 Issue 2",
+          "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
         },
         {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+          "title": "OECD raises 2026 global growth forecast to 3.2% as economic buffers thin and AI risks grow",
+          "url": "https://jen.jiji.com/partners/nation/20261205NATION-40074292/"
         },
         {
-          "title": "J%C3%B8rgen Watne Frydnes",
-          "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Watne_Frydnes"
+          "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+          "url": "https://finance.yahoo.com/economy/articles/oecd-raises-2026-global-gdp-115354024.html"
         },
         {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move - ABC News",
-          "url": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745"
+          "title": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
         },
         {
-          "title": "Kaci Kullmann Five",
-          "url": "https://en.wikipedia.org/wiki/Kaci_Kullmann_Five"
+          "title": "OECD Raises Growth Forecasts, Flags AI Risks",
+          "url": "https://www.briefs.co/news/oecd-lifts-growth-outlook-but-flags-thinner-shock-absorbers/"
         },
         {
-          "title": "List of members of the Norwegian Nobel Committee",
-          "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_Norwegian_Nobel_Committee"
+          "title": "OECD Economic Outlook lifts 2026 growth forecast to 3.2%",
+          "url": "https://turkishpost.com.tr/en/2026/12/04/oecd-economic-outlook-global-growth/"
         },
         {
-          "title": "2016 Nobel Peace Prize",
-          "url": "https://en.wikipedia.org/wiki/2016_Nobel_Peace_Prize"
+          "title": "OECD Economic Outlook Raises Global Growth to 3.2% for 2026",
+          "url": "https://marketintellabs.com/research/oecd-economic-outlook-global-growth"
         },
         {
-          "title": "Hanna Kvanmo",
-          "url": "https://en.wikipedia.org/wiki/Hanna_Kvanmo"
-        },
-        {
-          "title": "2019 Nobel Peace Prize",
-          "url": "https://en.wikipedia.org/wiki/2019_Nobel_Peace_Prize"
+          "title": "OECD Raises 2026 Global Growth Forecast to 3.2%",
+          "url": "https://wisevoter.com/world/2026/12/04/oecd-raises-2026-global-growth-forecast"
         }
       ]
     },
     {
-      "query": "oil prices December 4 2026 Brent",
+      "query": "Gambia presidential election December 5 2026 Barrow",
       "results": [
         {
-          "title": "Oil prices fall, Brent settles at $92.94 per barrel",
-          "url": "https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel"
+          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
         },
         {
-          "title": "Reuters: Oil Prices Extend Losses as Brent Falls to 92 a Barrel",
-          "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
+          "title": "2026 Gambian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
         },
         {
-          "title": "Brent Crude Oil Price Falls Below $93: What’s Driving the Decline? - Best Stock Market Blogs & Investment Insights",
-          "url": "https://www.equentis.com/blog/brent-crude-oil-price-falls-below-93-whats-driving-the-decline/"
+          "title": "Adama Barrow",
+          "url": "https://en.wikipedia.org/wiki/Adama_Barrow"
         },
         {
-          "title": "Brent Crude Oil Prices (1987-2026)",
-          "url": "https://www.macrotrends.net/2480/brent-crude-oil-prices-10-year-daily-chart"
+          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
         },
         {
-          "title": "Oil Holds Decline as Traders Weigh Renewed Attacks, Global Glut",
-          "url": "https://bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
+          "title": "Gambians prepare to vote with marbles as president seeks a third term - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/02/gambia-election-president-barrow/e6cd05ac-ee3f-11f1-9a60-dca748881cec_story.html"
         },
         {
-          "title": "Oil prices fall, Brent settles at $92.94 per barrel",
-          "url": "https://sharjah24.ae/en/Articles/2026/12/04/a3"
+          "title": "The Gambia votes for new president with incumbent Barrow leading in polls - Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/gambia-votes-president-incumbent-barrow-080158323.html"
         },
         {
-          "title": "Crude oil price today: Brent futures fall as US production increases — urgent.news",
-          "url": "https://urgent.news/2026/12/04/crude-oil-price-today-brent-futures-fall-as-us-production-increases"
+          "title": "Gambians vote in presidential poll as incumbent seeks third term",
+          "url": "https://iol.co.za/news/africa/2026-12-05-gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/"
         },
         {
-          "title": "Crude Oil (Brent) Today",
-          "url": "https://www.dealplexus.com/markets/crude-oil-price-today"
+          "title": "Ousainou Darboe",
+          "url": "https://en.wikipedia.org/wiki/Ousainou_Darboe"
         },
         {
-          "title": "Oil prices drop on global markets as Brent falls to $92.16",
-          "url": "https://www.newsminimalist.com/articles/oil-prices-drop-on-global-markets-as-brent-falls-to-dollar9216-9dcf2685"
+          "title": "2021 Gambian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2021_Gambian_presidential_election"
+        },
+        {
+          "title": "Mai Fatty",
+          "url": "https://en.wikipedia.org/wiki/Mai_Fatty"
         }
       ]
     },
     {
-      "query": "Asia news December 3 2026 Japan China Korea",
+      "query": "Nvidia shares fall OpenAI revenue report December 4 2026",
       "results": [
         {
-          "title": "List of programmes broadcast by CNA",
-          "url": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_CNA"
+          "title": "Nvidia Shares Fall More Than 3% as OpenAI Revenue Concerns Renew Scrutiny of AI Investment Returns",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-more-3-114612563.html"
         },
         {
-          "title": "Asia News Network",
-          "url": "https://en.wikipedia.org/wiki/Asia_News_Network"
+          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
         },
         {
-          "title": "Organization of Asia-Pacific News Agencies",
-          "url": "https://en.wikipedia.org/wiki/Organization_of_Asia-Pacific_News_Agencies"
+          "title": "Nvidia stock drops amid renewed AI trade jitters",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html"
         },
         {
-          "title": "Stock market today: Live updates",
-          "url": "https://cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
         },
         {
-          "title": "Japan says it will stay alert after China cites 'provocations' for air patrols - Japan Today",
-          "url": "https://japantoday.com/category/politics/japan-says-it-will-stay-alert-after-china-cites-'provocations'-for-air-patrols"
+          "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
+          "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
         },
         {
-          "title": "Asia news — KioskNews",
-          "url": "https://kiosknews.app/region/asia"
+          "title": "S&P 500 falls as Nvidia tumbles and OpenAI revenue report weighs on AI stocks",
+          "url": "https://www.dimsumdaily.hk/sp-500-falls-as-nvidia-tumbles-and-openai-revenue-report-weighs-on-ai-stocks%EF%BF%BC/"
         },
         {
-          "title": "Japan remains on alert after Chinese air patrols",
-          "url": "https://rappler.com/world/asia-pacific/japan-alert-chinese-air-patrols"
+          "title": "Nvidia shares slide as OpenAI growth worries and a late filing rattle investors",
+          "url": "https://cryptobriefing.com/nvidia-shares-slide-openai-growth-concerns/"
         },
         {
-          "title": "Japan staying alert after China patrols, Tokyo says - Taipei Times",
-          "url": "https://taipeitimes.com/News/front/archives/2026/12/04/2003868852"
+          "title": "Nvidia 10-Q Delay & OpenAI Stall Trigger Nasdaq AI Rout",
+          "url": "https://www.veltanews.com/business/nvidia-10q-delay-openai-revenue-stall-nasdaq-selloff-2026"
         },
         {
-          "title": "• A Program of Columbia University",
-          "url": "https://exeas.weai.columbia.edu/links-news-media"
+          "title": "Nvidia Shares Fall After OpenAI Trails Quarterly Revenue Target · Clash Report",
+          "url": "https://clashreport.com/world/articles/nvidia-shares-tumble-openai-revenue-r5t6ep9m4ve"
         }
       ]
     },
     {
-      "query": "Africa news December 3 2026 Sudan Congo",
+      "query": "Germany summons Russian ambassador missiles Ukraine December 2026",
       "results": [
         {
-          "title": "Sudan News Agency",
-          "url": "https://en.wikipedia.org/wiki/Sudan_News_Agency"
+          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+          "url": "https://www.france24.com/en/live-news/20261203-berlin-summons-russian-envoy-after-strike-damages-kyiv-embassy"
         },
         {
-          "title": "Today's top news: Democratic Republic of the Congo, Sudan, Occupied Palestinian Territory, Syria",
-          "url": "https://www.unocha.org/news/todays-top-news-democratic-republic-congo-sudan-occupied-palestinian-territory-syria"
+          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+          "url": "https://www.thelocal.de/20261204/berlin-summons-russian-envoy-and-announces-new-missile-supply-to-kyiv"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Sudan, Democratic Republic of the Congo, Myanmar, Sri Lanka",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-sudan-democratic-republic-congo-myanmar-sri"
+          "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine - Yahoo News Australia",
+          "url": "https://au.news.yahoo.com/berlin-summons-russian-envoy-pledges-204738898.html"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Sudan, Democratic Republic of the Congo, Ukraine",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-sudan-democratic-republic-congo-ukraine-0"
+          "title": "Germany summons Russian ambassador after Kyiv drone strike kills musician",
+          "url": "https://www.newsbytesapp.com/news/world/germany-summons-russian-ambassador-after-kyiv-drone-strike-kills-musician/tldr"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Sudan, Democratic Republic of the Congo, Rwanda, Ukraine",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-sudan-democratic-republic-congo-rwanda-ukraine"
+          "title": "Germany summons Russian ambassador following Russian strikes on Kyiv that damaged German Embassy",
+          "url": "https://en.interfax.com.ua/news/general/1246922.html"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Sudan, Democratic Republic of the Congo, Haiti",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-sudan-democratic-republic-congo-haiti-0"
+          "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine",
+          "url": "https://khanlist.com/story/berlin-summons-russian-envoy-and-pledges-more-missiles-to-1097186c"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Yemen, Sudan, Democratic Republic of the Congo, Ukraine",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-sudan-democratic-republic-congo-ukraine"
+          "title": "Germany to Supply Ukraine with IRIS-T Missiles After Drone Strike Damages Kyiv Embassy",
+          "url": "https://tldrdailynews.com/news/world/world/germany-to-supply-ukraine-with-iris-t-missiles-after-drone-strike-damages-kyiv-embassy-oohenqm8iu"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Myanmar, Sudan, Democratic Republic of the Congo, Haiti",
-          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-myanmar-sudan-democratic-republic-congo-haiti"
+          "title": "German Foreign Office Summons Russian Ambassador After Kyiv Strike - Archynewsy",
+          "url": "https://www.archynewsy.com/german-foreign-office-summons-russian-ambassador-after-kyiv-strike/"
         },
         {
-          "title": "Africa Intelligence Brief — Thursday, December 3, 2026",
-          "url": "https://riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026"
+          "title": "German government rejects that ambassador was summoned following leaked tape on supporting Ukraine",
+          "url": "https://www.pressreader.com/france/euronews-english-edition/20240305/281517936075924"
         }
       ]
     },
     {
-      "query": "Lutnick testify Senate chips export controls December 2026",
+      "query": "Mike Waltz White House press secretary named December 2026",
       "results": [
         {
-          "title": "Lutnick refuses Senate testimony on Nvidia chip export controls, senator says By Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/lutnick-refuses-senate-testimony-on-nvidia-chip-export-controls-senator-says-93CH-5060144"
+          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-names-un-ambassador-mike-105324062.html"
         },
         {
-          "title": "Lutnick says he ‘has nothing to hide,' agrees to public hearing",
-          "url": "https://thehill.com/policy/technology/6255549-lutnick-scheduled-nvidia-hearing/"
+          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+          "url": "https://www.france24.com/en/live-news/20261205-trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
         },
         {
-          "title": "Nvidia CEO Jensen Huang Senate testimony recap",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          "title": "Trump names Mike Waltz as White House press secretary - CBS News",
+          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
         },
         {
-          "title": "White House: Lutnick to testify at ‘rescheduled’ US Senate panel hearing",
-          "url": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing"
+          "title": "Trump Names Mike Waltz New White House Press Secretary",
+          "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/"
         },
         {
-          "title": "‘I Have Nothing to Hide’: Trump Commerce Secretary Howard Lutnick Caves to Pressure Over Nvidia China Chi - Benzinga",
-          "url": "https://www.benzinga.com/news/politics/26/12/63819740/trump-howard-lutnick-agrees-senate-hearing-republicans-subpoena-nvidia-chip-scandal"
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.yahoo.com/news/politics/articles/signalgate-white-house-press-secretary-100414109.html"
         },
         {
-          "title": "Lutnick Senate Testimony Dec 17: Nvidia AI Chip Export Controls — GazeWire",
-          "url": "https://gazewire.com/technology-innovation/semiconductors/us-commerce-secretary-lutnick-set-for-senate-hearing-on-nvidia-chip-export-controls"
+          "title": "Trump appoints UN Ambassador Mike Waltz as the new White House press secretary: ‘He has done a fantastic job in every capacity’ - VOZ",
+          "url": "https://voz.us/en/politics/261205/1001168/trump-appoints-un-ambassador-mike-waltz-as-the-new-white-house-press-secretary-he-has-been.html"
         },
         {
-          "title": "Lutnick to Face Sworn Senate Testimony on Nvidia China Exports",
-          "url": "https://www.techbuzz.ai/articles/lutnick-to-face-sworn-senate-testimony-on-nvidia-china-exports"
+          "title": "mike waltz",
+          "url": "https://www.npr.org/tags/g-s1-33782/mike-waltz"
         },
         {
-          "title": "January 29, 2025",
-          "url": "https://www.axios.com/pro/tech-policy/newsletters/2025/01/29/tech-lutnick-hearing-insights"
+          "title": "White House insists it's case closed on Waltz and Signalgate",
+          "url": "https://www.yahoo.com/news/white-house-insists-case-closed-193902329.html"
         },
         {
-          "title": "letter to lutnick",
-          "url": "https://www.banking.senate.gov/imo/media/doc/letter_to_lutnick.pdf"
+          "title": "JD Vance and other officials told Trump to fire Waltz. There was just one reason he didn’t",
+          "url": "https://www.yahoo.com/news/jd-vance-other-officials-told-215026834.html"
+        }
+      ]
+    },
+    {
+      "query": "Iran Hormuz oil prices December 5 2026",
+      "results": [
+        {
+          "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
+          "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"
+        },
+        {
+          "title": "Oil prices ease as traders assess fighting over Hormuz - TT",
+          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+        },
+        {
+          "title": "Oil Prices Slip to $86.60 and $94.72 Amidst Strait of Hormuz Tensions — FinScans",
+          "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-to-8660-and-9472-amidst-strait-of-hormuz"
+        },
+        {
+          "title": "Oil Prices Today: Brent Crude Near $96 As Hormuz Attacks Intensify. Why Aren't Rising US Stockpiles Bringing Relief?",
+          "url": "https://www.bundle.app/en/breaking-news/oil-prices-today-brent-crude-near-96-as-hormuz-attacks-intensify-why-arent-rising-us-stockpiles-bringing-relief-2846D0D6-B9AA-5F83-A6CF-064B16FA424A"
+        },
+        {
+          "title": "Oil Prices Today: Brent Crude Near $96 As Hormuz Attacks Intensify. Why Aren't Rising US Stockpiles Bringing Relief? - 10bmnews.com",
+          "url": "https://10bmnews.com/oil-prices-today-brent-crude-near-96-as-hormuz-attacks-intensify-why-arent-rising-us-stockpiles-bringing-relief/"
+        },
+        {
+          "title": "Oil Falls as Hormuz Attack Claims Stir Doubts",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"
+        },
+        {
+          "title": "Strait of Hormuz Live Traffic Tracker — Real-Time Shipping & Oil Crisis Monitor",
+          "url": "https://hormuzstraitmonitor.com/"
+        },
+        {
+          "title": "Oil stays above $100 a barrel amid Iran’s stranglehold on Strait of Hormuz",
+          "url": "https://www.aljazeera.com/amp/economy/2026/3/13/oil-stays-above-100-a-barrel-amid-irans-stranglehold-on-strait-of-hormuz"
+        },
+        {
+          "title": "Oil stays above $100 a barrel amid Iran’s stranglehold on Strait of Hormuz",
+          "url": "https://finance.yahoo.com/news/oil-stays-above-100-barrel-035819939.html"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-04",
-    "generated_at": "2026-12-04T11:23:46.817Z",
+    "id": "2026-12-05",
+    "generated_at": "2026-12-05T11:24:11.926Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 144,
+    "results_count": 145,
     "cited_count": 49
   }
 }
