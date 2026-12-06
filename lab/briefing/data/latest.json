@@ -1,495 +1,378 @@
 {
-  "date": "Saturday, December 5, 2026",
-  "edition": "PAYROLLS SHRINK",
-  "tldr_label": "TL;DR: US payrolls unexpectedly fell in November, an AI sell-off sank Nvidia 8%, a US F-16 went down near Hormuz, and militants took hostages at Pakistan's Reko",
+  "date": "Sunday, December 6, 2026",
+  "edition": "MIDNIGHT FOR EISENKOT",
+  "tldr_label": "TL;DR: Eisenkot faces a midnight deadline to form Israel's government, Israel says it killed Hamas's military chief, the Saudi coalition opens a new offensive o",
   "tldr_bullets": [
     {
-      "label": "Jobs",
-      "body": "The US lost 6,000 jobs in November against forecasts of about 90,000 gains, while unemployment dipped to 4.0%. Markets still price a Fed hike on Wednesday. [[TAG:warning:weak data]]"
+      "label": "Israel",
+      "body": "Eisenkot has until midnight to tell the president he has a government, with reports saying he aims for a Monday swearing-in. He can also seek a 14-day extension. [[TAG:info:deadline]]"
     },
     {
-      "label": "AI Stocks",
-      "body": "Nvidia fell about 8% after a report that OpenAI's revenue stalled below target and concerns about a delayed filing. The S&P 500 dropped about 1.5%. [[TAG:danger:sell-off]]"
+      "label": "Gaza",
+      "body": "Israel's military said it killed the head of Hamas's armed wing in a Gaza City strike that local medics said killed six people. [[TAG:danger:Gaza]]"
     },
     {
-      "label": "Hormuz",
-      "body": "A US F-16 went down near the Strait of Hormuz and its pilot was rescued by a drone boat. The cause is disputed. [[TAG:danger:escalation]]"
+      "label": "Yemen",
+      "body": "The Saudi-led coalition launched a military operation against the Houthis after attacks on Saudi civilian sites. The Houthis threatened targets in Riyadh. [[TAG:danger:escalation]]"
     },
     {
       "label": "Pakistan",
-      "body": "Baloch militants attacked the Reko Diq copper-gold project and took hostages, including Australians. Security forces launched a rescue operation. [[TAG:danger:hostages]]"
+      "body": "Pakistani forces ended the Reko Diq siege. Eight hostages and seven attackers were killed, and Barrick suspended operations at the mine. [[TAG:danger:hostages]]"
     },
     {
-      "label": "Israel",
-      "body": "Eisenkot's mandate to form a government expires Sunday, with a minority coalition and a possible extension in play. [[TAG:info:deadline]]"
+      "label": "Fed",
+      "body": "Markets price about a 97% chance of a quarter-point Fed hike on Wednesday, despite November's job losses. [[TAG:warning:rate hike]]"
     }
   ],
   "sections": [
     {
-      "title": "Markets: Jobs Miss, AI Rout",
-      "icon": "📈",
-      "summary": "Payrolls fall 6,000; Fed hike still priced; S&P 500 drops about 1.5%",
+      "title": "Israel: Deadline and a Strike",
+      "icon": "⚖️",
+      "summary": "Eisenkot races midnight deadline; Israel says it killed Hamas armed-wing chief",
       "paragraphs": [
         {
-          "heading": "Jobs",
-          "body": "Morningstar reported US payrolls fell 6,000 in November, sharply below forecasts, and FinChannel and Around Prague reported unemployment dipped to 4.0%. Reports said October's gain was revised down to 144,000. ABC News reported markets still put roughly 97% odds on a quarter-point Fed hike next week, and Schwab quoted an analyst saying the report is unlikely to change the Fed's outlook. Real Estate News also reported a hike is still in play. [[TAG:warning:weak data]]"
+          "heading": "Government",
+          "body": "ClickOnDetroit, carrying AP, reported Eisenkot has until midnight to form a new government and unseat Netanyahu, and France 24 reported he is racing the Sunday deadline. Haaretz reported he is set to announce a government Sunday and eyes a Monday swearing-in, even if UTJ stays out. Al Jazeera reported it is unclear whether a minority government could win a Knesset vote. The Jerusalem Post reported Naftali Bennett said Eisenkot preferred a minority government and never really wanted unity. Reports said he can also request a 14-day extension. [[TAG:info:deadline]]"
         },
         {
-          "heading": "Stocks",
-          "body": "Portfolio Terminal and Swingfolio reported the S&P 500 fell 1.47% to 7,297.07 on Friday as Nvidia dropped 7.81%. Globicus reported the S&P 500 was roughly flat for the week. Yahoo Finance reported Nvidia sank about 8% on a report that OpenAI's revenue stalled nearly 20% below target, and the Motley Fool tied the chip sell-off to fears of a delayed Nvidia SEC filing. GuruFocus reported AMD, Intel and Broadcom also fell. [[TAG:danger:sell-off]]"
+          "heading": "Gaza",
+          "body": "France 24, The National and Deccan Herald, carrying Reuters, reported Israel's military said it killed the head of Hamas's armed wing in an overnight strike on Gaza City. Reports said local medics put the death toll at six, including two children. Reports differed on whether Hamas had confirmed his death. [[TAG:danger:Gaza]]"
         }
       ],
-      "sources": "Morningstar, FinChannel, Around Prague, ABC News, Schwab, Real Estate News, Portfolio Terminal, Swingfolio, Globicus, Yahoo Finance, Motley Fool, GuruFocus",
+      "sources": "ClickOnDetroit, France 24, Haaretz, Al Jazeera, Jerusalem Post, The National, Deccan Herald",
       "citations": [
         {
-          "outlet": "Morningstar",
-          "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts",
-          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
-        },
-        {
-          "outlet": "FinChannel",
-          "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4%",
-          "url": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/"
-        },
-        {
-          "outlet": "Around Prague",
-          "title": "November Jobs Report: US Lost 6,000 Jobs, Unemployment Dips to 4.0%",
-          "url": "https://aroundprague.cz/en/news/us/november-jobs-report-us-lost-6-000-jobs-unemployment-dips-to-4-0"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "What does the weak jobs report mean for interest rates? Experts weigh in",
-          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
-        },
-        {
-          "outlet": "Schwab",
-          "title": "Jobs Growth Sputters, but Fed Hike Still Expected",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-        },
-        {
-          "outlet": "Real Estate News",
-          "title": "Fed rate hike still in play despite disappointing jobs data",
-          "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
-        },
-        {
-          "outlet": "Portfolio Terminal",
-          "title": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
-        },
-        {
-          "outlet": "Swingfolio",
-          "title": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81%",
-          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
-        },
-        {
-          "outlet": "Globicus",
-          "title": "Markets on December 4, 2026: Stocks fall, 10-year yield down 5 bp; S&P 500 down 0.0% for the week",
-          "url": "https://globicus.com/daily-markets-2026-12-04/"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
-        },
-        {
-          "outlet": "Motley Fool",
-          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
-        },
-        {
-          "outlet": "GuruFocus",
-          "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
-          "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
-        }
-      ]
-    },
-    {
-      "title": "Iran: F-16 Down Near Hormuz",
-      "icon": "🛢️",
-      "summary": "US jet goes down, pilot rescued by drone boat; cause disputed; oil eases",
-      "paragraphs": [
-        {
-          "heading": "The Jet",
-          "body": "CBS News, The Hill and RTE reported a US F-16 went down near the Strait of Hormuz and its pilot was rescued. Axios reported the pilot was picked up by an unmanned drone boat. ABC Australia reported US officials are investigating the cause. Reports said a US official believes it was shot down by a surface-to-air missile, while Iran claimed it was hit by another US jet; neither account is confirmed. [[TAG:danger:escalation]]"
-        },
-        {
-          "heading": "Oil",
-          "body": "3News and TT News reported oil prices eased even as Iran said three more tankers hit mines in Hormuz, and Wisevoter reported the attack claims stirred doubts. Reports put Brent near $92 a barrel. [[TAG:info:easing]]"
-        }
-      ],
-      "sources": "CBS News, The Hill, RTE, Axios, ABC Australia, 3News, TT News, Wisevoter",
-      "citations": [
-        {
-          "outlet": "CBS News",
-          "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "U.S. F-16 fighter jet goes down near Strait of Hormuz; pilot rescued, source says",
-          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/"
-        },
-        {
-          "outlet": "RTE",
-          "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
-          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
-        },
-        {
-          "outlet": "Axios",
-          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
-        },
-        {
-          "outlet": "ABC Australia",
-          "title": "US officials investigating cause of F-16 crash over Strait of Hormuz",
-          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
-        },
-        {
-          "outlet": "3News",
-          "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
-          "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"
-        },
-        {
-          "outlet": "TT News",
-          "title": "Oil prices ease as traders assess fighting over Hormuz",
-          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
-        },
-        {
-          "outlet": "Wisevoter",
-          "title": "Oil Falls as Hormuz Attack Claims Stir Doubts",
-          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"
-        }
-      ]
-    },
-    {
-      "title": "Asia: Hostages and a Tunnel Fire",
-      "icon": "🧭",
-      "summary": "Militants seize hostages at Reko Diq mine; tunnel fire kills 26 in Fujian",
-      "paragraphs": [
-        {
-          "heading": "Pakistan",
-          "body": "Arab News and Bloomberg reported militants attacked Barrick's Reko Diq copper-gold mine in southwest Pakistan and took foreign hostages. The Federal reported at least 30 people were taken hostage, and TRT World reported a hostage situation was under way. Reports said Australia confirmed two of its citizens were among them; counts vary and casualty claims are unverified. [[TAG:danger:hostages]]"
-        },
-        {
-          "heading": "China",
-          "body": "ABC Australia, CBS News and the Washington Post reported a fire in a road tunnel in Fujian province killed 26 people, and SCMP reported it began when a truck caught fire. CBS called it the world's deadliest road tunnel fire in decades. [[TAG:danger:disaster]]"
-        }
-      ],
-      "sources": "Arab News, Bloomberg, The Federal, TRT World, ABC Australia, CBS News, Washington Post, SCMP",
-      "citations": [
-        {
-          "outlet": "Arab News",
-          "title": "Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages",
-          "url": "https://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/barrick-b-reports-attack-at-pakistan-s-reko-diq-copper-mine"
-        },
-        {
-          "outlet": "The Federal",
-          "title": "Militants take at least 30 hostage in attack on Pakistan’s Reko Diq mining project",
-          "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Hostage situation underway as BLA terror group attacks Reko Diq project in Pakistan's Balochistan",
-          "url": "https://www.trtworld.com/article/24d30bab2c94"
-        },
-        {
-          "outlet": "ABC Australia",
-          "title": "Fire in Chinese traffic tunnel kills 26 people, CCTV reports",
-          "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades",
-          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
-        },
-        {
-          "outlet": "Washington Post",
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "url": "https://www.washingtonpost.com/world/2026/12/04/china-tunnel-fire-fujian/222069e0-f04e-11f1-9a60-dca748881cec_story.html"
-        },
-        {
-          "outlet": "SCMP",
-          "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
-        }
-      ]
-    },
-    {
-      "title": "Europe: Sarov Blast, Berlin Responds",
-      "icon": "⚡",
-      "summary": "Blast at Russian nuclear weapons centre kills five; Germany summons envoy",
-      "paragraphs": [
-        {
-          "heading": "Sarov",
-          "body": "CP24 and the Irish Times reported an explosion inside Russia's main nuclear weapons research centre killed five people, and the Kyiv Independent reported authorities called it a serious incident. Reports said Russian officials blamed a spontaneous gunpowder detonation in a non-nuclear munitions area and said there was no radiation threat; Kyiv denied any involvement. [[TAG:warning:incident]]"
-        },
-        {
-          "heading": "Germany",
-          "body": "France 24, The Local and Interfax-Ukraine reported Berlin summoned Russia's envoy after a strike damaged the German embassy in Kyiv, and announced a new supply of air defence missiles to Ukraine. Reports said Russia's embassy disputed that Russian forces were responsible. [[TAG:info:air defence]]"
-        }
-      ],
-      "sources": "CP24, Irish Times, Kyiv Independent, France 24, The Local, Interfax-Ukraine",
-      "citations": [
-        {
-          "outlet": "CP24",
-          "title": "Blast inside Russia’s main nuclear research centre kills 5",
-          "url": "https://www.cp24.com/news/world/2026/12/04/blast-inside-russias-main-nuclear-research-centre-kills-5/"
-        },
-        {
-          "outlet": "Irish Times",
-          "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-          "url": "https://www.irishtimes.com/world/europe/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-centre-officials-say/"
-        },
-        {
-          "outlet": "Kyiv Independent",
-          "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
+          "outlet": "ClickOnDetroit",
+          "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/06/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/"
         },
         {
           "outlet": "France 24",
-          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
-          "url": "https://www.france24.com/en/live-news/20261203-berlin-summons-russian-envoy-after-strike-damages-kyiv-embassy"
+          "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
         },
         {
-          "outlet": "The Local",
-          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
-          "url": "https://www.thelocal.de/20261204/berlin-summons-russian-envoy-and-announces-new-missile-supply-to-kyiv"
+          "outlet": "Haaretz",
+          "title": "Eisenkot Set to Announce Government Sunday, Eyes Monday Swearing-in",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-set-to-announce-government-sunday-eyes-monday-swearing-in/000001a2-4a64-df29-afbb-7fed9a7d0000"
         },
         {
-          "outlet": "Interfax-Ukraine",
-          "title": "Germany summons Russian ambassador following Russian strikes on Kyiv that damaged German Embassy",
-          "url": "https://en.interfax.com.ua/news/general/1246922.html"
-        }
-      ]
-    },
-    {
-      "title": "Economy: OECD Lifts Outlook",
-      "icon": "🌍",
-      "summary": "OECD raises 2026 global growth to 3.2% but warns buffers are wearing thin",
-      "paragraphs": [
-        {
-          "heading": "Forecast",
-          "body": "The OECD said growth is holding but buffers are wearing thin, and its Economic Outlook raised the 2026 global growth forecast to 3.2%. Yahoo Finance reported the upgrade came despite an energy shock, and Jiji Press reported the OECD flagged growing AI-related risks. Reports said the OECD put growth at 3.3% for 2027 and warned that a downside scenario could cut it. [[TAG:info:upgrade]]"
-        }
-      ],
-      "sources": "OECD, Yahoo Finance, Jiji Press",
-      "citations": [
-        {
-          "outlet": "OECD",
-          "title": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
-          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
-        },
-        {
-          "outlet": "OECD",
-          "title": "OECD Economic Outlook, Volume 2026 Issue 2",
-          "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
-          "url": "https://finance.yahoo.com/economy/articles/oecd-raises-2026-global-gdp-115354024.html"
-        },
-        {
-          "outlet": "Jiji Press",
-          "title": "OECD raises 2026 global growth forecast to 3.2% as economic buffers thin and AI risks grow",
-          "url": "https://jen.jiji.com/partners/nation/20261205NATION-40074292/"
-        }
-      ]
-    },
-    {
-      "title": "Israel: Deadline Day Nears",
-      "icon": "⚖️",
-      "summary": "Eisenkot's mandate expires Sunday; minority government and extension in play",
-      "paragraphs": [
-        {
-          "heading": "Coalition",
-          "body": "The Express Tribune and Al-Monitor, carrying Reuters, reported Eisenkot is back on track in his bid to oust Netanyahu after a brief coalition snag. The Jerusalem Post reported his Yashar party planned a minority government vote before December 6 if coalition talks failed. DNP India reported on the Sunday deadline. Reports said Eisenkot may aim to swear in a government as early as Monday, which would require an extension, and that a conscription deal with UTJ had not been approved. [[TAG:info:deadline]]"
-        }
-      ],
-      "sources": "The Express Tribune, Al-Monitor, Jerusalem Post, DNP India",
-      "citations": [
-        {
-          "outlet": "The Express Tribune",
-          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
-          "url": "https://tribune.com.pk/story/2643724/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag"
-        },
-        {
-          "outlet": "Al-Monitor",
-          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
-          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
+          "outlet": "Al Jazeera",
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
         },
         {
           "outlet": "Jerusalem Post",
-          "title": "Eisenkot's Yashar party plans minority government vote before December 6 if coalition talks fail",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915581"
+          "title": "Naftali Bennett says Gadi Eisenkot prefers minority government, never really wanted unity",
+          "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-917205"
         },
         {
-          "outlet": "DNP India",
-          "title": "Israel government talks: Eisenkot's Sunday deadline",
-          "url": "https://www.dnpindia.in/world/israel-government-talks-eisenkot-sunday-deadline/623118/"
+          "outlet": "France 24",
+          "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+        },
+        {
+          "outlet": "The National",
+          "title": "Israel says it killed Hamas military wing chief in Gaza city strike",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+          "url": "https://www.deccanherald.com/west-asia/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike-4244109"
         }
       ]
     },
     {
-      "title": "Also Notable: Gambia and Waltz",
-      "icon": "🗳️",
-      "summary": "Gambia votes as Barrow seeks third term; Trump names Waltz press secretary",
+      "title": "Gulf: New Offensive, More Tanker Claims",
+      "icon": "🛢️",
+      "summary": "Saudi coalition launches Houthi operation; Iran claims five tanker blasts; Doha talks",
       "paragraphs": [
         {
-          "heading": "Gambia",
-          "body": "US News and TimesLive, carrying Reuters, reported Gambians voted Saturday as incumbent Adama Barrow seeks a third term. IOL reported the vote, and the Washington Post reported Gambians cast ballots with marbles. Results are expected after counting. [[TAG:info:vote]]"
+          "heading": "Yemen",
+          "body": "Gulf News, The Express Tribune and Arab News reported the Saudi-led coalition launched a decisive military response against the Houthis following attacks on civilians and civilian sites in Saudi Arabia. TRT World reported the coalition said it thwarted Houthi attacks before launching the operation. Reports said the Houthis threatened to strike targets in Riyadh; Houthi claims of dozens of coalition strikes are unverified. [[TAG:danger:escalation]]"
         },
         {
-          "heading": "Washington",
-          "body": "CBS News, France 24 and the Hollywood Reporter reported Trump named UN Ambassador Mike Waltz as White House press secretary. Reports said he will start in January. [[TAG:info:appointment]]"
+          "heading": "Hormuz and Doha",
+          "body": "Times of Israel and Geo reported Iran's Revolutionary Guards claimed five oil tankers exploded and caught fire east of the Strait of Hormuz; the ships were not named and the cause was not given. i24NEWS and Yeni Safak reported Foreign Minister Araghchi said Iran has opened talks with Gulf states on a new regional security framework, and Yeni Safak reported he met Saudi Foreign Minister Prince Faisal bin Farhan at the Doha Forum. [[TAG:warning:mixed signals]]"
         }
       ],
-      "sources": "US News, TimesLive, IOL, Washington Post, CBS News, France 24, Hollywood Reporter",
+      "sources": "Gulf News, The Express Tribune, Arab News, TRT World, Times of Israel, Geo, i24NEWS, Yeni Safak",
       "citations": [
         {
-          "outlet": "US News",
-          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+          "outlet": "Gulf News",
+          "title": "Saudi-led coalition launches decisive military response against Houthis following attacks on civilians",
+          "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-launches-decisive-military-response-against-houthis-1.500772666"
         },
         {
-          "outlet": "TimesLive",
-          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+          "outlet": "The Express Tribune",
+          "title": "Saudi-led coalition launches 'decisive military response' against Houthis",
+          "url": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis"
         },
         {
-          "outlet": "IOL",
-          "title": "Gambians vote in presidential poll as incumbent seeks third term",
-          "url": "https://iol.co.za/news/africa/2026-12-05-gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/"
+          "outlet": "Arab News",
+          "title": "Coalition launches military operation against Houthis amid escalating hostilities",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302"
         },
         {
-          "outlet": "Washington Post",
-          "title": "Gambians prepare to vote with marbles as president seeks a third term",
-          "url": "https://www.washingtonpost.com/world/2026/12/02/gambia-election-president-barrow/e6cd05ac-ee3f-11f1-9a60-dca748881cec_story.html"
+          "outlet": "TRT World",
+          "title": "Saudi-led coalition launches 'decisive military response' after thwarting Houthi attacks",
+          "url": "https://www.trtworld.com/article/eb952a59c22d"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz as Araghchi meets Saudi FM",
+          "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm"
+        },
+        {
+          "outlet": "Geo",
+          "title": "Five tankers reportedly explode near Hormuz amid separate attacks on vessels off UAE",
+          "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+        },
+        {
+          "outlet": "i24NEWS",
+          "title": "Iran says it has opened talks with Gulf states on regional security",
+          "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-says-it-has-opened-talks-with-gulf-states-on-regional-security"
+        },
+        {
+          "outlet": "Yeni Safak",
+          "title": "Saudi and Iranian foreign ministers meet on Doha Forum sidelines",
+          "url": "https://en.yenisafak.com/world/saudi-and-iranian-foreign-ministers-meet-on-doha-forum-sidelines-3726356"
+        }
+      ]
+    },
+    {
+      "title": "Pakistan: Reko Diq Siege Ends",
+      "icon": "🧭",
+      "summary": "Eight hostages and seven attackers killed; Barrick suspends mine operations",
+      "paragraphs": [
+        {
+          "heading": "The Siege",
+          "body": "The Express Tribune reported eight people were killed, seven attackers were killed and more than 1,000 employees were rescued as the Reko Diq operation concluded. ABC News, carrying AP, reported Barrick suspended operations at the project after militants killed eight hostages. Particle reported Pakistan's army said it ended the siege. Reports differed on the victims' nationalities, including how many were Australian. [[TAG:danger:hostages]]"
+        }
+      ],
+      "sources": "The Express Tribune, ABC News, Particle",
+      "citations": [
+        {
+          "outlet": "The Express Tribune",
+          "title": "8 people killed, 7 terrorists neutralised, over 1,000 employees rescued as Reko Diq operation concludes",
+          "url": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+          "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+        },
+        {
+          "outlet": "Particle",
+          "title": "Pakistan Army Says It Ended Reko Diq Hostage Siege as Separatists and Several Workers Were Killed",
+          "url": "https://particle.news/story/pakistan-army-says-it-ended-reko-diq-hostage-siege-as-separatists-and-several-workers-were-killed"
+        }
+      ]
+    },
+    {
+      "title": "Europe and Lebanon",
+      "icon": "⚡",
+      "summary": "EU says Russian strikes may be war crimes; grenades injure police at Beirut protest",
+      "paragraphs": [
+        {
+          "heading": "Ukraine",
+          "body": "News Minimalist, Pollar and Daily Digest reported the EU said recent Russian strikes on Ukrainian civilian targets may constitute war crimes. Reports said EU foreign policy chief Kaja Kallas called the strikes indiscriminate and deliberate. Casualty counts from the latest strikes vary between reports. [[TAG:danger:war crimes]]"
+        },
+        {
+          "heading": "Lebanon",
+          "body": "Anadolu reported 29 Lebanese security personnel were injured in a grenade attack on riot police in Beirut. The National reported President Joseph Aoun urged restraint as Hezbollah supporters kept up protests, and JBizNews reported more than 80 soldiers and security personnel were injured overall. Injury totals differ between reports. [[TAG:warning:unrest]]"
+        }
+      ],
+      "sources": "News Minimalist, Pollar, Daily Digest, Anadolu, The National, JBizNews",
+      "citations": [
+        {
+          "outlet": "News Minimalist",
+          "title": "EU calls Russian strikes on Ukraine potential war crimes as four killed",
+          "url": "https://www.newsminimalist.com/articles/eu-calls-russian-strikes-on-ukraine-potential-war-crimes-as-four-killed-648fb4b8"
+        },
+        {
+          "outlet": "Pollar",
+          "title": "EU calls Russian strikes on civilians possible war crimes",
+          "url": "https://pollar.news/en/event/eu-russian-strikes-on-civilians"
+        },
+        {
+          "outlet": "Daily Digest",
+          "title": "EU says latest Russian strikes in Ukraine may constitute war crimes",
+          "url": "https://dailydigest.com/story/recent-russia-attacks-on-ukraine-could-be-war-crimes-says-eu-927051"
+        },
+        {
+          "outlet": "Anadolu",
+          "title": "29 Lebanese security personnel injured in grenade attack on riot police in Beirut",
+          "url": "https://www.aa.com.tr/en/middle-east/29-lebanese-security-personnel-injured-in-grenade-attack-on-riot-police-in-beirut/4149207"
+        },
+        {
+          "outlet": "The National",
+          "title": "Lebanon's Aoun urges restraint as Hezbollah supporters persist with protests",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/lebanons-aoun-urges-restraint-as-hezbollah-supporters-persist-with-protests/"
+        },
+        {
+          "outlet": "JBizNews",
+          "title": "Over 80 Lebanese Soldiers and Security Personnel Injured as Hezbollah Protests Turn Violent; Grenades Thrown at Riot Police",
+          "url": "https://jbiznews.com/over-80-lebanese-soldiers-and-security-personnel-injured-as-hezbollah-protests-turn-violent-grenades-thrown-at-riot-police/"
+        }
+      ]
+    },
+    {
+      "title": "US: Fed Week, Execution, Bolton",
+      "icon": "🏛️",
+      "summary": "Fed expected to hike Wednesday; Nidal Hasan executed; Bolton gets six months",
+      "paragraphs": [
+        {
+          "heading": "Fed",
+          "body": "CNBC reported next week's Fed meeting and inflation data could be the year's last major market catalysts. Chase and Admiral Markets previewed the December 8–9 meeting, with Chase examining whether the Fed could deliver a half-point hike. Reports said markets price about a 97% chance of a quarter-point increase, with November CPI due Thursday. [[TAG:warning:rate hike]]"
+        },
+        {
+          "heading": "Courts",
+          "body": "Al Jazeera, Military Times and NBC News reported the US Army executed Fort Hood gunman Nidal Hasan by firing squad at the base where he killed 13 people in 2009. NPR, CBS News and ABC News reported former national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. [[TAG:info:justice]]"
+        }
+      ],
+      "sources": "CNBC, Chase, Admiral Markets, Al Jazeera, Military Times, NBC News, NPR, CBS News, ABC News",
+      "citations": [
+        {
+          "outlet": "CNBC",
+          "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+          "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
+        },
+        {
+          "outlet": "Chase",
+          "title": "Will the Fed 'Shock People' With a 50-Basis-Point Hike at Its December 2026 Meeting?",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+        },
+        {
+          "outlet": "Admiral Markets",
+          "title": "Next Fed Meeting: December 8–9, 2026",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+        },
+        {
+          "outlet": "Military Times",
+          "title": "Nidal Hasan executed by firing squad at Fort Hood",
+          "url": "https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
+        },
+        {
+          "outlet": "NPR",
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
         },
         {
           "outlet": "CBS News",
-          "title": "Trump names Mike Waltz as White House press secretary",
-          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+          "title": "John Bolton sentenced to 6 months in prison and supervised release for retaining classified info for a book",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
         },
+        {
+          "outlet": "ABC News",
+          "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry'",
+          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
+        }
+      ]
+    },
+    {
+      "title": "Africa: Gambia Counts",
+      "icon": "🗳️",
+      "summary": "Barrow leads early count in bid for third term; official result due",
+      "paragraphs": [
+        {
+          "heading": "Gambia",
+          "body": "3News reported President Adama Barrow leads as the electoral commission declared eight of 53 constituencies, and The Gambia Journal reported he took an early lead. Nglobenews reported he leads the early count in his bid for a third term, and Poliwave's live tracker showed him at 50.3% to Ousainou Darboe's 33.5% with part of the vote counted. Early tallies differ, and only the commission can declare a winner. [[TAG:info:early count]]"
+        }
+      ],
+      "sources": "3News, The Gambia Journal, Nglobenews, Poliwave",
+      "citations": [
+        {
+          "outlet": "3News",
+          "title": "Barrow leads as Gambia's IEC declares 8 of 53 constituencies",
+          "url": "https://3news.com/news/world/gambia-presidential-election-barrow-results"
+        },
+        {
+          "outlet": "The Gambia Journal",
+          "title": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies",
+          "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/"
+        },
+        {
+          "outlet": "Nglobenews",
+          "title": "Gambia Votes: Barrow Leads Early Count in Bid for Third Term",
+          "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
+        },
+        {
+          "outlet": "Poliwave",
+          "title": "Gambia Presidential Election 2026 Live: Adama Barrow 50.3%, Ousainou Darboe 33.5%",
+          "url": "https://www.poliwave.com/gm/live/presidential-election-2026"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Bondi and Seoul",
+      "icon": "🌍",
+      "summary": "Thousands mark Bondi attack anniversary; Yoon's sentence cut on appeal",
+      "paragraphs": [
+        {
+          "heading": "Australia",
+          "body": "France 24 and the Irish Times reported thousands gathered at Sydney's Bondi Beach to mark the anniversary of the deadly antisemitic attack at a Hanukkah celebration, and France 24 reported police arrested a man ahead of the event. Times of Israel reported thousands of lights illuminated the beach. Reported death tolls from the attack differ between 15 and 16. [[TAG:info:remembrance]]"
+        },
+        {
+          "heading": "South Korea",
+          "body": "The Star's regional roundup reported a court reduced former President Yoon Suk Yeol's prison sentence to 23 years on appeal. [[TAG:info:courts]]"
+        }
+      ],
+      "sources": "France 24, Irish Times, Times of Israel, The Star",
+      "citations": [
         {
           "outlet": "France 24",
-          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
-          "url": "https://www.france24.com/en/live-news/20261205-trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+          "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+          "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
         },
         {
-          "outlet": "Hollywood Reporter",
-          "title": "Trump Names Mike Waltz New White House Press Secretary",
-          "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/"
+          "outlet": "Irish Times",
+          "title": "Sydney’s Jewish community gathers to mark one-year anniversary of Bondi beach attack",
+          "url": "https://www.irishtimes.com/world/australia/2026/12/06/sydneys-jewish-community-gathers-to-mark-one-year-anniversary-of-bondi-beach-attack/"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Thousands of lights illuminate Bondi Beach on 1st anniversary of Hanukkah terror attack",
+          "url": "https://www.timesofisrael.com/thousands-of-lights-illuminate-bondi-beach-on-1st-anniversary-of-hanukkah-terror-attack/"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Asean News Headlines at 10pm on Friday (Dec 4, 2026)",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-friday-dec-4-2026"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "November jobs report results December 4 2026 payrolls unemployment",
+      "query": "world news December 6 2026",
       "results": [
         {
-          "title": "December 2026 US Jobs Report",
-          "url": "https://www.staffingindustry.com/research/research-reports/americas/december-2026-us-jobs-report"
+          "title": "Morning Briefing: Dec. 6, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"
         },
-        {
-          "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts",
-          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
-        },
-        {
-          "title": "November Jobs Report Expected to Show Slower, Steady Hiring",
-          "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
-        },
-        {
-          "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4% - FINCHANNEL",
-          "url": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/"
-        },
-        {
-          "title": "November Jobs Report: US Lost 6,000 Jobs, Unemployment Dips to 4.0%",
-          "url": "https://aroundprague.cz/en/news/us/november-jobs-report-us-lost-6-000-jobs-unemployment-dips-to-4-0"
-        },
-        {
-          "title": "U.S. job growth loses momentum in November 2026",
-          "url": "https://quickmarketnews.com/news/us-jobs-report-november-2026"
-        },
-        {
-          "title": "US jobs report for November: payrolls fell 6,000, unemployment eased to 4.0%, and what it means for the Fed's 9 December decision and for India",
-          "url": "https://www.fistotex.com/blog/us-jobs-report-november-2026-payrolls-fall-6000-unemployment-4-percent-fed-9-december-india-explained"
-        },
-        {
-          "title": "U.S. Payrolls Dip by 6,000 in November 2026",
-          "url": "https://usreporter.com/us-payrolls-november-2026-jobs-report/"
-        },
-        {
-          "title": "Dec. Payrolls: A Happy Ending of 2024",
-          "url": "https://janjjgroen.substack.com/p/dec-payrolls-a-happy-ending-of-2024"
-        }
-      ]
-    },
-    {
-      "query": "Wall Street stocks close December 4 2026 week",
-      "results": [
-        {
-          "title": "Wall Street Ends Mixed as Cybersecurity Stocks Surge",
-          "url": "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/"
-        },
-        {
-          "title": "US Stock Market Today, December 4: Dow Jones Falls 100 Poin… — The Open Press",
-          "url": "https://theopenpress.in/article/us-stock-market-today-december-4-2026"
-        },
-        {
-          "title": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
-        },
-        {
-          "title": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81%",
-          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
-        },
-        {
-          "title": "How major US stock indexes fared Friday 12/4/2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
-        },
-        {
-          "title": "Markets on December 4, 2026: Stocks fall, 10-year yield down 5 bp; S&P 500 down 0.0% for the week - Globicus",
-          "url": "https://globicus.com/daily-markets-2026-12-04/"
-        },
-        {
-          "title": "Stock Market Closing Report",
-          "url": "https://www.stl.news/stock-market-closing-report-december-4-2026/"
-        },
-        {
-          "title": "Closing Tape — 2026-12-04",
-          "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04"
-        },
-        {
-          "title": "Market Digest — Friday, December 4, 2026",
-          "url": "https://stockmarketwatch.com/digest/2026-12-04"
-        }
-      ]
-    },
-    {
-      "query": "world news December 5 2026",
-      "results": [
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning"
+        },
+        {
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-5th-110015156.html"
-        },
-        {
-          "title": "The Daily Briefing, December 5, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-05"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=19"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-6th-110015295.html"
         },
         {
           "title": "world news",
@@ -500,565 +383,655 @@
           "url": "https://larrys.substack.com/p/todays-news-december-5-6-2024"
         },
         {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=17"
+          "title": "top stories",
+          "url": "https://www.euronews.com/tag/top-stories?p=14"
         },
         {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=18"
+          "title": "Latest news bulletin",
+          "url": "https://kiosknews.app/article/0a278294d5419d08"
         },
         {
           "title": "world news",
           "url": "https://www.euronews.com/tag/world-news?p=16"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=7"
         }
       ]
     },
     {
-      "query": "Eisenkot government confidence vote Knesset December 2026 deadline",
+      "query": "Eisenkot government Knesset sworn in or extension December 6 2026",
       "results": [
         {
-          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
-          "url": "https://tribune.com.pk/story/2643724/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag"
+          "title": "Naftali Bennett says Gadi Eisenkot prefers minority government, never really wanted unity",
+          "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-917205"
         },
         {
-          "title": "Yashar's Gadi Eisenkot vows to form Israeli government without delays",
-          "url": "https://www.jpost.com/israel-election-2026/article-915594"
+          "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/06/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/"
         },
         {
-          "title": "How Israel Will Choose Its Next Prime Minister, Explained",
-          "url": "https://time.com/article/2026/11/10/how-israel-will-choose-its-next-prime-minister-explained/"
+          "title": "Eisenkot Set to Announce Government Sunday, Eyes Monday Swearing-in - Israel Political News",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-set-to-announce-government-sunday-eyes-monday-swearing-in/000001a2-4a64-df29-afbb-7fed9a7d0000"
         },
         {
-          "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+          "title": "Israel's Eisenkot races to form government as Sunday deadline looms - France 24",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
         },
         {
-          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
-          "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
         },
         {
-          "title": "Eisenkot's Yashar party plans minority government vote before December 6 if coalition talks fail",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915581"
+          "title": "Eisenkot Sees Through Netanyahu's Last-Ditch Bid to Cling to Power - Israel Political News",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-sees-through-netanyahus-lies-and-intends-to-form-a-government/000001a2-47fd-d919-afbb-d7fffcf00000"
         },
         {
-          "title": "Israel government talks: Eisenkot's Sunday deadline",
-          "url": "https://www.dnpindia.in/world/israel-government-talks-eisenkot-sunday-deadline/623118/"
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
         },
         {
-          "title": "2026 Israeli legislative election",
-          "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+          "title": "Eisenkot has until midnight to form new Israeli government, unseat Netanyahu",
+          "url": "https://www.dtnext.in/news/world/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu"
         },
         {
-          "title": "Knesset",
-          "url": "https://en.wikipedia.org/wiki/Knesset"
+          "title": "Yashar (political party)",
+          "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)"
         }
       ]
     },
     {
-      "query": "US F-16 down Strait of Hormuz pilot rescued December 2026",
+      "query": "Gambia election results Barrow December 2026",
       "results": [
-        {
-          "title": "F-16 went down in Strait of Hormuz, pilot rescued by drone boat: Sources - ABC7 Los Angeles",
-          "url": "https://abc7.com/story/16-went-down-strait-hormuz-pilot-rescued-drone-boat-sources/20119396/"
-        },
-        {
-          "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
-          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
-        },
-        {
-          "title": "F-16 downed near Strait of Hormuz, pilot rescued",
-          "url": "https://www.yahoo.com/news/world/articles/f-16-downed-near-strait-231935684.html"
-        },
-        {
-          "title": "Pilot rescued using sea drones after US F-16 fighter jet ‘shot down’ in Strait of Hormuz",
-          "url": "https://www.yahoo.com/news/us/articles/pilot-rescued-using-sea-drones-065807629.html"
-        },
-        {
-          "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz - CBS News",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-        },
-        {
-          "title": "US officials investigating cause of F-16 crash over Strait of Hormuz - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
-        },
-        {
-          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
-        },
-        {
-          "title": "U.S. F-16 fighter jet goes down near Strait of Hormuz; pilot rescued, source says",
-          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/"
-        },
-        {
-          "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
-          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
-        }
-      ]
-    },
-    {
-      "query": "Reko Diq mine attack hostages Balochistan December 2026",
-      "results": [
-        {
-          "title": "Arab News",
-          "url": "https://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"
-        },
-        {
-          "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/barrick-b-reports-attack-at-pakistan-s-reko-diq-copper-mine"
-        },
-        {
-          "title": "TRT World - Hostage situation underway as BLA terror group attacks Reko Diq project in Pakistan's Balochistan",
-          "url": "https://www.trtworld.com/article/24d30bab2c94"
-        },
-        {
-          "title": "Militants take at least 30 hostage in attack on Pakistan’s Reko Diq mining project",
-          "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052"
-        },
-        {
-          "title": "Baloch Militants Storm Pakistan’s Biggest Gold Mine, Kill 5 Workers and Take Foreigners, Including Australians, Hostage as Rescue Operation Begins",
-          "url": "https://www.newsx.com/world/baloch-militants-storm-pakistans-biggest-gold-mine-kill-5-workers-and-take-foreigners-including-australians-hostage-as-rescue-operation-begins-297190/"
-        },
-        {
-          "title": "gunmen in southwest pakistan kill 21 miners injure 6 others ahead of major security summit",
-          "url": "https://www.pbs.org/newshour/world/gunmen-in-southwest-pakistan-kill-21-miners-injure-6-others-ahead-of-major-security-summit"
-        },
-        {
-          "title": "Pakistani insurgents attack a train carrying hundreds of people and take hostages",
-          "url": "https://www.yahoo.com/news/insurgents-open-fire-passenger-train-105208516.html"
-        },
-        {
-          "title": "gunmen kill miners southwest pakistan asian security summit",
-          "url": "https://www.npr.org/2024/10/11/g-s1-27670/gunmen-kill-miners-southwest-pakistan-asian-security-summit"
-        },
-        {
-          "title": "Add Tribune As Your Trusted Source",
-          "url": "https://www.tribuneindia.com/news/world/major-attack-on-pakistani-forces-in-nokundi-as-suicide-bomber-breaches-fc-camp-blf-issues-claim/amp"
-        }
-      ]
-    },
-    {
-      "query": "Russia nuclear research centre explosion munitions five killed December 2026",
-      "results": [
-        {
-          "title": "Blast inside Russia’s main nuclear research centre kills 5",
-          "url": "https://www.cp24.com/news/world/2026/12/04/blast-inside-russias-main-nuclear-research-centre-kills-5/"
-        },
-        {
-          "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-          "url": "https://www.irishtimes.com/world/europe/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-centre-officials-say/"
-        },
-        {
-          "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
-        },
-        {
-          "title": "Five Killed In Gunpowder Explosion at Russian Nuclear Weapons Center",
-          "url": "https://www.breitbart.com/national-security/2026/12/04/russian-nuclear-weapons-center-reports-spontaneous-deadly-gunpowder-explosion/"
-        },
-        {
-          "title": "Moscow, August 12",
-          "url": "https://www.tribuneindia.com/news/archive/world/russian-nuclear-engineers-killed-by-rocket-explosion-buried-816945"
-        },
-        {
-          "title": "Russia says small nuclear reactor blew up in deadly accident",
-          "url": "https://gulfnews.com/world/europe/russia-says-small-nuclear-reactor-blew-up-in-deadly-accident-1.1565611854731"
-        },
-        {
-          "title": "Print Print    Close Close",
-          "url": "https://noticias.foxnews.com/world/russia-nuclear-agency-missile-test-explosion-5-dead.print"
-        },
-        {
-          "title": "russia radiation nuclear cruise missile accident evacuation",
-          "url": "https://noticias.foxnews.com/world/russia-radiation-nuclear-cruise-missile-accident-evacuation"
-        },
-        {
-          "title": "Five nuclear engineers buried after rocket explosion",
-          "url": "https://www.pressreader.com/jamaica/jamaica-gleaner/20190813/281767040859742"
-        }
-      ]
-    },
-    {
-      "query": "China tunnel fire 26 killed December 2026",
-      "results": [
-        {
-          "title": "Fire in Chinese traffic tunnel kills 26 people, CCTV reports - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
-        },
-        {
-          "title": "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades - CBS News",
-          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
-        },
-        {
-          "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
-        },
-        {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/04/china-tunnel-fire-fujian/222069e0-f04e-11f1-9a60-dca748881cec_story.html"
-        },
-        {
-          "title": "Deadly tunnel fire in China leaves 26 dead",
-          "url": "https://news.az/news/deadly-tunnel-fire-in-china-leaves-26-dead"
-        },
-        {
-          "title": "26 Dead In China Bar Fire",
-          "url": "https://www.cbsnews.com/news/26-dead-in-china-bar-fire-25-12-2005/"
-        },
-        {
-          "title": "26 killed in chinese coal company office fire 562893",
-          "url": "https://www.tribuneindia.com/news/world/26-killed-in-chinese-coal-company-office-fire-562893"
-        },
-        {
-          "title": "local officials say 26 killed 28 injured in china bus fire",
-          "url": "https://www.foxnews.com/world/local-officials-say-26-killed-28-injured-in-china-bus-fire"
-        },
-        {
-          "title": "26 dead dozens hospitalised in china building fire state media 1.1700110185384",
-          "url": "https://gulfnews.com/world/asia/26-dead-dozens-hospitalised-in-china-building-fire-state-media-1.1700110185384"
-        }
-      ]
-    },
-    {
-      "query": "Fed rate hike odds after jobs report December 4 2026",
-      "results": [
-        {
-          "title": "There's Now a 100% Chance of a Fed Rate Hike in December -- but That's Not the Worst News for Wall Street",
-          "url": "https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/"
-        },
-        {
-          "title": "Fed rate hike still in play despite disappointing jobs data",
-          "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
-        },
-        {
-          "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report - 24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/"
-        },
-        {
-          "title": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News",
-          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
-        },
-        {
-          "title": "Fed December rate decision hinges on November jobs report - TheStreet",
-          "url": "https://www.thestreet.com/fed/fed-december-interest-rate-decision-november-jobs-report"
-        },
-        {
-          "title": "Jobs Growth Sputters, but Fed Hike Still Expected",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-        },
-        {
-          "title": "Will Weak US Jobs Data Force the Fed to Rethink Its Rate Hike Plan?",
-          "url": "https://www.coingabbar.com/en/us-jobs-data-fed-rate-decision-crypto-market-crash"
-        },
-        {
-          "title": "Fed likely to raise rates",
-          "url": "https://thedailyscout.com/s/F4_UjWUSMV8"
-        },
-        {
-          "title": "US Jobs Knowledge Shock: Will the Fed Rethink Its Hike? - Crypto World Headline",
-          "url": "https://cryptoworldheadline.com/us-jobs-knowledge-shock-will-the-fed-rethink-its-hike/"
-        }
-      ]
-    },
-    {
-      "query": "Ukraine Russia December 4 2026",
-      "results": [
-        {
-          "title": "Ukraine News Today",
-          "url": "https://en.wikipedia.org/wiki/Ukraine_News_Today"
-        },
-        {
-          "title": "Ukrainian National News",
-          "url": "https://en.wikipedia.org/wiki/Ukrainian_National_News"
-        },
-        {
-          "title": "Ukraine-Russia: Latest news about the invasion and conflict - CBS News",
-          "url": "https://www.cbsnews.com/ukraine-crisis/"
-        },
-        {
-          "title": "Ukraine News Today Live",
-          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine"
-        },
-        {
-          "title": "Ukraine News Today Live",
-          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine?type=ts"
-        },
-        {
-          "title": "Ukraine war live map: front line and news today",
-          "url": "https://liveuamap.com/"
-        },
-        {
-          "title": "Ukraine News Today Live",
-          "url": "https://www.newsnow.com/us/World/Europe/Eastern+Europe/Ukraine"
-        },
-        {
-          "title": "Full Episode",
-          "url": "https://www.pbs.org/newshour/tag/ukraine/page/52"
-        },
-        {
-          "title": "www.pbs.org",
-          "url": "https://www.pbs.org/newshour/classroom/tag/russia?page=4"
-        }
-      ]
-    },
-    {
-      "query": "OECD economic outlook December 2026 global growth forecast",
-      "results": [
-        {
-          "title": "OECD raises its 2026 global growth forecast from 2.9% to 3.2%",
-          "url": "https://stockanalysis.com/news/oecd-raises-global-growth-forecast-december-2026/"
-        },
-        {
-          "title": "OECD Economic Outlook, Volume 2026 Issue 2",
-          "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
-        },
-        {
-          "title": "OECD raises 2026 global growth forecast to 3.2% as economic buffers thin and AI risks grow",
-          "url": "https://jen.jiji.com/partners/nation/20261205NATION-40074292/"
-        },
-        {
-          "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
-          "url": "https://finance.yahoo.com/economy/articles/oecd-raises-2026-global-gdp-115354024.html"
-        },
-        {
-          "title": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
-          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
-        },
-        {
-          "title": "OECD Raises Growth Forecasts, Flags AI Risks",
-          "url": "https://www.briefs.co/news/oecd-lifts-growth-outlook-but-flags-thinner-shock-absorbers/"
-        },
-        {
-          "title": "OECD Economic Outlook lifts 2026 growth forecast to 3.2%",
-          "url": "https://turkishpost.com.tr/en/2026/12/04/oecd-economic-outlook-global-growth/"
-        },
-        {
-          "title": "OECD Economic Outlook Raises Global Growth to 3.2% for 2026",
-          "url": "https://marketintellabs.com/research/oecd-economic-outlook-global-growth"
-        },
-        {
-          "title": "OECD Raises 2026 Global Growth Forecast to 3.2%",
-          "url": "https://wisevoter.com/world/2026/12/04/oecd-raises-2026-global-growth-forecast"
-        }
-      ]
-    },
-    {
-      "query": "Gambia presidential election December 5 2026 Barrow",
-      "results": [
-        {
-          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
-        },
         {
           "title": "2026 Gambian presidential election",
           "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+        },
+        {
+          "title": "Mama Kandeh",
+          "url": "https://en.wikipedia.org/wiki/Mama_Kandeh"
         },
         {
           "title": "Adama Barrow",
           "url": "https://en.wikipedia.org/wiki/Adama_Barrow"
         },
         {
-          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+          "title": "Barrow leads as Gambia's IEC declares 8 of 53 constituencies",
+          "url": "https://3news.com/news/world/gambia-presidential-election-barrow-results"
         },
         {
-          "title": "Gambians prepare to vote with marbles as president seeks a third term - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/02/gambia-election-president-barrow/e6cd05ac-ee3f-11f1-9a60-dca748881cec_story.html"
+          "title": "Gambia Presidential Election 2026 Live: Adama Barrow 50.3%, Ousainou Darboe 33.5%",
+          "url": "https://www.poliwave.com/gm/live/presidential-election-2026"
         },
         {
-          "title": "The Gambia votes for new president with incumbent Barrow leading in polls - Yahoo News Canada",
-          "url": "https://ca.news.yahoo.com/gambia-votes-president-incumbent-barrow-080158323.html"
+          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
         },
         {
-          "title": "Gambians vote in presidential poll as incumbent seeks third term",
-          "url": "https://iol.co.za/news/africa/2026-12-05-gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/"
+          "title": "Gambia election: Barrow leads in nine constituencies · AFREEQUE",
+          "url": "https://afreeque.com/en/news/gambia-election-barrow-leads-in-nine-constituencies"
         },
         {
-          "title": "Ousainou Darboe",
-          "url": "https://en.wikipedia.org/wiki/Ousainou_Darboe"
+          "title": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies",
+          "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/"
         },
         {
-          "title": "2021 Gambian presidential election",
-          "url": "https://en.wikipedia.org/wiki/2021_Gambian_presidential_election"
-        },
-        {
-          "title": "Mai Fatty",
-          "url": "https://en.wikipedia.org/wiki/Mai_Fatty"
+          "title": "Gambia Votes: Barrow Leads Early Count in Bid for Third Term｜N環球",
+          "url": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
         }
       ]
     },
     {
-      "query": "Nvidia shares fall OpenAI revenue report December 4 2026",
+      "query": "Reko Diq hostages update December 6 2026",
       "results": [
         {
-          "title": "Nvidia Shares Fall More Than 3% as OpenAI Revenue Concerns Renew Scrutiny of AI Investment Returns",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-more-3-114612563.html"
+          "title": "8 people killed, 7 terrorists neutralised, over 1,000 employees rescued as Reko Diq operation concludes",
+          "url": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti"
         },
         {
-          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+          "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - ABC News",
+          "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
         },
         {
-          "title": "Nvidia stock drops amid renewed AI trade jitters",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html"
+          "title": "Particle: Pakistan Army Says It Ended Reko Diq Hostage Siege as Separatists and Several Workers Were Killed",
+          "url": "https://particle.news/story/pakistan-army-says-it-ended-reko-diq-hostage-siege-as-separatists-and-several-workers-were-killed"
         },
         {
-          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+          "title": "Barrick Suspends Reko Diq Mine Operations After Militants Kill Eight Hostages in Pakistan - World Today News",
+          "url": "https://www.world-today-news.com/barrick-suspends-reko-diq-mine-operations-after-militants-kill-eight-hostages-in-pakistan/"
         },
         {
-          "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
-          "url": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"
+          "title": "Militants Kill 8 Hostages at Barrick's Reko Diq Mine in Pakistan",
+          "url": "https://monitor-the-situation.com/india/militants-kill-8-hostages-at-d728e3fa"
         },
         {
-          "title": "S&P 500 falls as Nvidia tumbles and OpenAI revenue report weighs on AI stocks",
-          "url": "https://www.dimsumdaily.hk/sp-500-falls-as-nvidia-tumbles-and-openai-revenue-report-weighs-on-ai-stocks%EF%BF%BC/"
+          "title": "Reko Diq case",
+          "url": "https://en.wikipedia.org/wiki/Reko_Diq_case"
         },
         {
-          "title": "Nvidia shares slide as OpenAI growth worries and a late filing rattle investors",
-          "url": "https://cryptobriefing.com/nvidia-shares-slide-openai-growth-concerns/"
+          "title": "Officials Confirm Eight Hostages Killed at Pakistan's Reko Diq Mine - News Usa Today",
+          "url": "https://news-usa.today/officials-confirm-eight-hostages-killed-at-pakistans-reko-diq-mine/"
         },
         {
-          "title": "Nvidia 10-Q Delay & OpenAI Stall Trigger Nasdaq AI Rout",
-          "url": "https://www.veltanews.com/business/nvidia-10q-delay-openai-revenue-stall-nasdaq-selloff-2026"
+          "title": "Barrick Suspends Reko Diq Operations After 8 Killed by Militants - World Today Journal",
+          "url": "https://world-today-journal.com/barrick-suspends-reko-diq-operations-after-8-killed-by-militants/"
         },
         {
-          "title": "Nvidia Shares Fall After OpenAI Trails Quarterly Revenue Target · Clash Report",
-          "url": "https://clashreport.com/world/articles/nvidia-shares-tumble-openai-revenue-r5t6ep9m4ve"
+          "title": "Amina Ali",
+          "url": "https://en.wikipedia.org/wiki/Amina_Ali"
         }
       ]
     },
     {
-      "query": "Germany summons Russian ambassador missiles Ukraine December 2026",
+      "query": "Israel kills head of Hamas armed wing Gaza strike December 2026",
       "results": [
         {
-          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
-          "url": "https://www.france24.com/en/live-news/20261203-berlin-summons-russian-envoy-after-strike-damages-kyiv-embassy"
+          "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike - France 24",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
         },
         {
-          "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
-          "url": "https://www.thelocal.de/20261204/berlin-summons-russian-envoy-and-announces-new-missile-supply-to-kyiv"
+          "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+          "url": "https://www.deccanherald.com/west-asia/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike-4244109"
         },
         {
-          "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine - Yahoo News Australia",
-          "url": "https://au.news.yahoo.com/berlin-summons-russian-envoy-pledges-204738898.html"
+          "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike",
+          "url": "https://www.yahoo.com/news/articles/israeli-military-says-chief-hamas-083251494.html"
         },
         {
-          "title": "Germany summons Russian ambassador after Kyiv drone strike kills musician",
-          "url": "https://www.newsbytesapp.com/news/world/germany-summons-russian-ambassador-after-kyiv-drone-strike-kills-musician/tldr"
+          "title": "Israel says it killed Hamas military wing chief in Gaza city strike",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/"
         },
         {
-          "title": "Germany summons Russian ambassador following Russian strikes on Kyiv that damaged German Embassy",
-          "url": "https://en.interfax.com.ua/news/general/1246922.html"
+          "title": "Israel kills Hamas military chief in Gaza",
+          "url": "https://www.yahoo.com/news/world/articles/israel-kills-hamas-military-chief-094319760.html"
         },
         {
-          "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine",
-          "url": "https://khanlist.com/story/berlin-summons-russian-envoy-and-pledges-more-missiles-to-1097186c"
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.yahoo.com/news/world/articles/hamas-military-chief-killed-overnight-081400004.html"
         },
         {
-          "title": "Germany to Supply Ukraine with IRIS-T Missiles After Drone Strike Damages Kyiv Embassy",
-          "url": "https://tldrdailynews.com/news/world/world/germany-to-supply-ukraine-with-iris-t-missiles-after-drone-strike-damages-kyiv-embassy-oohenqm8iu"
+          "title": "Israeli air strike kills senior Hamas armed commander Ayman Nofal in Gaza",
+          "url": "https://news.yahoo.com/israeli-air-strike-kills-senior-133307899.html?fr=sycsrp_catchall"
         },
         {
-          "title": "German Foreign Office Summons Russian Ambassador After Kyiv Strike - Archynewsy",
-          "url": "https://www.archynewsy.com/german-foreign-office-summons-russian-ambassador-after-kyiv-strike/"
+          "title": "Deadly day along Israeli-Gaza border, after Israel kills Hamas military chief",
+          "url": "https://www.nbcnews.com/news/photo/deadly-day-along-israeli-gaza-border-after-israel-kills-hamas-flna1c7077076"
         },
         {
-          "title": "German government rejects that ambassador was summoned following leaked tape on supporting Ukraine",
-          "url": "https://www.pressreader.com/france/euronews-english-edition/20240305/281517936075924"
+          "title": "israel kills hamas military chief 7 others airstrike campaign officials flna1c7061296",
+          "url": "https://www.nbcnews.com/news/world/israel-kills-hamas-military-chief-7-others-airstrike-campaign-officials-flna1c7061296"
         }
       ]
     },
     {
-      "query": "Mike Waltz White House press secretary named December 2026",
+      "query": "Saudi coalition military operation Houthis December 5 2026",
       "results": [
         {
-          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-names-un-ambassador-mike-105324062.html"
+          "title": "Saudi-led coalition launches decisive military response against Houthis following attacks on civilians",
+          "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-launches-decisive-military-response-against-houthis-1.500772666"
         },
         {
-          "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
-          "url": "https://www.france24.com/en/live-news/20261205-trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+          "title": "Saudi-led coalition launches 'decisive military response' against Houthis",
+          "url": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis"
         },
         {
-          "title": "Trump names Mike Waltz as White House press secretary - CBS News",
-          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302"
         },
         {
-          "title": "Trump Names Mike Waltz New White House Press Secretary",
-          "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/"
+          "title": "Saudi-led coalition announces military operation against Houthis",
+          "url": "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis"
         },
         {
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "url": "https://www.yahoo.com/news/politics/articles/signalgate-white-house-press-secretary-100414109.html"
+          "title": "TRT World - Saudi-led coalition launches 'decisive military response' after thwarting Houthi attacks",
+          "url": "https://www.trtworld.com/article/eb952a59c22d"
         },
         {
-          "title": "Trump appoints UN Ambassador Mike Waltz as the new White House press secretary: ‘He has done a fantastic job in every capacity’ - VOZ",
-          "url": "https://voz.us/en/politics/261205/1001168/trump-appoints-un-ambassador-mike-waltz-as-the-new-white-house-press-secretary-he-has-been.html"
+          "title": "Saudi-led coalition launches military operation against Houthis in Yemen · Matrix News",
+          "url": "https://web.matrixnews.in/news/fptv7dn3tngry/saudi-led-coalition-says-it-launched-military-operation-in-sanaa"
         },
         {
-          "title": "mike waltz",
-          "url": "https://www.npr.org/tags/g-s1-33782/mike-waltz"
+          "title": "Saudi coalition launches operation against Houthis - QuietBrief",
+          "url": "https://quietbrief.com/saudi-coalition-launches-operation-against-houthis/"
         },
         {
-          "title": "White House insists it's case closed on Waltz and Signalgate",
-          "url": "https://www.yahoo.com/news/white-house-insists-case-closed-193902329.html"
+          "title": "Saudi-Led Coalition Launches \"Firm Military Response\" Operation Against Houthis - Newsy Today",
+          "url": "https://www.newsy-today.com/saudi-led-coalition-launches-firm-military-response-operation-against-houthis/"
         },
         {
-          "title": "JD Vance and other officials told Trump to fire Waltz. There was just one reason he didn’t",
-          "url": "https://www.yahoo.com/news/jd-vance-other-officials-told-215026834.html"
+          "title": "Saudi-led coalition launches operation against Houthis",
+          "url": "https://www.pressreader.com/bahrain/gulf-today/20200702/281638192482112"
         }
       ]
     },
     {
-      "query": "Iran Hormuz oil prices December 5 2026",
+      "query": "Doha Forum Araghchi Faisal bin Farhan Gulf security framework December 2026",
       "results": [
         {
-          "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
-          "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"
+          "title": "Iran says it has opened talks with Gulf states on regional security - i24NEWS",
+          "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-says-it-has-opened-talks-with-gulf-states-on-regional-security"
         },
         {
-          "title": "Oil prices ease as traders assess fighting over Hormuz - TT",
-          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+          "title": "Saudi and Iranian foreign ministers meet on Doha Forum sidelines",
+          "url": "https://en.yenisafak.com/world/saudi-and-iranian-foreign-ministers-meet-on-doha-forum-sidelines-3726356"
         },
         {
-          "title": "Oil Prices Slip to $86.60 and $94.72 Amidst Strait of Hormuz Tensions — FinScans",
-          "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-to-8660-and-9472-amidst-strait-of-hormuz"
+          "title": "Araghchi says Iran has begun dialogue with Gulf states on security",
+          "url": "https://en.yenisafak.com/world/araghchi-says-iran-has-begun-dialogue-with-gulf-states-on-security-3726355"
         },
         {
-          "title": "Oil Prices Today: Brent Crude Near $96 As Hormuz Attacks Intensify. Why Aren't Rising US Stockpiles Bringing Relief?",
-          "url": "https://www.bundle.app/en/breaking-news/oil-prices-today-brent-crude-near-96-as-hormuz-attacks-intensify-why-arent-rising-us-stockpiles-bringing-relief-2846D0D6-B9AA-5F83-A6CF-064B16FA424A"
+          "title": "Doha Forum",
+          "url": "https://en.wikipedia.org/wiki/Doha_Forum"
         },
         {
-          "title": "Oil Prices Today: Brent Crude Near $96 As Hormuz Attacks Intensify. Why Aren't Rising US Stockpiles Bringing Relief? - 10bmnews.com",
-          "url": "https://10bmnews.com/oil-prices-today-brent-crude-near-96-as-hormuz-attacks-intensify-why-arent-rising-us-stockpiles-bringing-relief/"
+          "title": "Foreign ministers of Saudi Arabia and Iran discussed regional security at the Doha Forum — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/05/foreign-ministers-of-saudi-arabia-and-iran-discussed-regional-security-at-the-doha-forum"
         },
         {
-          "title": "Oil Falls as Hormuz Attack Claims Stir Doubts",
-          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"
+          "title": "Iran says it has begun dialogue with Gulf states and proposes a new regional security framework — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/05/iran-says-it-has-begun-dialogue-with-gulf-states-and-proposes-a-new-regional-security-framework"
         },
         {
-          "title": "Strait of Hormuz Live Traffic Tracker — Real-Time Shipping & Oil Crisis Monitor",
-          "url": "https://hormuzstraitmonitor.com/"
+          "title": "Iran FM Araghchi at Doha Forum: US Failed War Aims, Talks Only Path, Nuclear Doctrine Debated - ByteWire News",
+          "url": "https://bytewire.news/iran-fm-araghchi-at-doha-forum-us-failed-war-aims-talks-only-path-nuclear-doctrine-debated/"
         },
         {
-          "title": "Oil stays above $100 a barrel amid Iran’s stranglehold on Strait of Hormuz",
-          "url": "https://www.aljazeera.com/amp/economy/2026/3/13/oil-stays-above-100-a-barrel-amid-irans-stranglehold-on-strait-of-hormuz"
+          "title": "Saudi, Iranian foreign ministers discuss regional security at Doha Forum",
+          "url": "https://www.anews.com.tr/world/2026/12/05/saudi-iranian-foreign-ministers-discuss-regional-security-at-doha-forum"
         },
         {
-          "title": "Oil stays above $100 a barrel amid Iran’s stranglehold on Strait of Hormuz",
-          "url": "https://finance.yahoo.com/news/oil-stays-above-100-barrel-035819939.html"
+          "title": "Iranian And Saudi Foreign Ministers Meet In Doha On Sidelines Of Doha Forum - The Daily Scrum News",
+          "url": "https://www.thedailyscrumnews.com/iranian-and-saudi-foreign-ministers-meet-in-doha-on-sidelines-of-doha-forum/"
+        },
+        {
+          "title": "Araghchi: U.S. Failed to Achieve Any of Its War Objectives Against Iran",
+          "url": "https://kayhan.ir/en/news/156476/araghchi-u-s-failed-to-achieve-any-of-its-war-objectives-against-iran"
+        }
+      ]
+    },
+    {
+      "query": "Nidal Hasan executed firing squad December 2026",
+      "results": [
+        {
+          "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+          "url": "https://www.yahoo.com/news/us/article/fort-hood-shooter-nidal-hasan-execution-firing-squad-today-160511764.html"
+        },
+        {
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.deseret.com/u-s-world/2026/12/05/firing-squad-executes-nidal-hasan/"
+        },
+        {
+          "title": "Nidal Hasan executed by firing squad at Fort Hood",
+          "url": "https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/"
+        },
+        {
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+        },
+        {
+          "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
+        },
+        {
+          "title": "Fort Hood execution: Former Army Maj. Nidal Hasan executed by firing squad; families of victims with Chicago ties react - ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/fort-hood-execution-former-army-maj-nidal-hasan-executed-firing-squad-families-victims-chicago-ties-react/20123535/"
+        },
+        {
+          "title": "Nidal Hasan",
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+        },
+        {
+          "title": "2009 Fort Hood shooting",
+          "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+        },
+        {
+          "title": "www.cbc.ca",
+          "url": "https://www.cbc.ca/1.1391606"
+        }
+      ]
+    },
+    {
+      "query": "Hormuz five tankers explosions ship-to-ship transfer IRGC December 2026",
+      "results": [
+        {
+          "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran - The Tribune",
+          "url": "https://www.tribuneindia.com/news/abbas-araghchi/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+        },
+        {
+          "title": "Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate",
+          "url": "https://openthemagazine.com/world/explosions-reported-aboard-five-oil-tankers-in-strait-of-hormuz-as-us-iran-tensions-escalate"
+        },
+        {
+          "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz as Araghchi meets Saudi FM",
+          "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm"
+        },
+        {
+          "title": "Iran: Five oil tankers explode, catch fire east of the Strait of Hormuz",
+          "url": "https://www.albawaba.com/news/iran-five-oil-tankers-explode-catch-fire-1642839"
+        },
+        {
+          "title": "Five tankers reportedly explode near Hormuz amid separate attacks on vessels off UAE",
+          "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+        },
+        {
+          "title": "Follow-Up: IRGC Says Five More Tankers Exploded East of Hormuz on Saturday; UK Maritime Agency Reports Three Vessels Struck",
+          "url": "https://gsmglobalnews.com/article/d20261205-hormuzsat1.html"
+        },
+        {
+          "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran",
+          "url": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+        },
+        {
+          "title": "Iran Says 5 Oil Tankers Exploded In Strait of Hormuz",
+          "url": "https://houseofsaud.com/iran-5-tankers-hormuz-december-2026/"
+        },
+        {
+          "title": "Rear Adm. Ozmaei: Strait of Hormuz is closed; US warships will be sunk if they approach - Pars Today",
+          "url": "https://parstoday.ir/en/news/iran-i247906-rear_adm._ozmaei_strait_of_hormuz_is_closed_us_warships_will_be_sunk_if_they_approach"
+        }
+      ]
+    },
+    {
+      "query": "Ukraine Russia December 5 2026 strikes EU war crimes",
+      "results": [
+        {
+          "title": "EU calls Russian strikes on Ukraine potential war crimes as four killed",
+          "url": "https://www.newsminimalist.com/articles/eu-calls-russian-strikes-on-ukraine-potential-war-crimes-as-four-killed-648fb4b8"
+        },
+        {
+          "title": "EU says Russian strikes on Ukrainian civilian targets may constitute war crimes — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/05/eu-says-russian-strikes-on-ukrainian-civilian-targets-may-constitute-war-crimes"
+        },
+        {
+          "title": "EU Warns Russian Strikes on Civilians May Be War Crimes After Massive Aerial Assault",
+          "url": "https://www.archyde.com/eu-warns-russian-strikes-on-civilians-may-be-war-crimes-after-massive-aerial-assault/"
+        },
+        {
+          "title": "Kallas: Russian Strikes Could Be War Crimes; Kyiv Attack Kills Eight, Hits Near German Embassy - World Today News",
+          "url": "https://www.world-today-news.com/kallas-russian-strikes-could-be-war-crimes-kyiv-attack-kills-eight-hits-near-german-embassy/"
+        },
+        {
+          "title": "EU says latest Russian strikes in Ukraine may constitute war crimes",
+          "url": "https://dailydigest.com/story/recent-russia-attacks-on-ukraine-could-be-war-crimes-says-eu-927051"
+        },
+        {
+          "title": "EU calls Russian strikes on civilians possible war crimes · Pollar",
+          "url": "https://pollar.news/en/event/eu-russian-strikes-on-civilians"
+        },
+        {
+          "title": "EU Warns Russian Strikes in Ukraine Could Be War Crimes; Four Killed in Mass Barrage - World Today Journal",
+          "url": "https://world-today-journal.com/eu-warns-russian-strikes-in-ukraine-could-be-war-crimes-four-killed-in-mass-barrage/"
+        },
+        {
+          "title": "Russia hits civilian targets anew, EU officials visit Kyiv",
+          "url": "https://www.pressreader.com/usa/chattanooga-times-free-press/20230203/281556589974332"
+        },
+        {
+          "title": "Russia hits civilian targets, EU officials visit Kyiv",
+          "url": "https://www.pressreader.com/canada/the-standard-st-catharines/20230203/281694028928160"
+        }
+      ]
+    },
+    {
+      "query": "John Bolton sentenced six months prison",
+      "results": [
+        {
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+        },
+        {
+          "title": "John Bolton, Trump's former national security adviser, sentenced to 6 months in prison for mishandling classified material",
+          "url": "https://www.yahoo.com/news/politics/article/john-bolton-trumps-former-national-security-adviser-sentenced-to-6-months-in-prison-for-mishandling-classified-material-182942016.html"
+        },
+        {
+          "title": "John Bolton sentenced to 6 months in prison and supervised release for retaining classified info for a book - CBS News",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+        },
+        {
+          "title": "John Bolton sentenced to 6 months in prison; Jensen Huang interview transcript released",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-john-bolton-sentence-congress-huang-nvidia-2026-live-updates-rcna612732"
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry' - ABC News",
+          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
+        },
+        {
+          "title": "Military Convicts and Executes Traitor John Bolton",
+          "url": "https://tuzarapostj.substack.com/p/military-convicts-and-executes-traitor"
+        },
+        {
+          "title": "Trump's DOJ Indicts John Bolton for Leaking Classified Information",
+          "url": "https://www.yahoo.com/news/articles/trumps-doj-indicts-john-bolton-144637036.html"
+        },
+        {
+          "title": "tuzarapostj.substack.com",
+          "url": "https://tuzarapostj.substack.com/p/military-convicts-and-executes-traitor/comments"
+        },
+        {
+          "title": "Add Tribune As Your Trusted Source",
+          "url": "https://www.tribuneindia.com/news/world/trumps-former-nsa-bolton-pleads-not-guilty-to-mishandling-classified-documents-in-us-federal-court/amp"
+        }
+      ]
+    },
+    {
+      "query": "Beirut protest grenades riot police December 2026 Lebanon",
+      "results": [
+        {
+          "title": "29 Lebanese security personnel injured in grenade attack on riot police in Beirut",
+          "url": "https://www.aa.com.tr/en/middle-east/29-lebanese-security-personnel-injured-in-grenade-attack-on-riot-police-in-beirut/4149207"
+        },
+        {
+          "title": "Lebanon's Aoun urges restraint as Hezbollah supporters persist with protests",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/lebanons-aoun-urges-restraint-as-hezbollah-supporters-persist-with-protests/"
+        },
+        {
+          "title": "Beirut Grenade Attack Injures 29 Police at Hezbollah Protest",
+          "url": "https://www.taylortailored.co.uk/news-current-affairs/beirut-grenade-attack-riot-police-hezbollah-protests"
+        },
+        {
+          "title": "29 security personnel wounded in Beirut after grenade thrown at police — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/06/29-security-personnel-wounded-in-beirut-after-grenade-thrown-at-police"
+        },
+        {
+          "title": "Grenade Wounds Over 80 Lebanese Security Personnel Amid Hezbollah Protests - BozokMedia",
+          "url": "https://www.bozokmedia.com/en/politics/2026/12/06/grenade-wounds-over-80-lebanese-security-personnel-amid-hezbollah-protests-467701/"
+        },
+        {
+          "title": "Over 80 Lebanese Soldiers and Security Personnel Injured as Hezbollah Protests Turn Violent; Grenades Thrown at Riot Police - JBizNews",
+          "url": "https://jbiznews.com/over-80-lebanese-soldiers-and-security-personnel-injured-as-hezbollah-protests-turn-violent-grenades-thrown-at-riot-police/"
+        },
+        {
+          "title": "29 Lebanese security personnel injured in grenade attack on riot police in Beirut",
+          "url": "https://www.usmuslims.com/29-lebanese-security-personnel-injured-in-grenade-attack-on-riot-police-in-beirut-385598h.htm"
+        },
+        {
+          "title": "Hezbollah Launches 'Existence' Campaign as Beirut Protests Injure 29 Security Forces - News Usa Today",
+          "url": "https://news-usa.today/hezbollah-launches-existence-campaign-as-beirut-protests-injure-29-security-forces/"
+        },
+        {
+          "title": "lebanon police fire tear gas spray water cannons at protesters amid riots in beirut",
+          "url": "https://www.foxnews.com/world/lebanon-police-fire-tear-gas-spray-water-cannons-at-protesters-amid-riots-in-beirut"
+        }
+      ]
+    },
+    {
+      "query": "Fed meeting week ahead December 7 2026 rate hike markets",
+      "results": [
+        {
+          "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+          "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
+        },
+        {
+          "title": "Fed Meeting December 2026: Interest Rate Decision Odds",
+          "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+        },
+        {
+          "title": "Will the Fed 'Shock People' With a 50-Basis-Point Hike at Its December 2026 Meeting?",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+        },
+        {
+          "title": "Next Fed Meeting: December 8–9, 2026",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+        },
+        {
+          "title": "Fed Rate Hikes in December 2026 and January 2027: Why, and What Stocks Did Last Time",
+          "url": "https://chartinglens.com/blog/fed-rate-hike-december-2026"
+        },
+        {
+          "title": "Fed expected to raise rates on Dec. 9 as inflation stays high",
+          "url": "https://fxtribune.com/news/fed-rate-hike-inflation-december-2026"
+        },
+        {
+          "title": "Fed Meets, CPI Due as Central Banks Set to Act, Yardeni Says - Memesita",
+          "url": "https://www.memesita.com/fed-meets-cpi-due-as-central-banks-set-to-act-yardeni-says/"
+        },
+        {
+          "title": "A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar — BigGo Finance",
+          "url": "https://finance.biggo.com/news/41181f08-afb0-4b5f-8cea-0ab2bc941faf"
+        },
+        {
+          "title": "markets remain hawkish on fed policy",
+          "url": "https://www.barchart.com/story/news/11856902/markets-remain-hawkish-on-fed-policy"
+        },
+        {
+          "title": "fed review hawkish 75bp fast hikes to continue 202209212044",
+          "url": "https://www.fxstreet.com/analysis/fed-review-hawkish-75bp-fast-hikes-to-continue-202209212044"
+        }
+      ]
+    },
+    {
+      "query": "Bondi Beach anniversary Hanukkah attack commemoration December 2026",
+      "results": [
+        {
+          "title": "Thousands of lights illuminate Bondi Beach on 1st anniversary of Hanukkah terror attack",
+          "url": "https://www.timesofisrael.com/thousands-of-lights-illuminate-bondi-beach-on-1st-anniversary-of-hanukkah-terror-attack/"
+        },
+        {
+          "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack - France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
+        },
+        {
+          "title": "Australia remembers Bondi shooting dead, almost one year on - Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/australia-remembers-bondi-shooting-dead-101211746.html"
+        },
+        {
+          "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
+          "url": "https://cyprus-mail.com/2026/12/06/thousands-gather-on-sydneys-bondi-beach-for-anniversary-of-deadly-attack"
+        },
+        {
+          "title": "Sydney’s Jewish community gathers to mark one-year anniversary of Bondi beach attack",
+          "url": "https://www.irishtimes.com/world/australia/2026/12/06/sydneys-jewish-community-gathers-to-mark-one-year-anniversary-of-bondi-beach-attack/"
+        },
+        {
+          "title": "2025 Bondi Beach shooting",
+          "url": "https://en.wikipedia.org/wiki/2025_Bondi_Beach_shooting"
+        },
+        {
+          "title": "Sydney Jewish Museum",
+          "url": "https://en.wikipedia.org/wiki/Sydney_Jewish_Museum"
+        },
+        {
+          "title": "Thousands gather on Sydney’s Bondi Beach for anniversary of deadly attack",
+          "url": "https://wtbx.com/2026/12/05/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians-pm-says/"
+        },
+        {
+          "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack - Mansfield Radio - The Home of Great Music",
+          "url": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-news/thousands-gather-at-bondi-beach-for-one-year-anniversary-of-terror-attack/"
+        }
+      ]
+    },
+    {
+      "query": "Latin America news December 5 2026",
+      "results": [
+        {
+          "title": "Latin American Union of News Agencies",
+          "url": "https://en.wikipedia.org/wiki/Latin_American_Union_of_News_Agencies"
+        },
+        {
+          "title": "LatinNews",
+          "url": "https://en.wikipedia.org/wiki/LatinNews"
+        },
+        {
+          "title": "Latin America Mood Today: Grief, Fear and Fiscal Worry",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-saturday-december-5-2026"
+        },
+        {
+          "title": "News from Latin America and Mercosur — MercoPress",
+          "url": "https://en.mercopress.com/"
+        },
+        {
+          "title": "Latin America Defense Monitor — November 29",
+          "url": "https://riotimesonline.com/latin-america-defense-monitor-november-29-december-5-2026"
+        },
+        {
+          "title": "Latin America News",
+          "url": "https://www.newsnow.com/us/World/Latin+America"
+        },
+        {
+          "title": "Latin American Insider",
+          "url": "https://paolomanzo.substack.com/"
+        },
+        {
+          "title": "Latin America Daily Briefing",
+          "url": "https://latinamericadailybriefing.substack.com/"
+        },
+        {
+          "title": "latinamericadailybriefing.substack.com",
+          "url": "https://latinamericadailybriefing.substack.com/about"
+        }
+      ]
+    },
+    {
+      "query": "Asia news December 5 2026 Japan China Korea India",
+      "results": [
+        {
+          "title": "AsiaOne Asia News, Get the Latest Asia Breaking News at AsiaOne",
+          "url": "https://www.asiaone.com/asia"
+        },
+        {
+          "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+          "url": "https://asia.nikkei.com/"
+        },
+        {
+          "title": "Asia news - breaking news, videos, headlines and opinion",
+          "url": "https://edition.cnn.com/world/asia"
+        },
+        {
+          "title": "First East Asia Summit",
+          "url": "https://en.wikipedia.org/wiki/First_East_Asia_Summit"
+        },
+        {
+          "title": "Asia Times",
+          "url": "https://asiatimes.com/"
+        },
+        {
+          "title": "List of programmes broadcast by CNA",
+          "url": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_CNA"
+        },
+        {
+          "title": "Organization of Asia-Pacific News Agencies",
+          "url": "https://en.wikipedia.org/wiki/Organization_of_Asia-Pacific_News_Agencies"
+        },
+        {
+          "title": "Economy of Asia",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_Asia"
+        },
+        {
+          "title": "Asean News Headlines at 10pm on Friday (Dec 4, 2026)",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-friday-dec-4-2026"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-05",
-    "generated_at": "2026-12-05T11:24:11.926Z",
+    "id": "2026-12-06",
+    "generated_at": "2026-12-06T11:24:11.780Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 145,
-    "cited_count": 49
+    "results_count": 147,
+    "cited_count": 42
   }
 }
