@@ -1,1080 +1,1100 @@
 {
-  "date": "Monday, December 7, 2026",
-  "edition": "GOVERNMENT IN WAITING",
-  "tldr_label": "TL;DR: Eisenkot tells Herzog he has formed a minority government, the Pentagon says the F-16 near Hormuz was downed by friendly fire, Nvidia flags control failu",
+  "date": "Tuesday, December 8, 2026",
+  "edition": "SHUTDOWN THREATS",
+  "tldr_label": "TL;DR: Trump threatens to pull troops and cut Ukraine aid if the government shuts down, the Fed opens a meeting expected to end in a hike, Tesla and SpaceX call",
   "tldr_bullets": [
     {
+      "label": "Shutdown",
+      "body": "Trump said he would pull US troops from Asia, Europe and Africa and end aid to Ukraine if Congress lets the government shut down after Friday's deadline. [[TAG:danger:Dec 11]]"
+    },
+    {
+      "label": "Fed",
+      "body": "The Fed opens its final meeting of 2026, and a quarter-point hike is widely expected Wednesday. Australia's central bank held its rate at 4.85%. [[TAG:warning:rate hike]]"
+    },
+    {
+      "label": "Tesla",
+      "body": "Tesla and SpaceX ended merger talks after failing to agree on valuation. Tesla shares fell about 10% as the S&P 500 dropped 1%. [[TAG:danger:sell-off]]"
+    },
+    {
+      "label": "Pakistan",
+      "body": "Pakistan said strikes in Afghanistan killed more than three dozen militants linked to the Reko Diq attack. An Afghan official said three officers died. [[TAG:danger:cross-border]]"
+    },
+    {
       "label": "Israel",
-      "body": "Eisenkot told President Herzog with under three hours left that he had formed an emergency minority government. A Knesset confidence vote is expected later this week. [[TAG:info:Knesset vote]]"
-    },
-    {
-      "label": "Hormuz",
-      "body": "CENTCOM's preliminary assessment found the F-16 lost near Hormuz was hit by another US aircraft. Separately, US forces disabled a tanker trying to run the blockade. [[TAG:warning:friendly fire]]"
-    },
-    {
-      "label": "Nvidia",
-      "body": "Nvidia delayed its quarterly filing and reported material weaknesses in its financial controls, tied to the board's investigation of Jensen Huang. [[TAG:danger:governance]]"
-    },
-    {
-      "label": "Rates",
-      "body": "The Fed, RBA, Bank of Canada, RBNZ and SNB all decide this week. Markets expect a quarter-point Fed hike Wednesday, with US CPI due Thursday. [[TAG:warning:rate week]]"
-    },
-    {
-      "label": "Africa",
-      "body": "Gambia's Adama Barrow won a third term with about 39% of the vote. In Congo, two Ebola supply workers were killed in an armed attack. [[TAG:info:Gambia]]"
+      "body": "The Knesset must vote on Eisenkot's government by December 14. The vote is not expected before Thursday as talks with UTJ continue. [[TAG:info:Dec 14]]"
     }
   ],
   "sections": [
     {
-      "title": "Israel: An Emergency Government",
-      "icon": "⚖️",
-      "summary": "Eisenkot tells Herzog he has a government; Hamas confirms military chief killed",
+      "title": "Washington: Shutdown Brinkmanship",
+      "icon": "🏛️",
+      "summary": "Trump ties troops and Ukraine aid to funding deal; Fed expected to hike Wednesday",
       "paragraphs": [
         {
-          "heading": "Government",
-          "body": "Times of Israel and the Jerusalem Post reported Eisenkot told President Herzog he has formed a government and will submit it to the Knesset for approval, paving the way for Netanyahu's ouster. Times of Israel reported Eisenkot said he had no choice but to form an emergency government and then expand it, after failing to finalize a deal with UTJ. Time said the move sets up a vote to oust Netanyahu. Israel.com reported the swearing-in has been pushed to Thursday at the earliest; other outlets cited Wednesday. [[TAG:info:Knesset vote]]"
+          "heading": "Funding Fight",
+          "body": "CNBC, Bloomberg and The National reported Trump threatened to pull US troops from overseas and cut aid to Ukraine if the government shuts down. United24 reported he named Europe among the regions troops could leave. Reports said current funding expires December 11, and it is unclear whether he could carry out the threats. [[TAG:danger:Dec 11]]"
         },
         {
-          "heading": "Gaza",
-          "body": "SCMP, TRT World and New Straits Times reported Hamas confirmed its military wing chief and three other commanders were killed in an Israeli strike on Gaza City. Reports said medics put the strike's death toll at six, including two children, and that it came despite the US-brokered ceasefire. [[TAG:danger:Gaza]]"
+          "heading": "Fed",
+          "body": "Morningstar previewed the Fed's last meeting of 2026, and CNBC explained what a December hike would mean for borrowers. ClickOnDetroit and the Boston Globe, carrying AP, reported a rate hike is anticipated as inflation remains stubbornly persistent. Reports said markets price about a 95% chance of a quarter-point increase on Wednesday, with November CPI due Thursday. [[TAG:warning:rate hike]]"
         }
       ],
-      "sources": "Times of Israel, Jerusalem Post, Time, Israel.com, SCMP, TRT World, New Straits Times",
+      "sources": "CNBC, Bloomberg, The National, United24, Morningstar, ClickOnDetroit, Boston Globe",
       "citations": [
-        {
-          "outlet": "Times of Israel",
-          "title": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu's ouster",
-          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
-        },
-        {
-          "outlet": "Times of Israel",
-          "title": "Eisenkot: We have 'no choice' but to form an 'emergency government,' then expand it",
-          "url": "https://www.timesofisrael.com/eisenkot-we-have-no-choice-but-to-form-an-emergency-government-then-expand-it"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
-        },
-        {
-          "outlet": "Time",
-          "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-          "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu"
-        },
-        {
-          "outlet": "Israel.com",
-          "title": "Eisenkot government swearing-in pushed to Thursday at earliest",
-          "url": "https://israel.com/news/eisenkot-government-swearing-in-pushed-to-thursday-at-earliest"
-        },
-        {
-          "outlet": "SCMP",
-          "title": "Hamas confirms Israeli strike killed military chief in Gaza",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Hamas confirms killing of Gaza military wing chief in Israeli air strike",
-          "url": "https://www.trtworld.com/article/f26f524fe04f"
-        },
-        {
-          "outlet": "New Straits Times",
-          "title": "Israeli strike kills Hamas military wing chief, three commanders",
-          "url": "https://www.nst.com.my/world/world/2026/12/1593766/israeli-strike-kills-hamas-military-wing-chief-three-commanders"
-        }
-      ]
-    },
-    {
-      "title": "Gulf: Friendly Fire and a Tower Hit",
-      "icon": "🛢️",
-      "summary": "CENTCOM says F-16 hit by US aircraft; tanker disabled; drone strikes Riyadh tower",
-      "paragraphs": [
-        {
-          "heading": "Hormuz",
-          "body": "Gulf News, MS NOW and Mediaite reported CENTCOM's preliminary assessment found the F-16 downed near the Strait of Hormuz was hit by another US aircraft due to incorrect targeting; reports said a full investigation is ongoing. CNBC and Tokenpost reported the US said it disabled a tanker trying to run the Iran blockade as Hormuz talks stall. [[TAG:warning:friendly fire]]"
-        },
-        {
-          "heading": "Riyadh",
-          "body": "Al Jazeera, PBS and The National reported a Houthi drone struck Riyadh's landmark Al Faisaliah Tower, a day after the group threatened the building if Saudi Arabia attacked Sanaa. Times of Israel reported the strike followed that threat. Reports said Saudi civil defense reported limited damage and no injuries. [[TAG:danger:Houthis]]"
-        }
-      ],
-      "sources": "Gulf News, MS NOW, Mediaite, CNBC, Tokenpost, Al Jazeera, PBS, The National, Times of Israel",
-      "citations": [
-        {
-          "outlet": "Gulf News",
-          "title": "F-16 downed near Strait of Hormuz in 'friendly fire' incident: US reveals what went wrong",
-          "url": "https://gulfnews.com/world/mena/us-says-f-16-fighter-jet-downed-near-iran-was-hit-by-friendly-fire-1.500773600"
-        },
-        {
-          "outlet": "MS NOW",
-          "title": "Downed F-16 near Strait of Hormuz was result of friendly fire, CENTCOM says",
-          "url": "https://www.ms.now/news/f-16-downing-friendly-fire"
-        },
-        {
-          "outlet": "Mediaite",
-          "title": "US F-16 Was Brought Down By Friendly Fire, CENTCOM ‘Preliminary Assessment’ Finds",
-          "url": "https://www.mediaite.com/media/news/us-f-16-was-brought-down-by-friendly-fire-centcom-preliminary-assessment-finds/"
-        },
         {
           "outlet": "CNBC",
-          "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
         },
         {
-          "outlet": "Tokenpost",
-          "title": "U.S. Disables Tanker Over Iran Blockade as Hormuz Talks Stall",
-          "url": "https://www.tokenpost.com/news/regulation/70101"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
-        },
-        {
-          "outlet": "PBS",
-          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
+          "outlet": "Bloomberg",
+          "title": "Trump Threatens to Move US Troops, Cut Ukraine Aid Over Shutdown Standoff",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down"
         },
         {
           "outlet": "The National",
-          "title": "Office tower in Riyadh is struck by drone in new Houthi attack",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/"
+          "title": "Trump threatens foreign aid cuts and ending Ukraine support if government shuts down",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/"
         },
         {
-          "outlet": "Times of Israel",
-          "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
-          "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/"
-        }
-      ]
-    },
-    {
-      "title": "Markets: Nvidia and Rate Week",
-      "icon": "📈",
-      "summary": "Nvidia delays 10-Q, cites control failures; five central banks decide this week",
-      "paragraphs": [
-        {
-          "heading": "Nvidia",
-          "body": "CNBC reported Nvidia delayed its quarterly 10-Q report and is investigating a former sales chief over a relationship with a customer. StockAnalysis reported the company disclosed material weaknesses in its financial controls tied to the Huang investigation, and HuffPost reported it admitted management failings. Reports said Nvidia intends to file within the extension period ending December 9. [[TAG:danger:governance]]"
+          "outlet": "United24",
+          "title": "Trump Threatens to Cut Ukraine Aid and Pull US Troops From Europe if Government Shuts Down",
+          "url": "https://united24media.com/world/trump-threatens-to-cut-ukraine-aid-and-pull-us-troops-from-europe-if-government-shuts-down-25035"
         },
         {
-          "heading": "Central Banks",
-          "body": "Newsquawk, FXStreet and Scotiabank previewed a week featuring the Fed, US CPI, and decisions by the RBA, RBNZ, SNB and Bank of Canada. Wisevoter reported five central banks decide in the week of December 8. Reports said markets expect a quarter-point Fed hike and holds from the RBA and SNB. investingLive reported Asian stocks pared AI-led losses as oil climbed on Gulf tanker attacks. [[TAG:warning:rate week]]"
-        }
-      ],
-      "sources": "CNBC, StockAnalysis, HuffPost, Newsquawk, FXStreet, Scotiabank, Wisevoter, investingLive",
-      "citations": [
+          "outlet": "Morningstar",
+          "title": "What to Expect from the Fed’s Last Meeting of 2026",
+          "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+        },
         {
           "outlet": "CNBC",
-          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-        },
-        {
-          "outlet": "StockAnalysis",
-          "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation",
-          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
-        },
-        {
-          "outlet": "HuffPost",
-          "title": "Nvidia Delays 10-Q, Admits Management Failings As Scrutiny Over Huang Mounts",
-          "url": "https://www.huffpost.com/entry/nvidia-delay-quarterly-financial-filing_n_6b12e2f0e4b0113c43a9c97b"
-        },
-        {
-          "outlet": "Newsquawk",
-          "title": "Week in Focus: December 7-11th 2026 - Highlights Include, FOMC, US CPI, RBA, RBNZ, SNB, BoC and UK GDP",
-          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
-        },
-        {
-          "outlet": "FXStreet",
-          "title": "Forecasting the upcoming week: Central banks and US inflation come to the fore",
-          "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-central-banks-and-us-inflation-come-to-the-fore-202612041826"
-        },
-        {
-          "outlet": "Scotiabank",
-          "title": "The Global Week Ahead: The Home Stretch",
-          "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.global-week-ahead.december-4--2026.html"
-        },
-        {
-          "outlet": "Wisevoter",
-          "title": "Five Central Banks to Decide Rates the Week of Dec. 8",
-          "url": "https://wisevoter.com/world/2026/12/07/central-banks-rate-decisions-december-2026"
-        },
-        {
-          "outlet": "investingLive",
-          "title": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses"
-        }
-      ]
-    },
-    {
-      "title": "Europe: Pope, Planes and a Trial",
-      "icon": "🇪🇺",
-      "summary": "Pope condemns attacks on Ukrainian civilians; Poland intercepts Il-20; Bolloré tried",
-      "paragraphs": [
-        {
-          "heading": "Ukraine and the Baltic",
-          "body": "RTE, The Express Tribune and Middle East Monitor reported Pope Leo condemned attacks on civilians in Ukraine and renewed his appeal for an end to the war, while urging a humanitarian response to flooding in Gaza. Ukrainska Pravda, TRT World and AeroTime reported Polish jets intercepted a Russian Il-20 reconnaissance plane over the Baltic Sea. Latin Times called it the third such interception in four days; counts differ by outlet. [[TAG:warning:Baltic]]"
-        },
-        {
-          "heading": "France",
-          "body": "France 24 and Yahoo News, carrying Reuters, reported French billionaire Vincent Bolloré stands trial in Paris on corruption charges linked to alleged bribery of Togo's president. Reports said he denies wrongdoing and the trial runs through December 17. [[TAG:info:trial]]"
-        }
-      ],
-      "sources": "RTE, The Express Tribune, Middle East Monitor, Ukrainska Pravda, TRT World, AeroTime, Latin Times, France 24, Yahoo News",
-      "citations": [
-        {
-          "outlet": "RTE",
-          "title": "Pope condemns attacks on civilians in Ukraine",
-          "url": "https://rte.ie/news/world/2026/1206/1601876-pope-condemns-attacks"
-        },
-        {
-          "outlet": "The Express Tribune",
-          "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-          "url": "https://tribune.com.pk/story/2644213/pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza"
-        },
-        {
-          "outlet": "Middle East Monitor",
-          "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-          "url": "https://middleeastmonitor.com/20261206-pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza"
-        },
-        {
-          "outlet": "Ukrainska Pravda",
-          "title": "Poland again scrambles jets to intercept Russian Il-20 near Ustka",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066316/"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Poland intercepts Russian reconnaissance aircraft as Baltic tensions mount",
-          "url": "https://www.trtworld.com/article/d29624b0080c"
-        },
-        {
-          "outlet": "AeroTime",
-          "title": "Polish fighters intercept Russian Il-20 over Baltic Sea",
-          "url": "https://www.aerotime.aero/articles/polish-fighter-jets-intercept-russian-il-20-baltic-sea"
-        },
-        {
-          "outlet": "Latin Times",
-          "title": "Poland Intercepts Third Russian Il-20 Spy Plane in Four Days, Warning Moscow Is Testing NATO Defenses",
-          "url": "https://www.latintimes.com/polish-jets-intercept-russian-il-20-baltic-sea-602290"
-        },
-        {
-          "outlet": "France 24",
-          "title": "French media tycoon Bolloré stands trial over alleged bribery of Togo president",
-          "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-          "url": "https://www.yahoo.com/news/world/articles/french-billionaire-vincent-bollore-stands-060342969.html"
-        }
-      ]
-    },
-    {
-      "title": "Africa: Barrow Wins, Ebola Workers Killed",
-      "icon": "🌍",
-      "summary": "Barrow secures third term with 39%; two Ebola supply workers killed in Congo",
-      "paragraphs": [
-        {
-          "heading": "Gambia",
-          "body": "Bloomberg reported Adama Barrow secured a third term with 39% of the vote, and Al Jazeera and France 24 reported he was re-elected after the marble count. APA and allAfrica reported the electoral commission declared him the winner. Reports said Ousainou Darboe placed second with about 34.5% and conceded. [[TAG:info:Gambia]]"
-        },
-        {
-          "heading": "Congo",
-          "body": "STAT, the Washington Post and ClickOnDetroit, carrying AP, reported WHO chief Tedros said two workers transporting Ebola relief supplies were killed in an armed attack in Congo. Reports said Tedros warned that fighting in the east is derailing the response to an outbreak that has killed more than 6,000 people. [[TAG:danger:outbreak]]"
-        }
-      ],
-      "sources": "Bloomberg, Al Jazeera, France 24, APA, allAfrica, STAT, Washington Post, ClickOnDetroit",
-      "citations": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Gambia Election Results: Barrow Secures Third Term With 39% of Vote",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-          "url": "https://www.aljazeera.com/amp/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Incumbent Gambian President Barrow secures third term after marble count",
-          "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
-        },
-        {
-          "outlet": "APA",
-          "title": "Barrow declared winner of Gambia's presidential elections",
-          "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
-        },
-        {
-          "outlet": "allAfrica",
-          "title": "Gambia: President Adama Barrow Re-Elected for Third Term in the Gambia",
-          "url": "https://allafrica.com/stories/202612070164.html"
-        },
-        {
-          "outlet": "STAT",
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/"
-        },
-        {
-          "outlet": "Washington Post",
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.washingtonpost.com/world/2026/12/06/congo-ebola-supplies-attack-deaths/ed84ac3e-f190-11f1-86fa-1c77a3d526b5_story.html"
+          "title": "Fed interest rate hike December 2026: What borrowers should know",
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
         },
         {
           "outlet": "ClickOnDetroit",
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.clickondetroit.com/health/2026/12/06/ebola-relief-supply-workers-killed-in-congo-armed-attack-who-chief-says/"
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/07/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/"
+        },
+        {
+          "outlet": "Boston Globe",
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/"
         }
       ]
     },
     {
-      "title": "Americas: Machado Warned on Oil",
-      "icon": "🛢️",
-      "summary": "White House warns Machado not to interfere with US oil deals in Venezuela",
+      "title": "Markets: Tesla Deal Dies",
+      "icon": "📈",
+      "summary": "Tesla-SpaceX merger off, Tesla sinks; RBA holds at 4.85%; China surplus at record",
       "paragraphs": [
         {
-          "heading": "Venezuela",
-          "body": "Axios reported the White House warned Venezuelan opposition leader María Corina Machado not to interfere with US-brokered oil deals. The Rio Times and Pollar reported the warning. Reports said a Machado adviser responded that a future government would honor lawfully executed contracts with US companies. [[TAG:warning:oil deals]]"
-        }
-      ],
-      "sources": "Axios, Rio Times, Pollar",
-      "citations": [
-        {
-          "outlet": "Axios",
-          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
-          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil"
+          "heading": "Wall Street",
+          "body": "CNBC reported the Dow fell about 300 points and the Nasdaq lost more than 1% on Monday as Nvidia and AI stocks slid, and Freekonomist reported the S&P 500 fell about 1%. CNBC, NBC News and CBS News reported Tesla and SpaceX ended merger talks after failing to agree on valuation, and Electrek reported Tesla stock fell about 10%. Al Jazeera said the merger failed over a valuation roadblock. Reported share moves vary by timing. [[TAG:danger:sell-off]]"
         },
         {
-          "outlet": "Rio Times",
-          "title": "US Warns Venezuela Opposition on Oil Deals",
-          "url": "https://www.riotimesonline.com/white-house-warns-machado-venezuela-oil-contracts"
-        },
-        {
-          "outlet": "Pollar",
-          "title": "White House warns Machado over Venezuelan oil contracts",
-          "url": "https://pollar.news/en/event/us-warns-machado-on-oil"
-        }
-      ]
-    },
-    {
-      "title": "Also Notable: MH370 Search",
-      "icon": "✈️",
-      "summary": "Malaysia resumes search for MH370, missing for more than 12 years",
-      "paragraphs": [
-        {
-          "heading": "MH370",
-          "body": "Al Jazeera, ABC News and US News, carrying AP and Reuters, reported Malaysia resumed the search for Malaysia Airlines Flight MH370, missing for more than 12 years. Tempo reported Malaysia confirmed the search has resumed. Reports said Ocean Infinity is searching the southern Indian Ocean under a no-find, no-fee arrangement. [[TAG:info:search]]"
+          "heading": "Asia-Pacific",
+          "body": "The Reserve Bank of Australia said it held its cash rate at 4.85%, and ABC Australia reported the decision was unanimous. Westpac said the RBA is likely done hiking. Euronews and Bloomberg reported China's exports surged about 30% in November and its trade surplus is nearing another record; Investing.com, carrying Reuters, reported the surplus for the first 11 months hit a record $1.16 trillion. [[TAG:info:data]]"
         }
       ],
-      "sources": "Al Jazeera, ABC News, US News, Tempo",
+      "sources": "CNBC, Freekonomist, NBC News, CBS News, Electrek, Al Jazeera, Reserve Bank of Australia, ABC Australia, Westpac, Euronews, Bloomberg, Investing.com",
       "citations": [
+        {
+          "outlet": "CNBC",
+          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and ...",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Freekonomist",
+          "title": "Markets today, December 7, 2026",
+          "url": "https://freekonomist.com/en/news/markets-today-2026-12-07/"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says",
+          "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+        },
+        {
+          "outlet": "Electrek",
+          "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+        },
         {
           "outlet": "Al Jazeera",
-          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
-          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+          "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
         },
         {
-          "outlet": "ABC News",
-          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
-          "url": "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145"
+          "outlet": "Reserve Bank of Australia",
+          "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
         },
         {
-          "outlet": "US News",
-          "title": "Malaysia Resumes Search for MH370 Airliner Missing for 12 Years",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-07/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
+          "outlet": "ABC Australia",
+          "title": "Reserve Bank board leaves cash rate on hold at 4.85pc in December in unanimous decision",
+          "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
         },
         {
-          "outlet": "Tempo",
-          "title": "Malaysia Confirms MH370 Search Has Resumed",
-          "url": "https://en.tempo.co/read/2125164/malaysia-confirms-mh370-search-has-resumed"
+          "outlet": "Westpac",
+          "title": "RBA on a “hold hold” as inflation mindset downplays growth risks",
+          "url": "https://www.westpaciq.com.au/economics/2026/12/rba-decision-8-december-2026"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "China's exports surge nearly a third as trade surplus nears another record",
+          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "China Trade Surplus Swells Closer to Record Despite Import Surge",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge"
+        },
+        {
+          "outlet": "Investing.com",
+          "title": "China’s trade surplus hits record $1.16 trillion as exports stay strong",
+          "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+        }
+      ]
+    },
+    {
+      "title": "Israel and Gaza",
+      "icon": "⚖️",
+      "summary": "Knesset vote on Eisenkot government due by Dec 14; Gaza strikes continue",
+      "paragraphs": [
+        {
+          "heading": "Knesset",
+          "body": "Times of Israel and The Tribune reported the Knesset speaker confirmed a vote on Eisenkot's government will be held within a week, by Monday, December 14. Times of Israel reported the vote is not expected before Thursday as Eisenkot holds out for a deal with UTJ, and explained what happens next. Al Jazeera examined what comes after his announcement. Reports said a minority government would need only a simple majority, with backing from the Arab party Ra'am expected from outside. [[TAG:info:Dec 14]]"
+        },
+        {
+          "heading": "Gaza",
+          "body": "Al Jazeera reported Israel has killed a fifth Hamas military commander, highlighting what it called Gaza's ceasefire trap, and PBS reported the strike also killed three senior commanders. Anadolu's A News reported another Israeli airstrike killed two Palestinians in Gaza City on Monday. [[TAG:danger:Gaza]]"
+        }
+      ],
+      "sources": "Times of Israel, The Tribune, Al Jazeera, PBS, A News",
+      "citations": [
+        {
+          "outlet": "Times of Israel",
+          "title": "Knesset speaker formally confirms vote on Eisenkot government will be held by next Monday",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Vote on new government not expected before Thursday, as Eisenkot said to be holding out for UTJ deal",
+          "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Eisenkot announced he formed a government. What happens now?",
+          "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
+        },
+        {
+          "outlet": "The Tribune",
+          "title": "Israel's Knesset to hold confidence vote on Eisenkot govt within a week, says Speaker",
+          "url": "https://www.tribuneindia.com/news/gadi-eisenkot/israels-knesset-to-hold-confidence-vote-on-eisenkot-govt-within-a-week-says-speaker"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+        },
+        {
+          "outlet": "A News",
+          "title": "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/07/israeli-airstrike-kills-2-palestinians-in-latest-gaza-ceasefire-violation"
+        }
+      ]
+    },
+    {
+      "title": "Gulf: Mines and Mixed Signals",
+      "icon": "🛢️",
+      "summary": "Iran claims more tanker mine strikes; says US signaled interest in Hormuz plan",
+      "paragraphs": [
+        {
+          "heading": "Hormuz",
+          "body": "Al Arabiya reported Iran said four oil tankers hit mines and caught fire in the Strait of Hormuz, and CBS News reported Iran claims more tankers are hitting mines despite US military protection; the claims are not independently verified. MS NOW reported Iran says the US has signaled interest in a Hormuz plan despite Trump's rhetoric. Fox News reported Iran warned civilian aircraft risk misidentification near the strait. Gulf News reported Saudi Arabia intercepted a missile targeting Riyadh as US officials denied imminent strike plans on Iran. [[TAG:warning:unverified]]"
+        }
+      ],
+      "sources": "Al Arabiya, CBS News, MS NOW, Fox News, Gulf News",
+      "citations": [
+        {
+          "outlet": "Al Arabiya",
+          "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        },
+        {
+          "outlet": "MS NOW",
+          "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
+          "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Iran warns civilian aircraft risk misidentification near Strait of Hormuz",
+          "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts"
+        },
+        {
+          "outlet": "Gulf News",
+          "title": "Middle East war live: Riyadh missile interception, Iran strike plans and Hormuz",
+          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+        }
+      ]
+    },
+    {
+      "title": "South Asia: Pakistan Strikes Afghanistan",
+      "icon": "🧭",
+      "summary": "Pakistan says strike killed three dozen militants; Kabul says three officers died",
+      "paragraphs": [
+        {
+          "heading": "Nimroz Strike",
+          "body": "Arab News Pakistan, the Washington Post and Local10, carrying AP, reported Pakistan said a strike on a militant site in Afghanistan's Nimroz province killed three dozen militants, while an Afghan official said three officers died at a security post. ARY News reported Pakistan's information minister linked the targets to the Reko Diq mine attack. Both sides' casualty claims are unverified, and Afghanistan and India have denied Pakistan's accusations. [[TAG:danger:cross-border]]"
+        }
+      ],
+      "sources": "Arab News Pakistan, Washington Post, Local10, ARY News",
+      "citations": [
+        {
+          "outlet": "Arab News Pakistan",
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://www.arabnews.pk/world/pakistan-says-strike-on-militant-site-killed-3-dozen-militants-afghan-official-says-3-officers-died-3009328"
+        },
+        {
+          "outlet": "Washington Post",
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/afghanistan-pakistan-airstrike-southwestern-nimroz-province/39d13c94-f2d4-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "outlet": "Local10",
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://www.local10.com/business/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-afghan-official-says/"
+        },
+        {
+          "outlet": "ARY News",
+          "title": "Three dozen terrorists killed as Pakistan strikes Afghanistan after Reko Diq attack: Tarar",
+          "url": "https://arynews.tv/three-dozen-terrorists-killed-as-pakistan-strikes-afghanistan-after-reko-diq-attack-tarar"
+        }
+      ]
+    },
+    {
+      "title": "Europe: Shelters, AfD and Social Media",
+      "icon": "🇪🇺",
+      "summary": "Zelensky hosts shelter summit in Finland; AfD seeks first premiership; UK bans teens",
+      "paragraphs": [
+        {
+          "heading": "Ukraine",
+          "body": "Kyiv Post, Euronews and France 24 reported Zelensky is co-hosting a civil defence summit in Finland on Tuesday. NV reported he will also meet Finnish President Alexander Stubb. Reports said the summit seeks funding to expand civilian bomb shelters as Russian attacks on infrastructure intensify. [[TAG:info:shelters]]"
+        },
+        {
+          "heading": "Germany and UK",
+          "body": "Yahoo News, carrying Reuters, reported Saxony-Anhalt's parliament votes Tuesday on the far-right AfD's Ulrich Siegmund as state premier amid protests, and published an explainer on how the vote works; Nacionale reported the AfD is short of an absolute majority. The outcome was not known at the time of writing. Al Jazeera reported the UK will enforce a ban on social media for under-16s from May 2027, and the UK government published a fact sheet on the new rules. [[TAG:warning:far right]]"
+        }
+      ],
+      "sources": "Kyiv Post, Euronews, France 24, NV, Yahoo News, Nacionale, Al Jazeera, GOV.UK",
+      "citations": [
+        {
+          "outlet": "Kyiv Post",
+          "title": "Zelensky Heads to Finland for Ukraine Civil Defense Summit",
+          "url": "https://www.kyivpost.com/post/92327"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Zelenskyy to host defence summit in Finland on Tuesday, Finnish PM's office says",
+          "url": "https://www.euronews.com/2026/12/08/zelenskyy-to-host-defence-summit-in-finland-on-tuesday-finnish-pms-office-says"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Zelensky to host defence summit in Finland on Tuesday: Finnish PM's office",
+          "url": "https://www.france24.com/en/live-news/20261208-zelensky-to-host-defence-summit-in-finland-on-tuesday-finnish-pm-s-office"
+        },
+        {
+          "outlet": "NV",
+          "title": "Zelenskyy to meet Stubb, attend civil defense summit during Finland visit",
+          "url": "https://english.nv.ua/nation/zelenskyy-to-meet-stubb-attend-civil-defense-summit-during-finland-visit-50666073.html"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Saxony-Anhalt parliament votes on AfD's Siegmund as state premier amid protests",
+          "url": "https://au.news.yahoo.com/saxony-anhalt-parliament-votes-afds-084808780.html"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Explainer-How does the vote for Saxony-Anhalt state premier work?",
+          "url": "https://www.yahoo.com/news/articles/explainer-does-vote-saxony-anhalt-081347449.html"
+        },
+        {
+          "outlet": "Nacionale",
+          "title": "Will the AfD govern a German state? Saxony-Anhalt votes Tuesday on Ulrich Siegmund as premier",
+          "url": "https://www.nacionale.com/en/articles/will-afd-govern-saxony-anhalt-ulrich-siegmund-premier-vote-december-8-how-it-works"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "UK to enforce under-16 social media ban from May 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+        },
+        {
+          "outlet": "GOV.UK",
+          "title": "Fact sheet: New rules to protect children online",
+          "url": "https://www.gov.uk/government/publications/fact-sheet-new-rules-to-protect-children-online/fact-sheet-new-rules-to-protect-children-online"
+        }
+      ]
+    },
+    {
+      "title": "Also Notable: Roman's First Light",
+      "icon": "🔭",
+      "summary": "NASA releases first images from Roman Space Telescope, including Milky Way core",
+      "paragraphs": [
+        {
+          "heading": "Space",
+          "body": "NASA's JPL, Al Jazeera, Space.com and Scientific American reported NASA released the first images from the Nancy Grace Roman Space Telescope. DPReview reported they include a 10-gigapixel view of the Milky Way's core. [[TAG:success:science]]"
+        },
+        {
+          "heading": "Latin America",
+          "body": "Al Jazeera's regional page reported Brazil's Supreme Court backed a law that could shorten Jair Bolsonaro's prison sentence and that stones were thrown at Venezuelan opposition leader María Corina Machado's convoy. [[TAG:info:region]]"
+        }
+      ],
+      "sources": "NASA JPL, Al Jazeera, Space.com, Scientific American, DPReview",
+      "citations": [
+        {
+          "outlet": "NASA JPL",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "outlet": "Space.com",
+          "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope",
+          "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        },
+        {
+          "outlet": "Scientific American",
+          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
+          "url": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/"
+        },
+        {
+          "outlet": "DPReview",
+          "title": "NASA's Roman Space Telescope releases its first images, including a 10-gigapixel view of the Milky Way's core",
+          "url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 7 2026",
+      "query": "world news December 8 2026",
       "results": [
         {
-          "title": "Morning Briefing: Dec. 7, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+          "title": "World News Headlines - US News and World Report",
+          "url": "https://www.usnews.com/news/world"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-morning"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-7th-060032087.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-8th-060032316.html"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-morning"
+          "url": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-midday"
         },
         {
-          "title": "Headlines · 7 December 2026 — Global Watch",
-          "url": "https://news.theater-strategy.org/en/headlines/2026-12-07"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-8th-110016451.html"
         },
         {
-          "title": "10 Things Global News - 7th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-7th-december"
+          "title": "10 Things Global News - 8th December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-8th-december-2e2"
         },
         {
-          "title": "World News Today 2026-12-07 Morning Edition",
-          "url": "https://today.zhudong.net/en/2026-12-07.html"
+          "title": "The Daily Briefing, December 8, 2026 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2026-12-08"
         },
         {
-          "title": "December 7, 2026",
-          "url": "https://www.worldtopnewsnow.com/2026/12/07"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
         },
         {
-          "title": "todays news december 7 10 2024",
-          "url": "https://larrys.substack.com/p/todays-news-december-7-10-2024"
+          "title": "top stories",
+          "url": "https://www.euronews.com/tag/top-stories?p=14"
         }
       ]
     },
     {
-      "query": "Eisenkot informs Herzog government formed December 6 2026 swearing-in",
+      "query": "Wall Street stocks close December 7 2026",
       "results": [
         {
-          "title": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu's ouster",
-          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+          "title": "Markets today, December 7, 2026 · Freekonomist",
+          "url": "https://freekonomist.com/en/news/markets-today-2026-12-07/"
         },
         {
-          "title": "Eisenkot: We have 'no choice' but to form an 'emergency government,' then expand it",
-          "url": "https://www.timesofisrael.com/eisenkot-we-have-no-choice-but-to-form-an-emergency-government-then-expand-it"
+          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and ...",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
         },
         {
-          "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+          "title": "NYSE Stocks Today Close Prices - Stock Charted",
+          "url": "https://stockcharted.com/nyse/today"
         },
         {
-          "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-          "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu"
+          "title": "U.S. Stock Markets Today",
+          "url": "https://www.foxbusiness.com/stocks"
         },
         {
-          "title": "Eisenkot announces government formation",
-          "url": "https://www.israeltoday.co.il/read/eisenkot-announces-government-formation-swearing-in-aimed-for-wednesday"
+          "title": "Dow, S&P 500 close at new records in New York",
+          "url": "https://www.business-standard.com/amp/article/pti-stories/dow-s-p-500-close-at-new-records-in-new-york-117091900049_1.html"
         },
         {
-          "title": "Political drama: Eisenkot announces, 'I have succeeded'",
-          "url": "https://www.israelnationalnews.com/news/437998"
+          "title": "wall street closes higher amid us government shutdown fears",
+          "url": "https://www.newsonair.gov.in/wall-street-closes-higher-amid-us-government-shutdown-fears"
         },
         {
-          "title": "How to change Prime Ministers",
-          "url": "https://www.israelnationalnews.com/news/438032"
+          "title": "Wall St. stocks slide away from 20,000 to a broadly lower close",
+          "url": "https://amp.cbc.ca/lite/story/1.3913937"
         },
         {
-          "title": "Thirty-seventh government of Israel",
-          "url": "https://en.wikipedia.org/wiki/Thirty-seventh_government_of_Israel"
+          "title": "Wall St. closes higher with help from technology stocks",
+          "url": "https://www.business-standard.com/amp/article/reuters/wall-st-closes-higher-with-help-from-technology-stocks-119011000063_1.html"
         },
         {
-          "title": "Eisenkot government swearing-in pushed to Thursday at earliest",
-          "url": "https://israel.com/news/eisenkot-government-swearing-in-pushed-to-thursday-at-earliest"
-        },
-        {
-          "title": "Eisenkot tells Herzog he has formed Israel's 38th government",
-          "url": "https://www.israel.com/news/eisenkot-tells-herzog-he-has-formed-israels-38th-government"
+          "title": "March 27, 2024 7:24 PM",
+          "url": "https://www.newsonair.gov.in/u-s-stocks-slip-as-wall-street-rally-pauses-dow-up-0-45-sp-500-dips-0-28-nasdaq-down-0-42"
         }
       ]
     },
     {
-      "query": "Gambia election result declared Barrow wins December 2026",
+      "query": "RBA rate decision December 8 2026",
       "results": [
         {
-          "title": "Gambia Election Results: Barrow Secures Third Term With 39% of Vote - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
+          "title": "Live: RBA interest rate decision today. Here's what to expect.",
+          "url": "https://www.forbes.com.au/news/investing/rba-interest-rate-decision-live-tracker/"
         },
         {
-          "title": "2026 Gambian presidential election",
-          "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+          "title": "RBA's December interest rates decision: Live updates",
+          "url": "https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct"
         },
         {
-          "title": "Barrow declared winner of Gambia's presidential elections",
-          "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+          "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
         },
         {
-          "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-          "url": "https://www.aljazeera.com/amp/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+          "title": "RBA delivers final cash rate call of 2026 - The Adviser",
+          "url": "https://www.theadviser.com.au/borrower/49377-rba-delivers-final-cash-rate-call-of-2026"
         },
         {
-          "title": "Adama Barrow",
-          "url": "https://en.wikipedia.org/wiki/Adama_Barrow"
+          "title": "RBA on a “hold hold” as inflation mindset downplays growth risks",
+          "url": "https://www.westpaciq.com.au/economics/2026/12/rba-decision-8-december-2026"
         },
         {
-          "title": "Gambia: President Adama Barrow Re-Elected for Third Term in the Gambia - allAfrica.com",
-          "url": "https://allafrica.com/stories/202612070164.html"
+          "title": "Reserve Bank board leaves cash rate on hold at 4.85pc in December in unanimous decision - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
         },
         {
-          "title": "Incumbent Gambian President Barrow secures third term after marble count - France 24",
-          "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+          "title": "RBA interest rates decision live: Michele Bullock issues reality check as 'very difficult' 2027 looms",
+          "url": "https://au.finance.yahoo.com/news/live/rba-interest-rates-decision-live-aussies-brace-as-worried-michele-bullock-warns-of-difficult-2027-225112579.html"
         },
         {
-          "title": "Gambia election live: Barrow seeks third term in 7-way vote",
-          "url": "https://africa.dailynewsegypt.com/gambia-election-live/"
+          "title": "Woolworths cyber incident shuts down online shopping services — as it happened",
+          "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
         },
         {
-          "title": "Gambia: Polls Put Barrow Ahead in 2026 Race, but Undecided Voters Hold the Key",
-          "url": "https://allafrica.com/stories/202508220712.html"
+          "title": "Reserve Bank of Australia holds cash rate at 4.85%",
+          "url": "https://mediabias.news/business/reserve-bank-of-australia-holds-cash-rate-at-485"
+        },
+        {
+          "title": "RBA Holds Rates at 4.85% as Inflation Fight Drags Into 2027 - Faribai",
+          "url": "https://faribai.com/2026/12/08/rba-rate-decision/"
         }
       ]
     },
     {
-      "query": "Asia markets stocks oil December 7 2026",
+      "query": "Eisenkot government Knesset vote date UTJ December 7 2026",
       "results": [
         {
-          "title": "Asia Stock Markets: Today's Data, Currency Rates, and Commodity Prices",
-          "url": "https://www.cnbc.com/markets/asia-markets/"
+          "title": "Knesset speaker formally confirms vote on Eisenkot government will be held by next Monday",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
         },
         {
-          "title": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap - SWI swissinfo.ch",
-          "url": "https://www.swissinfo.ch/eng/stocks-in-asia-post-modest-gains,-oil-advances:-markets-wrap/92478783"
+          "title": "Vote on new government not expected before Thursday, as Eisenkot said to be holding out for UTJ deal",
+          "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"
         },
         {
-          "title": "Asian Stocks Set for Modest Gains, Crude Oil Rises: Markets Wrap - SWI swissinfo.ch",
-          "url": "https://www.swissinfo.ch/eng/asian-stocks-set-for-modest-gains,-crude-oil-rises:-markets-wrap/92478783"
+          "title": "Eisenkot announced he formed a government. What happens now?",
+          "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
         },
         {
-          "title": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses"
+          "title": "Israel's Knesset to hold confidence vote on Eisenkot govt within a week, says Speaker - The Tribune",
+          "url": "https://www.tribuneindia.com/news/gadi-eisenkot/israels-knesset-to-hold-confidence-vote-on-eisenkot-govt-within-a-week-says-speaker"
         },
         {
-          "title": "Global Market Today: Asian Stocks Edge Higher as Oil Extends Gains; Investors Track Yen and Fed Outlook",
-          "url": "https://www.kotakneo.com/news/global-markets/global-market-today-asian-stocks-oil-prices-us-fed-outlook/"
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
         },
         {
-          "title": "Asia And Europe Markets Recover While Crude Oil Slides - Global Markets Today While US Slept",
-          "url": "https://benzinga.com/amp/content/38309995"
+          "title": "2026 Israeli legislative election",
+          "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
         },
         {
-          "title": "Asian markets gain on global cues",
-          "url": "https://www.business-standard.com/amp/article/markets/asian-markets-gain-on-global-cues-111030400175_1.html"
+          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
         },
         {
-          "title": "Asia Pacific Market: Stocks climb on oil rally",
-          "url": "https://www.business-standard.com/amp/article/news-cm/asia-pacific-market-stocks-climb-on-oil-rally-116042101426_1.html"
+          "title": "Eisenkot must win a Knesset vote by Dec. 14 as swearing-in slips past Wednesday",
+          "url": "https://mlq.ai/news/eisenkot-reportedly-set-to-claim-a-government-as-his-mandate-ends-tonight/"
         },
         {
-          "title": "Saturday, December 13, 2025 | 01:16 AM ISTहिंदी में पढें",
-          "url": "https://www.business-standard.com/article/markets/asian-markets-gain-on-global-cues-111030400175_1.html"
+          "title": "Thirty-fifth government of Israel",
+          "url": "https://en.wikipedia.org/wiki/Thirty-fifth_government_of_Israel"
+        },
+        {
+          "title": "Knesset Sets Eisenkot Vote as Katz Alleges Iran Strike Motive",
+          "url": "https://www.hngn.com/articles/274063/20261206/eisenkot-forms-minority-government-setting-vote-oust-netanyahu.htm"
         }
       ]
     },
     {
-      "query": "CENTCOM F-16 Hormuz friendly fire preliminary assessment",
+      "query": "Pakistan airstrikes Afghanistan Reko Diq militants December 2026",
       "results": [
         {
-          "title": "F-16 crash near Strait of Hormuz was friendly fire, US confirms",
-          "url": "https://interestingengineering.com/military/f-16-downed-in-incorrect-targeting"
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://www.arabnews.pk/world/pakistan-says-strike-on-militant-site-killed-3-dozen-militants-afghan-official-says-3-officers-died-3009328"
         },
         {
-          "title": "US F-16 Was Brought Down By Friendly Fire, CENTCOM ‘Preliminary Assessment’ Finds",
-          "url": "https://www.yahoo.com/news/us/articles/us-f-16-brought-down-212924332.html"
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/afghanistan-pakistan-airstrike-southwestern-nimroz-province/39d13c94-f2d4-11f1-86fa-1c77a3d526b5_story.html"
         },
         {
-          "title": "US F-16 Was Brought Down By Friendly Fire, CENTCOM ‘Preliminary Assessment’ Finds",
-          "url": "https://www.mediaite.com/media/news/us-f-16-was-brought-down-by-friendly-fire-centcom-preliminary-assessment-finds/"
+          "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://www.local10.com/business/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-afghan-official-says/"
         },
         {
-          "title": "CENTCOM: Hormuz F-16 Downed by a US Aircraft",
-          "url": "https://migflug.com/afterburner/centcom-hormuz-f-16-incorrect-targeting-another-us-aircraft-2026/"
-        },
-        {
-          "title": "F-16 downed near Strait of Hormuz in 'friendly fire' incident: US reveals what went wrong",
-          "url": "https://gulfnews.com/world/mena/us-says-f-16-fighter-jet-downed-near-iran-was-hit-by-friendly-fire-1.500773600"
-        },
-        {
-          "title": "CENTCOM: F-16 Went Down After ‘Incorrect Targeting’ by U.S. Aircraft",
-          "url": "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
-        },
-        {
-          "title": "Particle: U.S. Says F-16 Lost Near Strait of Hormuz Was Hit by Friendly Fire",
-          "url": "https://particle.news/story/us-says-f-16-lost-near-strait-of-hormuz-was-hit-by-friendly-fire"
-        },
-        {
-          "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
-          "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/"
-        },
-        {
-          "title": "Downed F-16 near Strait of Hormuz was result of friendly fire, CENTCOM says",
-          "url": "https://www.ms.now/news/f-16-downing-friendly-fire"
-        }
-      ]
-    },
-    {
-      "query": "Houthi drone Riyadh office tower December 6 2026 Saudi Yemen offensive Sanaa",
-      "results": [
-        {
-          "title": "Office tower in Riyadh is struck by drone in new Houthi attack",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/"
-        },
-        {
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
-        },
-        {
-          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
-        },
-        {
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://www.yahoo.com/news/world/articles/houthi-drone-strikes-iconic-riyadh-202416295.html"
-        },
-        {
-          "title": "Saudi Arabia's iconic skyscraper struck by drone in Houthi attack",
-          "url": "https://www.sbs.com.au/news/article/riyadh-skyscraper-faisaliah-tower-struck-by-houthis/s7q3asyip"
-        },
-        {
-          "title": "Houthi Drone Hits Riyadh’s Al Faisaliah Tower After Threat To Saudi Landmark",
-          "url": "https://www.outlookindia.com/international/houthi-drone-hits-riyadhs-al-faisaliah-tower-after-threat-to-saudi-landmark"
-        },
-        {
-          "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
-          "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/"
+          "title": "2026 Pakistani airstrikes in Afghanistan",
+          "url": "https://en.wikipedia.org/wiki/2026_Pakistani_airstrikes_in_Afghanistan"
         },
         {
           "title": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404"
+          "url": "https://www.arabnews.com/world/pakistan-says-strike-on-militant-site-killed-3-dozen-militants-afghan-official-says-3-officers-died-3015637"
         },
         {
-          "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-          "url": "https://www.dailywaadaa.com/world/2026/12/07/riyadhs-iconic-faisaliah-tower-struck-by-drone-in-houthi-attack"
+          "title": "Three dozen terrorists killed as Pakistan strikes Afghanistan after Reko Diq attack: Tarar",
+          "url": "https://arynews.tv/three-dozen-terrorists-killed-as-pakistan-strikes-afghanistan-after-reko-diq-attack-tarar"
         },
         {
-          "title": "Yemen’s Houthis say they launched drone attacks on Saudi capital",
-          "url": "https://www.aljazeera.com/news/2021/4/1/yemens-houthis-say-attacked-saudi-capital-riyadh-with-four-drone"
+          "title": "Pakistan launches airstrikes in Afghanistan after deadly Reko Diq mine attack",
+          "url": "https://freepresskashmir.news/2026/12/08/pakistan-launches-airstrikes-in-afghanistan-after-deadly-reko-diq-mine-attack/"
+        },
+        {
+          "title": "Pakistan neutralises over three dozen terrorists linked to Reko Diq attack in Afghanistan's Nimroz",
+          "url": "https://www.thenews.pk/story/1453096-pakistan-neutralises-over-three-dozen-terrorists-linked-to-reko-diq-attack-in-afghanistans-nimroz"
+        },
+        {
+          "title": "Pakistani Airstrikes Kill at Least 3 Security Personnel in Afghanistan’s Nimroz Province Days After Reko Diq Mine Attack",
+          "url": "https://political.org/2026/12/07/pakistani-airstrikes-kill-at-least-3-security-personnel-in-afghanistans-nimroz-province-days-after-reko-diq-mine-attack/"
+        },
+        {
+          "title": "Pakistan Links Afghanistan Airstrikes to Reko Diq Attack - PhotoNews Pakistan",
+          "url": "https://photonews.com.pk/pakistan-afghanistan-airstrikes/"
         }
       ]
     },
     {
-      "query": "Poland intercepts Russian Il-20 Baltic December 2026",
+      "query": "Trump threatens halt Ukraine aid withdraw troops government funding deadline December 2026",
       "results": [
         {
-          "title": "Poland intercepted a Russian Il-20 aircraft over the Baltic Sea",
-          "url": "https://censor.net/en/news/4037314/poland-intercepted-russian-reconnaissance-aircraft-over-baltic-sea-kosiniak-kamysz"
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
         },
         {
-          "title": "Poland again scrambles jets to intercept Russian Il-20 near Ustka",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066316/"
+          "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-cut-off-ukraine-193434164.html"
         },
         {
-          "title": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea - Newswav",
-          "url": "https://newswav.com/article/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea-A2612_NMrfW8"
+          "title": "Trump threatens foreign aid cuts and ending Ukraine support if government shuts down",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/"
         },
         {
-          "title": "TRT World - Poland intercepts Russian reconnaissance aircraft as Baltic tensions mount",
-          "url": "https://www.trtworld.com/article/d29624b0080c"
+          "title": "Trump Threatens to Move US Troops, Cut Ukraine Aid Over Shutdown Standoff - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down"
         },
         {
-          "title": "Poland Intercepts Third Russian Il-20 Spy Plane in Four Days, Warning Moscow Is Testing NATO Defenses",
-          "url": "https://www.latintimes.com/polish-jets-intercept-russian-il-20-baltic-sea-602290"
+          "title": "Trump Threatens to Cut Ukraine Aid and Pull US Troops From Europe if Government Shuts Down",
+          "url": "https://united24media.com/world/trump-threatens-to-cut-ukraine-aid-and-pull-us-troops-from-europe-if-government-shuts-down-25035"
         },
         {
-          "title": "Polish aircraft intercepted a Russian Il-20 after it posed a danger to other aircraft",
-          "url": "https://informat.ro/en/international/polish-aircraft-intercepted-a-russian-il-20-over-the-baltic-sea-151237"
+          "title": "Trump threatens troop withdrawals, ending Ukraine aid under shutdown - AOL",
+          "url": "https://www.aol.com/articles/trump-threatens-troop-withdrawals-ending-193735000.html"
         },
         {
-          "title": "Polish fighters intercept Russian Il-20 over Baltic Sea",
-          "url": "https://www.aerotime.aero/articles/polish-fighter-jets-intercept-russian-il-20-baltic-sea"
+          "title": "Donald Trump Warns US Troops Could Be Pulled From Around the World - Reality Tea",
+          "url": "https://www.realitytea.com/2026/12/08/donald-trump-ukraine-funding-threat-government-shutdown/"
         },
         {
-          "title": "Polish air force intercepts Russian Il-20 surveillance plane flying over Baltic Sea",
-          "url": "https://www.yahoo.com/news/articles/polish-air-force-intercepts-russian-135528365.html"
+          "title": "Trump pauses aid to Ukraine amid clash with Zelensky",
+          "url": "https://www.yahoo.com/news/trump-pauses-aid-ukraine-amid-002702713.html"
         },
         {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://euronews.com/2025/10/29/polish-air-force-intercepts-russian-il-20-surveillance-plane-flying-over-baltic-sea"
+          "title": "Trump halts all military aid to Ukraine after White House clash with Zelensky",
+          "url": "https://www.yahoo.com/news/trump-halts-military-aid-ukraine-002407718.html"
         }
       ]
     },
     {
-      "query": "Vincent Bolloré trial Paris corruption December 2026",
+      "query": "Saxony-Anhalt AfD premier vote state parliament December 2026",
       "results": [
         {
-          "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-          "url": "https://www.yahoo.com/news/world/articles/french-billionaire-vincent-bollore-stands-060342969.html"
+          "title": "Saxony-Anhalt parliament votes on AfD's Siegmund as state premier amid protests - Yahoo News Australia",
+          "url": "https://au.news.yahoo.com/saxony-anhalt-parliament-votes-afds-084808780.html"
         },
         {
-          "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-          "url": "https://live.euronext.com/en/financial-news/french-billionaire-vincent-bollore-stands-trial-corruption-charges"
+          "title": "Explainer-How does the vote for Saxony-Anhalt state premier work?",
+          "url": "https://www.yahoo.com/news/articles/explainer-does-vote-saxony-anhalt-081347449.html"
         },
         {
-          "title": "French media tycoon Bolloré stands trial over alleged bribery of Togo president - France 24",
-          "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections"
+          "title": "German state vote in focus as far-right AfD seeks first premiership",
+          "url": "https://www.yahoo.com/news/politics/articles/german-state-vote-focus-far-080337180.html"
         },
         {
-          "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-          "url": "https://whbl.com/2026/12/07/french-billionaire-vincent-bollore-stands-trial-on-corruption-charges/"
+          "title": "Will the AfD govern a German state? Saxony-Anhalt votes Tuesday on Ulrich Siegmund as premier",
+          "url": "https://www.nacionale.com/en/articles/will-afd-govern-saxony-anhalt-ulrich-siegmund-premier-vote-december-8-how-it-works"
         },
         {
-          "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-          "url": "https://wncy.com/2026/12/07/french-billionaire-vincent-bollore-stands-trial-on-corruption-charges/"
+          "title": "AfD Saxony-Anhalt",
+          "url": "https://en.wikipedia.org/wiki/AfD_Saxony-Anhalt"
         },
         {
-          "title": "Vincent Bollor%C3%A9",
-          "url": "https://en.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
+          "title": "2016 Saxony-Anhalt state election",
+          "url": "https://en.wikipedia.org/wiki/2016_Saxony-Anhalt_state_election"
         },
         {
-          "title": "Vincent Bolloré to Stand Trial in Paris on Togo Port Corruption Charges",
-          "url": "https://political.org/2026/12/06/vincent-bollore-to-stand-trial-in-paris-on-togo-port-corruption-charges/"
+          "title": "2021 Saxony-Anhalt state election",
+          "url": "https://en.wikipedia.org/wiki/2021_Saxony-Anhalt_state_election"
         },
         {
-          "title": "Bolloré in the Dock: Tycoon Faces Trial Over Togo Port ‘Corruption Pact’",
-          "url": "https://www.asalmedia.com/vincent-bollore-trial-togo-corruption/"
+          "title": "2006 Saxony-Anhalt state election",
+          "url": "https://en.wikipedia.org/wiki/2006_Saxony-Anhalt_state_election"
         },
         {
-          "title": "Bolloré trial set to open over alleged Togo port deal · Pollar",
-          "url": "https://pollar.news/en/event/bollore-togo-corruption-trial"
+          "title": "Saxony-Anhalt Parliament Votes on First AfD State Premier Since 1945 - Newsy Today",
+          "url": "https://www.newsy-today.com/saxony-anhalt-parliament-votes-on-first-afd-state-premier-since-1945/"
         }
       ]
     },
     {
-      "query": "Ukraine Russia December 6 2026 Pope Leo appeal",
+      "query": "China trade surplus record November 2026 exports",
       "results": [
         {
-          "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
-          "url": "https://www.yahoo.com/news/articles/pope-leo-condemns-attacks-ukrainian-115353991.html"
+          "title": "China Balance of Trade",
+          "url": "https://tradingeconomics.com/china/balance-of-trade"
         },
         {
-          "title": "Pope condemns attacks on civilians in Ukraine",
-          "url": "https://rte.ie/news/world/2026/1206/1601876-pope-condemns-attacks"
+          "title": "China’s Trade Surplus Edges Closer to Last Year’s Record as November Exports Soar",
+          "url": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar"
         },
         {
-          "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-          "url": "https://tribune.com.pk/story/2644213/pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza"
+          "title": "China’s trade surplus hits record $1.16 trillion as exports stay strong By Reuters",
+          "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
         },
         {
-          "title": "'My heartfelt appeal for an end to this conflict': Pope Leo points to mounting civilian casualties in Ukraine · Gigantum.net",
-          "url": "https://gigantum.net/article/news/world/6846c56208747d"
+          "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge"
         },
         {
-          "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-          "url": "https://middleeastmonitor.com/20261206-pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza"
+          "title": "China's exports surge nearly a third as trade surplus nears another record",
+          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
         },
         {
-          "title": "December 25, 2025 8:18 PM",
-          "url": "https://www.newsonair.gov.in/pope-leo-remembers-gazas-suffering-during-his-first-christmas-sermon"
+          "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
+          "url": "https://ca.finance.yahoo.com/news/chinas-trade-surplus-hits-record-051846634.html"
         },
         {
-          "title": "pope leo xiv delivers first christmas message calling end violence middle east russia ukraine war",
-          "url": "https://www.foxnews.com//www.foxnews.com/world/pope-leo-xiv-delivers-first-christmas-message-calling-end-violence-middle-east-russia-ukraine-war"
+          "title": "China's Trade Surplus Hits Record $1.16 Trillion as November Exports Rise 30.2 Percent",
+          "url": "https://asiadaily.org/news/22422/"
         },
         {
-          "title": "The app for independent voices",
-          "url": "https://substack.com/@christopherjhale/note/c-130194693"
+          "title": "tradingeconomics.com",
+          "url": "https://tradingeconomics.com/china/balance-of-trade/forecast"
         },
         {
-          "title": "pope leo xiv calls for peace in ukraine gaza ceasefire in sunday appeal",
-          "url": "https://www.tribuneindia.com/news/world/pope-leo-xiv-calls-for-peace-in-ukraine-gaza-ceasefire-in-sunday-appeal"
+          "title": "China’s 2025 Trade Surplus Hits $1.2 Trillion",
+          "url": "https://tradingeconomics.com/china/balance-of-trade/news/516803"
+        },
+        {
+          "title": "China Trade Surplus Below Forecasts",
+          "url": "https://tradingeconomics.com/china/balance-of-trade/news/492387"
         }
       ]
     },
     {
-      "query": "Machado White House warning oil agreements Venezuela December 2026",
+      "query": "Tesla SpaceX merger talks ended shares fall December 7 2026",
       "results": [
         {
-          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
-          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil"
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "title": "US Warns Venezuela Opposition on Oil Deals",
-          "url": "https://www.riotimesonline.com/white-house-warns-machado-venezuela-oil-contracts"
+          "title": "Tesla and SpaceX end merger talks after failing to agree on valuation, deal terms",
+          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
         },
         {
-          "title": "White House Warns Machado Not to Challenge US Oil Agreements - Archynewsy",
-          "url": "https://www.archynewsy.com/white-house-warns-machado-not-to-challenge-us-oil-agreements/"
+          "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
         },
         {
-          "title": "White House warns Machado over Venezuelan oil contracts · Pollar",
-          "url": "https://pollar.news/en/event/us-warns-machado-on-oil"
+          "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
         },
         {
-          "title": "White House Warns Venezuela’s Machado Against Altering U.S. Oil Contracts",
-          "url": "https://misryoum.com/white-house-warns-machado-venezuela-oil-deals"
+          "title": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says - CBS News",
+          "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
         },
         {
-          "title": "Machado Gets White House Warning Over Venezuela Oil Deals, Axios Says · Clash Report",
-          "url": "https://clashreport.com/world/articles/white-house-machado-oil-deals-c5dot4l37rj"
+          "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
         },
         {
-          "title": "White House stashes Venezuela oil cash in Qatar banks: report",
-          "url": "https://www.yahoo.com/news/articles/white-house-stashes-venezuela-oil-172700661.html"
+          "title": "Tesla and SpaceX call off merger talks",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
         },
         {
-          "title": "venezuelan opposition leader visits white 220356982",
-          "url": "https://www.aol.com/articles/venezuelan-opposition-leader-visits-white-220356982.html"
+          "title": "Tesla-SpaceX merger talks collapse as Tesla stock sinks, erasing $175 billion",
+          "url": "https://ceoeconomy.com/article/tesla-spacex-merger-talks-collapse-as-tesla-stock-sinks-erasing-175-bi"
         },
         {
-          "title": "WH energy official details Trump’s Venezuela oil deal with top executives",
-          "url": "https://www.foxnews.com/politics/trump-ultimatum-cuba-make-deal-before-too-late-face-consequences"
+          "title": "Tesla climbs as SpaceX merger talks fuel Musk empire consolidation hopes",
+          "url": "https://finance.yahoo.com/news/tesla-jumps-spacex-merger-talks-173533786.html"
         }
       ]
     },
     {
-      "query": "central banks week ahead December 2026 Fed ECB BoJ RBA decisions",
+      "query": "Iran Hormuz news December 8 2026",
       "results": [
         {
-          "title": "Forecasting the upcoming week: Central banks and US inflation come to the fore",
-          "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-central-banks-and-us-inflation-come-to-the-fore-202612041826"
+          "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz"
         },
         {
-          "title": "Week in Focus: December 7-11th 2026 - Highlights Include, FOMC, US CPI, RBA, RBNZ, SNB, BoC and UK GDP",
-          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+          "title": "Iran warns civilian aircraft risk misidentification near Strait of Hormuz",
+          "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts"
         },
         {
-          "title": "The Global Week Ahead: The Home Stretch",
-          "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.global-week-ahead.december-4--2026.html"
+          "title": "Middle East war live: Riyadh missile interception, Iran strike plans and Hormuz",
+          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
         },
-        {
-          "title": "Macroeconomics: The Week Ahead: 7-11 December 2026 - ADMISI",
-          "url": "https://www.admisi.com/macroeconomics-the-week-ahead-7-11-december-2026/"
-        },
-        {
-          "title": "Week Ahead: Fed, RBA, RBNZ and BoC Decisions in Focus",
-          "url": "https://www.fxbrokertrust.com/insights/week-ahead-fed-rba-rbnz-and-boc-decisions-in-focus"
-        },
-        {
-          "title": "Five Central Banks Set Final 2026 Rate Decisions as US CPI Looms",
-          "url": "https://www.fxbrokertrust.com/insights/five-central-banks-set-final-2026-rate-decisions-as-us-cpi-looms"
-        },
-        {
-          "title": "Forex — Day Open Briefing: Five Central Banks Decide in Three Days as the Dollar Opens Above a Sixth Weekly Gain and the Yen Sits Past 160 (Dec 7, 2026) - The Library",
-          "url": "https://thelibraryestate.com/forex-day-open-briefing-five-central-banks-decide-in-three-days-as-the-dollar-opens-above-a-sixth-weekly-gain-and-the-yen-sits-past-160-dec-7-2026/"
-        },
-        {
-          "title": "Five Central Banks to Decide Rates the Week of Dec. 8",
-          "url": "https://wisevoter.com/world/2026/12/07/central-banks-rate-decisions-december-2026"
-        },
-        {
-          "title": "Fed Rate Decision, RBA, BoC & US CPI Weekly Market Recap & Calendar Dec 7-11 2026",
-          "url": "https://www.ndfxbonus.com/2026/12/fed-rate-decision-rba-boc-us-cpi-weekly.html"
-        },
-        {
-          "title": "week ahead us nfp and cpi boe ecb and boj mark a busy week 202512121105",
-          "url": "https://www.fxstreet.com/amp/analysis/week-ahead-us-nfp-and-cpi-boe-ecb-and-boj-mark-a-busy-week-202512121105"
-        }
-      ]
-    },
-    {
-      "query": "MH370 search resumes December 2026",
-      "results": [
-        {
-          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
-          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
-        },
-        {
-          "title": "Malaysia resumes search for MH370 airliner missing for 12 years - ABC News",
-          "url": "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145"
-        },
-        {
-          "title": "Malaysia Confirms MH370 Search Has Resumed - ASEAN & Beyond En.tempo.co",
-          "url": "https://en.tempo.co/read/2125164/malaysia-confirms-mh370-search-has-resumed"
-        },
-        {
-          "title": "Search for MH370 resumes more than 12 years after disappearance",
-          "url": "https://www.yahoo.com/news/world/articles/search-mh370-resumes-more-12-080514104.html"
-        },
-        {
-          "title": "Malaysia confirms the search for missing MH370 plane has resumed - Yahoo News Singapore",
-          "url": "https://sg.news.yahoo.com/malaysia-confirms-search-missing-mh370-110952237.html"
-        },
-        {
-          "title": "Malaysia Resumes Search for MH370 Airliner Missing for 12 Years",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-07/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
-        },
-        {
-          "title": "Search for Missing Flight MH370 Resumes, Malaysia Govt. Confirms",
-          "url": "https://www.breitbart.com/asia/2026/12/07/search-for-missing-mh370-plane-resumes-malaysia-govt-confirms/"
-        },
-        {
-          "title": "Malaysia says search for long-missing flight MH370 to resume",
-          "url": "https://gulfnews.com/business/aviation/malaysia-says-search-for-long-missing-flight-mh370-to-resume-1.500367394"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/amp/news/malaysia/2025/12/03/ocean-hunt-resumes-mh370-search-back-in-southern-indian-ocean-from-dec-30-says-transport-ministry/200571"
-        }
-      ]
-    },
-    {
-      "query": "Hamas confirms Nafez Sbeih killed Gaza reaction December 2026",
-      "results": [
-        {
-          "title": "Hamas confirms Israeli strike killed military chief in Gaza",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza"
-        },
-        {
-          "title": "Emanuel (Mannie) Fabian on X: \"Hamas confirms that its military chief, Nafez Sabih, was killed in an Israeli airstrike earlier this morning in Gaza City, along with other members of the terror group. In a statement, Hamas confirms the death of Sabih, along with Malik Shubair, head of Hamas's \"mili… ",
-          "url": "https://x.com/manniefabian/status/2129573144415359180"
-        },
-        {
-          "title": "Israeli strike kills Hamas military wing chief, three commanders",
-          "url": "https://www.nst.com.my/world/world/2026/12/1593766/israeli-strike-kills-hamas-military-wing-chief-three-commanders"
-        },
-        {
-          "title": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
-        },
-        {
-          "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
-          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
-        },
-        {
-          "title": "TRT World - Hamas confirms killing of Gaza military wing chief in Israeli air strike",
-          "url": "https://www.trtworld.com/article/f26f524fe04f"
-        },
-        {
-          "title": "Hamas confirms military wing chief, 3 other commanders killed in Gaza City",
-          "url": "https://en.yenisafak.com/world/hamas-confirms-military-wing-chief-3-other-commanders-killed-in-gaza-city-3726382"
-        },
-        {
-          "title": "Hamas confirms death of Al-Qassam commander Nafiz Sabih in Israeli strike - Daily Times",
-          "url": "https://dailytimes.com.pk/1592466/hamas-confirms-death-of-al-qassam-commander-nafiz-sabih-in-israeli-strike"
-        },
-        {
-          "title": "Hamas confirms military wing chief, 3 other commanders killed in Israeli strike in Gaza City",
-          "url": "https://www.middleeastmonitor.com/20261206-hamas-confirms-military-wing-chief-3-other-commanders-killed-in-israeli-strike-in-gaza-city/"
-        }
-      ]
-    },
-    {
-      "query": "Congo Ebola workers killed attack December 2026",
-      "results": [
-        {
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.yahoo.com/news/world/articles/ebola-relief-supply-workers-killed-161941546.html"
-        },
-        {
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/"
-        },
-        {
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.clickondetroit.com/health/2026/12/06/ebola-relief-supply-workers-killed-in-congo-armed-attack-who-chief-says/"
-        },
-        {
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/06/congo-ebola-supplies-attack-deaths/ed84ac3e-f190-11f1-86fa-1c77a3d526b5_story.html"
-        },
-        {
-          "title": "Two WHO aid workers killed in Congo Ebola response",
-          "url": "https://www.yahoo.com/news/world/articles/two-aid-workers-killed-congo-143322887.html"
-        },
-        {
-          "title": "Two Ebola supply workers killed in attack in Congo as WHO warns violence is making outbreak control harder — Barlekha Today",
-          "url": "https://barlekhatoday.com/en/news/bn-20261207-18950"
-        },
-        {
-          "title": "'It Was Unmistakably A Directed Attack': 4 Ebola Workers Killed In Congo",
-          "url": "https://www.npr.org/2019/11/28/783582331/it-was-unmistakably-a-directed-attack-4-ebola-workers-killed-in-congo"
-        },
-        {
-          "title": "Accessibility links",
-          "url": "https://link.axios.com/click/17530907.16528/aHR0cHM6Ly93d3cudm9hbmV3cy5jb20vc2NpZW5jZS1oZWFsdGgvdHdvLWRyLWNvbmdvLWVib2xhLWhlYWx0aC13b3JrZXJzLWtpbGxlZD91dG1fc291cmNlPW5ld3NsZXR0ZXImdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249bmV3c2xldHRlcl9heGlvc3NjaWVuY2Umc3RyZWFtPXNjaWVuY2U/58af12c227fdb0d83d8b51d9Bb8cb43ed"
-        },
-        {
-          "title": "un says armed attacks in eastern congo kill ebola responders 1.5376444",
-          "url": "https://amp.cbc.ca/news/world/un-says-armed-attacks-in-eastern-congo-kill-ebola-responders-1.5376444"
-        },
-        {
-          "title": "Alarm as Red Cross workers attacked in Congo Ebola efforts",
-          "url": "https://news.yahoo.com/alarm-red-cross-workers-attacked-congo-ebola-efforts-121214253.html"
-        }
-      ]
-    },
-    {
-      "query": "Iran US blockade Hormuz news December 7 2026",
-      "results": [
         {
           "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
-          "title": "2026 Strait of Hormuz campaign",
-          "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_campaign"
-        },
-        {
-          "title": "Iran says two tankers on fire after hitting mines in Hormuz",
-          "url": "https://gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story"
-        },
-        {
-          "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
-        },
-        {
-          "title": "Iran says US sanctions won't raise diplomatic leverage - World - Business Recorder",
-          "url": "https://www.brecorder.com/news/40452452/iran-says-us-sanctions-wont-raise-diplomatic-leverage"
+          "title": "Hormuz News Today",
+          "url": "https://www.newsnow.com/us/World/Middle+East/Iran/Strait+of+Hormuz"
         },
         {
           "title": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
-          "title": "U.S. Disables Tanker Over Iran Blockade as Hormuz Talks Stall",
-          "url": "https://www.tokenpost.com/news/regulation/70101"
+          "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
+          "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
         },
         {
-          "title": "trump calls for hormuz coalition",
-          "url": "https://www.cfr.org/article/trump-calls-for-hormuz-coalition"
+          "title": "Morning news brief",
+          "url": "https://www.npr.org/2026/04/06/nx-s1-5771649/morning-news-brief"
         },
         {
-          "title": "president trump further extends deadline for iran to open strait of hormuz",
-          "url": "https://www.newsonair.gov.in/president-trump-further-extends-deadline-for-iran-to-open-strait-of-hormuz"
-        },
-        {
-          "title": "Iran will ‘block’ Strait of Hormuz if pressed",
-          "url": "https://www.aljazeera.com/news/2012/7/8/iran-will-block-strait-of-hormuz-if-pressed"
+          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
+          "url": "https://euronews.com/video/2026/04/08/europe-today-trump-backs-down-on-iran-again-as-hormuz-set-to-reopen-after-temporary-deal"
         }
       ]
     },
     {
-      "query": "Nvidia filing delay 10-Q news December 6 2026",
+      "query": "Zelensky Finland civil defence summit December 2026 Ukraine strikes",
       "results": [
         {
-          "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation",
-          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+          "title": "Zelensky Heads to Finland for Ukraine Civil Defense Summit",
+          "url": "https://www.kyivpost.com/post/92327"
         },
         {
-          "title": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-plunging-expected-delay-10-192838919.html"
+          "title": "Zelensky to host defence summit in Finland on Tuesday: Finnish PM's office",
+          "url": "https://www.yahoo.com/news/world/articles/zelensky-host-defence-summit-finland-052600808.html"
         },
         {
-          "title": "Nvidia Delays Its 10-Q and Says Its Financial Controls Failed Over the Huang Probe - Hardware Busters",
-          "url": "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/"
+          "title": "Ukraine: Zelensky in Finland today for civil defence summit - LaPresse News",
+          "url": "https://uk.lapresse.it/world-en/2026/12/08/ukraine-zelensky-in-finland-today-for-civil-defence-summit/"
         },
         {
-          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+          "title": "Zelenskyy to meet Stubb, attend civil defense summit during Finland visit / The New Voice of Ukraine",
+          "url": "https://english.nv.ua/nation/zelenskyy-to-meet-stubb-attend-civil-defense-summit-during-finland-visit-50666073.html"
         },
         {
-          "title": "NVDA Stock Drops On Another 10-Q Delay: ‘No Explanation Will Make It Look Good,’ Says Futurum Chief Analyst",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-drops-another-10-171158053.html"
+          "title": "Zelenskyy to host defence summit in Finland on Tuesday, Finnish PM's office says",
+          "url": "https://www.euronews.com/2026/12/08/zelenskyy-to-host-defence-summit-in-finland-on-tuesday-finnish-pms-office-says"
         },
         {
-          "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-set-miss-todays-194202114.html"
+          "title": "Zelensky to host defence summit in Finland on Tuesday: Finnish PM's office",
+          "url": "https://www.france24.com/en/live-news/20261208-zelensky-to-host-defence-summit-in-finland-on-tuesday-finnish-pm-s-office"
         },
         {
-          "title": "Nvidia Delays 10-Q, Admits Management Failings As Scrutiny Over Huang Mounts",
-          "url": "https://www.huffpost.com/entry/nvidia-delay-quarterly-financial-filing_n_6b12e2f0e4b0113c43a9c97b"
+          "title": "Zelenskyy to host defence summit in Finland on Tuesday, Finnish PM's office says - Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/zelenskyy-host-defence-summit-finland-061610496.html"
         },
         {
-          "title": "Nvidia reportedly set to miss 10-Q deadline as diligence drags on",
-          "url": "https://cryptobriefing.com/nvidia-expected-delay-10q-filing/"
+          "title": "Zelensky Heads to Finland to Secure More Funding for Ukraine’s Civilian Shelters",
+          "url": "https://khanlist.com/story/zelensky-heads-to-finland-to-secure-more-funding-for-5f833b91"
         },
         {
-          "title": "NVIDIA CORP - Form 10-Q - FY2005",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581005000028/q306form10q.htm"
+          "title": "Finland to lead international bomb shelter coalition for Ukraine",
+          "url": "https://www.yahoo.com/news/finland-lead-international-bomb-shelter-045227062.html"
+        }
+      ]
+    },
+    {
+      "query": "UK ban social media under-16s May 2027 announcement",
+      "results": [
+        {
+          "title": "UK to enforce under-16 social media ban from May 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+        },
+        {
+          "title": "British prime minister announces social media ban for kids 16 and under - ABC News",
+          "url": "https://abcnews.com/GMA/News/british-prime-minister-announces-proposed-social-media-ban/story?id=133882828"
+        },
+        {
+          "title": "Online age verification in the United Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Online_age_verification_in_the_United_Kingdom"
+        },
+        {
+          "title": "Fact sheet: New rules to protect children online - GOV.UK",
+          "url": "https://www.gov.uk/government/publications/fact-sheet-new-rules-to-protect-children-online/fact-sheet-new-rules-to-protect-children-online"
+        },
+        {
+          "title": "uk launches public consultation on social media ban for under%E2%80%9116s",
+          "url": "https://www.newsonair.gov.in/uk-launches-public-consultation-on-social-media-ban-for-under%E2%80%9116s/"
+        },
+        {
+          "title": "Under-16s facing social media ban to help protect them",
+          "url": "https://www.pressreader.com/uk/daily-mail/20240415/281883008380337"
+        },
+        {
+          "title": "UK to consider Australia-style ban on social media for children",
+          "url": "https://www.aljazeera.com/news/2026/1/20/uk-to-consider-australia-style-ban-on-social-media-for"
+        },
+        {
+          "title": "House of Lords votes to ban social media for Brits under 16",
+          "url": "https://www.theregister.com/2026/01/22/house_of_lords_votes_to_ban_under_16_socmed/"
+        },
+        {
+          "title": "UK eyes rapid ban on social media for under 16s, curbs to AI chatbots",
+          "url": "https://www.yahoo.com/news/articles/uks-starmer-seeks-greater-powers-223139648.html"
+        }
+      ]
+    },
+    {
+      "query": "Fed meeting begins December 8 2026 Warsh rate hike expected",
+      "results": [
+        {
+          "title": "What to Expect from the Fed’s Last Meeting of 2026",
+          "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+        },
+        {
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/07/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/"
+        },
+        {
+          "title": "Fed interest rate hike December 2026: What borrowers should know",
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+        },
+        {
+          "title": "US Fed Meeting December 2026: What to expect as rate hike bets rise; focus on Kevin Warsh's commentary",
+          "url": "https://zeebiz.com/economy-infra/world-economy/news-us-fed-meeting-december-2026-what-to-expect-as-rate-hike-bets-rise-focus-on-kevin-warshs-commentary-406649"
+        },
+        {
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/"
+        },
+        {
+          "title": "Fed Widely Expected to Raise Rates at December Meeting as Warsh Doubles Down on Inflation Fight - NewsLantern",
+          "url": "https://newslantern.com/news/27004/2026-11-10/fed-widely-expected-to-raise-rates-at-december-meeting-as-warsh"
+        },
+        {
+          "title": "Fed Meeting December 2026: Will the Fed Raise Rates?",
+          "url": "https://daytradingtoolkit.com/market-insights/fed-meeting-december-2026"
+        },
+        {
+          "title": "Fed Set to Hike Rates to 4.1% Amid Persistent Inflation",
+          "url": "https://tldrdailynews.com/news/business/economy/fed-set-to-hike-rates-to-41percent-amid-persistent-inflation-wisyonku1a"
+        },
+        {
+          "title": "Fed Expected to Raise Rates to 4.00-4.25% in December",
+          "url": "https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc"
+        }
+      ]
+    },
+    {
+      "query": "Gaza news December 7 2026 strikes ceasefire",
+      "results": [
+        {
+          "title": "Gaza News: Breaking News on the Israel-Gaza Conflict, Netanyahu, Hamas & More",
+          "url": "https://www.nbcnews.com/gaza"
+        },
+        {
+          "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+          "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984"
+        },
+        {
+          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+        },
+        {
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        },
+        {
+          "title": "New Israeli Airstrike in Gaza City Leaves Two Dead Amid Ongoing Ceasefire Claims",
+          "url": "https://api.finexus.net/api/news/events/40949f4f-a0ba-4031-a13b-ac7e4eb5833b/html"
+        },
+        {
+          "title": "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/07/israeli-airstrike-kills-2-palestinians-in-latest-gaza-ceasefire-violation"
+        },
+        {
+          "title": "IDF kills Hamas military chief in Gaza strike despite ‘ceasefire’ — RT World News",
+          "url": "https://rt-english.com/news/649761-idf-hamas-military-chief-ceasefire/"
+        },
+        {
+          "title": "October 20, 2025 6:02 PM",
+          "url": "https://www.newsonair.gov.in/trump-says-gaza-ceasefire-holding-amid-ongoing-strikes"
+        },
+        {
+          "title": "December 30, 2025 10:08 PM",
+          "url": "https://www.newsonair.gov.in/israeli-forces-launch-fresh-strikes-across-gaza-strip"
+        }
+      ]
+    },
+    {
+      "query": "NASA Roman Space Telescope first images December 2026",
+      "results": [
+        {
+          "title": "NASA's Roman Space Telescope releases its first images, including a 10-gigapixel view of the Milky Way's core",
+          "url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/"
+        },
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        },
+        {
+          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "title": "The first images from the Roman Space…",
+          "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope"
+        },
+        {
+          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
+          "url": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/"
+        },
+        {
+          "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
+          "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        },
+        {
+          "title": "Roman's First Images - NASA Science",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+        },
+        {
+          "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal ‘just how extraordinarily beautiful the universe really is’",
+          "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        },
+        {
+          "title": "Nancy Grace Roman Space Telescope",
+          "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+        },
+        {
+          "title": "A New Portrait of the Cosmos is Coming",
+          "url": "https://svs.gsfc.nasa.gov/13606/"
+        }
+      ]
+    },
+    {
+      "query": "Africa Latin America news December 7 2026",
+      "results": [
+        {
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
+        },
+        {
+          "title": "Latin American Union of News Agencies",
+          "url": "https://en.wikipedia.org/wiki/Latin_American_Union_of_News_Agencies"
+        },
+        {
+          "title": "Focus on Africa (TV programme)",
+          "url": "https://en.wikipedia.org/wiki/Focus_on_Africa_(TV_programme)"
+        },
+        {
+          "title": "Newsday (radio programme)",
+          "url": "https://en.wikipedia.org/wiki/Newsday_(radio_programme)"
+        },
+        {
+          "title": "Latin Africa",
+          "url": "https://en.wikipedia.org/wiki/Latin_Africa"
+        },
+        {
+          "title": "Africa & Latin America Archives",
+          "url": "https://www.riotimesonline.com/world/africa/africa-latin-america"
+        },
+        {
+          "title": "Latin America - today's latest news and major events - Sputnik Africa",
+          "url": "https://en.sputniknews.africa/location_latin-america/"
+        },
+        {
+          "title": "Latin America Daily Briefing",
+          "url": "https://latinamericadailybriefing.substack.com/"
+        },
+        {
+          "title": "latinamericadailybriefing.substack.com",
+          "url": "https://latinamericadailybriefing.substack.com/about"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-07",
-    "generated_at": "2026-12-07T11:24:37.297Z",
+    "id": "2026-12-08",
+    "generated_at": "2026-12-08T11:23:37.744Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
     "results_count": 149,
-    "cited_count": 49
+    "cited_count": 53
   }
 }
