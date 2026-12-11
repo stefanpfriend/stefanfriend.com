@@ -1,531 +1,585 @@
 {
-  "date": "Thursday, December 10, 2026",
-  "edition": "WARSH HIKES",
+  "date": "Friday, December 11, 2026",
+  "edition": "NETANYAHU OUT",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
-      "label": "Fed",
-      "body": "CNBC and Chase report the Fed voted 12–0 to raise rates 25bp to 4.00–4.25%. Its dot plot points to two more hikes in 2027. CNBC called that a hawkish surprise. [[TAG:danger:4.00–4.25%]]"
+      "label": "Israel",
+      "body": "Haaretz and The Statesman report the Knesset backed Gadi Eisenkot's government 58–50, and he was sworn in as prime minister. That ends Netanyahu's tenure. [[TAG:success:58–50]]"
     },
     {
       "label": "Shutdown",
-      "body": "US News and CNBC report the Senate failed to advance its own funding package hours after the House passed a stopgap through March 19. Funding lapses at 11:59pm ET Friday. [[TAG:danger:Dec 11]]"
+      "body": "NPR and The Hill report the Senate votes today on the House stopgap to March 19. Funding lapses at midnight unless it passes and Trump signs it. [[TAG:danger:Midnight]]"
     },
     {
-      "label": "Israel",
-      "body": "The Washington Post and Haaretz report United Torah Judaism signed a coalition deal with Eisenkot. Al Jazeera says the Knesset votes today at 5:30pm local time, with 54 seats backing him. [[TAG:warning:Vote today]]"
+      "label": "Markets",
+      "body": "CNBC reports the Dow fell 1,587 points (3.1%) and the S&P 500 2.9% after in-line CPI did little to ease expectations of more Fed hikes. AI funding fears added to the selling. [[TAG:danger:Dow −3.1%]]"
+    },
+    {
+      "label": "Asia",
+      "body": "Squawk News reports the Nikkei closed down 3.76% and the Kospi 5.36%. Al Jazeera blames AI and rate fears. [[TAG:danger:Kospi −5.4%]]"
     },
     {
       "label": "Iran",
-      "body": "CNN via KVIA and Bloomberg report Iran shut offices and schools to save fuel under the US blockade. Bloomberg says closures could run to December 21. [[TAG:warning:Fuel crisis]]"
-    },
-    {
-      "label": "CPI",
-      "body": "Kiplinger and Morningstar report November CPI is due at 8:30am ET. Previews expect headline prices fell 0.1% on cheaper gasoline, with core inflation still sticky. [[TAG:info:8:30am ET]]"
+      "body": "Al Jazeera and ANI report the House passed a fourth Iran war powers resolution, 213–208. The measure is non-binding. [[TAG:warning:213–208]]"
     }
   ],
   "sections": [
     {
-      "title": "Markets: The Fed Leans Hawkish",
-      "icon": "📈",
-      "summary": "Fed hikes and eyes two more; Canada hikes, Swiss hold; stocks shrug",
-      "paragraphs": [
-        {
-          "heading": "The Decision",
-          "body": "CNBC and Chase report the Fed raised rates 25bp to 4.00–4.25% by a unanimous 12–0 vote. It was the second hike of 2026, after September. Chase reports the median 2027 dot rose to 4.6% from 4.1%, implying two more hikes. CNBC called that a hawkish surprise given a softer labor market. TokenPost quotes Warsh saying inflation remains too high. [[TAG:danger:+25bp]]"
-        },
-        {
-          "heading": "White House Pressure",
-          "body": "CNBC reports Trump confidante Natalie Harp emailed Fed governors, but not Warsh, urging rate cuts. Yahoo Finance's live blog says Warsh told reporters he did not receive Trump's email. [[TAG:warning:Independence test]]"
-        },
-        {
-          "heading": "Stocks Whipsaw",
-          "body": "Yahoo Finance and StockTitan report the S&P 500 ended about flat near 7,258 and the Nasdaq near 24,063. The Dow slipped to about 50,735. The Closing Print reports the Dow fell nearly 600 points after the 2pm statement before recovering. Vistap puts the 10-year yield near 4.94%. AP via WFTV and Reuters via Investing.com report Asia rallied Thursday; figures for the Nikkei vary by time of report. [[TAG:info:S&P flat]]"
-        },
-        {
-          "heading": "Canada, Switzerland, Nvidia",
-          "body": "The Bank of Canada's own release says it raised its policy rate 25bp to 2.75%. Babypips reports the bank dropped its hint of further hikes. Swissinfo and FXStreet report the SNB held at 0% for a sixth straight meeting. A Reuters headline on Investing.com says Nvidia filed its delayed 10-Q; details were not available in these searches. [[TAG:success:Nvidia files]]"
-        }
-      ],
-      "sources": "CNBC, Chase, TokenPost, Yahoo Finance, StockTitan, The Closing Print, Vistap, WFTV/AP, Investing.com/Reuters, Bank of Canada, Babypips, Swissinfo, FXStreet",
-      "citations": [
-        {
-          "outlet": "CNBC",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
-        },
-        {
-          "outlet": "Chase",
-          "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027",
-          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
-        },
-        {
-          "outlet": "TokenPost",
-          "title": "Fed raises rates by 0.25 percentage point as Warsh says inflation remains too high",
-          "url": "https://www.tokenpost.com/news/investing/71923"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
-          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Fed interest rate decision December 2026: Live updates",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-        },
-        {
-          "outlet": "StockTitan",
-          "title": "Stock Market Today, December 9, 2026: Stocks Close Slightly Higher on the Day the Fed Raises Rates",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
-        },
-        {
-          "outlet": "The Closing Print",
-          "title": "Post-Market Summary",
-          "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
-        },
-        {
-          "outlet": "Vistap",
-          "title": "S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes",
-          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
-        },
-        {
-          "outlet": "WFTV (AP)",
-          "title": "Asian markets advance following Fed rate hike",
-          "url": "https://www.wftv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
-        },
-        {
-          "outlet": "Investing.com (Reuters)",
-          "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
-          "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
-        },
-        {
-          "outlet": "Bank of Canada",
-          "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-          "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
-        },
-        {
-          "outlet": "Babypips",
-          "title": "Bank of Canada Hikes to 2.75% but Drops Hint of More",
-          "url": "https://www.babypips.com/news/headline-bank-canada-rate-decision-december-2026-hike-2-75-drops-hint"
-        },
-        {
-          "outlet": "Swissinfo",
-          "title": "Swiss National Bank leaves key interest rate at 0%",
-          "url": "https://www.swissinfo.ch/eng/swiss-economy/snb-leaves-key-interest-rate-at-zero-per-cent/92518028"
-        },
-        {
-          "outlet": "FXStreet",
-          "title": "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
-          "url": "https://www.fxstreet.com/news/swiss-franc-dives-below-08570-as-the-snb-leaves-rates-on-hold-at-0-202612100939"
-        }
-      ]
-    },
-    {
-      "title": "Washington: One Day Left",
-      "icon": "🏛️",
-      "summary": "Senate stalls its funding bill; House passes stopgap; Patel's Moscow trip",
-      "paragraphs": [
-        {
-          "heading": "Senate Stumbles",
-          "body": "US News and CNBC report a procedural vote on the Senate's broader funding package fell short of 60 votes. Outlets report the tally differently, as 45–50 and 50–45. The package would have run to March 19 and folded in defense, farm and Pentagon funding. Yahoo reports the House passed its own stopgap, also to March 19; one report gives the vote as 344–74. CNBC reports Thune is weighing options and has not said whether the Senate will take up the House bill. [[TAG:danger:Dec 11]]"
-        },
-        {
-          "heading": "Iran Is the Sticking Point",
-          "body": "US News reports Senate Democrats want limits on money for offensive operations against Iran. Republicans need Democratic votes to reach 60. Funding expires at 11:59pm ET Friday. [[TAG:warning:Iran war limits]]"
-        },
-        {
-          "heading": "Patel in Moscow",
-          "body": "NBC News and The Moscow Times report Attorney General Todd Blanche confirmed FBI Director Kash Patel traveled to Moscow and met Russian officials. United24 and IBTimes cite Axios reporting that he met FSB chief Alexander Bortnikov. The purpose of the trip has not been disclosed. The Kyiv Independent, citing Axios, reports Washington asked Ukraine not to strike Moscow during the visit. NBC says no FBI director had visited Moscow since 2013. [[TAG:warning:Purpose unknown]]"
-        }
-      ],
-      "sources": "US News, CNBC, Yahoo, NBC News, The Moscow Times, United24, IBTimes, Kyiv Independent",
-      "citations": [
-        {
-          "outlet": "US News",
-          "title": "US Senate Fails to Advance Its Own Government Funding Bill to Avert a Shutdown",
-          "url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Senate stumbles on funding proposal, as shutdown looms",
-          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "US House votes to avert shutdown as Senate fails to advance its own package",
-          "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
-        },
-        {
-          "outlet": "NBC News",
-          "title": "Kash Patel visited Russia this week",
-          "url": "https://www.nbcnews.com/politics/justice-department/kash-patel-visited-russia-week-rcna613751"
-        },
-        {
-          "outlet": "The Moscow Times",
-          "title": "FBI Director Patel Traveled to Russia for Talks With Russian Officials, Blanche Confirms",
-          "url": "https://www.themoscowtimes.com/2026/12/09/fbi-director-patel-traveled-to-russia-for-talks-with-russian-officials-blanche-a812493"
-        },
-        {
-          "outlet": "United24",
-          "title": "FBI Director Kash Patel Makes Secret Moscow Visit to Meet Russia’s FSB Chief",
-          "url": "https://united24media.com/world/fbi-director-kash-patel-makes-unannounced-moscow-visit-reportedly-meets-russias-fsb-chief-25101"
-        },
-        {
-          "outlet": "IBTimes",
-          "title": "Kash Patel's Secret Moscow Visit: What We Know About His Reported Meeting With Russia's Security Chief",
-          "url": "https://www.ibtimes.co.uk/kash-patel-reportedly-met-russia-fsb-chief-1837863"
-        },
-        {
-          "outlet": "Kyiv Independent",
-          "title": "US asked Ukraine not to strike Moscow during FBI Director Kash Patel's unannounced visit to Moscow",
-          "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/"
-        }
-      ]
-    },
-    {
-      "title": "Israel: Eisenkot's Day",
+      "title": "Israel: A New Prime Minister",
       "icon": "⚖️",
-      "summary": "UTJ breaks with Likud and signs on; Knesset votes at 5:30pm",
+      "summary": "Eisenkot wins confidence 58–50 with Arab party backing; Netanyahu vows comeback",
       "paragraphs": [
         {
-          "heading": "The Deal",
-          "body": "The Washington Post and Haaretz report United Torah Judaism signed a coalition agreement with Eisenkot's Yashar on Wednesday, ending its long alliance with Likud. Political.org reports UTJ gets the Housing Ministry, responsibility for the Interior Ministry and the Finance Committee chair. The Post reports the deal requires Eisenkot to compromise on universal conscription, one of his central promises. Al Bawaba reports the agreement has not been made public. [[TAG:info:UTJ signs]]"
+          "heading": "The Vote",
+          "body": "Haaretz, The Statesman and Saudi Gazette report the Knesset approved Gadi Eisenkot's government 58–50 on December 10. He was sworn in as Israel's 15th prime minister. Daily News Egypt reports the eight United Arab List members backed the government, which AP called pivotal. Reports disagree on abstentions, at 11 or 12; the Joint List's 11 members abstained. [[TAG:success:58–50]]"
         },
         {
-          "heading": "The Math",
-          "body": "Al Jazeera reports Eisenkot's bloc now holds 54 seats to 46 for Netanyahu's. That is short of 61, but a simple majority is enough to win the confidence vote, scheduled for 5:30pm local time. Yahoo reports UTJ can walk out if a supplementary agreement is not signed within ten days. Any exemption law could also face Supreme Court review. [[TAG:warning:5:30pm vote]]"
+          "heading": "Fragile Footing",
+          "body": "Daily News Egypt describes a minority government made of factions from six parties. Yesterday's reporting said UTJ can leave if a supplementary deal is not signed within ten days. Anadolu's morning briefing reports Netanyahu still leads the largest party in parliament and has vowed to bring the government down. [[TAG:warning:Minority govt]]"
         }
       ],
-      "sources": "Washington Post, Haaretz, Political.org, Al Bawaba, Al Jazeera, Yahoo",
+      "sources": "Haaretz, The Statesman, Saudi Gazette, Daily News Egypt, Daily Beirut, Anadolu",
       "citations": [
-        {
-          "outlet": "Washington Post",
-          "title": "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu",
-          "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
-        },
         {
           "outlet": "Haaretz",
-          "title": "UTJ Seals Coalition Deal With Eisenkot, Ending Decades-Long Alliance With Likud",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/united-torah-judaism-and-eisenkot-reached-a-deal-heres-whats-on-the-table/000001a2-5ada-ddd5-afe6-5bdacb090000"
+          "title": "Eisenkot Becomes Israel's 15th Prime Minister After Knesset Vote Ousts Netanyahu",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
         },
         {
-          "outlet": "Political.org",
-          "title": "Eisenkot Signs Coalition Deal With Ultra-Orthodox UTJ, Splitting Party From Netanyahu Ahead of Thursday Knesset Vote",
-          "url": "https://political.org/2026/12/09/eisenkot-signs-coalition-deal-with-ultra-orthodox-utj-splitting-party-from-netanyahu-ahead-of-thursday-knesset-vote/"
+          "outlet": "The Statesman",
+          "title": "Netanyahu out: Gadi Eisenkot wins Knesset confidence vote and is sworn in as Israel's 15th Prime Minister",
+          "url": "https://www.thestatesman.com/world/netanyahu-out-gadi-eisenkot-wins-knesset-confidence-vote-and-is-sworn-in-as-israels-15th-prime-minister-1503673170.html"
         },
         {
-          "outlet": "Al Bawaba",
-          "title": "Eisenkot secures coalition deal with Haredi parties",
-          "url": "https://www.albawaba.com/news/eisenkot-secures-coalition-deal-haredi-1643102"
+          "outlet": "Saudi Gazette",
+          "title": "Gadi Eisenkot wins confidence vote, Netanyahu out as PM",
+          "url": "https://saudigazette.com.sa/article/666889/world/gadi-eisenkot-wins-confidence-vote-netanyahu-out-as-pm"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+          "outlet": "Daily News Egypt",
+          "title": "Eisenkot government takes power in Israel on a narrow 58-50 vote",
+          "url": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
+        },
+        {
+          "outlet": "Daily Beirut",
+          "title": "Eisenkot Wins Knesset Confidence, Ends Netanyahu Rule",
+          "url": "https://dailybeirut.com/en/world/eisenkot-government-wins-knesset-confidence-ending-netanyahu-rule/"
+        },
+        {
+          "outlet": "Anadolu",
+          "title": "Morning Briefing: Dec. 11, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+        }
+      ]
+    },
+    {
+      "title": "Washington: Shutdown Day",
+      "icon": "🏛️",
+      "summary": "Senate takes up House stopgap at the deadline; House rebukes Iran war again",
+      "paragraphs": [
+        {
+          "heading": "Last-Minute Vote",
+          "body": "NPR reports the Senate is expected to vote today on the House-passed bill funding the government through March 19. The Hill reports Thune filed cloture to set up the vote. Yahoo's live blog says Congress is on track to avoid a lapse. Reports give the House vote as 344–74 or 344–77. Funding expires at the end of today. Without passage and Trump's signature, a shutdown starts Saturday, and Yahoo warns the process could run into the weekend. [[TAG:danger:Midnight]]"
+        },
+        {
+          "heading": "Iran War Powers",
+          "body": "Al Jazeera and ANI report the House passed a fourth resolution directing the withdrawal of US forces from hostilities with Iran, 213–208, with four Republicans in favor. The Defense Post notes a concurrent resolution does not carry the force of law. The White House opposed it. Fox News reports it now goes to the Senate, which rejected the previous measure in November. [[TAG:warning:Non-binding]]"
+        }
+      ],
+      "sources": "NPR, The Hill, Yahoo News, Al Jazeera, ANI, The Defense Post, Fox News",
+      "citations": [
+        {
+          "outlet": "NPR",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Thune prepares to vote on House-passed stopgap to avoid shutdown",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
         },
         {
           "outlet": "Yahoo News",
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "url": "https://www.yahoo.com/news/world/articles/israels-eisenkot-expands-coalition-ahead-141050528.html"
-        }
-      ]
-    },
-    {
-      "title": "Iran: Running on Empty",
-      "icon": "🛢️",
-      "summary": "Tehran shuts offices and schools to save fuel as the US blockade bites",
-      "paragraphs": [
-        {
-          "heading": "National Shutdown",
-          "body": "CNN via KVIA and Eurasia Review report Iran closed government offices, schools and universities on Wednesday, citing both fuel shortages and an influenza outbreak. Bloomberg reports provincial governors may keep closures in place until December 21 to save fuel under the US naval blockade. Yahoo reports some banks stayed open for essential services. [[TAG:danger:Closures to Dec 21?]]"
-        },
-        {
-          "heading": "Gas Shortfall",
-          "body": "Time reports the National Iranian Gas Company said consumption must fall 10% because of lower output. Officials blamed strike damage to gas facilities and trouble importing spare parts under the blockade. Iran International reports the US claimed credit for the pressure. Euronews headlines described US threats over oil fields, but no outlet in these searches confirmed US strikes on oil fields. [[TAG:warning:Claims unverified]]"
-        }
-      ],
-      "sources": "KVIA/CNN, Eurasia Review, Bloomberg, Yahoo, Time, Iran International",
-      "citations": [
-        {
-          "outlet": "KVIA (CNN)",
-          "title": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-          "url": "https://kvia.com/news/us-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/"
-        },
-        {
-          "outlet": "Eurasia Review",
-          "title": "Iran Shuts Down Offices, Schools For A Day Amid Energy Shortages",
-          "url": "https://www.eurasiareview.com/10122026-iran-shuts-down-offices-schools-for-a-day-amid-energy-shortages/"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "Iran Weighs Extending Office Closures to Dec. 21 to Save Fuel Under Blockade",
-          "url": "https://bloomberg.com/news/articles/2026-12-09/iran-may-extend-office-closures-until-dec-21-to-conserve-energy"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.yahoo.com/news/world/articles/iran-declares-public-shutdown-over-052432685.html"
-        },
-        {
-          "outlet": "Time",
-          "title": "Why Iran’s Government Shut Down for a Day",
-          "url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak"
-        },
-        {
-          "outlet": "Iran International",
-          "title": "Iran declares national holiday to save energy, US takes credit",
-          "url": "https://www.iranintl.com/en/202612084679"
-        }
-      ]
-    },
-    {
-      "title": "Europe and Ukraine",
-      "icon": "🇪🇺",
-      "summary": "Russia vows to take Zaporizhzhia; Taganrog strike kills eight",
-      "paragraphs": [
-        {
-          "heading": "Zaporizhzhia",
-          "body": "NBC News reports Russia's top commander said Moscow will soon launch an operation to seize Zaporizhzhia city. Ukraine's military denied his battlefield claims. Al Jazeera reports Putin said the rest of the region would be taken systematically. [[TAG:danger:Offensive threat]]"
-        },
-        {
-          "heading": "Strikes Both Ways",
-          "body": "Al Jazeera reports a Ukrainian drone attack killed at least eight people in Taganrog, in Russia's Rostov region. It also reports Russian attacks on Chernihiv left one dead and dozens injured. NBC reports US mediators are pushing for a prisoner swap before Christmas. The Kyiv Independent reports Ukraine hit a Rosneft fuel facility in Krasnodar. [[TAG:warning:Escalating]]"
-        }
-      ],
-      "sources": "NBC News, Al Jazeera, Kyiv Independent",
-      "citations": [
-        {
-          "outlet": "NBC News",
-          "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
+          "title": "Government shutdown live updates: Congress on track to avoid a funding lapse as Senate takes up House-passed bill",
+          "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+          "title": "US House votes again to end war on Iran, with support of four Republicans",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
         },
         {
-          "outlet": "NBC News",
-          "title": "Russia-Ukraine War News: Updates, Video from Zelenskyy-Putin Conflict",
-          "url": "https://www.nbcnews.com/world/russia-ukraine-news"
+          "outlet": "ANI",
+          "title": "US House passes 4th Iran war powers resolution in 213-208 vote",
+          "url": "https://www.aninews.in/news/world/us/us-house-passes-4th-iran-war-powers-resolution-in-213-208-vote20261211080210/"
         },
         {
-          "outlet": "Kyiv Independent",
-          "title": "The Kyiv Independent — News from Ukraine, Eastern Europe",
-          "url": "https://kyivindependent.com/"
+          "outlet": "The Defense Post",
+          "title": "US House Votes Again to Direct Withdrawal of Forces From Iran War",
+          "url": "https://thedefensepost.com/2026/12/11/us-vote-withdrawal-forces-iran/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+          "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
         }
       ]
     },
     {
-      "title": "Asia-Pacific and the Americas",
-      "icon": "🌏",
-      "summary": "Australian firms hit by hacks; Seoul votes on chief justice; Colombia drone",
+      "title": "Markets: The Week Breaks",
+      "icon": "📈",
+      "summary": "Dow drops 1,587 after CPI; AI funding scare hits Nvidia; Asia plunges",
       "paragraphs": [
         {
-          "heading": "Australia Under Cyberattack",
-          "body": "Yahoo Finance and the ABC report Home Affairs Minister Tony Burke warned of a 'new era' of cyberattacks after breaches at at least 11 companies. Woolworths' online operations remain down, and ABC reports conflicting customer counts of 10 million and 14 million. Australia Post data on about five million customers was accessed, and NAB blamed an outage on a cyberattack. The ABC reports officials see no single source behind the attacks. [[TAG:danger:11 companies]]"
+          "heading": "CPI In Line",
+          "body": "CBS News and Yahoo Finance report November CPI fell 0.1% on the month and rose 3.7% on the year, matching forecasts. Gasoline fell 8.6%. Core rose 0.2% and 2.9%; Yahoo flagged its climb from 2.6% in September as the worrying trend. CBS reports wages rose 3%, still trailing inflation. [[TAG:warning:Core 2.9%]]"
         },
         {
-          "heading": "Seoul",
-          "body": "AsiaOne and KELO, carrying Reuters and Yonhap, report police are investigating a car fire outside the National Assembly ahead of a vote to impeach the Supreme Court chief justice. Yonhap says the driver is suspected of setting himself on fire in protest and is in serious condition. Reports spell the chief justice's name differently. [[TAG:warning:Impeachment vote]]"
+          "heading": "Wall Street Slides",
+          "body": "CNBC reports the S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% and the Dow 1,586.58 points (3.13%) to 49,148.59. The VIX rose above 26. Bloomberg via Swissinfo said the data did little to change bets on further Fed hikes. Yahoo reports nearly 95% of S&P 500 stocks fell. The Company Chronicle says the index closed about 10 points from correction territory. [[TAG:danger:S&P −2.9%]]"
         },
         {
-          "heading": "Colombia",
-          "body": "Euronews and the Washington Post report President Abelardo de la Espriella said a drone targeted his helicopter in Pasto. It missed and hit a home. Euronews reports one dead; UPI and Latin Times report two dead. He blamed a FARC dissident faction, which has not claimed the attack. [[TAG:danger:Attempt on president]]"
+          "heading": "AI Funding Scare",
+          "body": "GuruFocus reports Nvidia-backed Nscale paused work on a West Virginia data center while it seeks financing. Nvidia closed down about 5.5%, near its lowest close of the year, per GuruFocus. FourWeekMBA put the loss at $174 billion in value. GuruFocus also reports Nvidia warned in a filing that data center partners are struggling to secure financing, land and power. Oracle, which reports December 14, traded both up and down during the session. [[TAG:danger:Nvidia −5.5%]]"
         },
         {
-          "heading": "Madagascar",
-          "body": "TimesLIVE and NST, carrying Reuters, report former president Andry Rajoelina rejected terrorism-financing and arms-buying charges that led to an arrest warrant. The case concerns Boeing aircraft allegedly delivered to Iran; reports disagree on the model. His whereabouts are unknown. [[TAG:info:Warrant issued]]"
+          "heading": "Asia Follows",
+          "body": "Squawk News reports the Nikkei 225 closed down 3.76%, the Kospi 5.36% and the Hang Seng 1.15%. Al Jazeera and NBC News cite AI and interest-rate fears. Wisevoter reports Taiwan fell more than 4%. Intraday figures varied between outlets. [[TAG:danger:Nikkei −3.8%]]"
         }
       ],
-      "sources": "Yahoo Finance, ABC News (Australia), AsiaOne, KELO, Euronews, Washington Post, UPI, Latin Times, TimesLIVE, NST, Archyde",
+      "sources": "CBS News, Yahoo Finance, CNBC, Swissinfo/Bloomberg, Company Chronicle, GuruFocus, FourWeekMBA, Squawk News, Al Jazeera, NBC News, Wisevoter",
       "citations": [
+        {
+          "outlet": "CBS News",
+          "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
         {
           "outlet": "Yahoo Finance",
-          "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
-          "url": "https://nz.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html"
+          "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
+          "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html"
         },
         {
-          "outlet": "ABC News (Australia)",
-          "title": "Australia cyber attacks live updates: Critical vulnerability in Microsoft framework",
-          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+          "outlet": "CNBC",
+          "title": "Stock market news for Dec. 10, 2026",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
         },
         {
-          "outlet": "The Nightly",
-          "title": "Listed: Every Aussie company targeted by hacks",
-          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+          "outlet": "Swissinfo (Bloomberg)",
+          "title": "Stocks Fall as CPI Does Little to Ease Fed Wagers: Markets Wrap",
+          "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-does-little-to-ease-fed-wagers:-markets-wrap/92516573"
         },
         {
-          "outlet": "AsiaOne",
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote: Report",
-          "url": "https://www.asiaone.com/asia/south-korean-police-investigate-car-fire-outside-parliament-ahead-impeachment-vote-report"
+          "outlet": "Yahoo Finance",
+          "title": "How major US stock indexes fared Thursday 12/10/2026",
+          "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
         },
         {
-          "outlet": "KELO",
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports",
-          "url": "https://kelo.com/2026/12/10/south-korean-police-investigate-car-fire-outside-parliament-ahead-of-impeachment-vote-yonhap-reports/"
+          "outlet": "Company Chronicle",
+          "title": "Stocks close down 2.9% on AI funding fears, S&P 500 ends 10 points from a correction",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-10-points-above-correction-ai-funding-december-10-2026"
+        },
+        {
+          "outlet": "GuruFocus",
+          "title": "AI Funding Fears Weigh on Chip Stocks as Fed Turns Hawkish (NVDA, AVGO)",
+          "url": "https://www.gurufocus.com/news/9250160/ai-funding-fears-weigh-on-chip-stocks-as-fed-turns-hawkish-nvda-avgo"
+        },
+        {
+          "outlet": "FourWeekMBA",
+          "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day",
+          "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
+        },
+        {
+          "outlet": "Squawk News",
+          "title": "Asian markets close lower: Nikkei 225 -3.76%, Hang Seng -1.15%, Shanghai Composite -0.16%, KOSPI -5.36%",
+          "url": "https://squawknews.com/news/1048027-asian-markets-close-lower-nikkei-225-3-76-hang-seng-1-15-shanghai-composite-0-16-kospi"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Market sell-off in Asia as anxiety grows over inflation report and AI",
+          "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
+        },
+        {
+          "outlet": "Wisevoter",
+          "title": "Asian Stocks Slide Sharply as Nikkei Falls About 3% and Korean and Taiwanese Shares Drop More Than 4%",
+          "url": "https://wisevoter.com/world/2026/12/11/asian-stocks-fall-sharply-nikkei-drops"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Europe",
+      "icon": "🇪🇺",
+      "summary": "Putin boasts of nukes and gains; EU sanctions stall; Cyprus opens crossings",
+      "paragraphs": [
+        {
+          "heading": "Putin's Year-End Show",
+          "body": "NPR and NBC News report Putin boasted at his annual news conference that Russia has far more battlefield nuclear weapons than NATO, and claimed gains in Ukraine. Al Jazeera reports he opened by citing a purported transcript of UK and French leaders discussing a blockade of Kaliningrad; London and Paris have called earlier such transcripts fake. Anadolu reports he confirmed plans to strengthen Kaliningrad's defenses. [[TAG:warning:Nuclear rhetoric]]"
+        },
+        {
+          "heading": "Sanctions Stalled",
+          "body": "Euronews and IntelliNews report Bulgaria and Denmark are holding up the EU's 22nd Russia sanctions package, which would also extend the sanctions regime for three years. Bulgaria objects to restrictions on athletes. Denmark wants binding curbs on Schengen visas for Russians. Ambassadors try again today, ahead of a foreign ministers' meeting, per Euronews. [[TAG:info:22nd package]]"
+        },
+        {
+          "heading": "Cyprus",
+          "body": "Al-Monitor and Politis report Guterres said Cyprus's leaders agreed to open new crossing points. Politis and Turkish Minute report two crossings; Arab News reports four. Politis says there was no agreement on resuming formal talks. Guterres leaves office December 31. [[TAG:success:New crossings]]"
+        }
+      ],
+      "sources": "NPR, NBC News, Al Jazeera, Anadolu, Euronews, IntelliNews, Al-Monitor, Politis, Turkish Minute, Arab News",
+      "citations": [
+        {
+          "outlet": "NPR",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Putin’s year-end news conference: What are the key takeaways?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
         },
         {
           "outlet": "Euronews",
-          "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-          "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+          "title": "Bulgaria and Denmark hold up new EU sanctions package against Russia",
+          "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia"
         },
         {
-          "outlet": "Washington Post",
-          "title": "Colombian President de la Espriella says he survived attempted drone attack",
-          "url": "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/"
+          "outlet": "IntelliNews",
+          "title": "Bulgaria, Denmark hold up EU plan to lock in Russia sanctions for three years",
+          "url": "https://www.intellinews.com/bulgaria-denmark-hold-up-eu-plan-to-lock-in-russia-sanctions-for-three-years/"
         },
         {
-          "outlet": "UPI",
-          "title": "Colombian president says he was target of deadly drone attack",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/latam-colombia-president-drone-attack/1161796876613"
+          "outlet": "Al-Monitor",
+          "title": "UN chief encouraged after Cyprus leaders agree to open more border crossings",
+          "url": "https://www.al-monitor.com/originals/2026/12/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings"
         },
         {
-          "outlet": "Latin Times",
-          "title": "A Drone Allegedly Aimed at Colombia's President Hit a Family Home, Killing a Woman and Her 87-Year-Old Father",
-          "url": "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502"
+          "outlet": "Politis",
+          "title": "NY Trilateral: Two New Crossings, No Deal on Talks",
+          "url": "https://en.politis.com.cy/in-depth/cyprus-issue/1082279/ny-trilateral-two-new-crossings-no-deal-on-talks"
         },
         {
-          "outlet": "TimesLIVE",
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-10-madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges/"
+          "outlet": "Turkish Minute",
+          "title": "UN chief announces new Cyprus crossing points on divided island",
+          "url": "https://www.turkishminute.com/2026/12/11/un-chief-announces-new-cyprus-crossing-points-on-divided-island/"
         },
         {
-          "outlet": "NST",
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
-          "url": "https://www.nst.com.my/world/world/2026/12/1596291/madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges"
+          "outlet": "Arab News",
+          "title": "UN chief announces new Cyprus crossing points on divided island",
+          "url": "https://www.arabnews.com/world/un-chief-announces-new-cyprus-crossing-points-on-divided-island-3016075"
+        }
+      ]
+    },
+    {
+      "title": "Gulf and Asia",
+      "icon": "🛢️",
+      "summary": "Iran claims a US drone kill over Qeshm; Seoul impeaches its chief justice",
+      "paragraphs": [
+        {
+          "heading": "Qeshm Claim",
+          "body": "Anadolu and Türkiye Today report Iran's army said it downed a US MQM-170 drone over Qeshm Island using electronic warfare. These searches found no US confirmation or independent verification. Anadolu reported a similar claim on December 7. [[TAG:warning:Unverified]]"
         },
         {
-          "outlet": "Archyde",
-          "title": "Rajoelina Lawyer Accuses Madagascar of Weaponising Justice After Arrest Warrants Issued",
-          "url": "https://www.archyde.com/rajoelina-lawyer-accuses-madagascar-of-weaponising-justice-after-arrest-warrants-issued/"
+          "heading": "Korea's First",
+          "body": "The Korea Times and Seoul Economic Daily report the National Assembly impeached Supreme Court Chief Justice Jo Hee-de (also spelled Cho Hee-dae), the first such impeachment in the country's history. Open magazine and Lawyer Herald give the vote as 169–4, with the People Power Party boycotting. He is suspended while the Constitutional Court decides; six of its justices must agree to remove him. The Washington Times calls it the loss of one of the last checks on the ruling party. [[TAG:danger:169–4]]"
+        }
+      ],
+      "sources": "Anadolu, Türkiye Today, The Korea Times, Seoul Economic Daily, Open, Lawyer Herald, Washington Times",
+      "citations": [
+        {
+          "outlet": "Anadolu",
+          "title": "Iranian army says it downed US drone over Qeshm Island in Strait of Hormuz",
+          "url": "https://www.aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-over-qeshm-island-in-strait-of-hormuz/4155194"
+        },
+        {
+          "outlet": "Türkiye Today",
+          "title": "Iran says it downed US MQM-170 drone over Qeshm Island",
+          "url": "https://www.turkiyetoday.com/region/iran-says-it-downed-us-mqm-170-drone-over-qeshm-island-3234279"
+        },
+        {
+          "outlet": "The Korea Times",
+          "title": "Supreme Court chief impeached",
+          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/supreme-court-chief-impeached"
+        },
+        {
+          "outlet": "Seoul Economic Daily",
+          "title": "Chief Justice Impeachment Motion Passes in First for Korea",
+          "url": "https://en.sedaily.com/politics/2026/12/11/chief-justice-impeachment-motion-passes-in-first-for-korea"
+        },
+        {
+          "outlet": "Open",
+          "title": "South Korea's Chief Justice Impeached: Constitutional Court Takes Center Stage",
+          "url": "https://openthemagazine.com/world/south-korea-impeached-its-chief-justice-jo-hee-de-who-judges-him-now"
+        },
+        {
+          "outlet": "Lawyer Herald",
+          "title": "South Korea Impeaches Its Chief Justice for the First Time",
+          "url": "https://www.lawyerherald.com/articles/64225/20261210/south-korea-impeaches-its-chief-justice-first-time.htm"
+        },
+        {
+          "outlet": "Washington Times",
+          "title": "In national first, South Korea’s ruling party votes away one of last checks on its power",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/national-first-south-koreas-ruling-party-votes-away-one-last-checks/"
+        }
+      ]
+    },
+    {
+      "title": "Africa and Latin America",
+      "icon": "🌍",
+      "summary": "WHO seeks six-month Congo truce for Ebola; dollar surge squeezes Latin America",
+      "paragraphs": [
+        {
+          "heading": "Ebola Truce Call",
+          "body": "The Seattle Times, carrying AP, and allAfrica report WHO chief Tedros asked the UN Security Council for a truce of at least six months in eastern Congo. He wants it written into the renewal of the peacekeeping mandate, which expires December 20. Tedros said transmission stopped in the four affected provinces without violence. AP, citing the government, reports nearly 13,000 cases and 6,416 deaths. WHO's own figures are slightly lower. [[TAG:danger:6,400 deaths]]"
+        },
+        {
+          "heading": "Region Roundup",
+          "body": "The Rio Times reports the dollar hit a 21-month high after the Fed hike, squeezing Latin American currencies, and Argentina's peso set a record low. Al Jazeera reports thousands marched across Mexico against electoral rules. It also reports a storm in Paraguay killed 11 and left 800,000 without drinking water. [[TAG:warning:Dollar 21-mo high]]"
+        }
+      ],
+      "sources": "Seattle Times/AP, allAfrica, Rio Times, Al Jazeera",
+      "citations": [
+        {
+          "outlet": "Seattle Times (AP)",
+          "title": "WHO seeks six-month Congo ceasefire to curb deadly Ebola crisis",
+          "url": "https://www.seattletimes.com/nation-world/who-seeks-six-month-congo-ceasefire-to-curb-deadly-ebola-crisis/"
+        },
+        {
+          "outlet": "allAfrica",
+          "title": "WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
+          "url": "https://allafrica.com/stories/202612110032.html"
+        },
+        {
+          "outlet": "Rio Times",
+          "title": "Latin America Mood Today: Fear After the Fed Hike",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-friday-december-11-2026"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
         }
       ]
     },
     {
       "title": "What to Watch",
       "icon": "🔭",
-      "summary": "CPI at 8:30am, Knesset vote at 5:30pm Israel time, funding lapse Friday",
+      "summary": "Shutdown vote tonight; G20 in Miami from Monday; Oracle earnings",
       "paragraphs": [
         {
           "heading": "Today",
-          "body": "Kiplinger, Morningstar and Longbridge report November CPI is due at 8:30am ET. Consensus sees headline prices down 0.1% on the month and 3.7% on the year. Core forecasts range from 0.16% to 0.3%. Al Jazeera reports the Knesset votes on Eisenkot at 5:30pm local time. Seoul's impeachment vote is also expected, per AsiaOne. [[TAG:warning:CPI 8:30am]]"
+          "body": "NPR reports the Senate vote on the House stopgap, with funding lapsing at midnight. Euronews says EU ambassadors try again to unlock the sanctions package. [[TAG:danger:Midnight]]"
         },
         {
-          "heading": "Friday and Beyond",
-          "body": "US News reports federal funding lapses at 11:59pm ET Friday unless Congress acts. Chase reports the Fed's dot plot shows rate cuts only in 2028–29. [[TAG:danger:Dec 11]]"
+          "heading": "Next Week",
+          "body": "China's foreign ministry says Xi will attend the G20 in Miami, December 13–16. Anadolu and TRT World report Trump will meet Erdogan there on Monday. Tafs reports Trump tied any invitation to Zelensky to the end of the war. GuruFocus says Oracle reports December 14. [[TAG:info:G20 Dec 14–15]]"
         },
         {
           "heading": "Open Questions",
-          "body": "Whether the Senate takes up the House stopgap, per CNBC. What Patel discussed in Moscow, per NBC News. Whether Iran extends its closures, per Bloomberg. [[TAG:info:Unresolved]]"
+          "body": "Whether Eisenkot's minority government survives its first weeks, per Daily News Egypt. Whether the AI financing scare spreads, per Bloomberg. Whether the Security Council adopts the WHO's truce call before December 20, per AP. [[TAG:info:Unresolved]]"
         }
       ],
-      "sources": "Kiplinger, Morningstar, Longbridge, Al Jazeera, AsiaOne, US News, Chase, CNBC, NBC News, Bloomberg",
+      "sources": "NPR, Euronews, China MFA, Anadolu, TRT World, Tafs, GuruFocus, Daily News Egypt, Bloomberg, Seattle Times/AP",
       "citations": [
         {
-          "outlet": "Kiplinger",
-          "title": "November CPI Report: What the Inflation Data Is Expected to Show",
-          "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show"
+          "outlet": "China MFA",
+          "title": "Xi Jinping to attend the G20 Summit in the U.S.",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261211_12077755.html"
         },
         {
-          "outlet": "Morningstar",
-          "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-          "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated"
+          "outlet": "Anadolu (anews)",
+          "title": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami",
+          "url": "https://www.anews.com.tr/world/2026/12/10/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami"
         },
         {
-          "outlet": "Longbridge",
-          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-          "url": "https://longbridge.com/en/news/308254140"
+          "outlet": "TRT World",
+          "title": "Trump to meet Erdogan on sidelines of G20 summit in Miami",
+          "url": "https://www.trtworld.com/article/cf6671d74cdf"
+        },
+        {
+          "outlet": "Tafs",
+          "title": "Trump tied a possible invitation for Zelensky to the G20 summit in Miami to the end of the war",
+          "url": "https://tafs.uz/en/2026/12/11/trump-tied-a-possible-invitation-for-zelensky-to-the-g20-summit-in-miami-to-the-end-of-the-war"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "AI, Nvida (NVDA) Stocks Tumble Over Funding, Fed Rate Worries",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/ai-nvida-nvda-stocks-tumble-over-funding-fed-rate-worries"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "Federal Reserve decision December 9 2026 Warsh rate",
+      "query": "Knesset confidence vote Eisenkot result December 10 2026",
       "results": [
         {
-          "title": "Fed interest rate decision December 2026: Live updates",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+          "title": "Israel’s Knesset Votes in Favor of Eisenkot Government, Ousting Netanyahu",
+          "url": "https://truthout.org/articles/israels-knesset-votes-in-favor-of-eisenkot-government-ousting-netanyahu/"
         },
         {
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+          "title": "Netanyahu out: Gadi Eisenkot wins Knesset confidence vote and is sworn in as Israel's 15th Prime Minister - The Statesman",
+          "url": "https://www.thestatesman.com/world/netanyahu-out-gadi-eisenkot-wins-knesset-confidence-vote-and-is-sworn-in-as-israels-15th-prime-minister-1503673170.html"
         },
         {
-          "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027. Warsh Says ‘We’re on the Right Track’",
-          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+          "title": "Eisenkot Becomes Israel's 15th Prime Minister After Knesset Vote Ousts Netanyahu - Israel Political News",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
         },
         {
-          "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
-          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+          "title": "Gadi Eisenkot wins confidence vote, Netanyahu out as PM - Latest News from Saudi Arabia and the World",
+          "url": "https://saudigazette.com.sa/article/666889/world/gadi-eisenkot-wins-confidence-vote-netanyahu-out-as-pm"
         },
         {
-          "title": "December Fed Meeting: Updates and Commentary",
-          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+          "title": "Eisenkot Wins Knesset Confidence, Ends Netanyahu Rule · Daily Beirut",
+          "url": "https://dailybeirut.com/en/world/eisenkot-government-wins-knesset-confidence-ending-netanyahu-rule/"
         },
         {
-          "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-          "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html"
+          "title": "Eisenkot government takes power in Israel on a narrow 58-50 vote",
+          "url": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
         },
         {
-          "title": "Fed raises rates by 0.25 percentage point as Warsh says inflation remains too high",
-          "url": "https://www.tokenpost.com/news/investing/71923"
+          "title": "Netanyahu strengthens, Bennett struggles to form gov't, Eisenkot gains mandate in newest poll",
+          "url": "https://www.yahoo.com/news/netanyahu-strengthens-bennett-struggles-form-050852498.html"
         },
         {
-          "title": "USBottomLine 20260130",
-          "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20260130.pdf"
+          "title": "National Unity MK Gadi Eisenkot formally resigns from Knesset",
+          "url": "https://www.yahoo.com/news/national-unity-mk-gadi-eisenkot-144211183.html"
         },
         {
-          "title": "Fed Lowers Rates for 3rd Time",
-          "url": "https://tradingeconomics.com/united-states/interest-rate/news/508936"
+          "title": "no confidence vote in israeli parliment",
+          "url": "https://www.npr.org/2000/07/31/1080153/no-confidence-vote-in-israeli-parliment"
         }
       ]
     },
     {
-      "query": "world news December 10 2026",
+      "query": "government shutdown December 11 2026 Senate vote latest",
       "results": [
         {
+          "title": "When is next government shutdown vote? Will Senate vote today?",
+          "url": "https://www.yahoo.com/news/politics/articles/next-government-shutdown-vote-senate-141018907.html"
+        },
+        {
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "title": "Government shutdown live updates: Congress on track to avoid a funding lapse as Senate takes up House-passed bill",
+          "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+        },
+        {
+          "title": "Will government shut down Friday? Latest Senate vote update",
+          "url": "https://www.yahoo.com/news/politics/articles/government-shut-down-friday-latest-145114489.html"
+        },
+        {
+          "title": "Government shutdown 2026 update: When is the next Senate vote?",
+          "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-next-senate-145220666.html"
+        },
+        {
+          "title": "Thune prepares to vote on House-passed stopgap to avoid shutdown",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        },
+        {
+          "title": "Government Shutdown Update",
+          "url": "https://federalrelations.wisc.edu/announcements/government-shutdown-update"
+        },
+        {
+          "title": "Fetterman Rejects Chaos, Votes to Prevent Government Shutdown",
+          "url": "https://www.fetterman.senate.gov/fetterman-rejects-chaos-votes-to-prevent-government-shutdown"
+        },
+        {
+          "title": "New on Yahoo",
+          "url": "https://www.yahoo.com/news/articles/senate-returns-today-shutdown-end-152628075.html"
+        }
+      ]
+    },
+    {
+      "query": "November CPI report December 10 2026 inflation result",
+      "results": [
+        {
+          "title": "CPI inflation report November 2026: What to expect",
+          "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+        },
+        {
+          "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
+          "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html"
+        },
+        {
+          "title": "November CPI report shows mixed inflation picture",
+          "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
+        },
+        {
+          "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows - CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
+        {
+          "title": "November CPI: Inflation Sticks at 3.7% as the Fed's Interest Rate Battle Gets Tougher - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
+        },
+        {
+          "title": "November 2026 CPI Report: Inflation at 3.7%",
+          "url": "https://economyfacts.us/releases/cpi/2026-11"
+        },
+        {
+          "title": "CPI Report November 2026: Inflation 3.7% vs 3.7% Expected",
+          "url": "https://nowflation.com/cpi/november-2026"
+        },
+        {
+          "title": "January 13, 2026",
+          "url": "https://budget.house.gov/press-release/chairman-arrington-statement-on-december-cpi-report"
+        },
+        {
+          "title": "US Inflation Rate Likely Steady, Core Seen Rising",
+          "url": "https://tradingeconomics.com/united-states/inflation-cpi/news/516555"
+        }
+      ]
+    },
+    {
+      "query": "world news December 11 2026",
+      "results": [
+        {
+          "title": "Morning Briefing: Dec. 11, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+        },
+        {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning"
+          "url": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-midday"
         },
         {
-          "title": "The World Today (TV news programme)",
-          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
+          "title": "World News Headlines - US News and World Report",
+          "url": "https://www.usnews.com/news/world"
         },
         {
-          "title": "Morning Briefing: Dec. 10, 2026",
-          "url": "https://aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846"
+          "title": "Catching Our Eye News Roundup, Dec. 11, 2026",
+          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080034712.html"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-10th-060032427.html"
+          "title": "10 Things Global News - 11th December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-10th-060032256.html"
+          "title": "The Daily Briefing, December 11, 2026 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2026-12-11"
         },
         {
-          "title": "10 Things Global News - 10th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+          "title": "Headline News",
+          "url": "https://www.15minutenews.com/headlines/2026/12/11"
         },
         {
-          "title": "The Daily Briefing, December 10, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-10"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=18"
         },
         {
           "title": "world news",
           "url": "https://www.euronews.com/tag/world-news?p=15"
-        },
-        {
-          "title": "top stories",
-          "url": "https://www.euronews.com/tag/top-stories?p=14"
         },
         {
           "title": "world news",
@@ -534,600 +588,526 @@
       ]
     },
     {
-      "query": "Wall Street stocks close December 9 2026 Fed",
+      "query": "House resolution withdraw forces Iran hostilities vote December 2026",
       "results": [
         {
-          "title": "Stock Market News for Dec 9, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+          "title": "US House Votes Again to Direct Withdrawal of Forces From Iran War",
+          "url": "https://thedefensepost.com/2026/12/11/us-vote-withdrawal-forces-iran/"
         },
         {
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+          "title": "US House passes 4th Iran war powers resolution in 213-208 vote",
+          "url": "https://www.aninews.in/news/world/us/us-house-passes-4th-iran-war-powers-resolution-in-213-208-vote20261211080210/"
         },
         {
-          "title": "Market Review: December 09, 2026 - Investrade",
-          "url": "https://investrade.com/market-review-december-09-2026/"
+          "title": "For a 2nd time, House approves resolution to end the war in Iran in a rebuke to Trump",
+          "url": "https://www.npr.org/2026/07/23/nx-s1-5904515/congress-iran-war-powers-vote"
         },
         {
-          "title": "Post-Market Summary",
-          "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
+          "title": "US House votes again to end war on Iran, with support of four Republicans",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
         },
         {
-          "title": "Stock Market Today, December 9, 2026: Stocks Close Slightly Higher on the Day the Fed Raises Rates",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+          "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+          "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
         },
         {
-          "title": "Stock Market Closing Report",
-          "url": "https://www.stl.news/stock-market-closing-report-december-9-2026/"
+          "title": "House Passes Fourth Iran War Powers Resolution as Shutdown Looms",
+          "url": "https://tldrdailynews.com/news/top-news/politics/house-passes-fourth-iran-war-powers-resolution-as-shutdown-looms-d7yzmtndm"
         },
         {
-          "title": "S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes: Bitcoin, Gold, Micron and Chewy in Focus - December 9, 2026 -( $ANT $AVGO $CHWY $COIN $EPRX $JPM $MODD $MU $NVDA $SER $SOXX $SPCX )",
-          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+          "title": "US House Votes to Direct Trump to Withdraw Forces From Iran Conflict as Shutdown Looms",
+          "url": "https://www.archyde.com/us-house-votes-to-direct-trump-to-withdraw-forces-from-iran-conflict-as-shutdown-looms/"
         },
         {
-          "title": "Stock Market News for Dec 10, 2025",
-          "url": "https://finviz.com/news/250710/stock-market-news-for-dec-10-2025"
+          "title": "U.S. House Voted 213-208 to Direct Trump Remove Forces From Iran Hostilities - Newsy Today",
+          "url": "https://www.newsy-today.com/u-s-house-voted-213-208-to-direct-trump-remove-forces-from-iran-hostilities/"
         },
         {
-          "title": "Stock Market News for Dec 10, 2025",
-          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-10-2025"
+          "title": "sj res 68",
+          "url": "https://democrats-rules.house.gov/bill/116/sj-res-68"
+        },
+        {
+          "title": "larson votes remove us armed forces iran",
+          "url": "https://larson.house.gov/media-center/press-releases/larson-votes-remove-us-armed-forces-iran"
         }
       ]
     },
     {
-      "query": "Bank of Canada rate decision December 9 2026 result",
+      "query": "Wall Street stocks close December 10 2026 CPI",
       "results": [
         {
-          "title": "The full statement from the December 2026 Bank of Canada rate decision",
-          "url": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-bank-of-canada-rate-decision/"
+          "title": "Stock market news for Dec. 10, 2026",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
         },
         {
-          "title": "Bank of Canada Interest Rate Announcement (December 2026) - REMAX Canada",
-          "url": "https://blog.remax.ca/bank-of-canada-interest-rate-announcement/"
+          "title": "The Fed Up Report: Closing Recap, Thursday December 10, 2026",
+          "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday"
         },
         {
-          "title": "Bank of Canada interest rate announcement - Bank of Canada",
-          "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+          "title": "US Stock Market Brief · Morning Edition — Dec 10, 2026",
+          "url": "https://agentmarts.substack.com/p/us-stock-market-brief-morning-edition-6c3"
         },
         {
-          "title": "Bank of Canada interest rate update (December 9, 2026)",
-          "url": "https://www.rbcroyalbank.com/en-ca/my-money-matters/money-academy/economics-101/understanding-interest-rates/bank-of-canada-interest-rate-announcement/"
+          "title": "How major US stock indexes fared Thursday 12/10/2026",
+          "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
         },
         {
-          "title": "Text of the Bank of Canada's latest policy interest rate decision",
-          "url": "https://www.cp24.com/news/money/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+          "title": "Dow, S&P 500, Nasdaq futures signal weak open on Dec 10 ahead of US CPI inflation data release; key factors in focus",
+          "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-signal-weak-open-on-dec-10-ahead-of-us-cpi-inflation-data-release-key-factors-in-focus/article-204834/"
         },
         {
-          "title": "Bank of Canada Hikes to 2.75% but Drops Hint of More - Babypips.com",
-          "url": "https://www.babypips.com/news/headline-bank-canada-rate-decision-december-2026-hike-2-75-drops-hint"
+          "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
         },
         {
-          "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾% - Bank of Canada",
-          "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+          "title": "Stock Market Today Dec 10, 2026: Futures Fall After CPI, Fed Hike",
+          "url": "https://www.loomiai.io/learn/stock-market-today-december-10-2026-cpi-3-7-percent-dow-futures-fall-after-fed-hike/"
         },
         {
-          "title": "Monetary Policy Decision Press Conference Opening Statement - Bank of Canada",
-          "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+          "title": "Stocks Fall as CPI Does Little to Ease Fed Wagers: Markets Wrap - SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-does-little-to-ease-fed-wagers:-markets-wrap/92516573"
         },
         {
-          "title": "Bank of Canada December 2026 Rate Decision Statement: Full Text",
-          "url": "https://www.fxbrokertrust.com/insights/bank-of-canada-december-2026-rate-decision-statement-full-text"
-        },
-        {
-          "title": "bank of canada rate announcement december 2025",
-          "url": "https://stories.td.com/ca/en/article/bank-of-canada-rate-announcement-december-2025"
+          "title": "Stock Market Today, December 10, 2026: Dow Falls 1,587 Points as Sticky CPI, a Hawkish Fed and AI Funding Worries Rattle Wall Street -( $AAPL $ANT $AVGO $BMY $CAT $COST $EPRX $GOOGL $MODD $NVDA $PSKY $SER $SPCX )",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
         }
       ]
     },
     {
-      "query": "Senate fails to advance funding bill shutdown December 11 2026",
+      "query": "Putin annual news conference December 2026 Kaliningrad Ukraine",
       "results": [
         {
-          "title": "The U.S. Senate failed to advance a government funding bill to avert a shutdown",
-          "url": "https://news.liga.net/en/politics/news/the-us-senate-failed-to-advance-a-government-funding-bill-to-avert-a-shutdown"
+          "title": "Putin’s year-end news conference: What are the key takeaways?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
         },
         {
-          "title": "US Senate Fails to Advance Its Own Government Funding Bill to Avert a Shutdown",
-          "url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown"
+          "title": "Putin holds his annual year-end news conference, an event that he uses to cement his power",
+          "url": "https://www.thetelegraph.com/news/world/article/putin-is-set-to-hold-his-annual-year-end-news-22573915.php"
         },
         {
-          "title": "US Senate fails to advance its own government funding bill to avert a shutdown",
-          "url": "https://www.yahoo.com/news/politics/articles/us-senate-fails-advance-own-000431925.html"
+          "title": "Putin is set to hold his annual year-end news conference - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/10/russia-putin-news-conference-show-ukraine/e574504e-f456-11f1-86fa-1c77a3d526b5_story.html"
         },
         {
-          "title": "Senate stumbles on funding proposal, as shutdown looms",
-          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
         },
         {
-          "title": "US House votes to avert shutdown as Senate fails to advance its own package",
-          "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
         },
         {
-          "title": "Senate rejects short-term government funding bill days before looming shutdown",
-          "url": "https://www.yahoo.com/news/politics/articles/senate-rejects-short-term-government-005637079.html"
+          "title": "Putin doubles down on war in year-end press conference, threatens NATO, invokes Roman Empire",
+          "url": "https://www.yahoo.com/news/world/articles/putin-uses-end-press-conference-130517729.html"
         },
         {
-          "title": "Senate rejects short-term government funding bill days before looming shutdown",
-          "url": "https://www.livenowfox.com/news/senate-rejects-short-term-government-funding-bill-days-before-looming-shutdown"
+          "title": "Putin's annual press conference, Murdoch family in court and predictions for 2025",
+          "url": "https://deepdivenews.substack.com/p/putins-annual-press-conference-murdoch"
         },
         {
-          "title": "US Senate fails to advance funding bill as government shutdown looms — RT World News",
-          "url": "https://rt-english.com/news/649898-senate-fails-stopgap-shutdown/"
+          "title": "russia 221212 voa02",
+          "url": "https://www.globalsecurity.org/wmd/library/news/russia/2022/12/russia-221212-voa02.htm"
         },
         {
-          "title": "Senate again fails to advance funding bill on Day 16 of shutdown",
-          "url": "https://www.cbsnews.com/amp/live-updates/government-shutdown-2025-latest-senate-defense-bill"
-        },
-        {
-          "title": "Senate fails to advance Pentagon funding bill as Thune's new shutdown push falls short",
-          "url": "https://www.cbsnews.com/amp/news/senate-pentagon-funding-bill-government-shutdown"
+          "title": "Putin’s 2024 end-of-year presser: ‘When everything is quiet and calm, we are getting bored’",
+          "url": "https://www.euronews.com/embed/2706820"
         }
       ]
     },
     {
-      "query": "Eisenkot UTJ coalition agreement signed Knesset vote",
+      "query": "South Korea chief justice impeachment vote result",
       "results": [
         {
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "url": "https://www.yahoo.com/news/world/articles/israels-eisenkot-expands-coalition-ahead-141050528.html"
+          "title": "In national first, South Korea’s ruling party votes away one of last checks on its power",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/national-first-south-koreas-ruling-party-votes-away-one-last-checks/"
         },
         {
-          "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+          "title": "South Korea's Chief Justice Impeached: Constitutional Court Takes Center Stage",
+          "url": "https://openthemagazine.com/world/south-korea-impeached-its-chief-justice-jo-hee-de-who-judges-him-now"
         },
         {
-          "title": "UTJ Seals Coalition Deal With Eisenkot, Ending Decades-Long Alliance With Likud - Israel Political News",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/united-torah-judaism-and-eisenkot-reached-a-deal-heres-whats-on-the-table/000001a2-5ada-ddd5-afe6-5bdacb090000"
+          "title": "Foreign media focus on judicial independence after Cho's impeachment - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261211/foreign-media-focus-on-judicial-independence-after-chos-impeachment"
         },
         {
-          "title": "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
+          "title": "Supreme Court chief impeached - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/supreme-court-chief-impeached"
         },
         {
-          "title": "Eisenkot clinches coalition deal with UTJ, setting up Thursday Knesset vote to oust Netanyahu",
-          "url": "https://dailypioneer.com/world/eisenkot-clinches-coalition-deal-with-utj-setting-up-thursday-knesset-vote-to-oust-netanyahu"
+          "title": "Impeachment of Park Geun-hye",
+          "url": "https://en.wikipedia.org/wiki/Impeachment_of_Park_Geun-hye"
         },
         {
-          "title": "Eisenkot secures coalition deal with Haredi parties",
-          "url": "https://www.albawaba.com/news/eisenkot-secures-coalition-deal-haredi-1643102"
+          "title": "Impeachment of Yoon Suk Yeol",
+          "url": "https://en.wikipedia.org/wiki/Impeachment_of_Yoon_Suk_Yeol"
         },
         {
-          "title": "Yashar (political party)",
-          "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)"
+          "title": "Particle: South Korea’s National Assembly Impeaches Supreme Court Chief Justice Jo Hee-de",
+          "url": "https://particle.news/story/south-koreas-national-assembly-impeaches-supreme-court-chief-justice-jo-hee-de"
         },
         {
-          "title": "2026 Israeli legislative election",
-          "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+          "title": "Chief Justice Impeachment Motion Passes in First for Korea - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/politics/2026/12/11/chief-justice-impeachment-motion-passes-in-first-for-korea"
         },
         {
-          "title": "Eisenkot Signs Coalition Deal With Ultra-Orthodox UTJ, Splitting Party From Netanyahu Ahead of Thursday Knesset Vote",
-          "url": "https://political.org/2026/12/09/eisenkot-signs-coalition-deal-with-ultra-orthodox-utj-splitting-party-from-netanyahu-ahead-of-thursday-knesset-vote/"
+          "title": "South Korea Impeaches Its Chief Justice for the First Time",
+          "url": "https://www.lawyerherald.com/articles/64225/20261210/south-korea-impeaches-its-chief-justice-first-time.htm"
+        },
+        {
+          "title": "South Korea Impeaches Supreme Court Chief Justice in Historic First",
+          "url": "https://tldrdailynews.com/news/world/politics/south-korea-impeaches-supreme-court-chief-justice-in-historic-first-o4jqb0cmbx"
         }
       ]
     },
     {
-      "query": "US strikes Iran oil fields Iran shuts schools banks fuel December 2026",
+      "query": "Iran downs US drone Qeshm Hormuz December 2026",
       "results": [
         {
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.yahoo.com/news/world/articles/iran-declares-public-shutdown-over-052432685.html"
+          "title": "Aa",
+          "url": "https://www.aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-over-qeshm-island-in-strait-of-hormuz/4155194"
         },
         {
-          "title": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure - KVIA",
-          "url": "https://kvia.com/news/us-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/"
+          "title": "Iranian army says it shot down MQ-1 drone over Strait of Hormuz",
+          "url": "https://aa.com.tr/en/americas/iranian-army-says-it-shot-down-mq-1-drone-over-strait-of-hormuz/4127003"
         },
         {
-          "title": "Iran Weighs Extending Office Closures to Dec. 21 to Save Fuel Under Blockade - Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-12-09/iran-may-extend-office-closures-until-dec-21-to-conserve-energy"
+          "title": "Iran claims it downed, captured US drone near Qeshm Island in Strait of Hormuz",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-claims-it-downed-captured-us-drone-near-qeshm-island-in-strait-of-hormuz/4106915"
         },
         {
-          "title": "Iran declares national holiday to save energy, US takes credit",
-          "url": "https://www.iranintl.com/en/202612084679"
+          "title": "Iran says it downed US drone over Qeshm Island",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-drone-over-qeshm-island"
         },
         {
-          "title": "Why Iran’s Government Shut Down for a Day",
-          "url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak"
+          "title": "Iran says it shot down US drone over Qeshm · AFREEQUE",
+          "url": "https://afreeque.com/en/news/iran-says-it-shot-down-us-drone-over-qeshm"
         },
         {
-          "title": "Iran Shuts Down Offices, Schools For A Day Amid Energy Shortages - Eurasia Review",
-          "url": "https://www.eurasiareview.com/10122026-iran-shuts-down-offices-schools-for-a-day-amid-energy-shortages/"
+          "title": "Iran Captures and Downs U.S. MQM-170 Drones Near Qeshm - WANA",
+          "url": "https://wanaen.com/iran-captures-and-downs-u-s-mqm-170-drones-near-qeshm/"
         },
         {
-          "title": "2026 Aramco refinery attack",
-          "url": "https://en.wikipedia.org/wiki/2026_Aramco_refinery_attack"
+          "title": "Iran says it downed US MQM-170 drone over Qeshm Island - Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/iran-says-it-downed-us-mqm-170-drone-over-qeshm-island-3234279"
         },
         {
-          "title": "2026 Kharg Island attack",
-          "url": "https://en.wikipedia.org/wiki/2026_Kharg_Island_attack"
+          "title": "Army Air Defense Force Downs MQM-170 Drone Over Qeshm Island",
+          "url": "https://defapress.ir/en/news/88435/army-air-defense-force-downs-mqm-170-drone-over-qeshm-island"
         },
         {
-          "title": "2026 Israeli state of emergency",
-          "url": "https://en.wikipedia.org/wiki/2026_Israeli_state_of_emergency"
+          "title": "Iranian army says it downed US drone near Strait of Hormuz",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/07/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+        },
+        {
+          "title": "Iranian Army Says It Downed US Drone Over Qeshm Island",
+          "url": "https://monitor-the-situation.com/middle-east/iranian-army-says-it-downed-7494c48e"
         }
       ]
     },
     {
-      "query": "November CPI release December 10 2026 inflation expectations",
+      "query": "WHO Ebola ceasefire call Congo December 2026",
       "results": [
         {
-          "title": "U.S. November CPI data to be released on December 10; market awaits inflation trend",
-          "url": "https://kucoin.com/news/flash/u-s-november-cpi-data-to-be-released-on-dec-10-market-awaits-inflation-trend"
+          "title": "WHO chief calls for ceasefire amid DR Congo Ebola outbreak",
+          "url": "https://news.un.org/en/story/2026/05/1167594"
         },
         {
-          "title": "November CPI Report: What the Inflation Data Is Expected to Show",
-          "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show"
+          "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612110032.html"
         },
         {
-          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-          "url": "https://longbridge.com/en/news/308254140"
+          "title": "WHO seeks six-month Congo ceasefire to curb deadly Ebola crisis",
+          "url": "https://www.seattletimes.com/nation-world/who-seeks-six-month-congo-ceasefire-to-curb-deadly-ebola-crisis/"
         },
         {
-          "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-          "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated"
+          "title": "WHO Urges Six-Month Humanitarian Truce To Contain Ebola Outbreak In DR Congo",
+          "url": "https://www.arise.tv/who-urges-six-month-humanitarian-truce-to-contain-ebola-outbreak-in-dr-congo/"
         },
         {
-          "title": "Preview of November CPI Tonight: Headline Inflation Expected to Turn Negative for the First Time in Five Months, Core Ma…",
-          "url": "https://longbridge.com/en/news/308276105"
+          "title": "Ebola in the DRC The WHO calls for a truce of at least six months to stop the epidemic - BENIN WEB TV",
+          "url": "https://beninwebtv.com/en/ebola-in-the-drc-the-who-calls-for-a-truce-of-at-least-six-months-to-stop-the-epidemic/"
         },
         {
-          "title": "US CPI 10 December 2026: November Inflation Data Preview",
-          "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+          "title": "WHO Calls for Six-Month Truce in DR Congo Over Ebola Outbreak",
+          "url": "https://thenews-chronicle.com/who-calls-for-six-month-truce-in-dr-congo-over-ebola-outbreak/"
         },
         {
-          "title": "November CPI Due: First Inflation Read After Fed Rate Hike",
-          "url": "https://pomegra.io/news/november-cpi-due-first-inflation-read-after-fed-rate-hike"
+          "title": "WHO Urges Six-Month Congo Ceasefire as Ebola Deaths Surpass 6,300 - NewsLantern",
+          "url": "https://newslantern.com/news/27525/2026-12-10/who-urges-six-month-congo-ceasefire-as-ebola-deaths-surpass-6-300"
         },
         {
-          "title": "November CPI Report Set for Release Thursday Amid Mixed Inflation Expectations",
-          "url": "https://tldrdailynews.com/news/business/economy/november-cpi-report-set-for-release-thursday-amid-mixed-inflation-expectations-hjwxglbr5"
+          "title": "World Health Organization Urges Six‑Month Humanitarian Truce to Tackle Deadliest Ebola Outbreak in DRC",
+          "url": "https://api.finexus.net/api/news/events/585aaca0-e4f1-421c-80c4-4486998c3ca2/html"
         },
         {
-          "title": "November CPI Report Preview: 4% Core Inflation And 1.2% Growth, That's Stagflation Already",
-          "url": "https://seekingalpha.com/article/4657073-november-cpi-report-preview-4-percent-core-inflation-stagflation-already"
+          "title": "WHO urges six-month truce in DRC to protect Ebola health workers",
+          "url": "https://khanlist.com/story/who-urges-six-month-truce-in-drc-to-protect-ebola-health-abae6ee0"
         }
       ]
     },
     {
-      "query": "Kash Patel Moscow trip Russian officials",
+      "query": "Asian markets December 11 2026 Nikkei sell-off",
       "results": [
         {
-          "title": "FBI Director Patel Traveled to Russia for Talks With Russian Officials, Blanche Confirms — The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/09/fbi-director-patel-traveled-to-russia-for-talks-with-russian-officials-blanche-a812493"
+          "title": "Market sell-off in Asia as anxiety grows over inflation report and AI",
+          "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
         },
         {
-          "title": "Kash Patel visited Russia this week",
-          "url": "https://www.nbcnews.com/politics/justice-department/kash-patel-visited-russia-week-rcna613751"
+          "title": "Further sell-off in tech stocks as anxiety grows over the future of AI",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/further-sell-off-tech-stocks-071853890.html"
         },
         {
-          "title": "Kash Patel traveled to Russia on unannounced trip",
-          "url": "https://www.yahoo.com/news/us/articles/kash-patel-traveled-russia-unannounced-184319855.html"
+          "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
         },
         {
-          "title": "US asked Ukraine not to strike Moscow during FBI Director Kash Patel's unannounced visit to Moscow",
-          "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/"
+          "title": "Asian Markets Plunge as US Inflation Report Sparks Global Sell-Off",
+          "url": "https://dailypioneer.com/business/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling"
         },
         {
-          "title": "FBI Director Kash Patel Makes Secret Moscow Visit to Meet Russia’s FSB Chief — UNITED24 Media",
-          "url": "https://united24media.com/world/fbi-director-kash-patel-makes-unannounced-moscow-visit-reportedly-meets-russias-fsb-chief-25101"
+          "title": "Asian stocks fall as mounting concerns over technology sector drag down regional sentiment",
+          "url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
         },
         {
-          "title": "Kash Patel's Secret Moscow Visit: What We Know About His Reported Meeting With Russia's Security Chief",
-          "url": "https://www.ibtimes.co.uk/kash-patel-reportedly-met-russia-fsb-chief-1837863"
+          "title": "Asian Stocks Slide as AI Funding Fears and Rate Hikes Weigh on Sentiment — FinScans",
+          "url": "https://finscans.com/news/2026/12/11/asian-stocks-slide-as-ai-funding-fears-and-rate-hikes-weigh"
         },
         {
-          "title": "Timeline of investigations into Donald Trump and Russia (July%E2%80%93December 2017)",
-          "url": "https://en.wikipedia.org/wiki/Timeline_of_investigations_into_Donald_Trump_and_Russia_(July%E2%80%93December_2017)"
+          "title": "Asian markets close lower: Nikkei 225 -3.76%, Hang Seng -1.15%, Shanghai Composite -0.16%, KOSPI -5.36%",
+          "url": "https://squawknews.com/news/1048027-asian-markets-close-lower-nikkei-225-3-76-hang-seng-1-15-shanghai-composite-0-16-kospi"
         },
         {
-          "title": "FBI Director Patel Made Unannounced Trip to Moscow",
-          "url": "https://www.newsmax.com/politics/kash-patel-fbi-moscow/2026/12/09/id/1278983/"
+          "title": "Asian Stocks Slide Sharply as Nikkei Falls About 3% and Korean and Taiwanese Shares Drop More Than 4%",
+          "url": "https://wisevoter.com/world/2026/12/11/asian-stocks-fall-sharply-nikkei-drops"
         },
         {
-          "title": "Kash Patel's Unannounced Moscow Trip Confirmed as First Since 2013",
-          "url": "https://streamlinefeed.co.ke/news/kash-patels-unannounced-moscow-trip-confirmed-as-first-since-2013"
+          "title": "July 6, 2023 4:33 PM | Asian markets",
+          "url": "https://www.newsonair.gov.in/asian-markets-ended-with-losses"
         }
       ]
     },
     {
-      "query": "South Korea impeachment vote car fire parliament December 2026",
+      "query": "EU sanctions Russia Bulgaria Denmark hold up December 2026",
       "results": [
         {
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports",
-          "url": "https://www.yahoo.com/news/articles/south-korean-police-investigate-car-060257949.html"
+          "title": "Bulgaria, Denmark hold up EU plan to lock in Russia sanctions for three years - IntelliNews",
+          "url": "https://www.intellinews.com/bulgaria-denmark-hold-up-eu-plan-to-lock-in-russia-sanctions-for-three-years/"
         },
         {
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote: Report, Asia News - AsiaOne",
-          "url": "https://www.asiaone.com/asia/south-korean-police-investigate-car-fire-outside-parliament-ahead-impeachment-vote-report"
+          "title": "Bulgaria and Denmark hold up new EU sanctions package against Russia",
+          "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia"
         },
         {
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports",
-          "url": "https://kelo.com/2026/12/10/south-korean-police-investigate-car-fire-outside-parliament-ahead-of-impeachment-vote-yonhap-reports/"
+          "title": "Bulgaria and Denmark hold up new EU sanctions package against Russia - Yahoo News Australia",
+          "url": "https://au.news.yahoo.com/bulgaria-denmark-hold-eu-sanctions-091238128.html"
         },
         {
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports",
-          "url": "https://wtbx.com/2026/12/10/south-korean-police-investigate-car-fire-outside-parliament-ahead-of-impeachment-vote-yonhap-reports/"
+          "title": "Bulgaria and Denmark hold up new EU sanctions package against Russia - Newswav",
+          "url": "https://newswav.com/article/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia-A2612_MBl5mH"
         },
         {
-          "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports - KSEV Radio 700",
-          "url": "https://ksevradio.com/south-korean-police-investigate-car-fire-outside-parliament-ahead-of-impeachment-vote-yonhap-reports/"
+          "title": "Bulgaria and Denmark block new EU sanctions package on Russia",
+          "url": "https://www.newsminimalist.com/articles/bulgaria-and-denmark-block-new-eu-sanctions-package-on-russia-4689c1e4"
         },
         {
-          "title": "south korea s parliament impeaches acting president han duck soo 227987013777",
-          "url": "https://www.nbcnews.com/video/south-korea-s-parliament-impeaches-acting-president-han-duck-soo-227987013777"
+          "title": "2024 in Bulgaria",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Bulgaria"
         },
         {
-          "title": "south koreans to vote on parliament impeachment",
-          "url": "https://www.npr.org/2004/04/14/1837726/south-koreans-to-vote-on-parliament-impeachment"
+          "title": "Bulgaria and Denmark stall EU's 22nd Russia sanctions package before year-end deadline",
+          "url": "https://factioz.com/news/bulgaria-and-denmark-stall-eus-22nd-russia-sanctions-package-before-year-end-deadline"
         },
         {
-          "title": "South Korea parliament votes to impeach minister over crowd crush",
-          "url": "https://www.aljazeera.com/news/2023/2/8/south-korea-parliament-votes-to-impeach-minister-over-crowd-crush"
+          "title": "Embargo of Russian oil during the Russo-Ukrainian war",
+          "url": "https://en.wikipedia.org/wiki/Embargo_of_Russian_oil_during_the_Russo-Ukrainian_war"
         },
         {
-          "title": "South Korean parliament votes overwhelmingly to impeach President Park",
-          "url": "https://news.yahoo.com/south-koreas-president-park-faces-historic-impeachment-vote-024321463.html"
+          "title": "Bulgaria and Denmark hold up new EU sanctions package against Russia",
+          "url": "https://khanlist.com/story/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-eaee7c32"
         }
       ]
     },
     {
-      "query": "Colombia president drone attack December 2026",
+      "query": "AI funding fears Nvidia Oracle stocks December 10 2026",
       "results": [
         {
-          "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-          "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+          "title": "AI Funding Fears Weigh on Chip Stocks as Fed Turns Hawkish (NVDA, AVGO)",
+          "url": "https://www.gurufocus.com/news/9250160/ai-funding-fears-weigh-on-chip-stocks-as-fed-turns-hawkish-nvda-avgo"
         },
         {
-          "title": "Colombia’s president says drone missed him but killed a woman",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
+          "title": "US Stocks Slide as AI Worries Resurface; Nvidia (NVDA) Falls",
+          "url": "https://www.gurufocus.com/news/9251418/us-stocks-slide-as-ai-worries-resurface-nvidia-nvda-falls"
         },
         {
-          "title": "Colombia’s President Espriella Says He Was Targeted in Deadly Drone Attack - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack"
+          "title": "AI, Nvida (NVDA) Stocks Tumble Over Funding, Fed Rate Worries - Bloomberg",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/ai-nvida-nvda-stocks-tumble-over-funding-fed-rate-worries"
         },
         {
-          "title": "Colombian President de la Espriella says he survived attempted drone attack - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/"
+          "title": "Stocks Slide on AI Financing Worries; Bonds and Dollar Gain",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-10/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain"
         },
         {
-          "title": "Colombian president says he was target of deadly drone attack - UPI.com",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/latam-colombia-president-drone-attack/1161796876613"
+          "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
+          "url": "https://www.gurufocus.com/news/9250483/oracle-stocks-climb-302-as-ai-financing-scare-spreads-before-december-14-earnings"
         },
         {
-          "title": "Colombia’s president says he was targeted in a ‘terrorist’ drone attack",
-          "url": "https://www.seattletimes.com/nation-world/nation-politics/colombias-president-says-he-was-targeted-in-a-terrorist-drone-attack/"
+          "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day - FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
         },
         {
-          "title": "A Drone Allegedly Aimed at Colombia's President Hit a Family Home, Killing a Woman and Her 87-Year-Old Father",
-          "url": "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502"
+          "title": "Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing",
+          "url": "https://www.cnbc.com/video/2026/12/10/nvidia-leads-mag-7-selloff-as-concerns-mount-over-ai-infrastructure-financing.html"
         },
         {
-          "title": "2026 in Colombia",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Colombia"
+          "title": "Stocks close down 2.9% on AI funding fears, S&P 500 ends 10 points from a correction",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-10-points-above-correction-ai-funding-december-10-2026"
         },
         {
-          "title": "Colombian president says his helicopter targeted by drone strike, one dead",
-          "url": "https://www.anews.com.tr/world/2026/12/10/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead"
-        },
-        {
-          "title": "At least 18 killed in Colombia in drone attack on helicopter, car bombing",
-          "url": "https://www.aljazeera.com/news/2025/8/22/at-least-18-killed-in-colombia-in-drone-attack-on-helicopter-car-bombing"
+          "title": "New Elite Feature: Chart Templates — Your indicators and design everywhere on Finviz",
+          "url": "https://finviz.com/news/252020/why-nvidia-nvda-stock-is-down-today"
         }
       ]
     },
     {
-      "query": "Australia cyberattacks major companies December 2026",
+      "query": "G20 summit Miami December 2026 Xi Trump Erdogan",
       "results": [
         {
-          "title": "Some of Australia's biggest companies hit by major cyberattacks",
-          "url": "https://www.hcamag.com/au/specialisation/hr-technology/some-of-australias-biggest-companies-hit-by-major-cyberattacks/600589"
+          "title": "Xi Jinping to attend the G20 Summit in the U.S._Ministry of Foreign Affairs of the People's Republic of China",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261211_12077755.html"
         },
         {
-          "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
-          "url": "https://nz.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html"
+          "title": "2026 G20 Miami summit",
+          "url": "https://en.wikipedia.org/wiki/2026_G20_Doral_summit"
         },
         {
-          "title": "Listed: Every Aussie company targeted by hacks",
-          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+          "title": "2026 G20 Miami summit",
+          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
         },
         {
-          "title": "Banks, corporations called to briefing with ASD, several companies report hacks — as it happened - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+          "title": "Trump to meet Erdogan on sidelines of G20 summit in Miami - TRT World",
+          "url": "https://www.trtworld.com/article/cf6671d74cdf"
         },
         {
-          "title": "Australia cyber attacks live updates: Critical vulnerability in Microsoft framework, Australia's cyber intelligence agency says - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+          "title": "List of G20 summits",
+          "url": "https://en.wikipedia.org/wiki/List_of_G20_summits"
         },
         {
-          "title": "2025 cyberattack on the Polish power grid",
-          "url": "https://en.wikipedia.org/wiki/2025_cyberattack_on_the_Polish_power_grid"
+          "title": "Trump announces that Turkish president will attend G20 summit in US",
+          "url": "https://en.apa.az/america/trump-announces-that-turkish-president-will-attend-g20-summit-in-us-541477"
         },
         {
-          "title": "Australia Cyber Update #9 (First for 2024)",
-          "url": "https://cyberknow.substack.com/p/australia-cyber-update-9-first-for"
+          "title": "Trump Announces Meeting with Erdogan on the Sidelines of the G20 Summit in Miami — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/10/trump-announces-meeting-with-erdogan-on-the-sidelines-of-the-g20-summit-in-miami"
         },
         {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/money/2023/11/13/australian-ports-reopen-after-cyberattack/101754"
+          "title": "Trump tied a possible invitation for Zelensky to the G20 summit in Miami to the end of the war — tafs uz",
+          "url": "https://tafs.uz/en/2026/12/11/trump-tied-a-possible-invitation-for-zelensky-to-the-g20-summit-in-miami-to-the-end-of-the-war"
         },
         {
-          "title": "ibm australia cyberattack",
-          "url": "https://dc.fortune.com/2016/10/25/ibm-australia-cyberattack"
+          "title": "Trump to Meet Erdogan in Miami on Monday on Sidelines of G20 Summit",
+          "url": "https://wisevoter.com/world/2026/12/10/trump-erdogan-miami-meeting-g20"
+        },
+        {
+          "title": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami",
+          "url": "https://www.anews.com.tr/world/2026/12/10/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami"
         }
       ]
     },
     {
-      "query": "Ukraine Russia news December 10 2026",
+      "query": "Latin America news December 11 2026",
       "results": [
         {
-          "title": "Ukraine News Today",
-          "url": "https://en.wikipedia.org/wiki/Ukraine_News_Today"
+          "title": "Latin American Union of News Agencies",
+          "url": "https://en.wikipedia.org/wiki/Latin_American_Union_of_News_Agencies"
         },
         {
-          "title": "Ukrainian National News",
-          "url": "https://en.wikipedia.org/wiki/Ukrainian_National_News"
+          "title": "LatinNews",
+          "url": "https://en.wikipedia.org/wiki/LatinNews"
         },
         {
-          "title": "Russia-Ukraine War News: Updates, Video from Zelenskyy-Putin Conflict",
-          "url": "https://www.nbcnews.com/world/russia-ukraine-news"
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
         },
         {
-          "title": "Ukraine News Today Live",
-          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine"
+          "title": "Latin America Mood Today: Fear After the Fed Hike",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-friday-december-11-2026"
         },
         {
-          "title": "The Kyiv Independent — News from Ukraine, Eastern Europe",
-          "url": "https://kyivindependent.com/"
+          "title": "Latin America News",
+          "url": "https://www.newsnow.com/us/World/Latin+America"
         },
         {
-          "title": "Ukraine - ABC News",
-          "url": "https://abcnews.com/alerts/Ukraine"
+          "title": "Latin America live map: news today",
+          "url": "https://latam.liveuamap.com/"
         },
         {
-          "title": "Latest news",
-          "url": "https://www.ukrinform.net/block-lastnews"
+          "title": "Latin American Insider",
+          "url": "https://paolomanzo.substack.com/"
         },
         {
-          "title": "Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+          "title": "Latin America Daily Briefing",
+          "url": "https://latinamericadailybriefing.substack.com/"
         },
         {
-          "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
+          "title": "latinamericadailybriefing.substack.com",
+          "url": "https://latinamericadailybriefing.substack.com/about"
         }
       ]
     },
     {
-      "query": "Asian markets Nikkei oil December 10 2026 after Fed hike",
+      "query": "Cyprus Guterres new crossings agreed December 2026",
       "results": [
         {
-          "title": "Asian markets advance following Fed rate hike - WFTV",
-          "url": "https://www.wftv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/world/un-chief-announces-new-cyprus-crossing-points-on-divided-island-3016075"
         },
         {
-          "title": "Asian markets stage relief rally after Fed hike",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+          "title": "NY Trilateral: Two New Crossings, No Deal on Talks",
+          "url": "https://en.politis.com.cy/in-depth/cyprus-issue/1082279/ny-trilateral-two-new-crossings-no-deal-on-talks"
         },
         {
-          "title": "investingLive Asia-Pacific market news: AI funding strains build",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build"
+          "title": "UN chief encouraged after Cyprus leaders agree to open more border crossings",
+          "url": "https://www.yahoo.com/news/articles/un-chief-encouraged-cyprus-leaders-080025231.html"
         },
         {
-          "title": "Asian stocks rise as Fed hikes rates, Nvidia and Broadcom lift sentiment",
-          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+          "title": "UN chief encouraged after Cyprus leaders agree to open more border crossings - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2026/12/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings"
         },
         {
-          "title": "Asia Markets Open: Nikkei Rises 0.23%, ASX Slips as Fed Rate Hike Weighs",
-          "url": "https://journalarta.com/en/2026/12/10/asia-markets-open-nikkei-rises-0-23-asx-slips-as-fed-rate-hike-weighs/"
+          "title": "UN chief announces new Cyprus crossing points on divided island - Turkish Minute",
+          "url": "https://www.turkishminute.com/2026/12/11/un-chief-announces-new-cyprus-crossing-points-on-divided-island/"
         },
         {
-          "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q By Reuters",
-          "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          "title": "UN chief encouraged after Cyprus leaders agree to open more border crossings - SRN News",
+          "url": "https://srnnews.com/un-chief-encouraged-after-cyprus-leaders-agree-to-open-more-border-crossings/"
         },
         {
-          "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
-          "url": "https://www.greenwichtime.com/news/world/article/asian-stocks-climb-and-us-futures-fall-after-the-22573883.php"
+          "title": "UN chief welcomes progress in Cyprus talks on new crossing points",
+          "url": "https://www.anews.com.tr/world/2026/12/11/un-chief-welcomes-progress-in-cyprus-talks-on-new-crossing-points"
         },
         {
-          "title": "Asian Markets Lifted By Oil Price, Dollar Firm",
-          "url": "https://investing.com/analysis/asian-markets-lifted-by-oil-price,-dollar-firm-200158097"
+          "title": "UN talks with Cypriot leaders fail to reach deal on new border crossings",
+          "url": "https://www.aljazeera.com/news/2025/7/18/un-talks-with-cypriot-leaders-fail-to-reach-deal-on-new-border-crossings"
         },
         {
-          "title": "Zinger Key Points",
-          "url": "https://benzinga.com/markets/asia/24/03/37910112/asia-and-europe-markets-dip-while-crude-oil-stays-above-81-global-markets-today-while-us-slept"
-        }
-      ]
-    },
-    {
-      "query": "Swiss National Bank decision December 10 2026",
-      "results": [
-        {
-          "title": "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
-          "url": "https://www.fxstreet.com/news/swiss-franc-dives-below-08570-as-the-snb-leaves-rates-on-hold-at-0-202612100939"
+          "title": "Cyprus talks show 'new atmosphere' between divided island's leaders: Guterres",
+          "url": "https://www.globalsecurity.org/military/library/news/2025/03/mil-250318-unnews02.htm"
         },
         {
-          "title": "Swiss National Bank leaves key interest rate at 0% - SWI swissinfo.ch",
-          "url": "https://www.swissinfo.ch/eng/swiss-economy/snb-leaves-key-interest-rate-at-zero-per-cent/92518028"
-        },
-        {
-          "title": "Swiss National Bank leaves interest rates unchanged at 0%",
-          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831"
-        },
-        {
-          "title": "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
-          "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-dives-below-08570-as-the-snb-leaves-rates-on-hold-at-0-202612100939"
-        },
-        {
-          "title": "Swiss National Bank Holds Rates for Sixth Straight Time, Keeping Zero Rate as 2027 Inflation Forecast Is Raised — BigGo Finance",
-          "url": "https://finance.biggo.com/news/44ced152-1293-47c5-b916-5f9a7cc704f5"
-        },
-        {
-          "title": "Swiss National Bank Keeps Rate at Zero, Warns on Inflation Risks - World Today Journal",
-          "url": "https://world-today-journal.com/swiss-national-bank-keeps-rate-at-zero-warns-on-inflation-risks/"
-        },
-        {
-          "title": "Swiss National Bank Holds Rates at 0% as Inflation Reaches 1.4%",
-          "url": "https://www.okaynews.com/swiss-national-bank-interest-rate-december-2026/"
-        },
-        {
-          "title": "Swiss National Bank Holds Interest Rate at 0%, Forecasts 1.7% GDP Growth for 2026",
-          "url": "https://tilt.now/news/story/2026-12-10-swiss-national-bank-holds-interest-rate-at-0-forecasts-1-7-4pmpmsfixznnvaeukmqqthhfp"
-        },
-        {
-          "title": "SNB keeps zero interest rate despite rising inflation · Pollar",
-          "url": "https://pollar.news/en/event/snb-holds-rate-at-zero"
-        }
-      ]
-    },
-    {
-      "query": "Africa news December 10 2026 Madagascar Rajoelina",
-      "results": [
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-10-madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges/"
-        },
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
-          "url": "https://www.nst.com.my/world/world/2026/12/1596291/madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges"
-        },
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges - Taylorville Daily News",
-          "url": "https://www.taylorvilledailynews.com/madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges/"
-        },
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
-          "url": "https://whbl.com/2026/12/10/madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges/"
-        },
-        {
-          "title": "Madagascar's Ousted Leader Hit With Terror Financing Warrant",
-          "url": "https://menafn.com/1112093667/Madagascars-Ousted-Leader-Hit-With-Terror-Financing-Warrant"
-        },
-        {
-          "title": "Rajoelina Lawyer Accuses Madagascar of Weaponising Justice After Arrest Warrants Issued",
-          "url": "https://www.archyde.com/rajoelina-lawyer-accuses-madagascar-of-weaponising-justice-after-arrest-warrants-issued/"
-        },
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges — Daily Nation",
-          "url": "https://kiosknews.app/article/72f22bba24b49e1e"
-        },
-        {
-          "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges - Quews News",
-          "url": "https://quews.news/madagascar-ex-president-rajoelina-rejects/"
-        },
-        {
-          "title": "October 14, 2025 5:49 PM",
-          "url": "https://www.newsonair.gov.in/madagascar-president-dissolves-parliament-amid-youth-protests-and-military-pressure"
+          "title": "secretary generals remarks press following informal meeting cyprus",
+          "url": "https://www.un.org/sg/en/content/sg/press-encounter/2025-07-17/secretary-generals-remarks-press-following-informal-meeting-cyprus"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-10",
-    "generated_at": "2026-12-10T11:24:05.947Z",
+    "id": "2026-12-11",
+    "generated_at": "2026-12-11T11:23:57.160Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 148,
-    "cited_count": 54
+    "results_count": 150,
+    "cited_count": 50
   }
 }
