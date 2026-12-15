@@ -1,416 +1,411 @@
 {
-  "date": "Monday, December 14, 2026",
-  "edition": "MIAMI SUMMIT OPENS",
+  "date": "Tuesday, December 15, 2026",
+  "edition": "NOT AN INVASION",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
       "label": "G20",
-      "body": "The EU Council and the European Parliament's research service say the G20 meets today and tomorrow at Trump National Doral, with sessions on growth, innovation and energy. Politis reports Trump meets Erdogan there, with Turkey's S-400s in focus. [[TAG:info:Dec 14–15]]"
+      "body": "CBS News and Time report Putin told the G20 by video that Russia's war 'is not an invasion.' Von der Leyen and Meloni rebuked him; Trump did not. [[TAG:danger:Europe pushes back]]"
     },
     {
-      "label": "China Quake",
-      "body": "APA and Sambad, citing Xinhua, report a magnitude 5.8 quake in Gansu killed at least 61 people. The USGS measured it at 5.4. More than 40 people were trapped. [[TAG:danger:61+ dead]]"
+      "label": "Trade Deals",
+      "body": "WSVN and AP report Trump signed trade deals with Vietnam and India on day one. Vietnam agreed to cut tariffs on US industrial goods to zero and to buy Boeing jets. [[TAG:success:Two deals]]"
     },
     {
-      "label": "Oct. 7 Inquiry",
-      "body": "Haaretz and the Times of Israel report Eisenkot's cabinet unanimously approved a state commission of inquiry into the October 7 failures, 1,164 days after the attack. [[TAG:success:Unanimous]]"
+      "label": "Trump–Xi",
+      "body": "SCMP reports Trump says the US will extend the China trade truce past January 10. Beijing has not confirmed, and the two meet in Miami today. [[TAG:info:Today]]"
     },
     {
-      "label": "Serbia",
-      "body": "SBS and ABC Australia report the Baric explosion death toll has risen to 14, with more than 1,700 injured. Officials have not ruled out sabotage. [[TAG:danger:14 dead]]"
+      "label": "Markets",
+      "body": "Portfolio Terminal reports the S&P 500 fell 1.15% to 6,984.58, about 10.7% below its October record. Oracle beat forecasts after the close, but Reuters via Yahoo says Asian stocks still fell to a three-week low. [[TAG:danger:S&P −1.15%]]"
     },
     {
-      "label": "Kuwait",
-      "body": "Report.az and TASS report the IRGC says it destroyed a US drone control center at Kuwait's Ali Al Salem base. There is no US or Kuwaiti confirmation. [[TAG:warning:Unverified]]"
+      "label": "Hormuz",
+      "body": "Al Jazeera and Rigzone report the Qatari LNG carrier Al Kharsaah was struck by an unidentified object near Khasab, causing an engine-room fire. No crew were hurt. [[TAG:warning:3rd attack]]"
     }
   ],
   "sections": [
     {
-      "title": "G20: Doral Opens",
+      "title": "G20: Putin's Video, Europe's Rebuke",
       "icon": "🌐",
-      "summary": "Leaders gather at Trump's resort; Erdogan talks on S-400s; chair's statement likely",
+      "summary": "Putin denies invasion; EU leaders push back; Trump stays quiet; Zelensky not invited",
       "paragraphs": [
         {
-          "heading": "The Summit",
-          "body": "The EU Council and the European Parliament's research service report the 21st G20 summit runs December 14–15 at Trump National Doral. Its three sessions cover growth, innovation and energy, and the EU is represented by Costa and von der Leyen. The Chicago Council expects a chair's statement rather than a consensus declaration. South Africa was not invited, per the EPRS brief. [[TAG:info:Today]]"
+          "heading": "The Address",
+          "body": "Time, CBS News and IBTimes report Putin, joining by video, told leaders that the war 'is not an invasion of Russian troops.' He also said any peace deal must address the legitimacy of Ukraine's authorities. NPR reports he said Russia is open to peace. [[TAG:danger:Denial]]"
         },
         {
-          "heading": "Sideline Diplomacy",
-          "body": "Politis and TRT World report Trump meets Erdogan, with Turkey's S-400 missiles and possible F-35 sales on the agenda. Reports disagree on whether the meeting is Monday or Tuesday. The Jerusalem Post says Turkey is pressing for F-35s. Open magazine reports EU foreign policy chief Kallas says Zelensky should attend. The Rio Times reports Lula and Milei are attending. [[TAG:info:Bilaterals]]"
+          "heading": "The Response",
+          "body": "CBS News and Yahoo report von der Leyen told Putin he chose to start the war, and Meloni said 'That was an invasion.' European leaders urged a permanent ceasefire and withdrawal. CBS reports Trump did not address Putin's claim. NBC Miami reports Zelensky was not invited; he thanked the leaders who pushed back. [[TAG:warning:Split on Russia]]"
         },
         {
-          "heading": "Trade Watch",
-          "body": "Earlier AP reporting said Trump hosts Xi for dinner Tuesday, and China declined to say whether the trade truce expiring January 10 will be extended. The Rio Times reports Lula is bringing Brazil's tariff dispute to Miami. [[TAG:warning:Truce Jan 10]]"
+          "heading": "Day One",
+          "body": "WSVN and NBC Miami report Trump opened the plenary on trade and growth and announced the holiday ceasefires. He hosted leaders at Mar-a-Lago in the evening. NBC Miami reports Saudi Arabia's crown prince skipped the summit. The summit closes today, the first the US has hosted in 17 years. [[TAG:info:Closes today]]"
         }
       ],
-      "sources": "EU Council, EPRS, Chicago Council, Politis, TRT World, Jerusalem Post, Open, Rio Times",
+      "sources": "Time, CBS News, IBTimes, NPR, Yahoo, WSVN, NBC Miami",
       "citations": [
         {
-          "outlet": "EU Council",
-          "title": "G20 summit, United States, 14-15 December 2026",
-          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+          "outlet": "Time",
+          "title": "Putin Criticizes European Sanctions Against Russia, Denies Ukraine Invasion at G20",
+          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
         },
         {
-          "outlet": "EPRS",
-          "title": "The G20 Leaders' Summit in Miami, United States",
-          "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)797069"
+          "outlet": "CBS News",
+          "title": "European leaders challenge Putin on Ukraine during G20 summit at Trump Doral",
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
         },
         {
-          "outlet": "Chicago Council",
-          "title": "G20 Leaders Are Headed to Miami. What to Expect from the 2026 Summit",
-          "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+          "outlet": "IBTimes",
+          "title": "'Not an Invasion': Putin Denies Russia Invaded Ukraine in G20 Address as European Leaders Rebuke Him",
+          "url": "https://www.ibtimes.co.uk/putin-ukraine-legitimacy-peace-deal-g20-1838736"
         },
         {
-          "outlet": "Politis",
-          "title": "Trump and Erdoğan Meet in Miami with Turkey's S-400s in Focus",
-          "url": "https://en.politis.com.cy/news/world/1083115/trump-and-erdogan-meet-in-miami-with-turkeys-s-400s-in-focus"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "Trump to meet Erdogan on sidelines of G20 summit in Miami",
-          "url": "https://www.trtworld.com/article/cf6671d74cdf"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "title": "Donald Trump says he’ll meet Recep Tayyip Erdogan in Miami as Turkey presses for F-35s",
-          "url": "https://www.jpost.com/middle-east/article-917799"
-        },
-        {
-          "outlet": "Open",
-          "title": "EU Foreign Ministers Set to Back 22nd Russia Sanctions Package; Kallas Says Zelenskyy Should Attend G20",
-          "url": "https://openthemagazine.com/world/eu-foreign-ministers-set-to-back-22nd-russia-sanctions-package-kallas-says-zelenskyy-should-attend-g20"
-        },
-        {
-          "outlet": "Rio Times",
-          "title": "Latin America Mood: G20, Drones and Shorter Work Week",
-          "url": "https://riotimesonline.com/latin-american-pulse-for-monday-december-14-2026"
-        }
-      ]
-    },
-    {
-      "title": "Disasters: Gansu and Baric",
-      "icon": "🚨",
-      "summary": "China quake kills at least 61; Serbia blast toll reaches 14 as sabotage probe continues",
-      "paragraphs": [
-        {
-          "heading": "Gansu Earthquake",
-          "body": "APA and Sambad, citing Xinhua, report a magnitude 5.8 quake struck Huining County in Gansu at 5:13am. It killed at least 61 people, 59 in Gansu and two in Ningxia, and injured 121. People's Daily had earlier put the toll at 39. The USGS measured the quake at 5.4. APA reports more than 40 people trapped and 900 rescuers deployed. The toll may rise. [[TAG:danger:61+ dead]]"
-        },
-        {
-          "heading": "Serbia Toll Rises",
-          "body": "SBS and ABC Australia report the death toll from the Prva Iskra blasts at Baric rose to 14 as more bodies were found, with more than 1,700 injured. ABC says one victim is believed to be Indonesian. Serbia is in three days of mourning. The Daily Caller reports the defence minister has not ruled out sabotage. Euronews earlier reported 11 dead. [[TAG:danger:14 dead]]"
-        }
-      ],
-      "sources": "APA, Sambad, People's Daily, SBS, ABC Australia, Daily Caller, Euronews",
-      "citations": [
-        {
-          "outlet": "APA",
-          "title": "Death toll rises to 61 in 5.8-magnitude quake in northwest China, 121 injured",
-          "url": "https://en.apa.az/asia/death-toll-rises-to-61-in-58-magnitude-quake-in-northwest-china-121-injured-updated-541984"
-        },
-        {
-          "outlet": "Sambad",
-          "title": "China earthquake: Death toll climbs to 61, over 120 injured in 5.8-magnitude quake",
-          "url": "https://sambadenglish.com/national-international-news/world/china-earthquake-death-toll-climbs-to-61-over-120-injured-in-58-magnitude-quake-12906744"
-        },
-        {
-          "outlet": "People's Daily",
-          "title": "Death toll rises to 39 in 5.8-magnitude quake in northwest China",
-          "url": "http://en.people.cn/n3/2026/1214/c90000-20528995.html"
-        },
-        {
-          "outlet": "The National",
-          "title": "Dozens killed in magnitude 5.8 earthquake in north-west China",
-          "url": "https://www.thenationalnews.com/news/2026/12/14/china-gansu-earthquake/"
-        },
-        {
-          "outlet": "SBS",
-          "title": "Sabotage or accident? Serbia mourns 14 dead and 1,700 injured in factory blast",
-          "url": "https://www.sbs.com.au/news/article/serbia-explosives-factory-blast-baric-belgrade-prva-iskra-mourning/xgwnd5xv7"
-        },
-        {
-          "outlet": "ABC Australia",
-          "title": "Belgrade residents tell of terror of deadly Serbian defence plant explosions",
-          "url": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664"
-        },
-        {
-          "outlet": "Daily Caller",
-          "title": "Massive Blast At Explosives Factory Kills 13, Injures Over 1,700",
-          "url": "https://dailycaller.com/2026/12/13/serbia-prva-iskra-explosives-plant-blasts-kill-13-injure-1700/"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
-        }
-      ]
-    },
-    {
-      "title": "Middle East: Reckoning and Retaliation",
-      "icon": "⚖️",
-      "summary": "Israel orders Oct. 7 state inquiry; IRGC claims Kuwait strike; Saudi nuclear deal stalls",
-      "paragraphs": [
-        {
-          "heading": "State Inquiry",
-          "body": "Haaretz, Ynet and the Times of Israel report Eisenkot's cabinet unanimously approved a state commission of inquiry into October 7. Ynet reports the five-member panel will examine the decade before the attack and the conduct of the war, and that Netanyahu and Eisenkot may both be questioned. Former Supreme Court president Esther Hayut is the leading candidate to chair it. RTÉ notes it could take years. [[TAG:success:Inquiry approved]]"
-        },
-        {
-          "heading": "Kuwait Claim",
-          "body": "Report.az and TASS, citing IRIB, report the IRGC says it destroyed a US drone control center at Ali Al Salem air base in Kuwait. It called the strike retaliation for a US strike on Iran's Hengam Island. Gulf News reports Kuwait's air defences responded to hostile drones without naming the source. There was no US or Kuwaiti comment. [[TAG:warning:IRGC claim]]"
-        },
-        {
-          "heading": "Saudi Nuclear Deal",
-          "body": "The Hill reports a senior US official says Trump will not finalize the US–Saudi civil nuclear deal until Riyadh joins the Abraham Accords. A Saudi source said normalization with Israel is not part of the signed deal. [[TAG:info:Stalled]]"
-        }
-      ],
-      "sources": "Haaretz, Ynet, Times of Israel, RTÉ, Report.az, TASS, Gulf News, The Hill",
-      "citations": [
-        {
-          "outlet": "Haaretz",
-          "title": "Eisenkot Cabinet Approves October 7 State Inquiry, Over Three Years After Attack",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000"
-        },
-        {
-          "outlet": "Ynet",
-          "title": "Israel unanimously approves October 7 state inquiry; Netanyahu and Eisenkot to be questioned",
-          "url": "https://ynetnews.com/article/hk500jnalmg"
-        },
-        {
-          "outlet": "Times of Israel",
-          "title": "In landmark move, Eisenkot cabinet unanimously approves establishment of Oct. 7 state inquiry",
-          "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
-        },
-        {
-          "outlet": "RTÉ",
-          "title": "Israel approves state inquiry into 7 October failures",
-          "url": "https://www.rte.ie/news/middle-east/2026/1214/1602817-israel-october-inquiry/"
-        },
-        {
-          "outlet": "Report.az",
-          "title": "IRGC claims attack on US drone control center at Kuwait Air Base",
-          "url": "https://report.az/en/region/irgc-claims-attack-on-us-drone-control-center-at-kuwait-air-base"
-        },
-        {
-          "outlet": "TASS",
-          "title": "IRGC reports strike on communications center at US base in Kuwait",
-          "url": "https://tass.com/world/2234401"
-        },
-        {
-          "outlet": "Gulf News",
-          "title": "Kuwait Intercepts Drone Attacks Amid Rising Gulf Tensions",
-          "url": "https://gulfnews.com/world/gulf/kuwait/kuwaits-air-defences-repel-drone-attacks-1.500782636"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Saudi Arabia source denies report Israel normalization is required for nuclear deal",
-          "url": "https://thehill.com/policy/international/6276768-trump-saudi-nuclear-program/"
-        }
-      ]
-    },
-    {
-      "title": "Russia and Europe",
-      "icon": "🇪🇺",
-      "summary": "Putin says Sarmat ICBM on combat duty; EU ministers endorse 22nd sanctions package",
-      "paragraphs": [
-        {
-          "heading": "Sarmat",
-          "body": "Business Standard and Anadolu report Putin said in a televised interview that the RS-28 Sarmat ICBM is on combat duty and was deployed a couple of months ago. Militarnyi notes this is about six years behind schedule, and that Russia made a similar claim in 2023. Putin said testing will continue. The claim rests on Russia's own account. [[TAG:warning:Russian claim]]"
-        },
-        {
-          "heading": "Sanctions Endorsed",
-          "body": "Yahoo and TASS, citing Reuters, report EU foreign ministers approved the 22nd sanctions package. Piq Markets says this is a political endorsement, with the formal written vote due December 17. LB.ua reports the package targets crypto, energy and banks. It also bans visas for Russian combatants and adds more than 70 shadow-fleet ships. [[TAG:success:Formal vote Dec 17]]"
-        },
-        {
-          "heading": "Ukraine Front",
-          "body": "Il Sole 24 Ore reports Putin said Russia is ready to repel an attack from Europe, and Zelensky urged the G20 not to forget Russia's role in blocking peace. Al Jazeera reports Russia launched 105 drones overnight Saturday, 80 of which were shot down, causing power cuts. The holiday truce windows from December 31 are unchanged. [[TAG:info:Truce pending]]"
-        }
-      ],
-      "sources": "Business Standard, Anadolu, Militarnyi, Yahoo, TASS, Piq Markets, LB.ua, Il Sole 24 Ore, Al Jazeera",
-      "citations": [
-        {
-          "outlet": "Business Standard",
-          "title": "Russia's Sarmat nuclear missile system now on combat duty: Putin",
-          "url": "https://www.business-standard.com/amp/world-news/russia-s-sarmat-nuclear-missile-system-now-on-combat-duty-putin-126121300899_1.html"
-        },
-        {
-          "outlet": "Anadolu",
-          "title": "Putin says Russia has placed new Sarmat missile system on combat duty",
-          "url": "https://www.anews.com.tr/world/2026/12/13/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty"
-        },
-        {
-          "outlet": "Militarnyi",
-          "title": "Six Years Behind Schedule: Putin Announces RS-28 Sarmat Missile System Entered Combat Duty",
-          "url": "https://militarnyi.com/en/news/six-years-behind-schedule-putin-announces-rs-28-sarmat-missile-system-entered-combat-duty/"
+          "outlet": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
         },
         {
           "outlet": "Yahoo News",
-          "title": "EU foreign ministers approve sanctions targeting Russian athletes",
-          "url": "https://www.yahoo.com/news/politics/articles/eu-foreign-ministers-approve-sanctions-101825963.html"
+          "title": "Putin's brief G20 address met with sharp rebuke from European leaders",
+          "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html"
         },
         {
-          "outlet": "TASS",
-          "title": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
-          "url": "https://tass.com/world/2234469"
+          "outlet": "WSVN",
+          "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral",
+          "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/"
         },
         {
-          "outlet": "Piq Markets",
-          "title": "EU ministers endorse 22nd Russia sanctions package, formal vote slips to December 17",
-          "url": "https://piqmarkets.com/story/eu-ministers-endorse-22nd-russia-sanctions-package-formal-vote-slips-to-december-17"
+          "outlet": "NBC Miami",
+          "title": "G20 summit day one recap",
+          "url": "https://www.nbcmiami.com/news/local/trade-deals-global-tensions-and-cuba-questions-what-happened-on-day-one-of-the-g20/3900602/"
         },
         {
-          "outlet": "LB.ua",
-          "title": "EUs 22nd Sanctions Package Against Russia to Target Crypto Energy and Banks",
-          "url": "https://en.lb.ua/news/2026/12/14/54424_eus_22nd_sanctions_package.html"
-        },
-        {
-          "outlet": "Il Sole 24 Ore",
-          "title": "Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’",
-          "url": "https://en.ilsole24ore.com/art/ukraine-latest-news-trump-and-zelensky-must-reach-an-agreement-trump-is-more-inclined-AJq7VnkC"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Russia-Ukraine war",
-          "url": "https://www.aljazeera.com/tag/ukraine-russia-crisis/"
+          "outlet": "SCMP",
+          "title": "Trump hosts Xi, world leaders at Mar-a-Lago to cap first day of G20",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
         }
       ]
     },
     {
-      "title": "Markets: Asia Rebounds",
-      "icon": "📈",
-      "summary": "Nikkei jumps nearly 2%; Oracle reports tonight with stock down half this year",
+      "title": "Trade: Deals at Doral",
+      "icon": "🤝",
+      "summary": "Vietnam zeroes industrial tariffs and buys Boeings; India interim deal; China truce pending",
       "paragraphs": [
         {
-          "heading": "Asia",
-          "body": "CNBC reports the Nikkei 225 rose 1.94% to 58,683.56 and the Topix 0.96%, rebounding after last week's sell-off. ChiniMandi gives a slightly lower close. It also reports Singapore's Straits Times index rose 0.86%. [[TAG:success:Nikkei +1.9%]]"
+          "heading": "Vietnam",
+          "body": "ABC News and KSAT, carrying AP, report the US and Vietnam signed a deal under which Vietnam cuts tariffs on US industrial goods to zero. A Vietnamese airline will buy more than 20 Boeing 777s, and Trump said Vietnam will buy more than $2.6 billion of US farm goods. CNBC reports Sun PhuQuoc Airways ordered up to 20 777-9s, though it is unclear whether that order is part of the deal. AP noted Hanoi approved a Trump Tower project two days after talks concluded. [[TAG:success:Zero tariffs]]"
         },
         {
-          "heading": "Oracle Tonight",
-          "body": "Yahoo Finance and the Bay Area Brief report Oracle releases fiscal Q2 results after the close today, with consensus EPS of $1.89. The Motley Fool notes the stock has lost about half its value this year. Earnings Watcher says options imply a move of about 17.6%. Investors are focused on capital spending, cash burn and AI customers after last week's AI financing scare. [[TAG:warning:After close]]"
+          "heading": "India",
+          "body": "The Statesman reports India and the US signed an interim trade agreement, with Trump and Modi present. Modi called it a turning point. The full text and tariff details were not released. [[TAG:info:Interim deal]]"
+        },
+        {
+          "heading": "China",
+          "body": "SCMP and Yahoo Finance report Trump says the US will extend the trade truce past January 10, but Beijing has not publicly agreed. CNBC reports a US official said a comprehensive deal is not feasible. Experts quoted by Particle expect a short extension of about two months. BigGo reports China resumed purchases of US sorghum. [[TAG:warning:Beijing silent]]"
         }
       ],
-      "sources": "CNBC, ChiniMandi, Yahoo Finance, Bay Area Brief, Motley Fool, Earnings Watcher",
+      "sources": "ABC News/AP, KSAT/AP, CNBC, The Statesman, SCMP, Yahoo Finance, Particle, BigGo",
       "citations": [
         {
-          "outlet": "CNBC",
-          "title": "Stock market today: Live updates",
-          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          "outlet": "ABC News (AP)",
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://abcnews.com/Business/wireStory/us-vietnam-sign-trade-deal-includes-boeing-planes-138918765"
         },
         {
-          "outlet": "ChiniMandi",
-          "title": "Sensex, Nifty close nearly flat as investors book profits after recent rally",
-          "url": "https://chinimandi.com/sensex-nifty-close-nearly-flat-as-investors-book-profits-after-recent-rally"
+          "outlet": "KSAT (AP)",
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://www.ksat.com/news/politics/2026/12/14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Boeing unveils major aircraft deal ahead of U.S.-Vietnam trade pact",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+        },
+        {
+          "outlet": "The Statesman",
+          "title": "India, US sign interim trade agreement on sidelines of G20 Summit in Miami",
+          "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
+        },
+        {
+          "outlet": "SCMP",
+          "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
         },
         {
           "outlet": "Yahoo Finance",
-          "title": "Company Earnings Calendar",
-          "url": "https://finance.yahoo.com/calendar/earnings?symbol=ORCL"
+          "title": "Trump says will extend China trade truce",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-extend-china-trade-153025983.html"
         },
         {
-          "outlet": "Bay Area Brief",
-          "title": "Oracle Earnings Preview Dec. 14: Stock Down 50% in 2026",
-          "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+          "outlet": "CNBC",
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
         },
         {
-          "outlet": "Motley Fool",
-          "title": "Oracle Stock Has Lost About Half Its Value in 2026",
-          "url": "https://www.fool.com/investing/2026/12/10/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/"
+          "outlet": "Particle",
+          "title": "Trump Says U.S. Will Extend Trade Truce as Xi Heads to Miami G20",
+          "url": "https://particle.news/story/trump-says-us-will-extend-trade-truce-as-xi-heads-to-miami-g20"
         },
         {
-          "outlet": "Earnings Watcher",
-          "title": "ORCL Earnings December 2026: Dec 14, ±17.6% Implied Move",
-          "url": "https://earnings-watcher.com/wiki/orcl-earnings-december-2026"
+          "outlet": "BigGo Finance",
+          "title": "Trump-Xi Summit Opens as China Resumes U.S. Sorghum Purchases, Paving Way for Trade Truce Extension",
+          "url": "https://finance.biggo.com/news/d4b47f02-557a-4dff-b593-97559d75d672"
         }
       ]
     },
     {
-      "title": "Africa and the Americas",
-      "icon": "🌍",
-      "summary": "ECOWAS seeks new Sahel framework; Paul Martin dies at 88; Argentina recalls Chile envoy",
+      "title": "Markets: Oracle Can't Save the Day",
+      "icon": "📈",
+      "summary": "S&P slides 1.15% into correction territory; Oracle beats but backlog dips; Asia hits 3-week low",
       "paragraphs": [
         {
-          "heading": "ECOWAS",
-          "body": "The Rio Times and Afreeque report the Abuja summit sought a new framework with Burkina Faso, Mali and Niger, aiming for agreement by mid-2027, but announced no return of the three states. 3News reports biometric ID travel within the bloc starts in January 2027, and that a regional counterterrorism brigade will be headquartered in Nigeria. Reports differ on whether a firm 2027 target was set for the Eco currency. [[TAG:info:Mid-2027]]"
+          "heading": "Wall Street",
+          "body": "Portfolio Terminal reports the S&P 500 fell 1.15% to 6,984.58, 10.67% below its October 6 record. The Dow fell 1.01% to 48,499.55 and the Nasdaq 1.18%. Vistap and StockTitan say early gains faded as tech and bank stocks fell, with AI spending worries and rate-hike talk weighing. [[TAG:danger:Correction]]"
         },
         {
-          "heading": "Paul Martin",
-          "body": "Al Jazeera, CTV and Global News report former Canadian prime minister Paul Martin died at 88. As finance minister he eliminated the federal deficit, and he helped lay the groundwork for the G20. Prime Minister Carney paid tribute. [[TAG:info:1938–2026]]"
+          "heading": "Oracle",
+          "body": "CNBC and Benzinga report Oracle's adjusted EPS of $2.04 beat the $1.89 forecast, on revenue of $22.09 billion, up 38%. Cloud revenue rose 80%. Investing.com notes a $2.7 billion one-off gain from selling its Ampere stake. Reuters via Yahoo reports the contract backlog fell because of new US rules on remote access to AI chips. Shares rose in late trading, but Asian markets were not reassured. [[TAG:warning:Backlog dips]]"
         },
         {
-          "heading": "Southern Cone",
-          "body": "The Rio Times reports Argentina recalled its ambassador to Chile, Jorge Faurie, without giving a reason. Reports link the move to a Chilean ship's planned Falklands route. It also reports a Cadem poll showing President Kast's approval fell to 22%. [[TAG:warning:Diplomatic rift]]"
+          "heading": "Asia",
+          "body": "Reuters via Yahoo reports MSCI's Asia-Pacific index outside Japan fell 1.4% to its lowest since November 25. Investinglive reports the Kospi fell more than 4% to below 5,000, led by chip stocks. The Nikkei slipped about 1%. [[TAG:danger:Kospi −4%]]"
         }
       ],
-      "sources": "Rio Times, Afreeque, 3News, Al Jazeera, CTV, Global News",
+      "sources": "Portfolio Terminal, Vistap, StockTitan, CNBC, Benzinga, Investing.com, Yahoo/Reuters, Investinglive",
       "citations": [
         {
-          "outlet": "Rio Times",
-          "title": "West African Bloc Seeks New Deal With Sahel",
-          "url": "https://www.riotimesonline.com/west-african-bloc-seeks-new-deal-sahel-abuja-summit/"
+          "outlet": "Portfolio Terminal",
+          "title": "Stock Market Close December 14, 2026: S&P 500 6,984.58 (−1.15%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
         },
         {
-          "outlet": "Afreeque",
-          "title": "ECOWAS, AES and Eco: Abuja Summit Decisions",
-          "url": "https://afreeque.com/en/news/stories/ecowas-summit"
+          "outlet": "Vistap",
+          "title": "Stocks Reverse Hard as Tech and Banks Drag, With Oracle Earnings and the Fed Rate Path in Focus",
+          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
         },
         {
-          "outlet": "3News",
-          "title": "ECOWAS confirms biometric ID travel from January 2027 at Abuja summit",
-          "url": "https://3news.com/news/world/ecowas-summit-abuja-decisions"
+          "outlet": "StockTitan",
+          "title": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "outlet": "Benzinga",
+          "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80%",
+          "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+        },
+        {
+          "outlet": "Investing.com",
+          "title": "Oracle stock climbs as Q2 earnings and revenue top estimates",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911"
+        },
+        {
+          "outlet": "Yahoo (Reuters)",
+          "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
+        },
+        {
+          "outlet": "Investinglive",
+          "title": "KOSPI slides more than 4% below 5,000 as chip stocks lead Asian markets lower",
+          "url": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/"
+        }
+      ]
+    },
+    {
+      "title": "Middle East: Strait and Valley",
+      "icon": "🛢️",
+      "summary": "Qatari LNG carrier hit in Hormuz; Israel's first Bekaa strikes under Eisenkot",
+      "paragraphs": [
+        {
+          "heading": "Al Kharsaah",
+          "body": "Al Jazeera and Rigzone report Nakilat said its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object while crossing Hormuz. Arab Times, citing UKMTO, reports a projectile struck about 11 nautical miles west of Khasab, causing an engine-room fire. No crew were hurt, and Nakilat named no attacker. It is the third strike on a Qatari gas carrier in recent weeks, after the Umm Slal on December 7. SBS reports Iran separately claims two tankers hit mines. [[TAG:danger:LNG hit]]"
+        },
+        {
+          "heading": "Bekaa Strikes",
+          "body": "The Jerusalem Post and Yahoo report Israeli jets struck underground Hezbollah weapons stores in the Bekaa Valley, including a former missile plant. It was the first such strike approved under Eisenkot's government. Newsbytes reports no immediate casualties and no prior evacuation warnings. A June 26 ceasefire with Lebanon is nominally in force. [[TAG:warning:Ceasefire strained]]"
+        }
+      ],
+      "sources": "Al Jazeera, Rigzone, Arab Times, SBS, Jerusalem Post, Yahoo, Newsbytes",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        },
+        {
+          "outlet": "Rigzone",
+          "title": "Qatar LNG Tanker Damaged after Hormuz Strike",
+          "url": "https://www.rigzone.com/news/qatar_lng_tanker_damaged_after_hormuz_strike-15-dec-2026-185312-article"
+        },
+        {
+          "outlet": "Arab Times",
+          "title": "Qatar LNG Carrier Al Kharsaah Hit in Strait of Hormuz",
+          "url": "https://www.arabtimesonline.com/news/qatar-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz/"
+        },
+        {
+          "outlet": "SBS",
+          "title": "Qatari LNG Tanker Struck in Strait of Hormuz; Iran Claims Two Tankers Hit Mines",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894521"
+        },
+        {
+          "outlet": "Jerusalem Post",
+          "title": "Israel Air Force strikes Hezbollah weapons storage sites in Lebanon",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-918203"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "url": "https://www.yahoo.com/news/world/articles/israel-strikes-lebanon-first-attack-022215920.html"
+        },
+        {
+          "outlet": "Newsbytes",
+          "title": "Israel strikes Hezbollah missile production sites in eastern Lebanon",
+          "url": "https://www.newsbytesapp.com/news/world/israeli-airstrikes-target-hezbollah-facilities-in-lebanon/story"
+        }
+      ]
+    },
+    {
+      "title": "Washington: Comey Case Tossed",
+      "icon": "⚖️",
+      "summary": "Trump-appointed judge dismisses leak charges on limitations grounds; threat case pending",
+      "paragraphs": [
+        {
+          "heading": "Dismissed",
+          "body": "CNBC, NPR and the Washington Post report Judge Trevor McFadden dismissed the classified-leak case against former FBI director James Comey. He ruled the Justice Department missed the statute of limitations. PBS notes prosecutors filed charges by information rather than through a grand jury, which carries a five-year limit. Mediaite reports McFadden, a Trump appointee, criticized the department's approach. [[TAG:success:Dismissed]]"
+        },
+        {
+          "heading": "What Remains",
+          "body": "NPR reports a separate case accusing Comey of threatening Trump is still pending, and Comey is seeking its dismissal. The Justice Department is appealing the dismissal of an earlier Virginia case. McFadden left open a new indictment if prosecutors find conduct within the limitations period. [[TAG:info:One case left]]"
+        }
+      ],
+      "sources": "CNBC, NPR, Washington Post, PBS, Mediaite",
+      "citations": [
+        {
+          "outlet": "CNBC",
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+        },
+        {
+          "outlet": "Washington Post",
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Judge dismisses classified leak case against former FBI director James Comey",
+          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+        },
+        {
+          "outlet": "Mediaite",
+          "title": "Trump-Appointed Judge Dismisses Case Against James Comey",
+          "url": "https://www.mediaite.com/lawcrime/trump-appointed-judge-dismisses-case-against-james-comey-bashes-dojs-frankensteins-monster-approach-to-law/"
+        }
+      ]
+    },
+    {
+      "title": "Asia and Africa",
+      "icon": "🌏",
+      "summary": "Gansu toll reaches 62 in freezing cold; scam compounds relocate; Congo and Sudan crises deepen",
+      "paragraphs": [
+        {
+          "heading": "Gansu",
+          "body": "NewsNation and Weather.com, citing AP, report the Huining County earthquake killed at least 62 people, 60 in Gansu and two in Ningxia. Rescuers searched rubble in sub-freezing cold. Nature World News reports dozens were believed trapped. Chinese agencies put the magnitude at 5.8; the USGS measured 5.4. [[TAG:danger:62 dead]]"
+        },
+        {
+          "heading": "Scam Compounds",
+          "body": "NPR reports on a Thai couple trafficked to Cambodia by a fake job offer. An aid group says more than 10,000 Thais have been lured into such compounds, which relocate after raids. The National reports a State Department official said Americans lost at least $18.2 billion last year to scam operations in Southeast Asia. [[TAG:warning:$18.2bn lost]]"
+        },
+        {
+          "heading": "Africa",
+          "body": "AllAfrica reports M23 has opened a new offensive in South Kivu. Al Jazeera says Congo's Ebola cases have passed 13,000 amid insecurity. In Sudan, Al Jazeera reports millions forced into camps in the west, and allAfrica reports the army repelled a drone attack on Khartoum. [[TAG:danger:Ebola 13,000+]]"
+        }
+      ],
+      "sources": "NewsNation/AP, Weather.com, Nature World News, NPR, The National, allAfrica, Al Jazeera",
+      "citations": [
+        {
+          "outlet": "NewsNation (AP)",
+          "title": "China earthquake: Death toll rises to 62 in Gansu province as rescuers search rubble in freezing cold",
+          "url": "https://www.newsnationnow.com/world/ap-strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/"
+        },
+        {
+          "outlet": "Weather.com",
+          "title": "China earthquake kills at least 62 in Gansu province",
+          "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+        },
+        {
+          "outlet": "Nature World News",
+          "title": "Gansu earthquake kills at least 39 in northwest China; rescuers search for dozens trapped",
+          "url": "https://natureworldnews.com/articles/74482/20261214/gansu-earthquake-kills-least-39-northwest-china-rescuers-search-dozens-trapped.htm"
+        },
+        {
+          "outlet": "NPR",
+          "title": "A fake job offer led a couple into the world of Southeast Asia’s scam compounds",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds"
+        },
+        {
+          "outlet": "The National",
+          "title": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn",
+          "url": "https://thenationalnews.com/news/us/2026/12/10/scams-asia-online-us"
+        },
+        {
+          "outlet": "allAfrica",
+          "title": "Africa: All of Africa Today - December 11, 2026",
+          "url": "https://allafrica.com/stories/202612110204.html"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
-        },
-        {
-          "outlet": "CTV News",
-          "title": "Former prime minister Paul Martin dies at age 88",
-          "url": "https://www.ctvnews.ca/politics/article/former-prime-minister-paul-martin-dies-at-age-88/"
-        },
-        {
-          "outlet": "Global News",
-          "title": "Paul Martin, former prime minister, dies at 88: ‘A great leader’",
-          "url": "https://globalnews.ca/news/12190999/paul-martin-death/"
-        },
-        {
-          "outlet": "Rio Times",
-          "title": "Argentina Removes Its Ambassador in Chile",
-          "url": "https://www.riotimesonline.com/argentina-removes-ambassador-faurie-chile-2026/"
+          "title": "Africa News",
+          "url": "https://www.aljazeera.com/africa/"
         }
       ]
     },
     {
       "title": "What to Watch",
       "icon": "🔭",
-      "summary": "G20 day two and Trump–Xi Tuesday; US PPI and retail sales; ECB, BoE, BoJ later",
+      "summary": "Trump–Xi talks and G20 close today; US PPI at 8:30am; ECB, BoE, BoJ later this week",
       "paragraphs": [
         {
-          "heading": "This Week",
-          "body": "The EU Council says the G20 closes tomorrow. Yesterday's AP reporting put the Trump–Xi dinner on Tuesday. Last week's previews listed US PPI on Tuesday and retail sales on Wednesday. They also expected rate hikes from the ECB and BoE on Thursday and the BoJ on Friday. Piq Markets says the EU's formal sanctions vote is due December 17. [[TAG:warning:Busy week]]"
+          "heading": "Today",
+          "body": "SCMP reports Trump and Xi meet as the G20 closes, with a trade truce extension in focus. FedRateCalc and Admiral Markets list November PPI at 8:30am ET, with forecasts of a 0.1–0.2% monthly fall. October's annual rate was 6.5%, per the BLS. Admiral Markets says retail sales follow tomorrow. [[TAG:warning:PPI 8:30am]]"
         },
         {
           "heading": "Open Questions",
-          "body": "Whether Oracle's results revive or calm AI financing fears, per the Bay Area Brief. How high the Gansu toll climbs, per APA. Whether Erdogan and Trump settle the S-400 dispute, per Politis. Whether Washington answers the IRGC's Kuwait claim, per TASS. [[TAG:info:Unresolved]]"
+          "body": "Whether Beijing confirms the truce extension, per SCMP. Who struck the Al Kharsaah, per Al Jazeera. Whether the Justice Department re-indicts Comey, per NPR. Whether the S&P's slide into correction deepens before the ECB, BoE and BoJ decide later this week. [[TAG:info:Unresolved]]"
         }
       ],
-      "sources": "EU Council, Piq Markets, Bay Area Brief, APA, Politis, TASS",
+      "sources": "SCMP, FedRateCalc, Admiral Markets, BLS, Al Jazeera, NPR",
       "citations": [
         {
-          "outlet": "EU Council",
-          "title": "G20 summit, United States, 14-15 December 2026",
-          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+          "outlet": "FedRateCalc",
+          "title": "Next PPI Report: Dec 15, 2026 at 8:30 AM ET (Release Dates)",
+          "url": "https://fedratecalc.com/ppi-release-date/"
         },
         {
-          "outlet": "Piq Markets",
-          "title": "EU ministers endorse 22nd Russia sanctions package, formal vote slips to December 17",
-          "url": "https://piqmarkets.com/story/eu-ministers-endorse-22nd-russia-sanctions-package-formal-vote-slips-to-december-17"
+          "outlet": "Admiral Markets",
+          "title": "US PPI and Retail Sales Preview: 15-16 December 2026",
+          "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
+        },
+        {
+          "outlet": "BLS",
+          "title": "Producer Price Index News Release summary - 2026 M10 Results",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 14 2026",
+      "query": "world news December 15 2026",
       "results": [
         {
           "title": "News: U.S. and World News Headlines : NPR",
@@ -421,73 +416,73 @@
           "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
         },
         {
-          "title": "Newsquawk Daily European Opening News - 14th December 2026",
-          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-midday"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-14th-060032573.html"
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-morning"
         },
         {
-          "title": "Catching Our Eye News Roundup, Dec. 14, 2026",
-          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html"
+          "title": "Morning Briefing: Dec. 15, 2026",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
         },
         {
-          "title": "World News Headlines - US News and World Report",
-          "url": "https://www.usnews.com/news/world"
+          "title": "World News Quick Take - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
         },
         {
-          "title": "10 Things Global News - 14th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-14th-december"
+          "title": "10 Things Global News - 15th December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-15th-december-b1b"
         },
         {
-          "title": "The Daily Briefing, December 14, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-14"
+          "title": "Morning Briefing: Dec. 15, 2026",
+          "url": "https://www.usmuslims.com/morning-briefing-dec-15-2026-387307h.htm"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://kiosknews.app/article/d88ffed4692ede7c"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
         }
       ]
     },
     {
-      "query": "G20 Miami summit opens December 14 2026",
+      "query": "G20 Miami summit day one December 14 2026 Trump",
       "results": [
         {
-          "title": "G20 summit, United States, 14-15 December 2026",
-          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+          "title": "G20 Miami Day One: Trump's Agenda, Vietnam Deal and Xi Meeting",
+          "url": "https://www.mysuncoast.com/video/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/"
         },
         {
-          "title": "The G20 Leaders' Summit in Miami, United States",
-          "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)797069"
+          "title": "What is happening in Miami today? G20 Summit kicks off in Doral",
+          "url": "https://www.nbcmiami.com/g20-miami/live-updates-g20-summit-kicks-off-in-south-florida-with-traffic-impacts-virtual-school/3900159/"
         },
         {
-          "title": "Home",
-          "url": "https://g20.org/"
+          "title": "Trump hosts Xi, world leaders at Mar-a-Lago to cap first day of G20",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+        },
+        {
+          "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral - WSVN 7News",
+          "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/"
+        },
+        {
+          "title": "G20 Summit in Miami live updates: World leaders gather as South Florida faces major disruptions",
+          "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+        },
+        {
+          "title": "G20 summit day one recap",
+          "url": "https://www.nbcmiami.com/news/local/trade-deals-global-tensions-and-cuba-questions-what-happened-on-day-one-of-the-g20/3900602/"
         },
         {
           "title": "2026 G20 Miami summit",
           "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
         },
         {
-          "title": "G20 Leaders Are Headed to Miami. What to Expect from the 2026 Summit",
-          "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
-        },
-        {
-          "title": "Events",
-          "url": "https://g20.org/events"
-        },
-        {
-          "title": "List of G20 summits",
-          "url": "https://en.wikipedia.org/wiki/List_of_G20_summits"
-        },
-        {
-          "title": "Prince Mario-Max Schaumburg-Lippe: G20 Summit Miami 2026 - Complete Guide: Full Schedule, Dates, Location, All Speakers, Road Closures, Traffic and Side Events",
-          "url": "https://newstodayworld.org/breaking-news/2026/12/13/g20-summit-miami-2026-complete-guide/"
+          "title": "World Leaders Crowd Into Doral for the G20: a Christmas Ceasefire and Two Trade Statements on Day One, a Trump-Xi Dinner Tonight",
+          "url": "https://gsmglobalnews.com/article/d20261215-g20feat1.html"
         },
         {
           "title": "trump g20 summit doral resort miami 2026 rcna229477",
@@ -500,632 +495,612 @@
       ]
     },
     {
-      "query": "Asian markets Monday December 14 2026 Nikkei",
+      "query": "Oracle earnings results December 14 2026 stock",
+      "results": [
+        {
+          "title": "Why is Oracle stock rallying today? By Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/why-is-oracle-stock-rallying-today-93CH-5013690"
+        },
+        {
+          "title": "Oracle stock climbs as Q2 earnings and revenue top estimates By Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911"
+        },
+        {
+          "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80% - Oracle (NYSE:ORCL) - Benzinga",
+          "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+        },
+        {
+          "title": "Oracle stock climbs as Q2 earnings and revenue top estimates",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html"
+        },
+        {
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "title": "Oracle Shares Gain 1.74% Overnight - Meta Platforms (NASDAQ:META), Alphabet (NASDAQ:GOOGL) - Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64148887/oracle-shares-gain-overnight-q2-earnings-ai-cloud-demand"
+        },
+        {
+          "title": "Oracle earnings beat by $0.15, revenue topped estimates By Investing.com",
+          "url": "https://www.investing.com/news/earnings/oracle-earnings-beat-by-015-revenue-topped-estimates-5085873"
+        },
+        {
+          "title": "Oracle beats on earnings and revenue",
+          "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+        },
+        {
+          "title": "Oracle (NYSE:ORCL) Announces Quarterly Earnings Results, Beats Expectations By $0.15 EPS",
+          "url": "https://www.marketbeat.com/instant-alerts/earnings-oracle-nyse-orcl-announces-quarterly-earnings-results-beats-expectations-by-015-eps-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "query": "Wall Street close Monday December 14 2026",
+      "results": [
+        {
+          "title": "Monday, December 14, 2026 - by Frank Cappelleri",
+          "url": "https://closinglook.substack.com/p/monday-december-14-2026"
+        },
+        {
+          "title": "How major US stock indexes fared Monday 12/14/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "title": "Stock Market Close December 14, 2026: S&P 500 6,984.58 (−1.15%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+        },
+        {
+          "title": "Markets today, December 14, 2026: Wall Street turns lower",
+          "url": "https://freekonomist.com/en/news/markets-today-2026-12-14/"
+        },
+        {
+          "title": "Stock Market Close Dec 14, 2026: S&P 500, Dow, Nasdaq",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close"
+        },
+        {
+          "title": "US Close 14 Dec 2026: S&P 500 -1.15%, Oracle Beats",
+          "url": "https://swingfolio.com/daily/us/2026-12-14/afternoon"
+        },
+        {
+          "title": "Market Review: December 14, 2026 - Investrade",
+          "url": "https://investrade.com/market-review-december-14-2026/"
+        },
+        {
+          "title": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        },
+        {
+          "title": "Stocks Reverse Hard as Tech and Banks Drag, With Oracle Earnings and the Fed Rate Path in Focus: Daily Market Summary for Monday, December 14, 2026 -( $AMC $ANT $EPRX $GOOGL $META $MODD $MU $ORCL $SER $SPCX $VIX )",
+          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+        },
+        {
+          "title": "US Stock Market Today Dec 14, 2026 — S&P 500, Dow & Nasdaq Close",
+          "url": "https://vittarthi.com/markets/us"
+        }
+      ]
+    },
+    {
+      "query": "Putin G20 video address denies invasion European leaders reaction",
+      "results": [
+        {
+          "title": "Putin Criticizes European Sanctions Against Russia, Denies Ukraine Invasion at G20",
+          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+        },
+        {
+          "title": "Putin's brief G20 address met with sharp rebuke from European leaders",
+          "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html"
+        },
+        {
+          "title": "European leaders challenge Putin on Ukraine during G20 summit at Trump Doral - CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+        },
+        {
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+        },
+        {
+          "title": "'Not an Invasion': Putin Denies Russia Invaded Ukraine in G20 Address as European Leaders Rebuke Him",
+          "url": "https://www.ibtimes.co.uk/putin-ukraine-legitimacy-peace-deal-g20-1838736"
+        },
+        {
+          "title": "Ukraine war is not an invasion, Putin declares as European leaders confront him at G20  - Latest News from Saudi Arabia and the World",
+          "url": "https://saudigazette.com.sa/article/666968/world/ukraine-war-is-not-an-invasion-putin-declares-as-european-leaders-confront-him-at-g20"
+        },
+        {
+          "title": "Putin Denies Invasion at G20, Faces Sharp European Rebuke",
+          "url": "https://tldrdailynews.com/news/nation/international-relations/putin-denies-invasion-at-g20-faces-sharp-european-rebuke-e14mccnysz"
+        },
+        {
+          "title": "Putin Denies Invading Ukraine at G20 as Europe Fires Back",
+          "url": "https://www.hngn.com/articles/274128/20261214/putin-denies-invading-ukraine-g20-europe-fires-back.htm"
+        },
+        {
+          "title": "Putin Denies Ukraine War is Invasion, Challenging Leadership at G20 Summit - News Usa Today",
+          "url": "https://news-usa.today/putin-denies-ukraine-war-is-invasion-challenging-leadership-at-g20-summit/"
+        }
+      ]
+    },
+    {
+      "query": "India US trade deal signed G20 Miami Modi",
+      "results": [
+        {
+          "title": "India, US sign interim trade agreement on sidelines of G20 Summit in Miami - The Statesman",
+          "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
+        },
+        {
+          "title": "After ‘Howdy Modi,’ Trump and India’s PM could sign trade deal",
+          "url": "https://gulfnews.com/world/asia/india/after-howdy-modi-trump-and-indias-pm-could-sign-trade-deal-1.66576882"
+        },
+        {
+          "title": "Modi, Trump likely to sign trade deal",
+          "url": "https://www.pressreader.com/india/hindustan-times-lucknow/20190922/281848645318971"
+        },
+        {
+          "title": "US Prez announces $3 bn defence deal with India",
+          "url": "https://www.pressreader.com/india/millennium-post/20200225/281522228119404"
+        },
+        {
+          "title": "Modi, Trump announce India-US ‘trade deal’: What we know and what we don’t",
+          "url": "https://www.yahoo.com/news/articles/modi-trump-announce-india-us-131726103.html"
+        },
+        {
+          "title": "Trump, Modi finalize trade deal between U.S. and India",
+          "url": "https://www.yahoo.com/news/articles/trump-modi-finalize-trade-deal-005109866.html"
+        },
+        {
+          "title": "india us trade deal didnt happen because pm modi didnt call trump us commerce secretary howard lutnick 3856386",
+          "url": "https://www.deccanherald.com/india/india-us-trade-deal-didnt-happen-because-pm-modi-didnt-call-trump-us-commerce-secretary-howard-lutnick-3856386"
+        },
+        {
+          "title": "after howdy modi trade deal on cards 836261",
+          "url": "https://www.tribuneindia.com/news/archive/nation/after-howdy-modi-trade-deal-on-cards-836261"
+        },
+        {
+          "title": "February 3, 2026 9:38 PM",
+          "url": "https://www.newsonair.gov.in/trade-pact-with-us-reflects-changing-world-order-tilting-towards-india-pm-modi"
+        }
+      ]
+    },
+    {
+      "query": "Qatar LNG carrier hit Strait of Hormuz December 2026",
+      "results": [
+        {
+          "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        },
+        {
+          "title": "Qatari LNG Tanker Struck in Strait of Hormuz; Iran Claims Two Tankers Hit Mines",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894521"
+        },
+        {
+          "title": "Qatar LNG Tanker Damaged after Hormuz Strike",
+          "url": "https://www.rigzone.com/news/qatar_lng_tanker_damaged_after_hormuz_strike-15-dec-2026-185312-article"
+        },
+        {
+          "title": "Qatar LNG Carrier Al Kharsaah Hit in Strait of Hormuz",
+          "url": "https://www.arabtimesonline.com/news/qatar-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz/"
+        },
+        {
+          "title": "Qatari LNG carrier attacked in Strait of Hormuz - Emergencies - TASS",
+          "url": "https://tass.com/emergencies/2235303"
+        },
+        {
+          "title": "Qatari LNG Carrier Al Kharsaah Hit in Strait of Hormuz",
+          "url": "https://en.yenisafak.com/world/qatari-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz-3726720"
+        },
+        {
+          "title": "Qatari LNG carrier hit by unknown object in Strait of Hormuz",
+          "url": "https://afreeque.com/en/news/qatari-lng-carrier-hit-by-unknown-object-in-strait-of-hormuz"
+        },
+        {
+          "title": "Nakilat Says LNG Carrier Al Kharsaah Was Hit by an Unidentified Object in Hormuz",
+          "url": "https://edgeconsultancykw.com/nakilat-lng-carrier-al-kharsaah-hit-unidentified-object-strait-of-hormuz/"
+        },
+        {
+          "title": "Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz",
+          "url": "https://see.news/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        },
+        {
+          "title": "Qatari LNG Carrier Al Kharsaah Struck in Strait of Hormuz; Third Gulf Attack in Weeks - News Usa Today",
+          "url": "https://news-usa.today/qatari-lng-carrier-al-kharsaah-struck-in-strait-of-hormuz-third-gulf-attack-in-weeks/"
+        }
+      ]
+    },
+    {
+      "query": "judge dismisses James Comey criminal case December 2026",
+      "results": [
+        {
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+        },
+        {
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.ksl.com/article/51651980/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey"
+        },
+        {
+          "title": "Federal judge dismisses charges against James Comey in 2016 classified leak case",
+          "url": "https://www.scrippsnews.com/us-news/federal-judge-dismisses-charges-against-james-comey-in-2016-leak-case"
+        },
+        {
+          "title": "Judge dismisses case against ex-FBI director James Comey : NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey"
+        },
+        {
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey : NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+        },
+        {
+          "title": "US judge dismisses Justice Department's latest prosecution of ex-FBI chief Comey - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"
+        },
+        {
+          "title": "Judge dismisses classified leak case against former FBI director James Comey",
+          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+        },
+        {
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed - The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/"
+        },
+        {
+          "title": "Trump-Appointed Judge Dismisses Case Against James Comey, Bashes DOJ’s ‘Frankenstein’s-Monster Approach’ to Law",
+          "url": "https://www.mediaite.com/lawcrime/trump-appointed-judge-dismisses-case-against-james-comey-bashes-dojs-frankensteins-monster-approach-to-law/"
+        },
+        {
+          "title": "Judge dismisses D.C.-based charges against James Comey",
+          "url": "https://www.ms.now/news/judge-dismisses-dc-based-charges-against-james-comey"
+        }
+      ]
+    },
+    {
+      "query": "Trump Xi meeting G20 trade truce extension December 15 2026",
+      "results": [
+        {
+          "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+        },
+        {
+          "title": "Trump says will extend China trade truce",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-extend-china-trade-153025983.html"
+        },
+        {
+          "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        },
+        {
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        },
+        {
+          "title": "Trump hosts Xi, world leaders at Mar-a-Lago to cap first day of G20",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+        },
+        {
+          "title": "Particle: Trump Says U.S. Will Extend Trade Truce as Xi Heads to Miami G20",
+          "url": "https://particle.news/story/trump-says-us-will-extend-trade-truce-as-xi-heads-to-miami-g20"
+        },
+        {
+          "title": "Trump-Xi Summit Opens as China Resumes U.S. Sorghum Purchases, Paving Way for Trade Truce Extension — BigGo Finance",
+          "url": "https://finance.biggo.com/news/d4b47f02-557a-4dff-b593-97559d75d672"
+        },
+        {
+          "title": "Trump, Xi to talk trade at G20",
+          "url": "https://www.pressreader.com/thailand/bangkok-post/20190620/282170767673325"
+        },
+        {
+          "title": "will there be trade truce g20",
+          "url": "https://www.cfr.org/in-brief/will-there-be-trade-truce-g20"
+        },
+        {
+          "title": "US-China seal trade war truce",
+          "url": "https://gulfnews.com/world/americas/us-china-seal-trade-war-truce-1.1561806296958"
+        }
+      ]
+    },
+    {
+      "query": "Vietnam US trade deal Boeing G20 December 2026",
+      "results": [
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - ABC News",
+          "url": "https://abcnews.com/Business/wireStory/us-vietnam-sign-trade-deal-includes-boeing-planes-138918765"
+        },
+        {
+          "title": "Boeing unveils major aircraft deal ahead of U.S.-Vietnam trade pact",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+        },
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://www.ksat.com/news/politics/2026/12/14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://www.wsls.com/news/politics/2026/12/14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html"
+        },
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - KOB 4",
+          "url": "https://www.kob.com/ap-top-news/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "title": "Trump says U.S., Vietnam sign trade deal that includes purchase of Boeing planes and end to nearly all tariffs on U.S. goods",
+          "url": "https://www.ctvnews.ca/world/article/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "title": "Before meeting Kim, Trump oversees big Vietnamese plane deal",
+          "url": "https://gulfnews.com/business/aviation/before-meeting-kim-trump-oversees-big-vietnamese-plane-deal-1.62345787"
+        },
+        {
+          "title": "Trump unveils 19% tariff on Indonesia, says Vietnam deal ‘pretty well set’",
+          "url": "https://www.aljazeera.com/economy/2025/7/15/trump-announces-19-percent-tariff-on-indonesia"
+        }
+      ]
+    },
+    {
+      "query": "Israel strikes Bekaa Valley Lebanon December 14 2026",
+      "results": [
+        {
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "url": "https://www.yahoo.com/news/world/articles/israel-strikes-lebanon-first-attack-022215920.html"
+        },
+        {
+          "title": "Israel Air Force strikes Hezbollah weapons storage sites in Lebanon",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-918203"
+        },
+        {
+          "title": "Israel Strikes Lebanon’s Bekaa Valley, Claims Hezbollah Weapons Facilities Targeted",
+          "url": "https://thediplomaticinsight.com/israel-strikes-lebanons-bekaa-valley/"
+        },
+        {
+          "title": "Israel Strikes Bekaa Valley, Claims Hezbollah Sites Hit",
+          "url": "https://en.yenisafak.com/world/israel-strikes-bekaa-valley-claims-hezbollah-sites-hit-3726719"
+        },
+        {
+          "title": "Israel strikes Hezbollah sites in Lebanon's Bekaa Valley region",
+          "url": "https://www.newsbytesapp.com/news/world/israel-strikes-hezbollah-sites-in-lebanons-bekaa-valley-region/tldr"
+        },
+        {
+          "title": "Israel strikes Hezbollah missile production sites in eastern Lebanon",
+          "url": "https://www.newsbytesapp.com/news/world/israeli-airstrikes-target-hezbollah-facilities-in-lebanon/story"
+        },
+        {
+          "title": "Particle: Israel Strikes Hezbollah Underground Sites in Lebanon’s Bekaa Valley",
+          "url": "https://particle.news/story/israel-strikes-hezbollah-underground-sites-in-lebanons-bekaa-valley"
+        },
+        {
+          "title": "Israel hits Lebanon's Bekaa Valley in first strikes under new government - Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/israel-hits-lebanons-bekaa-valley-in-first-strikes-under-new-government-3234548"
+        },
+        {
+          "title": "Israel Strikes Eastern Lebanon in First Attack Under Eisenkot Government",
+          "url": "https://tldrdailynews.com/news/world/conflict/israel-strikes-eastern-lebanon-in-first-attack-under-eisenkot-government-85e26mn5qt"
+        },
+        {
+          "title": "Israel strikes Hezbollah facilities in E. Lebanon: military-Xinhua",
+          "url": "https://english.news.cn/20261215/3e985f7023444bb388c899807d15563b/c.html"
+        }
+      ]
+    },
+    {
+      "query": "Asian markets December 15 2026 Nikkei Oracle",
       "results": [
         {
           "title": "Stock market today: Live updates",
-          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
         },
         {
-          "title": "Why Are Asian Markets Down Today? Nikkei 225, Hang Seng & ASX 200 Status (December 2026)",
-          "url": "https://isdownnow.com/status/market/asia/"
+          "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
         },
         {
-          "title": "Sensex, Nifty close nearly flat as investors book profits after recent rally - ChiniMandi",
-          "url": "https://chinimandi.com/sensex-nifty-close-nearly-flat-as-investors-book-profits-after-recent-rally"
+          "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries - AOL",
+          "url": "https://www.aol.com/articles/asia-stocks-near-3-week-015954000.html"
         },
         {
-          "title": "Asian markets: Japan's Nikkei-225 falls 0.1%, Singapore's Straits Times index rises 0.3%",
-          "url": "https://www.newsonair.gov.in/asian-markets-japans-nikkei-225-falls-0-1-singapores-straits-times-index-rises-0-3"
+          "title": "Asia stocks hit 3-week low, Oracle fails to soothe AI worries",
+          "url": "https://whtc.com/2026/12/14/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries/"
         },
         {
-          "title": "asian markets close mixed nikkei surges 1 8 hang seng dips 1 6",
-          "url": "https://www.newsonair.gov.in/asian-markets-close-mixed-nikkei-surges-1-8-hang-seng-dips-1-6"
+          "title": "KOSPI slides more than 4% below 5,000 as chip stocks lead Asian markets lower",
+          "url": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/"
         },
         {
-          "title": "September 29, 2023 4:59 PM September 29, 2023 4:59 PM",
-          "url": "https://www.newsonair.gov.in/tag/asian-markets-japans-nikkei-225-falls-0-1"
+          "title": "Asia Stocks Hit Three-Week Low as Oracle's Beat Fails to Quell AI Jitters — BigGo Finance",
+          "url": "https://finance.biggo.com/news/0c73978b-e906-4ebc-8759-0a565c7d4fae"
         },
         {
-          "title": "asian markets ended with gains except for japans nikkei 225 which declined 0 3 percent",
-          "url": "https://www.newsonair.gov.in/asian-markets-ended-with-gains-except-for-japans-nikkei-225-which-declined-0-3-percent"
+          "title": "Asian markets end in green; Nikkei adds 2%",
+          "url": "https://www.business-standard.com/amp/article/markets/asian-markets-end-in-green-nikkei-adds-2-109062500155_1.html"
         },
         {
-          "title": "October 6, 2023 4:51 PM",
-          "url": "https://www.newsonair.gov.in/tag/asian-markets"
+          "title": "Asian markets gain; Nikkei bucks trend",
+          "url": "https://www.business-standard.com/amp/article/markets/asian-markets-gain-nikkei-bucks-trend-109070900151_1.html"
         },
         {
-          "title": "asian markets and european markets end mixed",
-          "url": "https://www.newsonair.gov.in/asian-markets-and-european-markets-end-mixed/"
+          "title": "asian stocks rally as nikkei 225 rises on oracle led ai optimism 202509110606",
+          "url": "https://www.fxstreet.com/news/asian-stocks-rally-as-nikkei-225-rises-on-oracle-led-ai-optimism-202509110606"
         }
       ]
     },
     {
-      "query": "ECOWAS summit Abuja outcome December 13 2026",
+      "query": "Gansu earthquake death toll December 15 2026 rescue cold",
       "results": [
         {
-          "title": "President Mahama renews call for ECOWAS-AES reconciliation and dialogue at Abuja summit - Graphic Online",
-          "url": "https://www.graphic.com.gh/news/general-news/president-mahama-renews-call-for-ecowas-aes-reconciliation-and-dialogue-at-abuja-summit.html"
+          "title": "China earthquake: Death toll rises to 62 in Gansu province as rescuers search rubble in freezing cold",
+          "url": "https://www.newsnationnow.com/world/ap-strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/"
         },
         {
-          "title": "ECOWAS confirms biometric ID travel from January 2027 at Abuja summit",
-          "url": "https://3news.com/news/world/ecowas-summit-abuja-decisions"
+          "title": "China earthquake kills at least 62 in Gansu province",
+          "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
         },
         {
-          "title": "West African Bloc Seeks New Deal With Sahel",
-          "url": "https://www.riotimesonline.com/west-african-bloc-seeks-new-deal-sahel-abuja-summit/"
+          "title": "Strong earthquake in China kills dozens, injures more than 120, state media reports - ABC News",
+          "url": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
         },
         {
-          "title": "ECOWAS, AES and Eco: Abuja Summit Decisions · AFREEQUE",
-          "url": "https://afreeque.com/en/news/stories/ecowas-summit"
+          "title": "A shallow earthquake in Huining County, Gansu, killed at least 39 people and injured 88, as rescuers searched snowy villages for dozens believed trapped.",
+          "url": "https://natureworldnews.com/articles/74482/20261214/gansu-earthquake-kills-least-39-northwest-china-rescuers-search-dozens-trapped.htm"
         },
         {
-          "title": "ECOWAS puts dialogue with AES at centre of Abuja summit · AFREEQUE",
-          "url": "https://afreeque.com/en/news/ecowas-puts-dialogue-with-aes-at-centre-of-abuja-summit"
-        },
-        {
-          "title": "West African Leaders to Boost the \"ECO\" Single Currency",
-          "url": "https://www.telesurenglish.net/west-african-leaders-eco-single-currency/"
-        },
-        {
-          "title": "Economic Community of West African States (ECOWAS) Commission and European Union Hold Strategic Meeting to Deepen Regional Infrastructure and Global Gateway Partnership - Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/04/economic-community-of-west-african-states-ecowas-commission-and-european-union-hold-strategic-meeting-to-deepen-regional-infrastructure-and-global-gateway-partnership/"
-        },
-        {
-          "title": "APO Group - Africa Newsroom / Press release",
-          "url": "https://www.africa-newsroom.com/press/economic-community-of-west-african-states-ecowas-commission-and-southern-african-development-community-strengthen-cooperation-on-early-warning-and-conflict-prevention?lang=en"
-        },
-        {
-          "title": "ECOWAS Summit Sets 2027 Eco Target Amid Crisis - Archynewsy",
-          "url": "https://www.archynewsy.com/ecowas-summit-sets-2027-eco-target-amid-crisis/"
-        },
-        {
-          "title": "ECOWAS summit: Sahel talks and Eco deal top 70th session",
-          "url": "https://africa.dailynewsegypt.com/ecowas-summit-sahel-talks-diop/"
-        }
-      ]
-    },
-    {
-      "query": "China earthquake magnitude 5.8 northwest December 14 2026 death toll",
-      "results": [
-        {
-          "title": "At Least 39 Dead in Magnitude 5.8 Earthquake in China's Gansu Province; Xi Jinping Directs Rescue Operations",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008891871"
-        },
-        {
-          "title": "At least 39 killed in magnitude 5.8 earthquake in China",
-          "url": "https://www.yahoo.com/news/world/articles/least-16-killed-magnitude-5-023331073.html"
-        },
-        {
-          "title": "Dozens killed in magnitude 5.8 earthquake in north-west China",
-          "url": "https://www.thenationalnews.com/news/2026/12/14/china-gansu-earthquake/"
-        },
-        {
-          "title": "Death toll rises to 39 in 5.8-magnitude quake in northwest China - People's Daily Online",
-          "url": "http://en.people.cn/n3/2026/1214/c90000-20528995.html"
-        },
-        {
-          "title": "Death toll rises to 61 in 5.8-magnitude quake in northwest China, 121 injured - UPDATED",
-          "url": "https://en.apa.az/asia/death-toll-rises-to-61-in-58-magnitude-quake-in-northwest-china-121-injured-updated-541984"
-        },
-        {
-          "title": "China earthquake: Death toll climbs to 61, over 120 injured in 5.8-magnitude quake",
-          "url": "https://sambadenglish.com/national-international-news/world/china-earthquake-death-toll-climbs-to-61-over-120-injured-in-58-magnitude-quake-12906744"
-        },
-        {
-          "title": "At least 86 dead in northwest China earthquake",
-          "url": "https://newsinfo.inquirer.net/1877129/at-least-86-dead-as-5-9-magnitude-earthquake-hits-northwest-china"
-        },
-        {
-          "title": "chinas state media say death toll from quake in countrys northwest rises to 75",
-          "url": "https://www.foxnews.com/world/chinas-state-media-say-death-toll-from-quake-in-countrys-northwest-rises-to-75"
-        },
-        {
-          "title": "China's state media say death toll from quake in country's northwest rises to 75",
-          "url": "https://foxnews.com/world/chinas-state-media-say-death-toll-from-quake-in-countrys-northwest-rises-to-75.amp"
-        }
-      ]
-    },
-    {
-      "query": "Trump Saudi Arabia normalization Israel nuclear deal condition December 2026",
-      "results": [
-        {
-          "title": "Trump says Saudi Arabia must normalize Israel ties before nuclear deal is approved",
-          "url": "https://www.nbcnews.com/world/middle-east/trump-saudi-arabia-normalize-israel-ties-nuclear-deal-rcna588859"
-        },
-        {
-          "title": "Trump adds new condition to Saudi nuclear deal, says kingdom must normalize relations with Israel",
-          "url": "https://www.pbs.org/newshour/world/trump-adds-new-condition-to-saudi-nuclear-deal-says-kingdom-must-normalize-relations-with-israel"
-        },
-        {
-          "title": "Trump adds condition to Saudi nuclear deal: Normalizing relations with Israel - The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/07/23/trump-adds-condition-nuclear-deal-with-saudi-arabia-throwing-pact-into-doubt/"
-        },
-        {
-          "title": "Trump Ties Saudi Nuclear Deal to Normalizing Ties With Israel",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-ties-saudi-nuclear-deal-012332247.html"
-        },
-        {
-          "title": "Saudi Arabia source denies report Israel normalization is required for nuclear deal",
-          "url": "https://thehill.com/policy/international/6276768-trump-saudi-nuclear-program/"
-        },
-        {
-          "title": "Trump holds up Saudi nuclear deal until kingdom normalizes ties with Israel, report says",
-          "url": "https://www.ynetnews.com/article/rjlur7qe7e"
-        },
-        {
-          "title": "Trump's ultimatum to Saudi Arabia: Normalization or nuclear cooperation",
-          "url": "https://www.israelnationalnews.com/news/438442"
-        },
-        {
-          "title": "Trump Still Demanding Saudi-Israeli Normalization For Nuclear Energy Deal<!-- -->",
-          "url": "https://zerohedge.com/geopolitical/trump-still-demanding-saudi-israeli-normalization-nuclear-energy-deal"
-        },
-        {
-          "title": "Scoop: Israel wants Trump to condition F-35 sale to Saudi Arabia on Israel normalization",
-          "url": "https://www.axios.com/2025/11/15/israel-trump-jet-sale-saudi-arabia"
-        }
-      ]
-    },
-    {
-      "query": "IRGC claims Ali Al Salem Kuwait drone control center attack",
-      "results": [
-        {
-          "title": "Kuwait Intercepts Drone Attacks Amid Rising Gulf Tensions",
-          "url": "https://gulfnews.com/world/gulf/kuwait/kuwaits-air-defences-repel-drone-attacks-1.500782636"
-        },
-        {
-          "title": "IRGC claims attack on US drone control center at Kuwait Air Base",
-          "url": "https://report.az/en/region/irgc-claims-attack-on-us-drone-control-center-at-kuwait-air-base"
-        },
-        {
-          "title": "IRGC reports strike on communications center at US base in Kuwait - World - TASS",
-          "url": "https://tass.com/world/2234401"
-        },
-        {
-          "title": "2026 in Kuwait",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Kuwait"
-        },
-        {
-          "title": "2026 Iranian strikes on Arab countries",
-          "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Arab_countries"
-        },
-        {
-          "title": "Kuwait in the 2026 Iran war",
-          "url": "https://en.wikipedia.org/wiki/Kuwait_in_the_2026_Iran_war"
-        },
-        {
-          "title": "Iran Says It Destroyed US Drone Center in Kuwait",
-          "url": "https://en.yenisafak.com/world/iran-says-it-destroyed-us-drone-center-in-kuwait-3726672"
-        },
-        {
-          "title": "Ali Al Salem Air Base",
-          "url": "https://en.wikipedia.org/wiki/Ali_Al_Salem_Air_Base"
-        },
-        {
-          "title": "2026 Iranian strikes on Kuwait",
-          "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Kuwait"
-        }
-      ]
-    },
-    {
-      "query": "Israel government approves October 7 state commission inquiry Eisenkot",
-      "results": [
-        {
-          "title": "Israel unanimously approves October 7 state inquiry; Netanyahu and Eisenkot to be questioned",
-          "url": "https://ynetnews.com/article/hk500jnalmg"
-        },
-        {
-          "title": "Eisenkot Cabinet Approves October 7 State Inquiry, Over Three Years After Attack - Israel Political News",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000"
-        },
-        {
-          "title": "Israel cabinet unanimously approves state commission for inquiry into October 7 massacre",
-          "url": "https://www.aninews.in/news/world/middle-east/israel-cabinet-unanimously-approves-state-commission-for-inquiry-into-october-7-massacre20261214161240/"
-        },
-        {
-          "title": "Eisenkot says cabinet will approve October 7 state commission of inquiry Monday",
-          "url": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
-        },
-        {
-          "title": "Israel approves state inquiry into 7 October failures",
-          "url": "https://www.rte.ie/news/middle-east/2026/1214/1602817-israel-october-inquiry/"
-        },
-        {
-          "title": "Israel Approves October 7 State Inquiry: What You Need to Know - Israel Security",
-          "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/all-you-need-to-know-about-israels-october-7-state-inquiry/000001a2-73b7-d6e4-a3e3-73bf22a80000"
-        },
-        {
-          "title": "In landmark move, Eisenkot cabinet unanimously approves establishment of Oct. 7 state inquiry",
-          "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
-        },
-        {
-          "title": "Eisenkot cabinet unanimously approves establishment of state inquiry into Oct. 7, 2023, Hamas-led massacre",
-          "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
-        },
-        {
-          "title": "Government unanimously approves state inquiry into October 7 massacre",
-          "url": "https://www.israelnationalnews.com/news/438604"
-        }
-      ]
-    },
-    {
-      "query": "Putin Sarmat combat duty December 2026",
-      "results": [
-        {
-          "title": "Six Years Behind Schedule: Putin Announces RS-28 Sarmat Missile System Entered Combat Duty",
-          "url": "https://militarnyi.com/en/news/six-years-behind-schedule-putin-announces-rs-28-sarmat-missile-system-entered-combat-duty/"
-        },
-        {
-          "title": "Russia puts nuclear-capable 'Sarmat missile' on combat duty",
-          "url": "https://www.albawaba.com/news/russia-puts-nuclear-capable-sarmat-1643336"
-        },
-        {
-          "title": "Russia's Sarmat nuclear missile system now on combat duty: Putin",
-          "url": "https://www.business-standard.com/amp/world-news/russia-s-sarmat-nuclear-missile-system-now-on-combat-duty-putin-126121300899_1.html"
-        },
-        {
-          "title": "RS-28 Sarmat",
-          "url": "https://en.wikipedia.org/wiki/RS-28_Sarmat"
-        },
-        {
-          "title": "Putin announces Sarmat ICBM placed on combat duty",
-          "url": "https://theintelligent.us/international/2026/putin-announces-sarmat-icbm-placed-combat-duty"
-        },
-        {
-          "title": "Putin Says Sarmat ICBM Has Entered Combat Duty, Deployed Two Months Ago",
-          "url": "https://gsmglobalnews.com/article/d20261213-sarmat1.html"
-        },
-        {
-          "title": "Putin Confirms Russia's Sarmat Nuclear Missile Is Now on Combat Duty - Newsy Today",
-          "url": "https://www.newsy-today.com/putin-confirms-russias-sarmat-nuclear-missile-is-now-on-combat-duty/"
-        },
-        {
-          "title": "Putin says Russia has placed new Sarmat missile system on combat duty",
-          "url": "https://www.anews.com.tr/world/2026/12/13/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty"
-        },
-        {
-          "title": "Putin Places RS-28 Sarmat ICBM Into Combat Duty Status - World Today News",
-          "url": "https://www.world-today-news.com/putin-places-rs-28-sarmat-icbm-into-combat-duty-status/"
-        },
-        {
-          "title": "Putin Says Russia Put Sarmat ICBM on Combat Duty Two Months Early",
-          "url": "https://www.archyde.com/putin-says-russia-put-sarmat-icbm-on-combat-duty-two-months-early/"
-        }
-      ]
-    },
-    {
-      "query": "EU foreign ministers adopt 22nd sanctions package December 14 2026",
-      "results": [
-        {
-          "title": "EU foreign ministers set to back 22nd Russia sanctions package: Kaja Kallas",
-          "url": "https://www.aninews.in/news/world/europe/eu-foreign-ministers-set-to-back-22nd-russia-sanctions-package-kaja-kallas20261214145954/"
-        },
-        {
-          "title": "EU Foreign Ministers Set to Back 22nd Russia Sanctions Package; Kallas Says Zelenskyy Should Attend G20",
-          "url": "https://openthemagazine.com/world/eu-foreign-ministers-set-to-back-22nd-russia-sanctions-package-kallas-says-zelenskyy-should-attend-g20"
-        },
-        {
-          "title": "EU foreign ministers approve sanctions targeting Russian athletes",
-          "url": "https://www.yahoo.com/news/politics/articles/eu-foreign-ministers-approve-sanctions-101825963.html"
-        },
-        {
-          "title": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters - World - TASS",
-          "url": "https://tass.com/world/2234469"
-        },
-        {
-          "title": "EU ministers to pass anti-Russia 22nd sanctions package that includes visa ban — Kallas - World - TASS",
-          "url": "https://tass.com/world/2234435"
-        },
-        {
-          "title": "EU foreign ministers to approve 22nd package of anti-Russian sanctions today",
-          "url": "https://1news.az/en/news/20261214121006421-EU-foreign-ministers-to-approve-22nd-package-of-anti-Russian-sanctions-today"
-        },
-        {
-          "title": "EU Approves 22nd Sanctions Package Against Russia - UPDATED",
-          "url": "https://1news.az/en/news/20261214121006421-EU-Approves-22nd-Sanctions-Package-Against-Russia-UPDATED"
-        },
-        {
-          "title": "Particle: EU Ministers Give Political Approval to 22nd Sanctions Package Targeting Russia",
-          "url": "https://particle.news/story/eu-ministers-give-political-approval-to-22nd-sanctions-package-targeting-russia"
-        },
-        {
-          "title": "2022 in the European Union",
-          "url": "https://en.wikipedia.org/wiki/2022_in_the_European_Union"
-        },
-        {
-          "title": "EU ministers endorse 22nd Russia sanctions package, formal vote slips to December 17",
-          "url": "https://piqmarkets.com/story/eu-ministers-endorse-22nd-russia-sanctions-package-formal-vote-slips-to-december-17"
-        },
-        {
-          "title": "EU envoys agree 22nd sanctions package targeting Russia",
-          "url": "https://en.lb.ua/news/2026/12/11/54040_eu_envoys_agree_22nd_sanctions.html"
-        },
-        {
-          "title": "EU countries give the green light to the 22nd package of sanctions against Moscow",
-          "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
-        },
-        {
-          "title": "EUs 22nd Sanctions Package Against Russia to Target Crypto Energy and Banks",
-          "url": "https://en.lb.ua/news/2026/12/14/54424_eus_22nd_sanctions_package.html"
-        },
-        {
-          "title": "EU envoys agree on 22nd package of sanctions against Russia",
-          "url": "https://tvpworld.com/96997212/eu-agrees-22nd-package-of-sanctions-against-russia"
-        },
-        {
-          "title": "EU Ambassadors Agree 22nd Russia Sanctions Package (2026)",
-          "url": "https://factrail.ai/news/eu-22nd-russia-sanctions-ambassadors-agreement-december-2026"
-        },
-        {
-          "title": "EU envoys agree on 22nd sanctions package against Russia: von der Leyen-Xinhua",
-          "url": "https://english.news.cn/20261212/b5d45545220144efb519909439c35470/c.html"
-        },
-        {
-          "title": "News & Analysis as of",
-          "url": "https://www.jdsupra.com/topics/asset-freeze/export-controls/sanctions"
-        },
-        {
-          "title": "New package of EU sanctions on Russia",
-          "url": "https://www.eeas.europa.eu/eeas/new-package-eu-sanctions-russia-0_en"
-        }
-      ]
-    },
-    {
-      "query": "Paul Martin former Canadian prime minister dies",
-      "results": [
-        {
-          "title": "Paul Martin, former prime minister, dies at 88: ‘A great leader’ - National",
-          "url": "https://globalnews.ca/news/12190999/paul-martin-death/"
-        },
-        {
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
-        },
-        {
-          "title": "Paul Martin, Canada's former prime minister, dies aged 88",
-          "url": "https://3news.com/news/world/paul-martin-former-canada-prime-minister-dies"
-        },
-        {
-          "title": "Former prime minister Paul Martin dies at age 88",
-          "url": "https://www.ctvnews.ca/politics/article/former-prime-minister-paul-martin-dies-at-age-88/"
-        },
-        {
-          "title": "Paul Martin, Canada’s 21st prime minister, dies at 88",
-          "url": "https://www.rappler.com/people/obituary/paul-martin-canada-prime-minister-dies/"
-        },
-        {
-          "title": "List of prime ministers of Canada by date of death",
-          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada_by_date_of_death"
-        },
-        {
-          "title": "Robert Peterson (Canadian politician)",
-          "url": "https://en.wikipedia.org/wiki/Robert_Peterson_(Canadian_politician)"
-        },
-        {
-          "title": "Remembered for a lifetime of public service",
-          "url": "https://www.pressreader.com/canada/ottawa-citizen/20160702/281694024095535"
-        },
-        {
-          "title": "funeral for former deputy prime minister herb gray held friday",
-          "url": "https://globalnews.ca/news/1291349/funeral-for-former-deputy-prime-minister-herb-gray-held-friday"
-        }
-      ]
-    },
-    {
-      "query": "Serbia blast death toll 14 Prva Iskra Ukraine ammunition",
-      "results": [
-        {
-          "title": "Serbian government not ruling out sabotage after deadly explosion",
-          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
-        },
-        {
-          "title": "Sabotage or accident? Serbia mourns 14 dead and 1,700 injured in factory blast",
-          "url": "https://www.sbs.com.au/news/article/serbia-explosives-factory-blast-baric-belgrade-prva-iskra-mourning/xgwnd5xv7"
-        },
-        {
-          "title": "Belgrade residents tell of terror of deadly Serbian defence plant explosions - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664"
-        },
-        {
-          "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
-        },
-        {
-          "title": "2026 Barič explosion",
-          "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
-        },
-        {
-          "title": "2026 Barič explosions",
-          "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
-        },
-        {
-          "title": "Massive Blast At Explosives Factory Kills 13, Injures Over 1,700",
-          "url": "https://dailycaller.com/2026/12/13/serbia-prva-iskra-explosives-plant-blasts-kill-13-injure-1700/"
+          "title": "China earthquake – live: At least 126 dead as ‘golden window’ for survival shrunk by freezing conditions",
+          "url": "https://news.yahoo.com/china-earthquake-live-least-126-103149446.html"
         },
         {
           "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2024/11/18/serbia-train-station-accident-death-toll-rises-to-15/157213"
+          "url": "https://www.malaymail.com/news/world/2023/12/22/china-earthquake-death-toll-rises-to-148/108860"
         },
         {
-          "title": "Fatal blast at Serbian factory leaves 1 dead, 4 injured",
-          "url": "https://www.foxnews.com/world/fatal-blast-at-serbian-factory-leaves-1-dead-4-injured.amp"
-        }
-      ]
-    },
-    {
-      "query": "Ukraine Russia December 14 2026 strikes",
-      "results": [
-        {
-          "title": "Russian strikes in Ukraine kill at least 13 people overnight in major population areas",
-          "url": "https://www.washingtontimes.com/news/2026/dec/11/russian-strikes-ukraine-kill-least-13-people-overnight-major/"
-        },
-        {
-          "title": "Vladimir Putin and Volodymyr Zelenskyy agree to ceasefire after Russian bus strikes kill 29 - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-        },
-        {
-          "title": "Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’. Zelensky: ‘It stands in the way of peace; the G20 must not forget this’ - Il Sole 24 ORE",
-          "url": "https://en.ilsole24ore.com/art/ukraine-latest-news-trump-and-zelensky-must-reach-an-agreement-trump-is-more-inclined-AJq7VnkC"
-        },
-        {
-          "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-        },
-        {
-          "title": "Russia-Ukraine war",
-          "url": "https://www.aljazeera.com/tag/ukraine-russia-crisis/"
-        },
-        {
-          "title": "Ukraine Strikes Russia’s Arms Industry as Oil Output Plummets",
-          "url": "https://ukrainetoday.org/russias-industrial-plants-are-being-destroyed-by-ukraine-video-commentary"
-        },
-        {
-          "title": "russia launches aerial attack on ukraine with missiles drones",
-          "url": "https://newsonair.gov.in/russia-launches-aerial-attack-on-ukraine-with-missiles-drones"
+          "title": "Death toll rises to 111 after earthquake in China's Gansu",
+          "url": "https://newsinfo.inquirer.net/1877139/death-toll-rises-to-111-after-earthquake-in-chinas-gansu-state-media"
         },
         {
           "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/amp/news/world/2023/10/21/russian-strike-kill-three-wound-four-in-ukraine/97634"
+          "url": "https://www.malaymail.com/news/world/2023/12/21/a-dozen-still-missing-after-chinas-earthquake-137-dead/108616"
         },
         {
-          "title": "April 4, 2026 10:12 PM",
-          "url": "https://www.newsonair.gov.in/10-dead-as-russia-and-ukraine-exchange-strikes-during-zelenskyys-istanbul-visit"
+          "title": "Death toll rises to 111 after earthquake in China’s Gansu – state media",
+          "url": "https://newsinfo.inquirer.net/1877139/death-toll-rises-to-111-after-earthquake-in-chinas-gansu-state-media/amp"
         }
       ]
     },
     {
-      "query": "Trump Erdogan meeting Miami December 14 2026",
+      "query": "Southeast Asia scam compounds news December 2026",
       "results": [
         {
-          "title": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami",
-          "url": "https://aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769"
+          "title": "News: U.S. and World News Headlines : NPR",
+          "url": "https://npr.org/sections/news"
         },
         {
-          "title": "Trump and Erdoğan Meet in Miami with Turkey's S-400s in Focus",
-          "url": "https://en.politis.com.cy/news/world/1083115/trump-and-erdogan-meet-in-miami-with-turkeys-s-400s-in-focus"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "url": "https://www.wemu.org/npr-national-news/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
         },
         {
-          "title": "Donald Trump says he’ll meet Recep Tayyip Erdogan in Miami as Turkey presses for F-35s",
-          "url": "https://www.jpost.com/middle-east/article-917799"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "url": "https://www.upr.org/npr-news/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
         },
         {
-          "title": "Trump to meet Erdogan on sidelines of G20 summit in Miami - TRT World",
-          "url": "https://www.trtworld.com/article/cf6671d74cdf"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "url": "https://www.wlrn.org/npr-breaking-news/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
         },
         {
-          "title": "2026 G20 Miami summit",
-          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "url": "https://www.wunc.org/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
         },
         {
-          "title": "Trump and Erdogan to meet in Miami to discuss F-35s, S-400s and sanctions — Briev",
-          "url": "https://briev.ai/story/trump-and-erdogan-to-meet-in-miami-to-discuss-2357f0d4"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "url": "https://www.kpbs.org/news/international/2026/12/15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
         },
         {
-          "title": "2026 state visit by Donald Trump to China",
-          "url": "https://en.wikipedia.org/wiki/2026_state_visit_by_Donald_Trump_to_China"
+          "title": "A fake job offer led a couple into the world of Southeast Asia’s scam compounds : NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds"
         },
         {
-          "title": "Erdoğan heads to Miami for G20 summit and talks with Trump · Matrix News",
-          "url": "https://web.matrixnews.in/news/vbsw5sjpfkdau/erdogan-heads-to-miami-for-g20-summit-and-talks-with-trump"
+          "title": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn",
+          "url": "https://thenationalnews.com/news/us/2026/12/10/scams-asia-online-us"
         },
         {
-          "title": "Trump plans Erdogan meeting at Miami G20 - Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/10/trump-plans-erdogan-meeting-at-miami-g20/"
+          "title": "Speak Asia scam",
+          "url": "https://en.wikipedia.org/wiki/Speak_Asia_scam"
+        },
+        {
+          "title": "Scam center",
+          "url": "https://en.wikipedia.org/wiki/Scam_center"
         }
       ]
     },
     {
-      "query": "Oracle earnings December 2026 results",
+      "query": "US PPI November report December 15 2026",
       "results": [
         {
-          "title": "ORACLE CORP - Form 8-K - FY2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526100148/orcl-ex99_1.htm"
+          "title": "Producer Price Index News Release summary - 2026 M10 Results",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
         },
         {
-          "title": "ORACLE CORP - Form 8-K - FY2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526265848/orcl-ex99_1.htm"
+          "title": "Producer Price Index Home : U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/ppi/"
         },
         {
-          "title": "ORACLE CORP - Form 8-K - FY2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526387905/orcl-ex99_1.htm"
+          "title": "Consumer Price Index Summary - 2026 M11 Results",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
         },
         {
-          "title": "Oracle Stock Has Lost About Half Its Value in 2026. History Says What It Usually Does After Its December Earnings Report.",
-          "url": "https://www.fool.com/investing/2026/12/10/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/"
+          "title": "US PPI and Retail Sales Preview: 15-16 December 2026",
+          "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
         },
         {
-          "title": "Oracle (ORCL) Earnings Dates, Call Summary & Reports - TipRanks.com",
-          "url": "https://www.tipranks.com/stocks/orcl/earnings"
+          "title": "PPI Report: Producer Price Index, Release Dates and How to Read It",
+          "url": "https://marketchameleon.com/Learn/ppi-report"
         },
         {
-          "title": "Company Earnings Calendar - Yahoo Finance",
-          "url": "https://finance.yahoo.com/calendar/earnings?symbol=ORCL"
+          "title": "U.S. PPI Comes Out Today. Here's How It Could Shape Hawkish Fed Narrative",
+          "url": "https://www.investingcube.com/marketbrief/u-s-ppi-comes-out-today-heres-how-it-could-shape-hawkish-fed-narrative/"
         },
         {
-          "title": "ORCL Earnings December 2026: Dec 14, ±17.6% Implied Move",
-          "url": "https://earnings-watcher.com/wiki/orcl-earnings-december-2026"
+          "title": "Next PPI Report: Dec 15, 2026 at 8:30 AM ET (Release Dates)",
+          "url": "https://fedratecalc.com/ppi-release-date/"
         },
         {
-          "title": "Oracle (ORCL) Q2 2026 Earnings Results & Call Transcript",
-          "url": "https://www.marketbeat.com/earnings/reports/2025-12-10-oracle-co-stock/"
+          "title": "PPI December 2026: Release Date and the Latest Producer Price Numbers",
+          "url": "https://www.marketsunpacked.com/2026/12/ppi-december-2026-release-date.html"
         },
         {
-          "title": "Oracle Earnings Preview Dec. 14: Stock Down 50% in 2026",
-          "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+          "title": "US PPI preview: can producer prices cool as 2026 comes to an end?",
+          "url": "https://primexbt.com/market-research/us-ppi-preview-can-producer-prices-cool-as-2026-comes-to-an-end/"
         }
       ]
     },
     {
-      "query": "Latin America news December 14 2026 Chile Argentina Brazil",
+      "query": "Africa news December 15 2026 Sudan Congo",
       "results": [
         {
-          "title": "News of argentina",
-          "url": "https://www.batimes.com.ar/section/argentina"
+          "title": "Africa: All of Africa Today - December 11, 2026 - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612110204.html"
         },
         {
-          "title": "Chile News Today: Kast, Economy, Copper",
-          "url": "https://www.riotimesonline.com/latin-america/chile/"
+          "title": "Africa News: Breaking News and Analysis on Africa Politics, Business & More",
+          "url": "https://www.nbcnews.com/news/africa"
         },
         {
-          "title": "Chile",
-          "url": "https://batimes.com.ar/locations/chile"
+          "title": "Africa News",
+          "url": "https://www.aljazeera.com/africa/"
         },
         {
-          "title": "2020 Sudam%C3%A9rica Rugby Sevens",
-          "url": "https://en.wikipedia.org/wiki/2020_Sudam%C3%A9rica_Rugby_Sevens"
+          "title": "Home - allAfrica.com",
+          "url": "https://allafrica.com/"
         },
         {
-          "title": "Latin America Mood: G20, Drones and Shorter Work Week",
-          "url": "https://riotimesonline.com/latin-american-pulse-for-monday-december-14-2026"
+          "title": "Today's top news: Occupied Palestinian Territory, Sudan, Democratic Republic of the Congo, Rwanda, Ukraine",
+          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-sudan-democratic-republic-congo-rwanda-ukraine"
         },
         {
-          "title": "Argentina Removes Its Ambassador in Chile",
-          "url": "https://www.riotimesonline.com/argentina-removes-ambassador-faurie-chile-2026/"
+          "title": "Africa: All of Africa Today - December 15, 2026 - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612150191.html"
         },
         {
-          "title": "Regional Pulse: 30 January 2024",
-          "url": "https://southernpulse.substack.com/p/regional-pulse-30-january-2024"
+          "title": "Today's top news: Democratic Republic of the Congo, Nepal, Sudan, Occupied Palestinian Territory, Lebanon",
+          "url": "https://www.unocha.org/news/todays-top-news-democratic-republic-congo-nepal-sudan-occupied-palestinian-territory-lebanon"
         },
         {
-          "title": "Regional Pulse: 5 March 2024",
-          "url": "https://southernpulse.substack.com/p/regional-pulse-5-march-2024"
+          "title": "Africa news today, 10 Dec: Hemedti denies el-Fasher blame",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-el-fasher-nigeria/"
         },
         {
-          "title": "Regional Pulse: 24 October 2023",
-          "url": "https://southernpulse.substack.com/p/regional-pulse-24-october-2023"
+          "title": "Africa: All of Africa Today - April 8, 2025",
+          "url": "https://allafrica.com/stories/202504080198.html"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-14",
-    "generated_at": "2026-12-14T11:23:46.171Z",
+    "id": "2026-12-15",
+    "generated_at": "2026-12-15T11:23:54.783Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 156,
-    "cited_count": 46
+    "results_count": 150,
+    "cited_count": 47
   }
 }
