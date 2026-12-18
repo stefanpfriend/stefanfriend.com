@@ -1,357 +1,350 @@
 {
-  "date": "Thursday, December 17, 2026",
-  "edition": "EPSTEIN VETO",
+  "date": "Friday, December 18, 2026",
+  "edition": "VETO OVERRIDDEN",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
-      "label": "Veto",
-      "body": "CBS News and CNBC report Trump vetoed the second Epstein files bill minutes before a midnight deadline, calling it unconstitutional. The House plans an override vote today; the bill passed 419–4. [[TAG:danger:Override vote]]"
+      "label": "Epstein Law",
+      "body": "NBC News and The Hill report Congress overrode Trump's veto of the Epstein files bill, 415–5 in the House and 98–1 in the Senate. It is the first override of his second term. [[TAG:danger:First override]]"
     },
     {
-      "label": "Golan",
-      "body": "UN peacekeeping and Al Jazeera report an Israeli strike on a UN position in the Golan killed four Nepalese peacekeepers. Israel called the hit unintended, and Nepal is demanding an investigation. [[TAG:danger:4 killed]]"
-    },
-    {
-      "label": "Rate Day",
-      "body": "CNBC and XTB report the ECB and Bank of England are expected to raise rates today. FXStreet says the BoE call is closer than the ECB's. [[TAG:warning:12:00 & 13:15 GMT]]"
+      "label": "Central Banks",
+      "body": "CNBC reports the ECB raised its deposit rate to 2.75% while the Bank of England unexpectedly held at 4% on a 5–4 vote. The Japan Times reports the BoJ raised rates to 1.5%, a 31-year high. [[TAG:warning:2 hikes, 1 hold]]"
     },
     {
       "label": "Markets",
-      "body": "Portfolio Terminal reports the S&P 500 rose 1.17% to 6,974, its best day since late November, as chip stocks rallied. Investinglive reports the Nikkei rose 2.7% on Thursday. [[TAG:success:S&P +1.17%]]"
+      "body": "Portfolio Terminal reports the S&P 500 jumped 3.19% to 7,196.60, its second-best day of 2026, and the Dow rose 1,057 points. Micron fell after hours despite record results. [[TAG:success:S&P +3.2%]]"
     },
     {
-      "label": "EU–India",
-      "body": "The European Commission and Euronews report the EU and India signed a free trade agreement covering about 2 billion people. India will open 96.6% of imports from the EU by 2032. [[TAG:success:FTA signed]]"
+      "label": "Philippines",
+      "body": "NPR, PBS and Rappler report the Senate convicted Vice President Sara Duterte 15–4 over unexplained wealth. She is removed from office and barred from public office. [[TAG:danger:VP ousted]]"
+    },
+    {
+      "label": "Japan",
+      "body": "France 24 reports Japan's cabinet approved a defense overhaul to prepare industry and society for prolonged conflict. Piq Markets reports five-year spending of 66.3 trillion yen. [[TAG:info:Defense shift]]"
     }
   ],
   "sections": [
     {
-      "title": "Washington: The Epstein Veto",
+      "title": "Washington: Congress Overrules Trump",
       "icon": "🏛️",
-      "summary": "Trump vetoes second Epstein files bill; House eyes override; Maduro immunity hearing",
+      "summary": "Epstein files bill becomes law over veto; Maduro immunity ruling pending",
       "paragraphs": [
         {
-          "heading": "The Veto",
-          "body": "CBS News, CNBC and the Washington Post report Trump vetoed the Epstein Files Transparency Act II minutes before the midnight deadline. Fox News reports he called it unconstitutional and said it would endanger victims' privacy and executive confidentiality. The Hill reports the bill would let victims, members of Congress and state attorneys general sue the Justice Department over records withheld under the 2025 law. [[TAG:danger:Vetoed]]"
+          "heading": "The Override",
+          "body": "NBC News, The Hill and Axios report the House voted 415–5 and the Senate 98–1 to override Trump's veto of the Epstein Files Transparency Act II, making it law. PBS reports the bill lets victims, members of Congress and state attorneys general sue the Justice Department over withheld records. NBC notes it is the first successful override of his second term. Five House Republicans voted no, per the Washington Post. [[TAG:danger:415–5, 98–1]]"
         },
         {
-          "heading": "Override",
-          "body": "CNBC reports the House plans an override vote today. The bill passed 419–4, and an override needs two-thirds of both chambers. Axios reports Sen. Tom Cotton urged an override so the Senate can follow. Al Jazeera reports some lawmakers accused Trump of trying to protect himself. [[TAG:warning:Two-thirds needed]]"
+          "heading": "Republican Unease",
+          "body": "The Hill reports Republicans were dumbfounded by the veto. Speaker Mike Johnson voted to override despite defending Trump's position in public. Reports disagree on whether the House vote was Wednesday or Thursday; most say Thursday. [[TAG:info:GOP split]]"
         },
         {
-          "heading": "Maduro in Court",
-          "body": "Yahoo, carrying Reuters, and NewsNation, carrying AP, report Nicolás Maduro and his wife Cilia Flores are due in Manhattan federal court today to argue sovereign immunity against drug trafficking and torture charges. Prosecutors say the US does not recognize their immunity. Trial is set for June 2027. [[TAG:info:Immunity bid]]"
+          "heading": "Maduro Hearing",
+          "body": "ABC News and Al Jazeera report Judge Analisa Torres heard Nicolás Maduro's sovereign-immunity motion and said she would rule 'in due course.' ABC reports she appeared skeptical and asked why Venezuela had not formally claimed immunity for him. Trial is set for June 14, 2027 if the motion fails. [[TAG:info:Ruling pending]]"
         }
       ],
-      "sources": "CBS News, CNBC, Washington Post, Fox News, The Hill, Axios, Al Jazeera, Yahoo/Reuters, NewsNation/AP",
+      "sources": "NBC News, The Hill, Axios, PBS, Washington Post, ABC News, Al Jazeera, Venezuelanalysis",
       "citations": [
         {
-          "outlet": "CBS News",
-          "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
         },
         {
-          "outlet": "CNBC",
-          "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
-          "outlet": "Washington Post",
-          "title": "Trump vetoes Epstein files disclosure bill",
-          "url": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-          "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+          "outlet": "NBC News",
+          "title": "Senate and House easily override Trump’s veto of Epstein files bill",
+          "url": "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138"
         },
         {
           "outlet": "The Hill",
-          "title": "Donald Trump vetoes Epstein Files Transparency Act II",
-          "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+          "title": "House overrides Trump veto on Epstein files with Senate to follow",
+          "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Republicans dumbstruck by Trump decision to veto Epstein bill",
+          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
         },
         {
           "outlet": "Axios",
-          "title": "Trump vetoes bill calling for release of more Epstein files",
-          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+          "title": "Congress overrides Trump's Epstein veto",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+        },
+        {
+          "outlet": "PBS",
+          "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+        },
+        {
+          "outlet": "Washington Post",
+          "title": "How Congress voted on overriding Trump’s veto of Epstein bill",
+          "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Judge considers Maduro's ask to throw out case over sovereign immunity",
+          "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Trump vetoes Epstein bill minutes before midnight deadline",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+          "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution"
         },
         {
-          "outlet": "Yahoo (Reuters)",
-          "title": "Venezuela's Maduro due in court to argue for immunity from US charges",
-          "url": "https://www.yahoo.com/news/us/articles/venezuelas-maduro-due-court-argue-110809145.html"
-        },
-        {
-          "outlet": "NewsNation (AP)",
-          "title": "Maduro, wife argue sovereign immunity in federal court as they seek dismissal of drug, torture charges",
-          "url": "https://www.newsnationnow.com/crime/ap-ex-venezuelan-president-nicolas-maduro-returns-to-court-to-press-sovereign-immunity-claims/"
+          "outlet": "Venezuelanalysis",
+          "title": "Venezuela: NY Judge Holds Hearing on Maduro Sovereign Immunity, Ruling ‘In Due Course’",
+          "url": "https://venezuelanalysis.com/news/venezuela-ny-judge-holds-hearing-on-maduro-sovereign-immunity-ruling-in-due-course/"
         }
       ]
     },
     {
-      "title": "Middle East: Peacekeepers Killed",
-      "icon": "⚖️",
-      "summary": "Israeli strike kills four Nepalese UN troops in Golan; Iran widens attacks on shipping",
+      "title": "Central Banks: Two Hikes and a Surprise",
+      "icon": "🏦",
+      "summary": "ECB to 2.75%; BoE holds 5–4; BoJ hits 1.5%, a 31-year high",
       "paragraphs": [
         {
-          "heading": "Golan Strike",
-          "body": "UN peacekeeping and RTTNews report an Israeli strike hit an UNDOF position in the Golan, killing four Nepalese peacekeepers. UN News initially reported two dead. TRT World reports 11 others were treated; the Nepali Army puts the wounded at 12. Al Jazeera reports the Israeli military called it an unintended hit and promised an investigation. Arab News reports Nepal called it heinous and demanded accountability. [[TAG:danger:4 killed]]"
+          "heading": "ECB",
+          "body": "CNBC and Quartz report the ECB raised its deposit rate 25bp to 2.75%, its third hike of 2026, effective December 23. CNBC reports staff forecasts show inflation averaging 3.1% in 2026 and 2027, returning to 2% only in 2029. [[TAG:warning:Deposit 2.75%]]"
         },
         {
-          "heading": "Shipping Attacks",
-          "body": "Seoul Economic Daily reports Iran hit at least nine ships in four days, and Brent rose 3.6% to $86.18. Arab Times, citing the Wall Street Journal, reports attacks have spread to the Gulf of Oman and near Iraq; one tanker carrying Iraqi crude was hit, with three crew missing. Maritime Executive describes drone strikes, while the IRGC claims mines. Iran International reports regional oil exports have held up. [[TAG:warning:9 ships]]"
+          "heading": "Bank of England",
+          "body": "CNBC and Quartz report the BoE held Bank Rate at 4% on a 5–4 vote, with four members favoring a hike to 4.25%. CNBC says traders had priced better than an 80% chance of a hike. The bank said a rise as soon as February is possible, and now sees inflation peaking near 4% in mid-2027. Outlets differ on how surprised markets were. [[TAG:info:5–4 hold]]"
+        },
+        {
+          "heading": "Bank of Japan",
+          "body": "The Japan Times and Babypips report the BoJ raised its policy rate to 1.5% on a 7–2 vote, the highest since 1995 and its third hike this year. StockAnalysis reports the BoJ said price pressure is spreading to consumers. Babypips reports Governor Ueda gave no signal on further tightening; a Reuters poll sees 1.75% by March. [[TAG:warning:31-year high]]"
         }
       ],
-      "sources": "UN Peacekeeping, UN News, RTTNews, TRT World, Al Jazeera, Arab News, Seoul Economic Daily, Arab Times, Maritime Executive, Iran International",
+      "sources": "CNBC, Quartz, The Japan Times, Babypips, StockAnalysis",
       "citations": [
-        {
-          "outlet": "UN Peacekeeping",
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
-        },
-        {
-          "outlet": "UN News",
-          "title": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://news.un.org/en/story/2026/12/1169017"
-        },
-        {
-          "outlet": "RTTNews",
-          "title": "4 UN Peacekeepers Killed In Israeli Attacks On UN Position In The Golan",
-          "url": "https://www.rttnews.com/story.aspx?Id=3723984"
-        },
-        {
-          "outlet": "TRT World",
-          "title": "11 UN peacekeepers receive treatment after Israeli fire hits Golan facility",
-          "url": "https://trtworld.com/article/8c9ff37d2b06"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
-        },
-        {
-          "outlet": "Arab News",
-          "title": "Nepal demands accountability after deadly Israeli attack on UN peacekeepers in Syria",
-          "url": "https://arabnews.com/world/nepal-demands-accountability-after-deadly-israeli-attack-on-un-peacekeepers-in-syria-3016820"
-        },
-        {
-          "outlet": "Seoul Economic Daily",
-          "title": "Iran Steps Up Hormuz Attacks, Hitting at Least 9 Ships in Four Days",
-          "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
-        },
-        {
-          "outlet": "Arab Times",
-          "title": "Iran Expands Attacks on Gulf Shipping as Falling Oil Prices and US Blockade Bite",
-          "url": "https://arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite"
-        },
-        {
-          "outlet": "Maritime Executive",
-          "title": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
-          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
-        },
-        {
-          "outlet": "Iran International",
-          "title": "Iran widens attacks on shipping as regional oil exports prove resilient",
-          "url": "https://www.iranintl.com/en/202612174575"
-        }
-      ]
-    },
-    {
-      "title": "Markets and Central Banks",
-      "icon": "📈",
-      "summary": "Chip rally lifts S&P; retail sales flat, core strong; ECB and BoE decide today, BoJ Friday",
-      "paragraphs": [
-        {
-          "heading": "Rebound",
-          "body": "Portfolio Terminal reports the S&P 500 rose 1.17% to 6,974.08 and the Nasdaq 1.48%. Closing Look reports the Dow rose 0.43%, ending a five-day losing streak, and that it was the S&P's best day since November 27. Swingfolio links the chip rally to reports that Trump told Xi the US will sell China more chips; AMD rose 9.3%. CNBC reports Apple agreed an $8.5 billion memory deal with Micron. [[TAG:success:Chips lead]]"
-        },
-        {
-          "heading": "Retail Sales",
-          "body": "StockAnalysis and FX Broker Trust report November retail sales were flat at $748.7 billion, in line with forecasts. Gas station sales fell 5.3%, and core sales rose 0.7%, beating the 0.4% forecast. [[TAG:info:Core +0.7%]]"
-        },
-        {
-          "heading": "Central Banks",
-          "body": "CNBC and XTB report the ECB is expected to raise its deposit rate to 2.75% at 13:15 GMT. The BoE is expected to move to 4.25% at 12:00 GMT. FXStreet expects a BoE hold but says markets price about a 75% chance of a hike. Investinglive reports the Nikkei rose 2.7% and the yen is near 162 per dollar ahead of an expected BoJ hike to 1.5% on Friday. [[TAG:warning:Rate decisions]]"
-        },
-        {
-          "heading": "US–China",
-          "body": "Yahoo and KIRO, carrying AP, report China's commerce ministry said both sides will work to extend the trade truce, its first official confirmation. Spokesperson Huang Ling gave no length. The truce expires January 10. [[TAG:info:Beijing confirms]]"
-        }
-      ],
-      "sources": "Portfolio Terminal, Closing Look, Swingfolio, CNBC, StockAnalysis, FX Broker Trust, XTB, FXStreet, Investinglive, Yahoo, KIRO/AP",
-      "citations": [
-        {
-          "outlet": "Portfolio Terminal",
-          "title": "Stock Market Close December 16, 2026: S&P 500 6,974.08 (+1.17%)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
-        },
-        {
-          "outlet": "Closing Look",
-          "title": "Wednesday, December 16, 2026",
-          "url": "https://closinglook.substack.com/p/wednesday-december-16-2026"
-        },
-        {
-          "outlet": "Swingfolio",
-          "title": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30%",
-          "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
-        },
         {
           "outlet": "CNBC",
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "outlet": "Quartz",
+          "title": "Bank of England holds rates at 4% as ECB raises rates 25 basis points",
+          "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+        },
+        {
+          "outlet": "The Japan Times",
+          "title": "Bank of Japan takes rates to a 31-year high",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
+        },
+        {
+          "outlet": "Babypips",
+          "title": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
         },
         {
           "outlet": "StockAnalysis",
-          "title": "US retail sales unchanged in November",
-          "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
+          "title": "Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Markets: Chip Surge",
+      "icon": "📈",
+      "summary": "S&P jumps 3.2%, Nasdaq 4.1%; Micron slips after hours; Nikkei tops 60,000",
+      "paragraphs": [
+        {
+          "heading": "Wall Street",
+          "body": "Portfolio Terminal and CEO Economy report the S&P 500 rose 3.19% to 7,196.60, the Nasdaq 4.14% to 24,420.18, and the Dow 1,057 points to 48,973.79. Swingfolio reports Nvidia rose 11.75%. MLQ calls it the S&P's second-best session of 2026, led by chipmakers. [[TAG:success:S&P +3.19%]]"
         },
         {
-          "outlet": "FX Broker Trust",
-          "title": "US November Retail Sales Flat, Core Spending Beats Forecast",
-          "url": "https://www.fxbrokertrust.com/insights/us-november-retail-sales-flat-core-spending-beats-forecast"
+          "heading": "Micron",
+          "body": "The Company Chronicle reports Micron's revenue reached a record $63.61 billion and adjusted EPS of $39.93 beat forecasts. Its forecast of $68 billion next quarter implies slower growth, and the shares fell about 6.6% after hours. It said export licensing, data center regulation and financing are weighing on demand. [[TAG:warning:MU −6.6% AH]]"
+        },
+        {
+          "heading": "Asia",
+          "body": "CNBC reports the Nikkei rose about 1.2% to above 60,000 after the BoJ hike. TradingView reports the Kospi slipped 0.19% and Nasdaq futures dipped on Micron's outlook. [[TAG:info:Nikkei 60k]]"
+        }
+      ],
+      "sources": "Portfolio Terminal, CEO Economy, Swingfolio, MLQ, Company Chronicle, CNBC, TradingView",
+      "citations": [
+        {
+          "outlet": "Portfolio Terminal",
+          "title": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
+        },
+        {
+          "outlet": "CEO Economy",
+          "title": "S&P 500 jumps 3.19% as Nasdaq surges 4.14% and chipmakers rally",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
+        },
+        {
+          "outlet": "Swingfolio",
+          "title": "US Close 17 Dec 2026: S&P 500 +3.19%, NVDA +11.75%",
+          "url": "https://swingfolio.com/daily/us/2026-12-17/afternoon"
+        },
+        {
+          "outlet": "MLQ",
+          "title": "Dow jumps 1,057 points as Nvidia gains 12% and S&P 500 adds 3.2%",
+          "url": "https://mlq.ai/news/dow-jumps-1057-points-as-nvidia-gains-12-and-sp-500-adds-32/"
+        },
+        {
+          "outlet": "Company Chronicle",
+          "title": "The Nightcap: Micron falls 6.6% after a record quarter, Nasdaq futures down 0.85%",
+          "url": "https://thecompanychronicle.com/story/the-nightcap-december-17-2026"
         },
         {
           "outlet": "CNBC",
-          "title": "Bank of England and ECB expected to raise rates Thursday",
-          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+          "title": "Stock market today: Live updates",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
         },
         {
-          "outlet": "XTB",
-          "title": "Economic Calendar: ECB and BoE Expected to Hike Rates, Micron Earnings Ahead",
-          "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-ecb-and-boe-expected-to-hike-rates-micron-earnings-ahead"
-        },
-        {
-          "outlet": "FXStreet",
-          "title": "ECB to hike, Norges Bank to hold",
-          "url": "https://www.fxstreet.com/analysis/ecb-to-hike-norges-bank-to-hold-202612170644"
-        },
-        {
-          "outlet": "Investinglive",
-          "title": "investingLive Asia-Pacific market news: chip shares rebound",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "China and US will work to extend trade truce, Chinese ministry says",
-          "url": "https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html"
-        },
-        {
-          "outlet": "KIRO (AP)",
-          "title": "China confirms it is working on extending trade truce with US",
-          "url": "https://www.kiro7.com/news/business/beijing-says-its/3SFDPSZL4A57DF3EMLB6Z5FFHI/"
+          "outlet": "TradingView",
+          "title": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
+          "url": "https://www.tradingview.com/news/seekingalpha:970b4dd56094b:0-asian-markets-mixed-after-boj-hikes-rate-to-1-5-u-s-futures-dip-on-micron-outlook/"
         }
       ]
     },
     {
-      "title": "Europe: Trade and Tech",
-      "icon": "🇪🇺",
-      "summary": "EU–India FTA signed in Brussels; record €1.91bn DSA fine on TikTok",
+      "title": "Asia-Pacific: Ousters and Arms",
+      "icon": "🌏",
+      "summary": "Sara Duterte convicted and barred; Japan plans for long war; India mine toll hits 42",
       "paragraphs": [
         {
-          "heading": "EU–India",
-          "body": "The European Commission and Euronews report the EU and India signed their free trade agreement in Brussels. India will open 96.6% of imports from the EU by 2032, saving EU firms about €4 billion a year in duties, according to the Commission. The European Parliament and India's parliament must still approve it; entry into force is expected in 2027. The Washington Times notes Modi called it the 'mother of all deals.' [[TAG:success:2bn people]]"
+          "heading": "Duterte Removed",
+          "body": "NPR, PBS and Rappler report the Philippine Senate convicted Vice President Sara Duterte 15–4, with one abstention, over unexplained wealth. She is removed and barred from public office, ending her planned 2028 presidential bid. Latin Times reports her lawyers argue too few votes were counted. She denies wrongdoing. Reports disagree on who presided. [[TAG:danger:15–4]]"
         },
         {
-          "heading": "TikTok Fine",
-          "body": "RTÉ and Yahoo Finance report the EU fined TikTok €1.91 billion over addictive design, the largest penalty so far under the Digital Services Act. Yahoo, carrying AP, reports TikTok must curb infinite scroll and autoplay, add screen-time breaks and block night-time use by minors. It has until May to submit a plan. TikTok said it will appeal. [[TAG:warning:Record fine]]"
+          "heading": "Japan's Strategy",
+          "body": "France 24 and The Korea Times report Japan's cabinet approved revised security documents citing a 'strong sense of crisis.' Piq Markets reports the plan prepares industry for prolonged conflict, with 66.3 trillion yen over five years. Tokyo will discuss nuclear-powered submarines while keeping its non-nuclear principles. [[TAG:info:66.3tn yen]]"
+        },
+        {
+          "heading": "Asansol Mine",
+          "body": "ANI reports the death toll from the West Bengal coal mine blast rose to 42 after six more bodies were found. Open magazine earlier reported 36. Modi chaired a review meeting, and families will receive compensation, per Open. [[TAG:danger:42 dead]]"
         }
       ],
-      "sources": "European Commission, Euronews, Washington Times, RTÉ, Yahoo Finance, Yahoo/AP",
+      "sources": "NPR, PBS, Rappler, Latin Times, France 24, Korea Times, Piq Markets, ANI, Open",
       "citations": [
         {
-          "outlet": "European Commission",
-          "title": "EU and India sign landmark Free Trade Agreement",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+          "outlet": "NPR",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
         },
         {
-          "outlet": "Euronews",
-          "title": "EU and India sign landmark trade deal, creating a market of 2 billion people",
-          "url": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
+          "outlet": "PBS",
+          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
         },
         {
-          "outlet": "Washington Times",
-          "title": "India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the U.S.",
-          "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+          "outlet": "Rappler",
+          "title": "Sara Duterte ousted, perpetually barred from public office",
+          "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
         },
         {
-          "outlet": "RTÉ",
-          "title": "TikTok fined €1.91bn by EU over harmful addictive designs",
-          "url": "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "TikTok fined €1.91 billion by EU over harmful addictive designs",
-          "url": "https://finance.yahoo.com/media-advertising/articles/tiktok-fined-1-91-billion-110710645.html"
-        },
-        {
-          "outlet": "Yahoo (AP)",
-          "title": "EU hits TikTok with record 1.9 billion euro fine for breaching its digital rules",
-          "url": "https://www.yahoo.com/news/politics/articles/eu-hits-tiktok-hit-record-111322461.html"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: Swap Completed",
-      "icon": "🕊️",
-      "summary": "Second day frees 502 each; Trump promises 1,400 more; Zaporizhzhia hit again",
-      "paragraphs": [
-        {
-          "heading": "Exchange",
-          "body": "The Kyiv Independent and Ukrinform report the second day of the exchange brought home 502 Ukrainians, and Russia's Defence Ministry confirmed 502 Russians returned. Archynewsy gives 1,002 per side over two days, while the Kyiv Post reports 2,004 combined. The Kyiv Post reports Trump says 1,400 more will be freed before New Year. [[TAG:success:1,002 each]]"
-        },
-        {
-          "heading": "Strikes and Strain",
-          "body": "France 24 reports Russian strikes on Zaporizhzhia overnight killed one person and injured more than 20, according to the regional governor. The Russian-installed governor said a Ukrainian strike killed two in the occupied part of the region. France 24 also reports Zelensky met EU leaders after saying Trump is 'taking Russia's side.' [[TAG:warning:Fighting continues]]"
-        }
-      ],
-      "sources": "Kyiv Independent, Ukrinform, Archynewsy, Kyiv Post, France 24",
-      "citations": [
-        {
-          "outlet": "Kyiv Independent",
-          "title": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-          "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
-        },
-        {
-          "outlet": "Ukrinform",
-          "title": "Second stage of major swap brings 502 more Ukrainian POWs home",
-          "url": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html"
-        },
-        {
-          "outlet": "Archynewsy",
-          "title": "Ukraine Returns 502 Troops in Second Stage of Largest Exchange, Two-Day Total 1,002",
-          "url": "https://www.archynewsy.com/ukraine-returns-502-troops-in-second-stage-of-largest-exchange-two-day-total-1002/"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "title": "2,004 POWs Return Home in Ukraine-Russia Swap as Trump Promises 1,400 More Before New Year",
-          "url": "https://kyivpost.com/post/93201"
+          "outlet": "Latin Times",
+          "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms",
+          "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941"
         },
         {
           "outlet": "France 24",
-          "title": "Live: Zelensky meets EU chiefs after saying Trump is 'taking Russia's side'",
-          "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "url": "https://www.france24.com/en/live-news/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+        },
+        {
+          "outlet": "The Korea Times",
+          "title": "Japan overhauls defense strategy due to 'strong sense of crisis'",
+          "url": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+        },
+        {
+          "outlet": "Piq Markets",
+          "title": "Japan adopts security plan to prepare industry for prolonged conflict",
+          "url": "https://piqmarkets.com/story/japan-adopts-security-plan-to-prepare-industry-for-prolonged-conflict"
+        },
+        {
+          "outlet": "ANI",
+          "title": "Asansol coal mine tragedy: Death toll rises to 42 as six more bodies located",
+          "url": "https://www.aninews.in/news/national/general-news/asansol-coal-mine-tragedy-death-toll-rises-to-42-as-six-more-bodies-located20261218104539/"
+        },
+        {
+          "outlet": "Open",
+          "title": "Asansol Coal Mine Blast: 36 Dead in Tragedy Raising Questions About India's Mining Safety",
+          "url": "https://openthemagazine.com/india/asansol-coal-mine-blast-36-dead-why-do-mining-disasters-keep-happening-in-india"
         }
       ]
     },
     {
-      "title": "UN and Asia",
-      "icon": "🌐",
-      "summary": "Council deadlocks on Guterres successor for 11th time; Anwar says toppling bid on hold",
+      "title": "War Zones: Crimea and Hormuz",
+      "icon": "🛢️",
+      "summary": "Ukraine hits Kerch Bridge again; IRGC claims four tankers mined; new Hormuz permit rule",
       "paragraphs": [
         {
-          "heading": "No Successor",
-          "body": "Al Jazeera and Local10, carrying AP, report the Security Council failed for an 11th time to agree a successor to Guterres, who leaves December 31. AP reports Lana Nusseibeh and Rafael Grossi each drew eight 'encourage' votes but also 'discourage' votes, including from permanent members. Guterres said a caretaker would likely take over January 1. The National notes the UN Charter offers no guidance for this case. [[TAG:warning:Caretaker likely]]"
+          "heading": "Kerch Bridge",
+          "body": "News4Jax and Local10, carrying AP, report Crimea's Russian-installed head Sergei Aksyonov said Ukraine struck the Kerch Bridge again and traffic was halted. He did not describe damage. The Kyiv Post reports Neptune missiles were used. Al Jazeera reports Russia said it downed 341 Ukrainian drones overnight. Ukraine's military had not commented. [[TAG:warning:Bridge hit]]"
         },
         {
-          "heading": "Malaysia",
-          "body": "Reuters, via Yahoo and ThePrint, reports Prime Minister Anwar Ibrahim said moves to topple his government are 'on hold,' after speculation that UMNO might withdraw support. UMNO's deputy president said the party had not discussed leaving. The next election is due by February 2028. [[TAG:info:Paused]]"
+          "heading": "Hormuz Mines",
+          "body": "The Manila Times and The Daily Star, carrying Reuters, report the IRGC says four tankers exploded after hitting mines while using routes Iran has not authorized. US News reports Iran says ships now need its permission to transit. CENTCOM has said main routes are clear, and Reuters notes none of Iran's mine claims has been independently verified. Clash Report says Iran plans a 24-month ban on ships calling at Israeli ports. [[TAG:warning:Unverified]]"
         }
       ],
-      "sources": "Al Jazeera, Local10/AP, The National, Yahoo/Reuters, ThePrint, The Sun",
+      "sources": "News4Jax/AP, Local10/AP, Kyiv Post, Al Jazeera, Manila Times, Daily Star, US News, Clash Report",
+      "citations": [
+        {
+          "outlet": "News4Jax (AP)",
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.news4jax.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "outlet": "Local10 (AP)",
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.local10.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "outlet": "Kyiv Post",
+          "title": "Kerch Bridge Reportedly Struck by Ukraine’s Neptune Missiles Overnight",
+          "url": "https://www.kyivpost.com/post/93304"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+        },
+        {
+          "outlet": "Manila Times (Reuters)",
+          "title": "Iran's Guards say four tankers exploded after hitting mines in Hormuz",
+          "url": "https://www.manilatimes.net/2026/12/18/world/irans-guards-say-four-tankers-exploded-after-hitting-mines-in-hormuz/2494085"
+        },
+        {
+          "outlet": "The Daily Star",
+          "title": "Iran's Guards say four tankers exploded after hitting mines in Hormuz",
+          "url": "https://www.thedailystar.net/news/world/news/irans-guards-say-four-tankers-exploded-after-hitting-mines-hormuz-4363866"
+        },
+        {
+          "outlet": "US News",
+          "title": "Iran Says Two Tankers Hit Mines During Oil Transfers as Part of New Hormuz Management Phase",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase"
+        },
+        {
+          "outlet": "Clash Report",
+          "title": "Iran Says Two Tankers Hit Mines as Hormuz Permit Rules Tighten",
+          "url": "https://clashreport.com/world/articles/iran-hormuz-israeli-ports-ban-tankers-mines-gyrdrhsnr85"
+        }
+      ]
+    },
+    {
+      "title": "UN, Africa and Latin America",
+      "icon": "🌍",
+      "summary": "UN heads toward caretaker chief; WHO's Tedros back in Congo; Colombia cuts Cuba ties",
+      "paragraphs": [
+        {
+          "heading": "UN Succession",
+          "body": "Al Jazeera reports the Security Council failed again to agree a successor to Guterres. In this report, Rebeca Grynspan led with 10 'encourage' votes but faced two 'discourage' votes from veto powers. Earlier AP reports named different front-runners. Security Council Report says closed consultations continue. The Wire notes the UN Charter has no clear process for an interim chief. [[TAG:warning:Jan 1 vacancy]]"
+        },
+        {
+          "heading": "Africa",
+          "body": "AllAfrica reports WHO chief Tedros is in Congo on his third visit of the outbreak, with 13,346 confirmed Ebola cases and 6,678 deaths. Daily News Egypt reports seven missing after the tanker MT Lilac sank off Djibouti. It also reports Somalia's parliament passed disputed electoral amendments as more than 100 MPs boycotted. [[TAG:danger:Ebola 6,678 dead]]"
+        },
+        {
+          "heading": "Latin America",
+          "body": "Al Jazeera reports Colombian President Abelardo de la Espriella formally cut diplomatic ties with Cuba and Nicaragua. It also reports Argentina suspended its 2027 primaries, and the Pentagon declined to deny reports of a troop buildup at Guantánamo. [[TAG:info:Ties cut]]"
+        }
+      ],
+      "sources": "Al Jazeera, Security Council Report, The Wire, allAfrica, Daily News Egypt",
       "citations": [
         {
           "outlet": "Al Jazeera",
@@ -359,748 +352,752 @@
           "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
         },
         {
-          "outlet": "Local10 (AP)",
-          "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
-          "url": "https://www.local10.com/news/world/2026/12/16/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
+          "outlet": "Security Council Report",
+          "title": "Closed Consultations on the Selection Process of the next UN Secretary-General",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/closed-consultations-on-the-selection-process-of-the-next-un-secretary-general.php"
         },
         {
-          "outlet": "The National",
-          "title": "Who will lead the UN if major powers fail to agree on next secretary general?",
-          "url": "https://www.thenationalnews.com/news/2026/12/09/un-secretary-general-race/"
+          "outlet": "The Wire",
+          "title": "The UN Can’t Agree on a New Secretary‑General. What Happens Now?",
+          "url": "https://m.thewire.in/article/world/the-un-cant-agree-on-a-new-secretary-general-what-happens-now"
         },
         {
-          "outlet": "Yahoo (Reuters)",
-          "title": "Malaysia PM says bid to topple government 'on hold'",
-          "url": "https://www.yahoo.com/news/world/articles/malaysia-pm-says-bid-topple-075108772.html"
+          "outlet": "allAfrica",
+          "title": "Africa: All of Africa Today - December 18, 2026",
+          "url": "https://allafrica.com/stories/202612180151.html"
         },
         {
-          "outlet": "ThePrint",
-          "title": "Malaysia PM says bid to topple government 'on hold'",
-          "url": "https://theprint.in/world/malaysia-pm-says-bid-to-topple-government-on-hold/3129117/"
+          "outlet": "Daily News Egypt",
+          "title": "Africa news today, 17 Dec: Djibouti says 7 missing",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-djibouti-south-africa/"
         },
         {
-          "outlet": "The Sun",
-          "title": "Anwar hopes attempts to topple government will stop for now",
-          "url": "https://thesun.my/news/anwar-tired-twists-turns-bid-to-topple-government/"
+          "outlet": "Daily News Egypt",
+          "title": "Africa news today, 16 Dec: Somalia passes election law",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-somalia-kilifi/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
         }
       ]
     },
     {
       "title": "What to Watch",
       "icon": "🔭",
-      "summary": "ECB, BoE and Epstein override today; Micron after the close; BoJ Friday",
+      "summary": "UN Council's last pre-holiday sitting; Epstein records timeline; Maduro ruling",
       "paragraphs": [
         {
-          "heading": "Today",
-          "body": "CNBC lists the BoE at 12:00 GMT and the ECB at 13:15 GMT, and reports the House override vote on the Epstein veto. Yahoo Finance and Crypto Briefing report Micron reports after the close; analysts expect EPS of $38.44 on revenue of $62.16 billion. Reuters via Yahoo reports Maduro's immunity hearing in New York. [[TAG:warning:Busy Thursday]]"
+          "heading": "Today and Next Week",
+          "body": "Al Jazeera reports today is the Security Council's last scheduled business before the holiday break, leaving a caretaker likely from January 1. Babypips reports the yen is near 161 after the BoJ decision. Last week's reporting set the first Ukraine holiday ceasefire for December 31. [[TAG:warning:UN deadline]]"
         },
         {
           "heading": "Open Questions",
-          "body": "Whether the Senate follows a House override, per Axios. What Israel's investigation into the Golan strike finds, per Al Jazeera. Who leads the UN from January 1, per AP. How long the US–China truce extension runs, per Yahoo Finance. [[TAG:info:Unresolved]]"
+          "body": "How quickly the Justice Department complies with the Epstein law, per PBS. When Judge Torres rules on Maduro's immunity, per ABC News. Whether Duterte's challenge to the conviction goes anywhere, per Latin Times. How much damage the Kerch Bridge took, per Al Jazeera. [[TAG:info:Unresolved]]"
         }
       ],
-      "sources": "CNBC, Yahoo Finance, Crypto Briefing, Yahoo/Reuters, Axios, Al Jazeera, Local10/AP",
+      "sources": "Al Jazeera, Babypips, PBS, ABC News, Latin Times",
       "citations": [
         {
-          "outlet": "Yahoo Finance",
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+          "outlet": "Al Jazeera",
+          "title": "Security Council fails to break deadlock over next UN secretary-general",
+          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
         },
         {
-          "outlet": "Crypto Briefing",
-          "title": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
-          "url": "https://cryptobriefing.com/micron-earnings-apple-memory-deal/"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Bank of England and ECB expected to raise rates Thursday",
-          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+          "outlet": "Babypips",
+          "title": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 17 2026",
+      "query": "world news December 18 2026",
       "results": [
+        {
+          "title": "Latest news bulletin",
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-18th-060032617.html"
+        },
+        {
+          "title": "Morning Briefing: Dec. 18, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
+        },
+        {
+          "title": "The World Today (TV news programme)",
+          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
+        },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-midday"
+        },
+        {
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-morning"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-17th-060032302.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-18th-110015430.html"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-17th-110015360.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-18th-060032572.html"
         },
         {
-          "title": "10 Things Global News - 17th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-17th-december-96f"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-18th-060032419.html"
         },
         {
-          "title": "Daily News Brief",
-          "url": "https://www.trtworld.com/audio/1181328625fa"
+          "title": "World News Headlines - US News and World Report",
+          "url": "https://www.usnews.com/news/world"
         },
         {
-          "title": "The Daily Briefing, December 17, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-17"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=15"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=8"
-        },
-        {
-          "title": "top stories",
-          "url": "https://www.euronews.com/tag/top-stories?p=14"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=12"
+          "title": "10 Things Global News - 18th December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
         }
       ]
     },
     {
-      "query": "ECB Bank of England rate decision December 17 2026",
+      "query": "Bank of Japan rate decision December 18 2026",
       "results": [
         {
-          "title": "Economic Calendar: ECB and BoE Expected to Hike Rates, Micron Earnings Ahead",
-          "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-ecb-and-boe-expected-to-hike-rates-micron-earnings-ahead"
+          "title": "Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
         },
         {
-          "title": "ECB to hike, Norges Bank to hold",
-          "url": "https://www.fxstreet.com/analysis/ecb-to-hike-norges-bank-to-hold-202612170644"
+          "title": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening - Babypips.com",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
         },
         {
-          "title": "Bank of England and ECB expected to raise rates Thursday",
-          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+          "title": "Bank of Japan Raises Policy Rate to Around 1.5% in 7-2 Vote, Effective December 21 - SmartScope",
+          "url": "https://smartscope.blog/en/blog/bank-japan-raises-policy-rate-around-1-5-2026/"
         },
         {
-          "title": "Forex Today: ECB and BoE Interest Rate Decisions Take Centre Stage as Investors Prepare",
-          "url": "https://www.tmgm.com/eng/analysis/market-news/article/forex-today-investors-gear-up-for-ecb-and-boe-interest-rate-decisions-202612170718"
+          "title": "Bank of Japan takes rates to a 31-year high - The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
         },
         {
-          "title": "Forex Market Today: ECB and BoE Rate Decisions in Focus as Dollar Rallies",
-          "url": "https://traderfactor.com/ecb-boe-rate-decisions-in-focus-dollar-rallies/"
+          "title": "Bank of Japan raises benchmark rate to 1.5%, third hike of 2026",
+          "url": "https://piqmarkets.com/story/bank-of-japan-raises-benchmark-rate-to-1-5-third-hike-of-2026"
         },
         {
-          "title": "BoE & ECB Rate Decision Daily Market Update Dec 17 2026",
-          "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+          "title": "BoJ Interest Rate Decision: A Hike to 1.50% on 18 Dec?",
+          "url": "https://tiomarkets.com/article/boj-interest-rate-decision-december-2026-preview"
         },
         {
-          "title": "ECB Raises Deposit Rate to 2.75%, Bank of England Projected to Hike to 4.25% - Time News",
-          "url": "https://time.news/ecb-raises-deposit-rate-to-2-75-bank-of-england-projected-to-hike-to-4-25/"
+          "title": "BoJ Hikes Rate to 1.50% in Dec 2026, as Expected",
+          "url": "https://1trader.com/en/boj-decision-2026-12-18/"
         },
         {
-          "title": "boe and ecb in focus today 202512180924",
-          "url": "https://www.fxstreet.com/analysis/boe-and-ecb-in-focus-today-202512180924"
+          "title": "Bank of Japan Lifts Benchmark Rate to 1.5%, Third Hike of 2026 - Time News",
+          "url": "https://time.news/bank-of-japan-lifts-benchmark-rate-to-1-5-third-hike-of-2026/"
         },
         {
-          "title": "eur gbp stalls below 08800 awaiting ecb and boe decisions 202512180946",
-          "url": "https://www.fxstreet.com/news/eur-gbp-stalls-below-08800-awaiting-ecb-and-boe-decisions-202512180946"
+          "title": "interest rate",
+          "url": "https://tradingeconomics.com/japan/interest-rate"
         }
       ]
     },
     {
-      "query": "US retail sales November 2026 result stocks close December 16",
+      "query": "ECB Bank of England decision December 17 2026 result hike",
       "results": [
         {
-          "title": "US Stocks Mixed; Retail Sales Unchanged For November - AEye (NASDAQ:LIDR), OLB Gr (NASDAQ:OLB) - Benzinga",
-          "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
         },
         {
-          "title": "US retail sales unchanged in November",
-          "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
+          "title": "Bank of England holds rates at 4% as ECB raises rates 25 basis points",
+          "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
         },
         {
-          "title": "Stock Market Today: Retail Sales Land a Day After the Dow Lost Its 2026 Gains",
-          "url": "https://financefeeds.com/stock-market-today-retail-sales-land-a-day-after-the-dow-lost-its-2026-gains/"
+          "title": "Morning Blast - 18th December: A Hold, Two Hikes, the Chip Rally and Burnham's 10-Year Plan",
+          "url": "https://piqmarkets.com/originals/morning-blast-18th-december-a-hold-two-hikes-the-chip-rally-and-burnham-s-10-yea"
         },
         {
-          "title": "Whatever Signal",
-          "url": "https://whateversignal.substack.com/p/whatever-signal-opening-bell-wednesday-237"
+          "title": "Bank of England holds rates at 4% as ECB raises its key rate · Matrix News",
+          "url": "https://web.matrixnews.in/news/g6o7t6cxyt7oy/bank-of-england-holds-rates-at-4-percent-as-ecb-raises-its-key-rate"
         },
         {
-          "title": "United States Retail Sales virtually unchanged at $748.7 billion in November",
-          "url": "https://www.tmgm.com/en/analysis/market-news/article/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+          "title": "ECB Hikes Rates to 2.75% as Bank of England Surprises Markets with Hold",
+          "url": "https://tldrdailynews.com/news/business/economy/ecb-hikes-rates-to-275percent-as-bank-of-england-surprises-markets-with-hold-ife9tiexze"
         },
         {
-          "title": "U.S. November retail sales were unchanged month-over-month, in line with expectations, while core retail sales rose 0.7…",
-          "url": "https://www.techflowpost.com/en-US/newsletter/150043/us-nov-retail-sales-flat-core-0-7"
+          "title": "ECB Set to Hike After BoE Holds Rates at 4% - World Today Journal",
+          "url": "https://world-today-journal.com/ecb-set-to-hike-after-boe-holds-rates-at-4/"
         },
         {
-          "title": "U.S. Retail Sales Stall in November Amid Market Search for Direction - MyAllies News",
-          "url": "https://news.apps.myallies.com/article/658435/u-s-retail-sales-stall-in-november-amid-market-search-for-direction"
+          "title": "Bank of England Holds Rate at 4% in Narrow Split",
+          "url": "https://streamlinefeed.co.ke/news/bank-of-england-holds-rate-at-4-in-narrow-split"
         },
         {
-          "title": "Stock Market Today: Retail Sales Land a Day After the Dow Lost Its 2026 Gains - NewsBreak",
-          "url": "https://www.newsbreak.com/news/5074402558852-stock-market-today-retail-sales-land-a-day-after-the-dow-lost-its-2026-gains"
+          "title": "ecb rate hike likely in december july meeting also a possibility danske bank 202203101645",
+          "url": "https://www.fxstreet.com/news/ecb-rate-hike-likely-in-december-july-meeting-also-a-possibility-danske-bank-202203101645"
         },
         {
-          "title": "US November Retail Sales Flat, Core Spending Beats Forecast",
-          "url": "https://www.fxbrokertrust.com/insights/us-november-retail-sales-flat-core-spending-beats-forecast"
+          "title": "boe preview forecasts from 13 major banks a fairly straightforward 50 bps hike 202212150745",
+          "url": "https://www.fxstreet.com/news/boe-preview-forecasts-from-13-major-banks-a-fairly-straightforward-50-bps-hike-202212150745"
         }
       ]
     },
     {
-      "query": "US China trade truce extended statement December 16 2026",
+      "query": "House override Epstein veto vote result December 17 2026",
       "results": [
         {
-          "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china"
+          "title": "Senate and House easily override Trump’s veto of Epstein files bill",
+          "url": "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138"
         },
         {
-          "title": "Trump says US will extend China trade truce ahead of Xi meeting - Nikkei Asia",
-          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting"
+          "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
         },
         {
-          "title": "Trump says US will extend trade truce with China",
-          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+          "title": "Republicans dumbstruck by Trump decision to veto Epstein bill",
+          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
         },
         {
-          "title": "Trump Says US Will Extend Trade Truce With China",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-10/trump-says-us-will-extend-trade-truce-with-china"
+          "title": "House overrides Trump veto on Epstein files with Senate to follow",
+          "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
         },
         {
-          "title": "China and US will work to extend trade truce, Chinese ministry says",
-          "url": "https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html"
+          "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
         },
         {
-          "title": "Beijing says it's working on extending trade truce with the US",
-          "url": "https://www.thetelegraph.com/news/world/article/beijing-says-it-s-working-on-extending-trade-22585474.php"
+          "title": "Congress overrides Trump's Epstein veto",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
         },
         {
-          "title": "Trump says U.S., China to extend trade truce past Jan. 10 - TT",
-          "url": "https://www.ttnews.com/articles/trump-china-extend-truce"
+          "title": "How Congress can override Trump's Epstein files veto",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override"
         },
         {
-          "title": "China confirms it is working on extending trade truce with US - KIRO 7 News Seattle",
-          "url": "https://www.kiro7.com/news/business/beijing-says-its/3SFDPSZL4A57DF3EMLB6Z5FFHI/"
+          "title": "How Congress voted on overriding Trump’s veto of Epstein bill - Washington Post",
+          "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
         },
         {
-          "title": "August 12, 2025 9:43 AM",
-          "url": "https://www.newsonair.gov.in/us-china-agree-to-extend-trade-truce-until-november-10"
-        },
-        {
-          "title": "U.S. and China extend tariff truce deadline for another 3 months",
-          "url": "https://www.npr.org/2025/08/12/nx-s1-5500039/us-china-tariffs-trade-truce"
+          "title": "house roll call 9 11 bill",
+          "url": "https://www.foxnews.com/us/house-roll-call-9-11-bill"
         }
       ]
     },
     {
-      "query": "Israeli strike UN peacekeepers Nepalese killed Syria Golan December 2026",
+      "query": "Philippine Senate convicts Sara Duterte impeachment",
       "results": [
         {
-          "title": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://news.un.org/en/story/2026/12/1169017"
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth : NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
         },
         {
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+          "title": "How senator-judges voted in Sara Duterte impeachment trial",
+          "url": "https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/"
         },
         {
-          "title": "Israeli Artillery Strike Kills Four Nepalese UN Peacekeepers In Southern Syria",
-          "url": "https://www.arise.tv/israeli-artillery-strike-kills-four-nepalese-un-peacekeepers-in-southern-syria/"
+          "title": "LIVE UPDATES: Sara Duterte impeachment verdict",
+          "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
         },
         {
-          "title": "TRT World - 11 UN peacekeepers receive treatment after Israeli fire hits Golan facility",
-          "url": "https://trtworld.com/article/8c9ff37d2b06"
+          "title": "Second impeachment of Sara Duterte",
+          "url": "https://en.wikipedia.org/wiki/Second_impeachment_of_Sara_Duterte"
         },
         {
-          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
         },
         {
-          "title": "Arab News",
-          "url": "https://arabnews.com/world/nepal-demands-accountability-after-deadly-israeli-attack-on-un-peacekeepers-in-syria-3016820"
+          "title": "Sara Duterte ousted, perpetually barred from public office",
+          "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
         },
         {
-          "title": "4 UN Peacekeepers Killed In Israeli Attacks On UN Position In The Golan",
-          "url": "https://www.rttnews.com/story.aspx?Id=3723984"
+          "title": "Sara Duterte found guilty, 15 votes oust VP",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
         },
         {
-          "title": "January 2015 Shebaa Farms incident",
-          "url": "https://en.wikipedia.org/wiki/January_2015_Shebaa_Farms_incident"
+          "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms",
+          "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941"
         },
         {
-          "title": "2026 attack on UNIFIL post in Aadchit al-Qusayr",
-          "url": "https://en.wikipedia.org/wiki/2026_attack_on_UNIFIL_post_in_Aadchit_al-Qusayr"
+          "title": "Senate court convicts VP Sara, bars her from public office",
+          "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+        },
+        {
+          "title": "Philippine senators send impeachment case against VP Sara Duterte to lower chamber",
+          "url": "https://www.yahoo.com/news/philippine-senators-send-impeachment-case-161704407.html"
         }
       ]
     },
     {
-      "query": "EU India trade agreement signed December 2026",
+      "query": "Wall Street close December 17 2026 Micron earnings",
       "results": [
         {
-          "title": "EU and India sign landmark Free Trade Agreement",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+          "title": "Micron Earnings Due Dec. 17 as Revenue Expected to Jump 353%",
+          "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-margin-guidance/"
         },
         {
-          "title": "EU and India sign landmark trade deal, creating a market of 2 billion people",
-          "url": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
+          "title": "Stock Market Today: December 17, 2026",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-17#update-wp:40263"
         },
         {
-          "title": "India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the U.S.",
-          "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+          "title": "Thur, Dec 17, 2026: The Market Today - by James Emanuel",
+          "url": "https://rockandturner.substack.com/p/thur-dec-17-2026-the-market-today"
         },
         {
-          "title": "India%E2%80%93European Union Free Trade Agreement",
-          "url": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement"
+          "title": "Live: Micron's Q1 2027 Earnings Tonight Could Determine Whether the AI Stock Rally Has Legs - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/17/live-microns-q1-2027-earnings-tonight-could-determine-whether-the-ai-stock-rally-has-legs/"
         },
         {
-          "title": "EU, India sign landmark free trade deal covering nearly two billion people",
-          "url": "https://sana.sy/en/economic/2369223/"
+          "title": "Micron Earnings December 2026: Date, Time, What to Watch",
+          "url": "https://daytradingtoolkit.com/market-insights/micron-earnings-december-2026"
         },
         {
-          "title": "www.isas.nus.edu.sg",
-          "url": "https://www.isas.nus.edu.sg/?p=18747"
+          "title": "The Nightcap: Micron falls 6.6% after a record quarter, Nasdaq futures down 0.85%",
+          "url": "https://thecompanychronicle.com/story/the-nightcap-december-17-2026"
         },
         {
-          "title": "eu india free trade deal 120617566",
-          "url": "https://finance.yahoo.com/news/eu-india-free-trade-deal-120617566.html"
+          "title": "Stock Market Today, December 17, 2026: Chip Stocks Extend Wednesday's Rally",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-17-2026"
         },
         {
-          "title": "ISAS Brief 1336HK HS",
-          "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2026/01/ISAS-Brief-1336HK-HS.pdf"
+          "title": "Micron Earnings Dec 17: Can a $62B Quarter Revive MU Stock?",
+          "url": "https://www.weex.com/learn/articles/micron-earnings-dec-17-can-a-62b-quarter-revive-mu-stock-ke2yhyvevf2xlof61dt6dap2"
         },
         {
-          "title": "EU and India conclude landmark Free Trade Agreement",
-          "url": "https://www.eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en"
+          "title": "Stock Market Closing Report",
+          "url": "https://www.stl.news/stock-market-closing-report-december-17-2026/"
         }
       ]
     },
     {
-      "query": "Trump vetoes Epstein files bill December 2026",
+      "query": "Japan prolonged conflict preparation defense strategy December 2026",
       "results": [
         {
-          "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+          "title": "Japan Plans New Defense Industrial Strategy to Prepare for Prolonged Conflicts",
+          "url": "https://thediplomat.com/2026/11/japan-plans-new-defense-industrial-strategy-to-prepare-for-prolonged-conflicts/"
         },
         {
-          "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-          "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "url": "https://www.france24.com/en/live-news/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
         },
         {
-          "title": "Trump vetoes Epstein files disclosure bill - The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/"
+          "title": "Japan overhauls defense strategy due to 'strong sense of crisis' - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
         },
         {
-          "title": "Trump vetoes Epstein files bill minutes before midnight deadline - CBS News",
-          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+          "title": "Japan adopts security plan to prepare industry for prolonged conflict",
+          "url": "https://piqmarkets.com/story/japan-adopts-security-plan-to-prepare-industry-for-prolonged-conflict"
         },
         {
-          "title": "Trump vetoes Epstein bill minutes before midnight deadline",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+          "title": "Japan overhauls defence strategy due to 'strong sense of crisis' - Insider Paper",
+          "url": "https://insiderpaper.com/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis/"
         },
         {
-          "title": "Donald Trump vetoes Epstein Files Transparency Act II",
-          "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+          "title": "Japan Unveils New Security Plan for Prolonged Conflict",
+          "url": "https://www.iux24.com/news/japan-unveils-new-security-plan-for-prolonged-conflict-and-military-buildup-20261218/"
         },
         {
-          "title": "Donald Trump says vetoed Epstein bill would take resources from crime fight - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404"
+          "title": "muse.jhu.edu",
+          "url": "https://muse.jhu.edu/article/693697/pdf"
         },
         {
-          "title": "Trump vetoes bill calling for release of more Epstein files",
-          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+          "title": "www.npr.org",
+          "url": "https://www.npr.org/transcripts/1143640097"
+        },
+        {
+          "title": "Active Denial: Redesigning Japan's Response to China's Military Challenge",
+          "url": "https://ssp.mit.edu/publications/2018/active-denial"
+        },
+        {
+          "title": "dspace.mit.edu",
+          "url": "https://dspace.mit.edu/handle/1721.1/118651?show=full"
+        }
+      ]
+    },
+    {
+      "query": "Kerch Bridge strike Ukraine December 2026",
+      "results": [
+        {
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.news4jax.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "title": "Kerch Bridge Reportedly Struck by Ukraine’s Neptune Missiles Overnight",
+          "url": "https://www.kyivpost.com/post/93304"
+        },
+        {
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.local10.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.click2houston.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+        },
+        {
+          "title": "Ukraine Strikes the Kerch Bridge in Crimea Again, a Russia-Appointed Official Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says"
+        },
+        {
+          "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+        },
+        {
+          "title": "Kerch Bridge Attack: What Happened to the Crimean Bridge on 18 December",
+          "url": "https://aroundprague.cz/en/news/world/kerch-bridge-attack-what-happened-to-the-crimean-bridge-on-18-december"
+        },
+        {
+          "title": "Crimean Bridge Railway Damaged in December 18 Strike",
+          "url": "https://ukrmedia.news/en/main-news/ukraine-strikes-crimean-bridge-railway-arch/"
         },
         {
           "title": "New on Yahoo",
-          "url": "https://www.yahoo.com/news/articles/senate-expected-send-epstein-files-101000709.html"
-        },
-        {
-          "title": "Primary photo for Could Trump Veto Epstein Files Bill? Alyssa Farah Griffin Reacts",
-          "url": "https://pro.imdb.com/title/tt38988333/images"
+          "url": "https://www.yahoo.com/news/ukraine-strikes-heart-russia-highly-182303025.html"
         }
       ]
     },
     {
-      "query": "Wall Street close December 16 2026 S&P 500 Dow",
+      "query": "S&P 500 Dow Nasdaq close December 17 2026",
       "results": [
         {
-          "title": "Agent charged with murder in Pretti shooting, S&P closes at 6,893.46",
-          "url": "https://noctaaa.substack.com/p/daily-brief-wednesday-16-december-2026"
+          "title": "Stock Market News for Dec 17, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html"
         },
         {
-          "title": "Wednesday, December 16, 2026 - by Frank Cappelleri",
-          "url": "https://closinglook.substack.com/p/wednesday-december-16-2026"
+          "title": "Stock Market News for Dec 17, 2026",
+          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-17-2026"
         },
         {
-          "title": "Stock Market Close December 16, 2026: S&P 500 6,974.08 (+1.17%)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         },
         {
-          "title": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+          "title": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
         },
         {
-          "title": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30%",
-          "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
+          "title": "Stock Market Close Dec 17, 2026: S&P 500, Dow, Nasdaq",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close"
         },
         {
-          "title": "Market Pulse",
-          "url": "https://nordfx.com/market-news/market-pulse-december-16-2026"
+          "title": "S&P 500 jumps 3.19% as Nasdaq surges 4.14% and chipmakers rally",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
         },
         {
-          "title": "Stock Market Closing Report: Dec. 16, 2026",
-          "url": "https://www.stl.news/stock-market-closing-report-december-16-2026/"
+          "title": "US Close 17 Dec 2026: S&P 500 +3.19%, NVDA +11.75%",
+          "url": "https://swingfolio.com/daily/us/2026-12-17/afternoon"
         },
         {
-          "title": "Stock Market News for Dec 16, 2026 - NewsBreak",
-          "url": "https://www.newsbreak.com/zacks-investment-research-321723880/5074062442926-stock-market-news-for-dec-16-2026"
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
         },
         {
-          "title": "Wall Street Rebounds as Tech Stocks Rally; Gold and Oil Prices",
-          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+          "title": "Dow jumps 1,057 points as Nvidia gains 12% and S&P 500 adds 3.2%",
+          "url": "https://mlq.ai/news/dow-jumps-1057-points-as-nvidia-gains-12-and-sp-500-adds-32/"
         }
       ]
     },
     {
-      "query": "EU fines TikTok addictive design December 2026",
+      "query": "Iran tankers mines Hormuz December 18 2026",
       "results": [
         {
-          "title": "TikTok fined €1.91bn by EU over harmful addictive designs",
-          "url": "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/"
+          "title": "Iran's Guards say four tankers exploded after hitting mines in Hormuz",
+          "url": "https://www.manilatimes.net/2026/12/18/world/irans-guards-say-four-tankers-exploded-after-hitting-mines-in-hormuz/2494085"
         },
         {
-          "title": "TikTok fined €1.91 billion by EU over harmful addictive designs",
-          "url": "https://finance.yahoo.com/media-advertising/articles/tiktok-fined-1-91-billion-110710645.html"
+          "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - World - Business Recorder",
+          "url": "https://www.brecorder.com/news/40454091/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase"
         },
         {
-          "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-          "url": "https://www.yahoo.com/news/politics/articles/eu-hits-tiktok-hit-record-111322461.html"
+          "title": "Iran Says Two Tankers Hit Mines During Oil Transfers as Part of New Hormuz Management Phase",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase"
         },
         {
-          "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-          "url": "https://www.clickondetroit.com/business/2026/12/17/eu-hits-tiktok-hit-with-record-19-billion-euro-fine-for-breaching-its-digital-rules/"
+          "title": "Iran's Guards say four tankers exploded after hitting mines in Hormuz",
+          "url": "https://www.thedailystar.net/news/world/news/irans-guards-say-four-tankers-exploded-after-hitting-mines-hormuz-4363866"
         },
         {
-          "title": "EU fines TikTok €1.9 billion over addictive design",
-          "url": "https://piqmarkets.com/story/eu-fines-tiktok-1-9-billion-over-addictive-design"
+          "title": "Iran Says Two Tankers Hit Mines during Oil Transfers as Part of New Hormuz Management Phase",
+          "url": "https://english.aawsat.com/world/5353770-iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-phase"
         },
         {
-          "title": "TikTok fined over $2b by EU over harmful addictive designs",
-          "url": "https://www.daily-sun.com/sci-tech/915272"
+          "title": "Two oil tankers hit mines near Strait of Hormuz, Iran says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-hit-mines-near-strait-hormuz-iran-says"
         },
         {
-          "title": "EU fines TikTok €1.91bn for addictive app design · Pollar",
-          "url": "https://pollar.news/en/event/eu-fines-tiktok-191bn"
+          "title": "Iran says four oil tankers explode after hitting mines in Strait of Hormuz - World - HUM News English",
+          "url": "https://www.humenglish.com/news/1000693/iran-says-four-oil-tankers-explode-after-hitting-mines-in-strait-of-hormuz"
         },
         {
-          "title": "EU Fines TikTok 1.91 Billion Euros Over Addictive Design",
-          "url": "https://www.iux24.com/news/eu-fines-tiktok-1-91-billion-euros-over-addictive-design-features-20261217/"
+          "title": "Roya News",
+          "url": "https://en.royanews.tv/news/77363/Iran's-Guards-say-four-tankers-exploded-after-hitting-mines-in-Hormuz"
         },
         {
-          "title": "EU accuses TikTok of 'addictive design' that harms children, seeks changes to protect users",
-          "url": "https://www.yahoo.com/news/articles/eu-accuses-tiktok-addictive-design-110102935.html"
+          "title": "Iran Says Tankers Hit Mines in Hormuz",
+          "url": "https://www.iux24.com/news/iran-says-two-tankers-hit-mines-in-strait-of-hormuz-during-transfer-operations-20261217/"
+        },
+        {
+          "title": "Iran Says Two Tankers Hit Mines as Hormuz Permit Rules Tighten · Clash Report",
+          "url": "https://clashreport.com/world/articles/iran-hormuz-israeli-ports-ban-tankers-mines-gyrdrhsnr85"
         }
       ]
     },
     {
-      "query": "UN Security Council secretary-general successor deadlock Guterres December 2026",
+      "query": "India coal mine death toll 42 Asansol December 2026",
       "results": [
+        {
+          "title": "Asansol Coal Mine Blast: 36 Dead in Tragedy Raising Questions About India's Mining Safety",
+          "url": "https://openthemagazine.com/india/asansol-coal-mine-blast-36-dead-why-do-mining-disasters-keep-happening-in-india"
+        },
+        {
+          "title": "Asansol coal mine tragedy: Death toll rises to 42 as six more bodies located",
+          "url": "https://www.aninews.in/news/national/general-news/asansol-coal-mine-tragedy-death-toll-rises-to-42-as-six-more-bodies-located20261218104539/"
+        },
+        {
+          "title": "2026 Kulti coal mine disaster",
+          "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        },
+        {
+          "title": "2026 Liushenyu coal mine explosion",
+          "url": "https://en.wikipedia.org/wiki/2026_Liushenyu_coal_mine_explosion"
+        },
+        {
+          "title": "February 11, 2026 12:28 PM",
+          "url": "https://www.newsonair.gov.in/death-toll-rises-to-30-in-illegal-coal-mine-explosion-in-meghalayas-east-jaintia-hills"
+        },
+        {
+          "title": "India coal mine blast leaves 18 dead, others feared trapped",
+          "url": "https://www.aljazeera.com/news/2026/2/5/india-coal-mine-blast-leaves-18-dead-others-feared-trapped"
+        },
+        {
+          "title": "India coal mine blast leaves 18 dead, others feared trapped",
+          "url": "https://www.aljazeera.com/amp/news/2026/2/5/india-coal-mine-blast-leaves-18-dead-others-feared-trapped"
+        },
+        {
+          "title": "assam mining tragedy rescue ops enter 7th day death toll remains at 4 3351679",
+          "url": "https://www.deccanherald.com/india/assam/assam-mining-tragedy-rescue-ops-enter-7th-day-death-toll-remains-at-4-3351679"
+        },
+        {
+          "title": "At least 18 die in 'rat-hole' mine blast in India",
+          "url": "https://www.aol.com/news/least-18-die-rat-hole-045521799.html"
+        }
+      ]
+    },
+    {
+      "query": "Maduro immunity hearing ruling December 17 2026",
+      "results": [
+        {
+          "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution"
+        },
+        {
+          "title": "Venezuela: NY Judge Holds Hearing on Maduro Sovereign Immunity, Ruling ‘In Due Course’ - Venezuelanalysis",
+          "url": "https://venezuelanalysis.com/news/venezuela-ny-judge-holds-hearing-on-maduro-sovereign-immunity-ruling-in-due-course/"
+        },
+        {
+          "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims - WSVN 7News",
+          "url": "https://wsvn.com/news/politics/maduro-flores-sovereign-immunity-hearing/"
+        },
+        {
+          "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+          "url": "https://abc11.com/story/nicols-maduro-ex-venezuelan-president-returns-court-ny/20173099/"
+        },
+        {
+          "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+          "url": "https://www.ksl.com/article/51652655/ex-venezuelan-president-nicols-maduro-returns-to-court-to-press-sovereign-immunity-claims"
+        },
+        {
+          "title": "Judge considers Maduro's ask to throw out case over sovereign immunity - ABC News",
+          "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340"
+        },
+        {
+          "title": "Venezuelan President Maduro, Wife Seek Dismissal Of US Charges, Citing Sovereign Immunity",
+          "url": "https://ommcomnews.com/world-news/venezuelan-president-maduro-wife-seek-dismissal-of-us-charges-citing-sovereign-immunity/"
+        },
+        {
+          "title": "Judge considers Maduro's ask to throw out case over sovereign immunity - NewsBreak",
+          "url": "https://www.newsbreak.com/abc-news-510079/5076725694743-judge-considers-maduro-s-ask-to-throw-out-case-over-sovereign-immunity"
+        },
+        {
+          "title": "Maduro turns up heat on turncoat prosecutor",
+          "url": "https://www.pressreader.com/usa/las-vegas-review-journal/20170705/281792809054092"
+        }
+      ]
+    },
+    {
+      "query": "UN secretary-general caretaker Security Council December 18 2026",
+      "results": [
+        {
+          "title": "Closed Consultations on the Selection Process of the next UN Secretary-General : What's In Blue : Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/closed-consultations-on-the-selection-process-of-the-next-un-secretary-general.php"
+        },
+        {
+          "title": "United Nations secretary-general selection",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_secretary-general_selection"
+        },
+        {
+          "title": "The UN Can’t Agree on a New Secretary‑General. What Happens Now? - The Wire",
+          "url": "https://m.thewire.in/article/world/the-un-cant-agree-on-a-new-secretary-general-what-happens-now"
+        },
         {
           "title": "Security Council fails to break deadlock over next UN secretary-general",
           "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
         },
         {
-          "title": "Who will lead the UN if major powers fail to agree on next secretary general?",
-          "url": "https://www.thenationalnews.com/news/2026/12/09/un-secretary-general-race/"
+          "title": "UN faces leadership vacuum as Security Council deadlock stalls new Secretary-General — Briev",
+          "url": "https://briev.ai/story/un-faces-leadership-vacuum-as-security-council-deadlock-stalls-864f24f0"
         },
         {
-          "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
-          "url": "https://www.local10.com/news/world/2026/12/16/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
+          "title": "Deadlock in UN Secretary-General Selection as Five Major Powers Fail to Agree on One Candidate",
+          "url": "https://nournews.ir/en/news/374972/deadlock-in-un-secretary-general-selection-as-five-major-powers-fail-to-agree-on-one-candidate"
         },
         {
-          "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
-          "url": "https://www.ctvnews.ca/world/article/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
+          "title": "UN Security Council Fails Eleventh Vote, Interim Leadership Looms - Time News",
+          "url": "https://time.news/un-security-council-fails-eleventh-vote-interim-leadership-looms"
         },
         {
-          "title": "UN Security Council Deadlocked Over Guterres Succession - Time News",
-          "url": "https://time.news/un-security-council-deadlocked-over-guterres-succession/"
+          "title": "UN Security Council continues to be in deadlock over next se — Shorty News",
+          "url": "https://shorty-news.com/world/un-security-council-deadlock-secretary-general-caretaker/"
         },
         {
-          "title": "UN Security Council Fails Eleventh Straw Poll for Secretary-General Successor - Time News",
-          "url": "https://time.news/un-security-council-fails-eleventh-straw-poll-for-secretary-general-successor"
-        },
-        {
-          "title": "Security Council backs Guterres as next UN chief",
-          "url": "https://www.aljazeera.com/amp/news/2016/10/6/security-council-backs-guterres-as-next-un-chief"
-        },
-        {
-          "title": "Security Council recommends former Prime Minister of Portugal Guterres as next UN Secretary-General",
-          "url": "https://refugeesmigrants.un.org/ar/node/100042487"
-        },
-        {
-          "title": "Security Council backs Guterres as next UN chief",
-          "url": "https://www.aljazeera.com/news/2016/10/6/security-council-backs-guterres-as-next-un-chief"
+          "title": "un 161006 unnews01",
+          "url": "https://www.globalsecurity.org/wmd/library/news/un/un-161006-unnews01.htm"
         }
       ]
     },
     {
-      "query": "Iran attacks shipping Hormuz December 17 2026",
+      "query": "Africa news December 18 2026",
       "results": [
         {
-          "title": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
-          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+          "title": "News - Daily news, hot news and breaking news in Africa",
+          "url": "https://www.africanews.com/news/"
         },
         {
-          "title": "Iran widens attacks on shipping as regional oil exports prove resilient",
-          "url": "https://www.iranintl.com/en/202612174575"
+          "title": "Africa News: Breaking News and Analysis on Africa Politics, Business & More",
+          "url": "https://www.nbcnews.com/news/africa"
         },
         {
-          "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+          "title": "Africa: All of Africa Today - December 18, 2026 - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612180151.html"
         },
         {
-          "title": "Iran Steps Up Hormuz Attacks, Hitting at Least 9 Ships in Four Days - Seoul Economic Daily",
-          "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+          "title": "Africanews",
+          "url": "https://www.africanews.com/"
         },
         {
-          "title": "Iran Expands Attacks on Gulf Shipping as Falling Oil Prices and US Blockade Bite",
-          "url": "https://arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite"
+          "title": "Today News Africa",
+          "url": "https://todaynewsafrica.com/"
         },
         {
-          "title": "Strait of Hormuz Live Traffic Tracker — Real-Time Shipping & Oil Crisis Monitor",
-          "url": "https://hormuzstraitmonitor.com/"
+          "title": "Africa news today, 17 Dec: Djibouti says 7 missing",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-djibouti-south-africa/"
         },
         {
-          "title": "Four tankers burn near Hormuz in single afternoon",
-          "url": "https://rt-english.com/news/650258-iran-tankers-fire-hormuz/"
+          "title": "Africa news today, 16 Dec: Somalia passes election law",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-somalia-kilifi/"
         },
         {
-          "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - News Beep",
-          "url": "https://www.newsbeep.com/850212/"
+          "title": "allafrica.com",
+          "url": "https://allafrica.com/list/aans/post/af/pubkey/publisher:editorial:00010437.html?page=3"
         },
         {
-          "title": "New on Yahoo",
-          "url": "https://www.yahoo.com/news/articles/iran-turns-heat-around-strait-175343480.html"
+          "title": "Top allafrica.com competitors & alternatives",
+          "url": "https://ahrefs.com/websites/allafrica.com/competitors"
         }
       ]
     },
     {
-      "query": "Maduro court hearing dismissal drug charges December 2026",
+      "query": "Asian markets December 18 2026 Nikkei after BoJ",
       "results": [
         {
-          "title": "Judge rejects request to dismiss drug trafficking charges against Nicolás Maduro and his wife",
-          "url": "https://www.nbcnews.com/news/us-news/nicolas-maduro-wife-back-federal-court-first-time-arraignment-rcna265273"
+          "title": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook — TradingView News",
+          "url": "https://www.tradingview.com/news/seekingalpha:970b4dd56094b:0-asian-markets-mixed-after-boj-hikes-rate-to-1-5-u-s-futures-dip-on-micron-outlook/"
         },
         {
-          "title": "Venezuela's Maduro due in court to argue for immunity from US charges",
-          "url": "https://www.yahoo.com/news/us/articles/venezuelas-maduro-due-court-argue-110809145.html"
+          "title": "Stock market today: Live updates",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
         },
         {
-          "title": "Maduro, wife argue sovereign immunity in federal court as they seek dismissal of drug, torture charges",
-          "url": "https://www.newsnationnow.com/crime/ap-ex-venezuelan-president-nicolas-maduro-returns-to-court-to-press-sovereign-immunity-claims/"
+          "title": "Asia Stocks Rose As AI Jitters Calmed And BoJ Tightened - Finimize",
+          "url": "https://finimize.com/content/asia-stocks-rose-as-ai-jitters-calmed-and-boj-tightened"
         },
         {
-          "title": "Venezuela’s Maduro to seek dismissal of US case against him",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/venezuela-s-maduro-to-seek-dismissal-of-us-case-against-him"
+          "title": "Asian stocks rise after US tech rally, yen frail before BOJ By Reuters",
+          "url": "https://investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036"
         },
         {
-          "title": "Venezuela's Maduro to seek dismissal of US case against him",
-          "url": "https://arynews.tv/venezuelas-maduro-seek-dismissal-us-case-against-him"
-        },
-        {
-          "title": "Maduro Seeks Dismissal of Drug Trafficking Charges on Grounds of Immunity",
-          "url": "https://www.theepochtimes.com/us/maduro-seeks-dismissal-of-drug-trafficking-indictment-on-immunity-grounds-6082895"
-        },
-        {
-          "title": "Maduro and His Wife to Ask New York Court to Dismiss Drug Trafficking and Torture Case - SFG Media",
-          "url": "https://sfg.media/en/a/maduro-wife-new-york-drug-trafficking-torture-case-immunity/"
-        },
-        {
-          "title": "Maduro seeks dismissal of US case on immunity grounds · Pollar",
-          "url": "https://pollar.news/en/event/maduro-immunity-hearing-in-new-york"
-        },
-        {
-          "title": "Maduro and Flores Argue Sovereign Immunity in Drug and Torture Case",
-          "url": "https://tldrdailynews.com/news/nation/world/maduro-and-flores-argue-sovereign-immunity-in-drug-and-torture-case-e1s7-keby7"
-        },
-        {
-          "title": "Former Venezuelan president Maduro seeks to throw out US drug charges",
-          "url": "https://www.aljazeera.com/topics/country/venezuela.html"
-        }
-      ]
-    },
-    {
-      "query": "Asian markets December 17 2026 Nikkei BoJ",
-      "results": [
-        {
-          "title": "investingLive Asia-Pacific market news: chip shares rebound",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
-        },
-        {
-          "title": "Asia Stock Markets: Today's Data, Currency Rates, and Commodity Prices",
-          "url": "https://www.cnbc.com/asia-markets/"
-        },
-        {
-          "title": "Equities: AI optimism fuels US and Asian rebound - Deutsche Bank",
-          "url": "https://fxstreet.com/news/equities-ai-optimism-fuels-us-and-asian-rebound-deutsche-bank-202612170821"
-        },
-        {
-          "title": "Asia Market Today: Nikkei Falls as South Korean Stocks Recover",
-          "url": "https://coinedition.com/asia-market-today-nikkei-falls-as-south-korean-stocks-recover/"
-        },
-        {
-          "title": "Chip Stocks Lift Asia Markets as Investors Await Central Bank Decisions",
-          "url": "https://www.fxbrokertrust.com/insights/chip-stocks-lift-asia-markets-as-investors-await-central-bank-decisions"
-        },
-        {
-          "title": "Japan's Nikkei rises with BoJ's AI remarks in focus - Breaking The News",
-          "url": "https://breakingthenews.net/Article/Japan's-Nikkei-rises-with-BoJ's-AI-remarks-in-focus/67230985"
-        },
-        {
-          "title": "asian stock market nikkei225 roars as boj keeps policy intact oil reclaims 8100 202301180413",
-          "url": "https://www.fxstreet.com/news/asian-stock-market-nikkei225-roars-as-boj-keeps-policy-intact-oil-reclaims-8100-202301180413"
+          "title": "Asia’s Tech Hubs Surge on US-China Chip Truce as Nikkei Eyes 60,000 Mark",
+          "url": "https://api.finexus.net/api/news/earnings/139034/html"
         },
         {
           "title": "nikkei rises 1 1 as most asian european markets shut for labour day",
           "url": "https://www.newsonair.gov.in/nikkei-rises-1-1-as-most-asian-european-markets-shut-for-labour-day"
         },
         {
-          "title": "japans nikkei trades higher in asian markets china and india are closed for holidays 202310020456",
-          "url": "https://www.fxstreet.com/news/japans-nikkei-trades-higher-in-asian-markets-china-and-india-are-closed-for-holidays-202310020456"
+          "title": "Nikkei 225 under pressure ahead of BOJ, drags rest of Asia lower",
+          "url": "https://www.fxstreet.com/amp/news/nikkei-225-under-pressure-ahead-of-boj-drags-rest-of-asia-lower-201607290224"
+        },
+        {
+          "title": "Asian Market Update: BOJ shocks Nikkei and Yen pairs with unchanged policy on both interest on reserves and QE",
+          "url": "https://www.fxstreet.com/analysis/asia-market-update/2016/04/28"
+        },
+        {
+          "title": "Asian shares up, BOJ easing spurs Nikkei trading",
+          "url": "https://www.business-standard.com/amp/article/international/asian-shares-up-boj-easing-spurs-nikkei-trading-113012200486_1.html"
         }
       ]
     },
     {
-      "query": "Zaporizhzhia Russian strike December 17 2026 Ukraine prisoner swap second stage",
+      "query": "Latin America news December 18 2026",
       "results": [
         {
-          "title": "Russia, Ukraine swap 502 POWs each on second day of war’s biggest exchange",
-          "url": "https://www.arabnews.pk/world/russia-ukraine-swap-502-pows-each-on-second-day-of-wars-biggest-exchange-3010231"
+          "title": "Latin American Union of News Agencies",
+          "url": "https://en.wikipedia.org/wiki/Latin_American_Union_of_News_Agencies"
         },
         {
-          "title": "Live: Zelensky meets EU chiefs after saying Trump is 'taking Russia's side' - France 24",
-          "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+          "title": "LatinNews",
+          "url": "https://en.wikipedia.org/wiki/LatinNews"
         },
         {
-          "title": "Second stage of major swap brings 502 more Ukrainian POWs home",
-          "url": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html"
+          "title": "Latin America News",
+          "url": "https://www.aljazeera.com/latin-america/"
         },
         {
-          "title": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-          "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+          "title": "Latin America News",
+          "url": "https://www.newsnow.com/us/World/Latin+America"
         },
         {
-          "title": "2,004 POWs Return Home in Ukraine-Russia Swap as Trump Promises 1,400 More Before New Year",
-          "url": "https://kyivpost.com/post/93201"
+          "title": "LatinNews",
+          "url": "https://www.latinnews.com/"
         },
         {
-          "title": "Hundreds more freed in Russia-Ukraine prisoner swap",
-          "url": "https://www.rte.ie/news/2026/1216/1603064-russia-ukraine/"
+          "title": "Latin American Insider",
+          "url": "https://paolomanzo.substack.com/"
         },
         {
-          "title": "Ukraine and Russia complete largest two-day POW swap as fighting intensifies",
-          "url": "https://briev.ai/story/ukraine-and-russia-complete-largest-two-day-pow-swap-e446a427"
+          "title": "Latin America Daily Briefing",
+          "url": "https://latinamericadailybriefing.substack.com/"
         },
         {
-          "title": "Ukraine War Map: Live Front Line, Strikes & Drone Attacks",
-          "url": "https://intelmapper.com/ukraine-war-map/"
+          "title": "latinamericadailybriefing.substack.com",
+          "url": "https://latinamericadailybriefing.substack.com/about"
         },
         {
-          "title": "Ukraine Returns 502 Troops in Second Stage of Largest Exchange, Two-Day Total 1,002 - Archynewsy",
-          "url": "https://www.archynewsy.com/ukraine-returns-502-troops-in-second-stage-of-largest-exchange-two-day-total-1002/"
-        }
-      ]
-    },
-    {
-      "query": "Malaysia Anwar government toppling bid on hold December 2026",
-      "results": [
-        {
-          "title": "Malaysia PM says bid to topple government 'on hold'",
-          "url": "https://www.standard.net.au/story/9411524/malaysia-pm-says-bid-to-topple-government-on-hold/"
-        },
-        {
-          "title": "Malaysia PM says bid to topple government 'on hold'",
-          "url": "https://theprint.in/world/malaysia-pm-says-bid-to-topple-government-on-hold/3129117/"
-        },
-        {
-          "title": "Malaysia PM says bid to topple government 'on hold'",
-          "url": "https://www.yahoo.com/news/world/articles/malaysia-pm-says-bid-topple-075108772.html"
-        },
-        {
-          "title": "Malaysia PM says bid to topple government 'on hold', Malaysia News - AsiaOne",
-          "url": "https://www.asiaone.com/malaysia/malaysia-pm-says-bid-topple-government-hold"
-        },
-        {
-          "title": "Anwar hopes attempts to topple government will stop for now",
-          "url": "https://thesun.my/news/anwar-tired-twists-turns-bid-to-topple-government/"
-        },
-        {
-          "title": "Malaysia PM says bid to topple government ‘on hold’",
-          "url": "https://whtc.com/2026/12/17/malaysia-pm-says-bid-to-topple-government-on-hold/"
-        },
-        {
-          "title": "Malaysia’s Anwar seeks to oust Muhyiddin after securing support from MPs",
-          "url": "https://www.pressreader.com/turkey/daily-sabah/20200924/281779926562539"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/malaysia/2023/05/06/call-a-no-confidence-vote-if-you-have-the-numbers-but-let-it-be-the-last-we-hear-of-it-anwar-tells-challengers/67961"
-        },
-        {
-          "title": "Malaysia's Anwar grilled by police over bid to become PM",
-          "url": "https://news.yahoo.com/malaysias-anwar-faces-police-probe-052734492.html"
-        }
-      ]
-    },
-    {
-      "query": "Micron earnings December 2026 Apple deal",
-      "results": [
-        {
-          "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
-          "url": "https://www.fool.com/investing/2026/12/16/micron-lands-usd8-5-billion-deal-with-apple-a-day-before-earnings-is-the-stock-a-buy/"
-        },
-        {
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
-        },
-        {
-          "title": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
-          "url": "https://cryptobriefing.com/micron-earnings-apple-memory-deal/"
-        },
-        {
-          "title": "MICRON TECHNOLOGY INC - Form 8-K - FY2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
-        },
-        {
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-        },
-        {
-          "title": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day - 24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/17/apple-just-sent-micron-up-8-the-day-before-earnings-the-last-5-times-the-stock-rose-into-a-report-it-fell-the-next-day/"
-        },
-        {
-          "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-lands-8-5-billion-145704858.html"
-        },
-        {
-          "title": "Apple's $8.5 billion Micron memory deal, explained",
-          "url": "https://aistockwire.com/blog/apple-aapl-micron-mu-8-5-billion-memory-deal-virginia-modems-december-2026"
-        },
-        {
-          "title": "Micron to Report Earnings After Announcing $8.5B Apple 5G Memory Deal",
-          "url": "https://tldrdailynews.com/news/business/business/micron-to-report-earnings-after-announcing-dollar85b-apple-5g-memory-deal-xzkkn1c4ow"
+          "title": "Latin America Daily Briefing",
+          "url": "https://latinamericadailybriefing.substack.com/?sort=new"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-17",
-    "generated_at": "2026-12-17T11:23:57.054Z",
+    "id": "2026-12-18",
+    "generated_at": "2026-12-18T11:23:41.619Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 148,
-    "cited_count": 50
+    "results_count": 149,
+    "cited_count": 46
   }
 }
