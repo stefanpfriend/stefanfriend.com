@@ -1,1073 +1,1050 @@
 {
-  "date": "Wednesday, December 23, 2026",
-  "edition": "BARRAGE BEFORE THE TRUCE",
+  "date": "Thursday, December 24, 2026",
+  "edition": "A FRAGILE CHRISTMAS",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
       "label": "Ukraine",
-      "body": "NBC News and LBC report Russia fired a heavy missile barrage hours before the first holiday ceasefire, killing at least 14 per Reuters. The 48-hour pause starts at 00:01 Moscow time on Dec 24. [[TAG:danger:Truce at risk]]"
+      "body": "Al Jazeera and CBC report the first 48-hour holiday ceasefire began at 21:01 GMT Wednesday after a Russian barrage killed at least 17. TASS reports Moscow claims hundreds of Ukrainian violations; Kyiv has not responded. [[TAG:warning:Truce under strain]]"
     },
     {
-      "label": "Iran",
-      "body": "Al Jazeera and Axios report Trump said after meeting PM Gadi Eisenkot there is 'no immediate plan' on Iran, while warning Tehran to 'behave'. Israel Hayom reports Trump said Israel no longer needs US military aid. [[TAG:info:No strike now]]"
+      "label": "Trade",
+      "body": "Al Jazeera, NBC News and CNBC report the US and China extended their tariff truce by six months to July 10, 2027; Beijing has yet to confirm. [[TAG:success:Truce extended]]"
     },
     {
-      "label": "Markets",
-      "body": "Yahoo Finance and IBTimes report chip stocks fell on the new export-control bill and an S&P downgrade of Nvidia, while US consumer confidence dropped to 92.2, the biggest fall since April 2020. [[TAG:warning:Risk-off]]"
+      "label": "Gulf",
+      "body": "The Defense Post reports Qatar accused Iran of a 'hostile act' after the LNG carrier Al Shamal was hit, the third Nakilat ship struck this month. Iran has not acknowledged firing. [[TAG:danger:Qatar turns]]"
     },
     {
-      "label": "Lebanon",
-      "body": "France 24 and US News report Hezbollah supporters blocked roads across Beirut, including to the airport, in the widest protest in three weeks; PM Nawaf Salam warned of strife. [[TAG:danger:Escalating]]"
+      "label": "UN",
+      "body": "UN News and NBC News report the General Assembly appointed Catherine Pollard caretaker secretary-general by acclamation; she takes office Jan 1 as the first woman to lead the UN. [[TAG:success:Appointed]]"
     },
     {
-      "label": "Philippines",
-      "body": "ABC News and US News, carrying AP, report Congress confirmed Senator Vicente Sotto III as vice president after Sara Duterte was removed by an impeachment court. [[TAG:info:New VP]]"
+      "label": "Chips",
+      "body": "ABC News and CNBC report Trump said 'We'll see' on signing the unanimous AI chip export-control bill, warning it could spark a trade war. [[TAG:warning:Veto risk]]"
     }
   ],
   "sections": [
     {
-      "title": "Ukraine: Missiles, Then a Pause",
+      "title": "Ukraine: The Truce Begins",
       "icon": "🛡️",
-      "summary": "Russian barrage kills at least 14 before the Dec 24 truce; Kyiv claims first FP-7 missile strike",
+      "summary": "Ceasefire starts after a deadly barrage; Moscow claims 346+ violations; Kyiv silent so far",
       "paragraphs": [
         {
-          "heading": "The Barrage",
-          "body": "NBC News and LBC report Zelensky said Russia fired about 30 ballistic missiles overnight and a further volley of cruise missiles on Wednesday, hitting Kyiv and Zaporizhzhia; Reuters counts at least 14 dead. The Kyiv Post reports power and water were disrupted in Kyiv. Local10, carrying AP, reports Ukraine's military sees no sign of Russian truce preparations, and Zelensky warned Kyiv would answer violations. [[TAG:danger:At least 14 dead]]"
+          "heading": "The Last Barrage",
+          "body": "Al Jazeera and CBC report the 48-hour pause took effect at 21:01 GMT Wednesday (00:01 Moscow time) and runs to the end of Christmas Day. CBC reports Zelensky said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones beforehand. Death tolls range from at least 17 to 27 across outlets. [[TAG:danger:Tolls vary]]"
         },
         {
-          "heading": "The Ceasefire",
-          "body": "CTV News reports Russia's Defence Ministry pledged a full halt to artillery, missile, air and drone strikes during three 48-hour pauses: Dec 24–26, Dec 31–Jan 2 and Jan 6–8. CTV reports Russia warned it will respond if Kyiv fights on. [[TAG:warning:Fragile]]"
-        },
-        {
-          "heading": "Missile and Money",
-          "body": "Yahoo News UK reports Zelensky claimed the first successful combat strike with the home-made FP-7 ballistic missile; it is not independently confirmed. Reuters, via Investing.com, and the Kyiv Post report the IMF board approved about $1.6 billion, while warning Ukraine's debt is unsustainable without restructuring. [[TAG:info:IMF cash]]"
+          "heading": "Claims of Violations",
+          "body": "TASS reports Russia's Defence Ministry logged 346 Ukrainian violations, later 364 per A News, while acknowledging an overall drop in fighting. Ukraine had not commented, and the claims cannot be independently verified. Yahoo News UK reports both sides warned they would respond to breaches. Al Jazeera reports US-led talks have made no progress toward a permanent peace. [[TAG:warning:Unverified claims]]"
         }
       ],
-      "sources": "NBC News, LBC, Kyiv Post, Local10/AP, Yahoo News UK, Investing.com/Reuters, PBS, CTV News",
+      "sources": "Al Jazeera, CBC, Yahoo News UK, TASS, A News",
       "citations": [
         {
-          "outlet": "NBC News",
-          "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
+          "outlet": "Al Jazeera",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
         },
         {
-          "outlet": "LBC",
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-          "url": "https://www.lbc.co.uk/article/russia-missile-attack-ukraine-christmas-ceasefire-5HjdpqJ_2/"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "title": "Russia Pounds Kyiv With Ballistic Missiles Ahead of Christmas Truce",
-          "url": "https://kyivpost.com/post/93713"
-        },
-        {
-          "outlet": "Local10/AP",
-          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-          "url": "https://www.local10.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+          "outlet": "CBC",
+          "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+          "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"
         },
         {
           "outlet": "Yahoo News UK",
-          "title": "Ukraine-Russia war latest: Kyiv launches attack with first locally-made ballistic missile ahead of Christmas ceasefire",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-041457436.html"
+          "title": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would ‘respond’ to violations",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html"
         },
         {
-          "outlet": "Investing.com/Reuters",
-          "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
-          "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875"
+          "outlet": "TASS",
+          "title": "Russia registers 346 Christmas ceasefire breaches by Ukrainian army",
+          "url": "https://tass.com/politics/2240457"
         },
         {
-          "outlet": "Kyiv Post",
-          "title": "IMF Clears $1.6 Billion for Ukraine, Greenlighting Second, Third Reviews",
-          "url": "https://www.kyivpost.com/post/93732"
-        },
-        {
-          "outlet": "CTV News",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/"
+          "outlet": "A News",
+          "title": "Russia claims Ukraine violating current Christmas ceasefire",
+          "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire"
         }
       ]
     },
     {
-      "title": "Iran: Trump Holds Fire, For Now",
-      "icon": "🛢️",
-      "summary": "'No immediate plan' after Eisenkot talks; Kuwait strike unconfirmed; oil prices swing",
+      "title": "Trade and Tech: A Truce and a Veto Threat",
+      "icon": "📈",
+      "summary": "US–China tariff freeze extended to July 2027; Trump noncommittal on chip-controls bill",
       "paragraphs": [
         {
-          "heading": "Mar-a-Lago",
-          "body": "Al Jazeera and the Washington Post report Trump said 'we are not looking for anything immediate' on Iran but warned Tehran to 'behave'; he has said he will decide next steps in January. Axios reports Eisenkot, unlike Netanyahu, does not see an imminent threat justifying new strikes. JNS reports Eisenkot called it 'a very good meeting' and took no questions. Israel Hayom reports Trump said Israel no longer needs US military aid; no policy change has been announced. [[TAG:info:Decision in January]]"
+          "heading": "Tariff Truce",
+          "body": "Al Jazeera, NBC News and CNBC report Treasury Secretary Bessent and trade representative Greer announced a six-month extension of the US–China tariff freeze to July 10, 2027, a week after Trump met Xi near Miami. The National reports the deal keeps US tariffs at 30% and China's at 10%. Al Jazeera reports Beijing has not confirmed it. [[TAG:success:Six more months]]"
         },
         {
-          "heading": "Kuwait Aftermath",
-          "body": "Business Standard reports CENTCOM had not commented on Iran's claimed strike on a US Patriot site in Kuwait; Kuwait attributed explosions to interceptions. No damage has been confirmed. [[TAG:warning:Unconfirmed]]"
-        },
-        {
-          "heading": "Oil Whipsaw",
-          "body": "Edge Consultancy reports Brent fell 2.7% to about $91.4 on Wednesday morning after Trump's remarks. HDFC Sky reports $93.30 and says Brent settled at $93.90 on Tuesday, up 3.6%; that conflicts with Monday-close figures near $90.6 reported yesterday. Quotes vary by time and source. [[TAG:warning:Figures conflict]]"
+          "heading": "The Chip Bill",
+          "body": "ABC News and CNBC report Trump said 'We'll see' on the Export Controls Modernization Act, which passed the House 331–0 and the Senate unanimously. Quartz reports he warned it could cause 'a large-scale trade war'. CNBC notes the timing could let him kill it without a formal veto, with Democrats taking Congress in January. [[TAG:warning:Pocket veto possible]]"
         }
       ],
-      "sources": "Al Jazeera, Axios, JNS, Israel Hayom, Washington Post, Business Standard, HDFC Sky, Edge Consultancy, Sunday Guardian",
+      "sources": "Al Jazeera, NBC News, CNBC, The National, ABC News, Quartz",
       "citations": [
         {
           "outlet": "Al Jazeera",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
-        },
-        {
-          "outlet": "JNS",
-          "title": "Eisenkot heads home after Trump talks focused on Iran",
-          "url": "https://www.jns.org/news/u-s-news/eisenkot-heads-home-after-trump-talks-focused-on-iran"
-        },
-        {
-          "outlet": "Israel Hayom",
-          "title": "Trump says Israel no longer needs US military aid",
-          "url": "https://www.israelhayom.com/2026/12/23/trump-eisenkot-meeting-israel-us-military-aid/"
-        },
-        {
-          "outlet": "The Washington Post",
-          "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
-        },
-        {
-          "outlet": "Business Standard",
-          "title": "Iran claims attack on US base in Kuwait as Gulf tensions escalate again",
-          "url": "https://www.business-standard.com/amp/world-news/iran-claims-attack-on-us-base-in-kuwait-as-gulf-tensions-escalate-again-126122200075_1.html"
-        },
-        {
-          "outlet": "Edge Consultancy",
-          "title": "Oil Update 23 December: Brent Crude Futures Fall 2.7% in European Morning Trade",
-          "url": "https://edgeconsultancykw.com/oil-update-23-december-2026/"
-        },
-        {
-          "outlet": "HDFC Sky",
-          "title": "Crude Oil Prices Today: Brent Falls to $93.3 a Barrel",
-          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
-        }
-      ]
-    },
-    {
-      "title": "Levant: Beirut Blocked, Peacekeepers Home",
-      "icon": "🕊️",
-      "summary": "Hezbollah blocks Beirut roads; Nepal receives 4 peacekeepers killed by Israeli shell; Gaza deaths",
-      "paragraphs": [
-        {
-          "heading": "Beirut",
-          "body": "France 24 and US News, carrying Reuters, report Hezbollah supporters blocked roads across Beirut, forcing airport passengers to walk, in the widest action of three weeks of protests. They demand the cabinet reverse its Dec 1 explosives-case referral and March ban on Hezbollah's military activity. A downtown Christmas tree was burned; organisers deny involvement. PM Nawaf Salam said the protests 'sow the seeds of strife'. [[TAG:danger:Strife warning]]"
-        },
-        {
-          "heading": "Peacekeepers",
-          "body": "Euronews and US News, carrying AP, report the bodies of four Nepalese UN peacekeepers killed by Israeli artillery in southern Syria arrived in Kathmandu. Israel's military called it a firing error and told Nepal it would change how its troops engage; the UN has opened its own investigation. An earlier NBC report gave two dead. [[TAG:warning:UN probe]]"
-        },
-        {
-          "heading": "Gaza",
-          "body": "KSAT, carrying AP, reports Israeli strikes killed three in central Gaza on Wednesday; the military said it was looking into the reports. Gaza's Health Ministry says at least 1,817 Palestinians have been killed since the October 2025 ceasefire. [[TAG:danger:Ceasefire strained]]"
-        }
-      ],
-      "sources": "France 24, US News, Jerusalem Post, Euronews, US News/AP, KSAT/AP",
-      "citations": [
-        {
-          "outlet": "France 24",
-          "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-          "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
-        },
-        {
-          "outlet": "US News",
-          "title": "Hezbollah Steps up Anti-Government Protests in Lebanon",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/hezbollah-steps-up-anti-government-protests-in-lebanon"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "title": "Hezbollah blocks roads across Beirut in widest anti-government protest yet",
-          "url": "http://www.jpost.com/middle-east/article-919089"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-          "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal"
-        },
-        {
-          "outlet": "US News",
-          "title": "Bodies of 4 Nepalese UN Peacekeepers Killed by Israeli Artillery Arrive in Nepal",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/bodies-of-4-nepalese-un-peacekeepers-killed-by-israeli-artillery-arrive-in-nepal"
-        },
-        {
-          "outlet": "KSAT/AP",
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-          "url": "https://www.ksat.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
-        }
-      ]
-    },
-    {
-      "title": "Markets: Chips Slump, Confidence Sinks",
-      "icon": "📈",
-      "summary": "Nvidia falls on export bill and S&P downgrade; consumer confidence drops 10 points; Starship caught",
-      "paragraphs": [
-        {
-          "heading": "The Sell-Off",
-          "body": "Swissinfo, carrying Bloomberg, and Yahoo Finance report chip stocks fell after Congress sent Trump the export-control bill and S&P cut Nvidia to AA-, citing oversight concerns and export-rule probes. Nvidia fell about 4.6–5%. Index moves differ by source: Bloomberg says the Nasdaq 100 lost about 2%; other closes show smaller losses. IBTimes reports the Dow held near 50,000. [[TAG:warning:Tech slump]]"
-        },
-        {
-          "heading": "Confidence Shock",
-          "body": "IBTimes reports the Conference Board index fell 10.2 points to 92.2 in December, far below forecasts and the largest monthly drop since April 2020. It also reports the 10-year Treasury yield held above 5%. [[TAG:danger:Consumers sour]]"
-        },
-        {
-          "heading": "Starship",
-          "body": "SpaceNews, TPR and Nikkei Asia report SpaceX caught both the Super Heavy booster and the Starship upper stage at Starbase on Flight 16, about 22.5 hours apart. Reuters, via Nikkei, calls it the first full recovery of an orbital rocket in one mission. [[TAG:success:Milestone]]"
-        }
-      ],
-      "sources": "Swissinfo/Bloomberg, Yahoo Finance, IBTimes, SpaceNews, TPR, Nikkei Asia",
-      "citations": [
-        {
-          "outlet": "Swissinfo/Bloomberg",
-          "title": "Stocks Hit by US Chip Curbs and Nvidia’s Downgrade: Markets Wrap",
-          "url": "https://www.swissinfo.ch/eng/stocks-hit-by-us-chip-curbs-and-nvidias-downgrade:-markets-wrap/92581178"
-        },
-        {
-          "outlet": "Yahoo Finance",
-          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
-        },
-        {
-          "outlet": "IBTimes",
-          "title": "Dow Jones Holds Near 50,000 as Chip Sell-Off Hits Wall Street and Consumer Confidence Plunges to 92.2",
-          "url": "https://www.ibtimes.com.au/dow-near-50000-chip-selloff-consumer-confidence-1881583"
-        },
-        {
-          "outlet": "SpaceNews",
-          "title": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
-          "url": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/"
-        },
-        {
-          "outlet": "TPR",
-          "title": "SpaceX catches both stages of Starship rocket in South Texas",
-          "url": "https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas"
-        },
-        {
-          "outlet": "Nikkei Asia",
-          "title": "SpaceX's Starship lands in Texas, completing 1st full recovery of orbital rocket",
-          "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-s-starship-lands-in-texas-completing-1st-full-recovery-of-orbital-rocket"
-        }
-      ]
-    },
-    {
-      "title": "Asia: A New VP and a Reactor Freeze",
-      "icon": "🌏",
-      "summary": "Sotto replaces ousted Duterte as Philippine VP; Japan halts Hamaoka restart reviews over data",
-      "paragraphs": [
-        {
-          "heading": "Philippines",
-          "body": "ABC News and US News, carrying AP, report Congress swiftly confirmed Senator Vicente Sotto III as vice president. Sara Duterte was removed on Dec 17 after an impeachment court convicted her of amassing unexplained wealth and barred her from office; she denies wrongdoing but said she would comply. NBC News notes Sotto is a former comedian. He is due to be sworn in Thursday. [[TAG:info:Sworn in Thursday]]"
-        },
-        {
-          "heading": "Japan",
-          "body": "Anadolu and TRT World report Japan's nuclear regulator suspended safety reviews for restarting reactors at Chubu Electric's Hamaoka plant after finding the operator manipulated seismic data. Inspections are expected to take at least a year. Reports differ on which units are covered. [[TAG:warning:Restart delayed]]"
-        }
-      ],
-      "sources": "ABC News, US News, NBC News, Anadolu, TRT World",
-      "citations": [
-        {
-          "outlet": "ABC News",
-          "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
-          "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263"
-        },
-        {
-          "outlet": "US News",
-          "title": "Philippine Congress Swiftly Confirms Sotto as New Vice President After Expelling Duterte",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
+          "title": "US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
         },
         {
           "outlet": "NBC News",
-          "title": "Ex-comedian approved as vice president by Philippine Congress after Duterte ouster",
-          "url": "https://nbcnews.com/world/phillipines/philippines-ex-comedian-vice-president-congress-duterte-ouster-rcna616093"
+          "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
         },
         {
-          "outlet": "Anadolu",
-          "title": "Japan freezes nuclear reactor restart reviews over seismic data manipulation",
-          "url": "https://aa.com.tr/en/asia-pacific/japan-freezes-nuclear-reactor-restart-reviews-over-seismic-data-manipulation/4167966"
+          "outlet": "CNBC",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
         },
         {
-          "outlet": "TRT World",
-          "title": "Japan suspends nuclear reactor restart reviews over seismic data manipulation",
-          "url": "https://www.trtworld.com/article/44dce4d2cb68"
-        }
-      ]
-    },
-    {
-      "title": "Serbia and Bangladesh: Tense Weekends Ahead",
-      "icon": "⚖️",
-      "summary": "Serbia blast toll hits 20 before Sunday's vote; Hasina sets Dec 25–27 return; Dhaka calls it bluff",
-      "paragraphs": [
-        {
-          "heading": "Serbia",
-          "body": "ABC News, carrying AP, reports acting interior minister Ivica Dačić said the Prva Iskra blast toll has risen to 20 from 16. ABC Australia reports Russia continues to deny the US intelligence assessment pointing to its GRU; Serbian authorities have not announced a cause. The New Straits Times reports organised-crime prosecutors seized servers from the site. [[TAG:danger:Toll rises]]"
+          "outlet": "The National",
+          "title": "US and China extend trade truce for further six months",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/"
         },
-        {
-          "heading": "Bangladesh",
-          "body": "Business Standard reports Sheikh Hasina said she will return 'any day' between Dec 25 and 27. The Daily Jagran reports the government dismissed it as a bluff and said convicted Awami League leaders face arrest on entry; she was sentenced to death in absentia in 2025. India says it is examining Dhaka's extradition request. [[TAG:warning:Return standoff]]"
-        }
-      ],
-      "sources": "ABC News, ABC Australia, New Straits Times, Business Standard, Daily Jagran",
-      "citations": [
         {
           "outlet": "ABC News",
-          "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
-          "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800"
+          "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
         },
         {
-          "outlet": "ABC Australia",
-          "title": "Serbia explosion death toll climbs to 20, as Russia continues to deny involvement",
-          "url": "https://abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+          "outlet": "CNBC",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
         },
         {
-          "outlet": "New Straits Times",
-          "title": "Serbia factory blast toll rises as Russia denies role",
-          "url": "https://www.nst.com.my/world/world/2026/12/1604406/serbia-factory-blast-toll-rises-russia-denies-role"
-        },
-        {
-          "outlet": "Business Standard",
-          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
-          "url": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122201037_1.html"
-        },
-        {
-          "outlet": "Daily Jagran",
-          "title": "Bangladesh Rules Out Sheikh Hasina’s Voluntary Return, Warns Convicted Awami League Leaders Of Arrest Upon Entry",
-          "url": "https://www.thedailyjagran.com/world/news/bangladesh-rules-out-sheikh-hasinas-voluntary-return-warns-convicted-awami-league-leaders-of-arrest-upon-entry-10341025"
+          "outlet": "Quartz",
+          "title": "Trump won't commit to signing AI chip export controls bill",
+          "url": "https://qz.com/trump-ai-chip-export-bill-signing-122326"
         }
       ]
     },
     {
-      "title": "The Week Ahead",
-      "icon": "🔭",
-      "summary": "Truce from Dec 24, Sotto sworn in Thursday, Hasina window Dec 25–27, Serbia votes Sunday",
+      "title": "Gulf: Qatar Breaks Its Silence",
+      "icon": "🛢️",
+      "summary": "Doha blames Iran for third LNG carrier hit; Iran vows revenge for Iraq drone strike; Brent ~$90",
       "paragraphs": [
         {
-          "heading": "The Calendar",
-          "body": "Thursday Dec 24: Russia's first 48-hour pause begins at 00:01 Moscow time (CTV News), and Vicente Sotto is due to be sworn in as Philippine vice president (US News). Dec 25–27: Sheikh Hasina's announced return window (Business Standard). Sunday Dec 27: Serbia's presidential election. By Dec 31: the UN General Assembly is due to confirm a caretaker secretary-general. January: Trump's stated decision point on Iran (Al Jazeera). [[TAG:info:Watch list]]"
+          "heading": "Qatar",
+          "body": "The Defense Post and Al Bawaba report Qatar's foreign ministry called the strike on the Nakilat carrier Al Shamal a 'hostile act' and a 'dangerous escalation', and reserved the right to respond. No crew were hurt. It follows hits on Umm Slal and Al Kharsaah earlier this month. Iran has not acknowledged firing. The Defense Post calls it a sharp turn for Doha, which had kept channels open to Tehran. [[TAG:danger:Escalation]]"
+        },
+        {
+          "heading": "Iraq Strike",
+          "body": "Al Jazeera and PBS, carrying AP, report Iran blamed the US for a drone strike in Dhi Qar that killed three Iranians and an Iraqi; Iraqi officials told AP the dead included a Kataib Hezbollah commander and Revolutionary Guard-linked advisers. CENTCOM declined to comment. Iran promised revenge. ABC News reports Trump said he is 'thinking' about resuming combat but it is not 'urgent'. [[TAG:warning:Retaliation threat]]"
+        },
+        {
+          "heading": "Oil",
+          "body": "BBN Times reports Brent settled at $90.65 on Wednesday, down 3.5%, after Trump said there was no immediate Iran plan. Zee Business reports Brent near $90 on Christmas Eve; one report puts it lower, near $88. Oil futures do not trade on Christmas Day. [[TAG:info:Holiday trading]]"
         }
       ],
-      "sources": "CTV News, US News, Business Standard, ABC Australia",
+      "sources": "The Defense Post, Al Bawaba, Al Jazeera, PBS/AP, Washington Post, ABC News, BBN Times, Zee Business",
       "citations": [
         {
-          "outlet": "CTV News",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/"
+          "outlet": "The Defense Post",
+          "title": "Qatar Accuses Iran of Hostile Act After Third LNG Carrier Hit This Month",
+          "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/"
         },
         {
-          "outlet": "US News",
-          "title": "Philippine Congress Swiftly Confirms Sotto as New Vice President After Expelling Duterte",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
-        },
-        {
-          "outlet": "Business Standard",
-          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
-          "url": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122201037_1.html"
+          "outlet": "Al Bawaba",
+          "title": "Qatari LNG tanker hit by projectile in Gulf as Doha accuses Iran of attack",
+          "url": "https://www.albawaba.com/news/qatari-lng-tanker-hit-projectile-gulf-1643012"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Iran live updates: Trump says he's 'thinking' about resuming Iran war, report says",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "outlet": "BBN Times",
+          "title": "Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears",
+          "url": "https://www.bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices"
+        },
+        {
+          "outlet": "Zee Business",
+          "title": "Brent crude near $90, WTI around $81: Will oil prices fall further as US stocks rise?",
+          "url": "https://www.zeebiz.com/markets/commodities/news-brent-crude-near-90-wti-around-81-will-oil-prices-fall-further-as-us-stocks-rise-407606"
+        }
+      ]
+    },
+    {
+      "title": "UN: Madame Secretary-General",
+      "icon": "🌐",
+      "summary": "General Assembly appoints Pollard by acclamation; two-month term starts Jan 1",
+      "paragraphs": [
+        {
+          "heading": "Appointed",
+          "body": "UN News reports the 193-member General Assembly appointed Catherine Pollard, a Guyanese national and UN official since 1989, as caretaker secretary-general by acclamation for Jan 1 to Feb 28, 2027. Garowe Online reports she was sworn in the same day. NBC News describes her as the first woman to lead the UN; Guterres said the world can now say 'Madame Secretary-General'. [[TAG:success:First woman]]"
+        },
+        {
+          "heading": "Interim Only",
+          "body": "UN News reports General Assembly President Khalilur Rahman called it 'purely an interim arrangement' and urged members to choose a permanent leader before her term ends. She is barred from the permanent post. [[TAG:info:Search continues]]"
+        }
+      ],
+      "sources": "UN News, NBC News, Garowe Online, Xinhua",
+      "citations": [
+        {
+          "outlet": "UN News",
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "U.N. appoints senior insider Catherine Pollard as caretaker chief after deadlock",
+          "url": "https://nbcnews.com/world/latin-america/un-appoints-senior-insider-catherine-pollard-caretaker-chief-deadlock-rcna616274"
+        },
+        {
+          "outlet": "Garowe Online",
+          "title": "Catherine Pollard Sworn In as UN Caretaker Secretary-General",
+          "url": "https://www.garoweonline.com/en/news/world/international-relations/catherine-pollard-sworn-in-as-un-caretaker-secretary-general"
+        },
+        {
+          "outlet": "Xinhua",
+          "title": "UN General Assembly appoints Pollard as caretaker secretary-general",
+          "url": "https://english.news.cn/20261224/a80ed781eb5a4e0dbce2dc0c1d9b3a5c/c.html"
+        }
+      ]
+    },
+    {
+      "title": "Holy Land and Lebanon at Christmas",
+      "icon": "🕊️",
+      "summary": "Bethlehem marks Christmas with cautious hope; Hezbollah protests may run through the holiday",
+      "paragraphs": [
+        {
+          "heading": "Bethlehem",
+          "body": "US News and Yahoo News, carrying AP, report thousands gathered in Manger Square as Latin Patriarch Pierbattista Pizzaballa led the procession from Jerusalem, bringing greetings from Gaza's Christians. AP reports few foreign pilgrims and a city still hit by West Bank settler violence and lost tourism. Vatican News reports Pope Leo XIV celebrates Christmas Eve Mass at St Peter's and gives the Urbi et Orbi blessing on Christmas Day. [[TAG:info:Subdued celebrations]]"
+        },
+        {
+          "heading": "Lebanon",
+          "body": "Al Jazeera reports the army reopened Beirut's roads, including to the airport, after Hezbollah supporters blocked them. Middle East Monitor reports protests have entered their 23rd day. Al-Monitor, carrying Reuters, reports the government says it will not reverse its decisions on Hezbollah's weapons, and protests over Christmas are not ruled out amid fears of sectarian violence. [[TAG:danger:Sectarian fears]]"
+        }
+      ],
+      "sources": "US News/AP, Yahoo News, Vatican News, Al Jazeera, Middle East Monitor, Al-Monitor",
+      "citations": [
+        {
+          "outlet": "US News",
+          "title": "Thousands Gather for Christmas in Bethlehem With Cautious Hope",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.yahoo.com/news/world/articles/thousands-gather-christmas-bethlehem-cautious-102423002.html"
+        },
+        {
+          "outlet": "Vatican News",
+          "title": "Pope Leo set to preside at liturgies throughout the Christmas season",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-s-set-to-preside-at-liturgies-throughout-christmas.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Lebanon’s army reopens Beirut’s roads after Hezbollah protests continue",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+        },
+        {
+          "outlet": "Middle East Monitor",
+          "title": "Hezbollah supporters block roads across Lebanon as protests enter 23rd day",
+          "url": "https://www.middleeastmonitor.com/20261223-hezbollah-supporters-block-roads-across-lebanon-as-protests-enter-23rd-day/"
+        },
+        {
+          "outlet": "Al-Monitor",
+          "title": "Hezbollah steps up anti-government protests in Lebanon",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-steps-anti-government-protests-lebanon"
+        }
+      ]
+    },
+    {
+      "title": "Asia: Malaysia's Crisis, Nepal's Toll",
+      "icon": "🌏",
+      "summary": "King orders resigned UMNO ministers to stay; Nepal flood toll revised to 4,568",
+      "paragraphs": [
+        {
+          "heading": "Malaysia",
+          "body": "The Standard reports all 12 UMNO ministers and deputies resigned from PM Anwar Ibrahim's government after Barisan Nasional withdrew support. The Thursday Times reports King Sultan Ibrahim ordered them to stay on for stability; UMNO says defiers will be expelled. The Online Citizen reports UMNO vice-president Johari Abdul Ghani will comply. It is unclear whether the order covers Ahmad Zahid Hamidi. [[TAG:warning:Coalition crisis]]"
+        },
+        {
+          "heading": "Nepal",
+          "body": "Al Jazeera reports Nepal legally declared at least 541 missing people dead, raising the toll from August's glacial-collapse floods near the China border to 4,568; Tibet reports 43 dead and 519 missing. SCMP gives different figures, reflecting other counting dates. Reconstruction is put at about $5 billion. [[TAG:danger:Toll revised]]"
+        }
+      ],
+      "sources": "The Standard, Thursday Times, The Online Citizen, Al Jazeera, SCMP",
+      "citations": [
+        {
+          "outlet": "The Standard",
+          "title": "All 12 Umno ministers, deputies resign from Malaysian PM Anwar's govt",
+          "url": "https://thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt"
+        },
+        {
+          "outlet": "Thursday Times",
+          "title": "Malaysia’s king orders resigned ministers to stay on as UMNO rift deepens",
+          "url": "https://thursdaytimes.com/2026/12/24/news/international/malaysia-king-orders-resigned-ministers-to-stay-on-as-umno-rift-deepens/"
+        },
+        {
+          "outlet": "The Online Citizen",
+          "title": "King orders ministers to stay in government as UMNO's Johari agrees to remain in Cabinet",
+          "url": "https://news.theonlinecitizen.com/2026/12/24/king-orders-ministers-to-stay-in-government-as-umno-s-johari-agrees-to-remain-in-cabinet"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Death toll from Nepal flood disaster rises to 4,568",
+          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568"
+        },
+        {
+          "outlet": "SCMP",
+          "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+          "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink"
+        }
+      ]
+    },
+    {
+      "title": "The Weekend Ahead",
+      "icon": "🔭",
+      "summary": "Truce ends Dec 25; Hasina return window Dec 25–27; Serbia votes Sunday with Saičić favoured",
+      "paragraphs": [
+        {
+          "heading": "Bangladesh",
+          "body": "The Quint reports Bangladesh halted Indian cargo trains at the Darshana–Gede crossing over security alerts tied to Sheikh Hasina's planned return, which it dates to Dec 26; the Awami League gives a Dec 25–27 window. Dhaka has said she faces arrest. [[TAG:warning:Return pending]]"
+        },
+        {
+          "heading": "Serbia Votes Sunday",
+          "body": "Izbori26 lists three candidates: Radomir Saičić, backed by the Student List; Ivica Dačić of the Socialist Party; and Bogoljub Karić. The ruling SNS is not fielding a candidate. Sondagio cites one Latenta poll putting Saičić at 76.7% and Dačić at 11.9%; polling is thin. Action Network reports prediction markets price Saičić as near-certain. [[TAG:info:Dec 27]]"
+        },
+        {
+          "heading": "Calendar",
+          "body": "Christmas Day: the Ukraine pause runs to the end of Dec 25 (Al Jazeera); Pope Leo's Urbi et Orbi. Dec 31: next 48-hour pause begins and Guterres leaves office. Jan 1: Pollard takes over the UN. [[TAG:info:Watch list]]"
+        }
+      ],
+      "sources": "Al Jazeera, The Quint, Sondagio, Izbori26, Action Network",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "outlet": "The Quint",
+          "title": "Bangladesh Suspends Indian Cargo Trains Ahead of Hasina’s Return",
+          "url": "https://www.thequint.com/news/breaking-news/bangladesh-halts-indian-cargo-trains-hasina-return"
+        },
+        {
+          "outlet": "Sondagio",
+          "title": "Serbia presidential election 2026: candidates and polls",
+          "url": "https://sondagio.com/en/serbia-presidential-election-2026/"
+        },
+        {
+          "outlet": "Izbori26",
+          "title": "Serbia presidential election 27 Dec 2026: candidates",
+          "url": "https://izbori26.rs/predsednicki/en/"
+        },
+        {
+          "outlet": "Action Network",
+          "title": "Serbia Presidential Election 2026: Candidates and Expectations",
+          "url": "https://www.actionnetwork.com/politics/serbia-presidential-election-2026-radomir-saicic"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 23 2026",
+      "query": "world news December 24 2026",
       "results": [
         {
-          "title": "World News Headlines - US News and World Report",
-          "url": "https://www.usnews.com/news/world"
+          "title": "Thursday morning news: December 24, 2026",
+          "url": "https://wng.org/podcasts/thursday-morning-news-december-24-2026-1798073401"
+        },
+        {
+          "title": "Morning Briefing: Dec. 24, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+        },
+        {
+          "title": "The World Today (TV news programme)",
+          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning"
+          "url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning"
         },
         {
-          "title": "Morning Briefing: Dec. 23, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-24th-060032769.html"
         },
         {
-          "title": "World News Today 2026-12-23 Morning Edition",
-          "url": "https://today.zhudong.net/en/2026-12-23.html"
+          "title": "World News Quick Take - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
         },
         {
-          "title": "10 Things Global News - 23rd December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-23rd-december"
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
         },
         {
-          "title": "World in pictures, December 23, 2026",
-          "url": "https://cedarnews.net/newstasks/1325151/world-pictures-december-23-2026"
+          "title": "Daily World Briefing, Dec. 24-Xinhua",
+          "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html"
         },
         {
-          "title": "News on 23 December 2026",
-          "url": "https://dailydigest.com/archive/2026/12/23"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=15"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=16"
-        },
-        {
-          "title": "top stories",
-          "url": "https://www.euronews.com/tag/top-stories?p=14"
+          "title": "World in 24 Hours: Russian Strikes Before Ukraine Truce, US and China Extend Trade Truce, Hezbollah Protests Shut Beirut",
+          "url": "https://globetv.app/news/world-news-24-hours-december-24-2026"
         }
       ]
     },
     {
-      "query": "Trump Eisenkot Mar-a-Lago meeting outcome Iran",
+      "query": "Ukraine Russia Christmas ceasefire takes effect December 24 2026 violations",
       "results": [
         {
-          "title": "New Israeli PM Eisenkot meets Trump at Mar-a-Lago with Iran on agenda",
-          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+          "title": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would ‘respond’ to violations - Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html"
         },
         {
-          "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
-          "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+          "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+          "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"
+        },
+        {
+          "title": "Russia registers 346 Christmas ceasefire breaches by Ukrainian army - Russian Politics & Diplomacy - TASS",
+          "url": "https://tass.com/politics/2240457"
+        },
+        {
+          "title": "Russia claims Ukraine violating current Christmas ceasefire",
+          "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire"
+        },
+        {
+          "title": "Ukraine has violated Christmas truce over 300 times",
+          "url": "https://rt-english.com/russia/650527-ukraine-violates-christmas-ceasefire/"
+        },
+        {
+          "title": "Add Tribune As Your Trusted Source",
+          "url": "https://www.tribuneindia.com/news/world/zelenskyy-condemns-russia-for-violating-easter-ceasefire-with-387-shellings/amp"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2023/01/06/russia-says-ukraine-shells-its-positions-during-moscows-unilateral-ceasefire/48833"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2023/01/07/what-ceasefire-shells-fly-at-ukraine-front-despite-putins-truce/48852"
+        },
+        {
+          "title": "russia ukraine ceasefire",
+          "url": "https://globalnews.ca/news/9394876/russia-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "query": "Iran US news December 24 2026",
+      "results": [
+        {
+          "title": "Iran News Today",
+          "url": "https://www.newsnow.com/us/World/Middle+East/Iran"
+        },
+        {
+          "title": "Iran War: Latest News, Live Coverage and Video",
+          "url": "https://www.nbcnews.com/world/iran-war"
+        },
+        {
+          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+        },
+        {
+          "title": "Are the US and Israel shifting strategy in the war on Iran?",
+          "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran"
+        },
+        {
+          "title": "Iran live updates: Trump says he's 'thinking' about resuming Iran war, report says - ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
         {
           "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
           "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
         },
         {
-          "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+          "title": "Home",
+          "url": "https://www.iranintl.com/en"
         },
         {
-          "title": "Eisenkot heads home after Trump talks focused on Iran - Israel & Jewish News - JNS",
-          "url": "https://www.jns.org/news/u-s-news/eisenkot-heads-home-after-trump-talks-focused-on-iran"
+          "title": "breaking united states bombs iran",
+          "url": "https://aaronparnas.substack.com/p/breaking-united-states-bombs-iran"
         },
         {
-          "title": "Why did Trump want Eisenkot at Mar-a-Lago before January?",
-          "url": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
-        },
-        {
-          "title": "Trump says Israel no longer needs US military aid",
-          "url": "https://www.israelhayom.com/2026/12/23/trump-eisenkot-meeting-israel-us-military-aid/"
-        },
-        {
-          "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier - The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
-        },
-        {
-          "title": "Timeline of the first Trump presidency (2020 Q1)",
-          "url": "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
+          "title": "latest news bulletin may 22nd morning",
+          "url": "https://www.euronews.com/video/2025/05/22/latest-news-bulletin-may-22nd-morning"
         }
       ]
     },
     {
-      "query": "Ukraine Russia December 23 2026 holiday ceasefire eve",
+      "query": "Pope Leo Christmas Eve 2026 Bethlehem",
       "results": [
         {
-          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+          "title": "Faithful return to Bethlehem and Pope Leo XIV celebrates his first Christmas Eve Mass at St. Peter’s - WSVN 7News",
+          "url": "https://wsvn.com/news/us-world/faithful-return-to-bethlehem-and-pope-leo-xiv-celebrates-his-first-christmas-eve-mass-at-st-peters/"
         },
         {
-          "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+          "title": "Full text: Pope Leo XIV's general audience given December 23, 2026 - The Catholic Telegraph",
+          "url": "https://thecatholictelegraph.com/full-text-pope-leo-xivs-general-audience-given-december-23-2026/"
         },
         {
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/"
+          "title": "EWTN Vatican on X: \"🎄 Christmas 2026 with Pope Leo XIV: The official schedule of celebrations is here! The Holy See has announced the liturgical celebrations Pope Leo XIV will preside over during the Christmas season, the second of his pontificate. From Christmas Eve Mass and the traditional Urb… /",
+          "url": "https://x.com/EWTNVatican/status/2125630140956680504"
         },
         {
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on - The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/14/russia-escalate-ukraine-war-nato-intelligence/88465128-f79f-11f1-bec4-04625276562d_story.html"
+          "title": "Following Pope Leo through Christmas 2026 - Where Peter Is",
+          "url": "https://wherepeteris.com/following-pope-leo-through-christmas-2026/"
         },
         {
-          "title": "Ukraine and Russia agree to pause fighting over Christmas and New Year",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights"
+          "title": "Pope Leo set to preside at liturgies throughout the Christmas season - Vatican News",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-s-set-to-preside-at-liturgies-throughout-christmas.html"
         },
         {
-          "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays - CBS News",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+          "title": "Pope Leo to celebrate Christmas Midnight Mass at St Peter's Basilica",
+          "url": "https://www.yahoo.com/news/world/articles/pope-leo-celebrate-christmas-midnight-070338490.html"
         },
         {
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
-          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+          "title": "Christmas Eve/Day 2026 The Prayers of the Faithful",
+          "url": "https://ronaldraab.com/2026/12/19/christmas-eve-day-2026-the-prayers-of-the-faithful/"
         },
         {
-          "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
-          "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+          "title": "Pope Leo XIV Christmas Mass 2026: Time, How to Watch, and the Urbi et Orbi Blessing",
+          "url": "https://guidecatholic.com/blog/pope-christmas-mass/"
         },
         {
-          "title": "2026 Russo-Ukrainian truce",
-          "url": "https://en.wikipedia.org/wiki/2026_Russo-Ukrainian_truce"
-        },
-        {
-          "title": "April 2026 Russo-Ukrainian truce",
-          "url": "https://en.wikipedia.org/wiki/April_2026_Russo-Ukrainian_truce"
+          "title": "Pope Leo XIV’s late December 2026, early January 2027 liturgical calendar",
+          "url": "https://ewtnvatican.com/articles/pope-leo-xivs-late-december-2026-early-january-2027-liturgical-calendar"
         }
       ]
     },
     {
-      "query": "Iran Kuwait US response CENTCOM December 22 2026",
+      "query": "US China extend tariff truce six months December 2026",
       "results": [
         {
-          "title": "U.S. intercepted Iran’s missiles targeting Kuwait bases: Centcom",
-          "url": "https://www.cnbc.com/2026/06/01/us-iran-war-missiles-kuwait.html"
+          "title": "US and China extend trade truce for further six months",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/"
         },
         {
-          "title": "Statement from CENTCOM on Recent Iranian Aggression > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases",
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4502431/statement-from-centcom-on-recent-iranian-aggression/"
+          "title": "US and China agree to extend their trade truce for 6 months - ABC News",
+          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
         },
         {
-          "title": "Centcom denies Iran's claim of US deaths in Kuwait",
-          "url": "https://thehill.com/policy/defense/5965563-centcom-dispels-alleged-iranian-propaganda-that-three-americans-killed-in-kuwait/"
+          "title": "US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
         },
         {
-          "title": "Iran claims attack on US base in Kuwait as Gulf tensions escalate again",
-          "url": "https://www.business-standard.com/amp/world-news/iran-claims-attack-on-us-base-in-kuwait-as-gulf-tensions-escalate-again-126122200075_1.html"
+          "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
         },
         {
-          "title": "Operation Project Freedom",
-          "url": "https://en.wikipedia.org/wiki/Operation_Project_Freedom"
+          "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
         },
         {
-          "title": "US defense official denies Iran's claims of strikes on bases in Kuwait and UAE",
-          "url": "https://cryptobriefing.com/us-denies-iran-strikes-kuwait-uae/"
+          "title": "Trump Administration Says the US and China Have Agreed to Extend Their Trade Truce for 6 Months",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
         },
         {
-          "title": "Rationale for the Gulf War",
-          "url": "https://en.wikipedia.org/wiki/Rationale_for_the_Gulf_War"
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
         },
         {
-          "title": "U.S. Hits Back At Iranian Claims After Tehran’s Drone Attack On U.S. Forces",
-          "url": "https://www.dailywire.com/news/u-s-hits-back-at-iranian-claims-after-tehrans-drone-attack-on-u-s-forces"
+          "title": "U.S. and China extend tariff truce deadline for another 3 months",
+          "url": "https://www.npr.org/2025/08/12/nx-s1-5500039/us-china-tariffs-trade-truce"
         },
         {
-          "title": "CENTCOM says it intercepted missiles targeting Kuwait and Bahrain in Gulf region",
-          "url": "https://sana.sy/en/international/2320953/"
-        },
-        {
-          "title": "US Warns Iran Hostilities Could 'Escalate Rapidly' After Iranian Missile Attacks on Kuwait and Bahrain",
-          "url": "https://unbiasedheadlines.com/article/us-warns-iran-hostilities-could-escalate-rapidly-after-iranian-missile-attacks"
+          "title": "August 12, 2025 9:43 AM",
+          "url": "https://www.newsonair.gov.in/us-china-agree-to-extend-trade-truce-until-november-10"
         }
       ]
     },
     {
-      "query": "Russia massive missile attack Ukraine before Christmas ceasefire December 23",
+      "query": "Qatar accuses Iran attack LNG carrier Gulf December 2026",
       "results": [
         {
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-          "url": "https://www.lbc.co.uk/article/russia-missile-attack-ukraine-christmas-ceasefire-5HjdpqJ_2/"
+          "title": "Qatar Blames Iran for Attack on LNG Tanker in Gulf",
+          "url": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/"
         },
         {
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-          "url": "https://www.yahoo.com/news/world/articles/russia-launches-heavy-missile-attack-090558152.html"
+          "title": "Qatar Accuses Iran of Hostile Act After Third LNG Carrier Hit This Month",
+          "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/"
         },
         {
-          "title": "Russia Pounds Kyiv With Ballistic Missiles Ahead of Christmas Truce",
-          "url": "https://kyivpost.com/post/93713"
+          "title": "Qatar accuses Iran of striking LNG tanker in Gulf",
+          "url": "https://news.az/news/qatar-accuses-iran-of-striking-lng-tanker-in-gulf"
         },
         {
-          "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
+          "title": "Qatari LNG tanker hit by projectile in Gulf as Doha accuses Iran of attack",
+          "url": "https://www.albawaba.com/news/qatari-lng-tanker-hit-projectile-gulf-1643012"
         },
         {
-          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-          "url": "https://www.local10.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+          "title": "Doha blames Tehran for attack on LNG tanker",
+          "url": "https://news.az/news/doha-blames-tehran-for-attack-on-lng-tanker"
         },
         {
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - SRN News",
-          "url": "https://srnnews.com/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/"
+          "title": "Qatar Blames Iran for Striking LNG Tanker Umm Slal in Hormuz Days After Doha Talks",
+          "url": "https://www.sofx.com/qatar-blames-iran-for-striking-lng-tanker-umm-slal-in-hormuz-days-after-doha-talks/"
         },
         {
-          "title": "Russia Launches Massive Christmas Day Strike on Ukraine 48656176",
-          "url": "https://ca.marketscreener.com/quote/currency/US-DOLLAR-RUSSIAN-ROUBLE--2370597/news/Russia-Launches-Massive-Christmas-Day-Strike-on-Ukraine-48656176/"
+          "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/23/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf"
         },
         {
-          "title": "Zelenskyy denounces Russia's Christmas Day missile and drone attack on Ukraine as \"inhumane\"",
-          "url": "https://cbsnews.com/amp/news/ukraine-russia-war-missile-attack-zelenskyy-inhumane-christmas-day-ukrainian-energy-sector"
+          "title": "Qatar Accuses Iran After LNG Carrier Struck in Hormuz",
+          "url": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm"
         },
         {
-          "title": "malaymail.com",
-          "url": "https://malaymail.com/news/world/2024/12/25/ukraine-braces-for-freezing-winter-as-russian-strikes-escalate-on-christmas-day-killing-one-and-damaging-power-grid/161069"
+          "title": "Qatar accuses Iran of attacking LNG carrier Al Shamal, calls it hostile act",
+          "url": "https://thursdaytimes.com/2026/12/24/news/international/qatar-accuses-iran-attack-lng-carrier-al-shamal/"
+        },
+        {
+          "title": "Qatar blames Iran for attack on LNG carrier Umm Slal · The Thursday Times",
+          "url": "https://thursdaytimes.com/2026/12/08/news/international/qatar-blames-iran-strike-lng-carrier-umm-slal-hostile-act/"
         }
       ]
     },
     {
-      "query": "Serbia explosives factory death toll 20 interior minister election Sunday",
+      "query": "UN General Assembly appoints Catherine Pollard caretaker secretary-general",
       "results": [
         {
-          "title": "Serbia factory blast death toll rises to 20: minister",
-          "url": "https://www.yahoo.com/news/world/articles/serbia-factory-blast-death-toll-142956566.html"
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
         },
         {
-          "title": "Death toll from Serbian explosives factory blasts climbs to 20, interior minister says - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/death-toll-serbian-explosives-factory-105945933.html"
+          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
         },
         {
-          "title": "Death toll from Serbia's explosives factory blasts climbs to 20 - ABC News",
-          "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800"
+          "title": "U.N. appoints senior insider Catherine Pollard as caretaker chief after deadlock",
+          "url": "https://nbcnews.com/world/latin-america/un-appoints-senior-insider-catherine-pollard-caretaker-chief-deadlock-rcna616274"
         },
         {
-          "title": "Serbia explosion death toll climbs to 20, as Russia continues to deny involvement - ABC News",
-          "url": "https://abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+          "title": "Catherine Pollard Sworn In as UN Caretaker Secretary-General",
+          "url": "https://www.garoweonline.com/en/news/world/international-relations/catherine-pollard-sworn-in-as-un-caretaker-secretary-general"
         },
         {
-          "title": "Serbia factory blast toll rises as Russia denies role",
-          "url": "https://www.nst.com.my/world/world/2026/12/1604406/serbia-factory-blast-toll-rises-russia-denies-role"
+          "title": "Catherine Pollard",
+          "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
         },
         {
-          "title": "Blasts at Serbian ammunition factory kill at least seven",
-          "url": "https://www.globalsecurity.org/military/library/news/2009/09/mil-090904-rianovosti05.htm"
+          "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "url": "https://www.wsls.com/news/world/2026/12/23/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general/"
         },
         {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://www.euronews.com/2021/11/23/at-least-two-workers-killed-in-explosions-at-serbian-munitions-factory"
+          "title": "UN General Assembly appoints Pollard as caretaker secretary-general - Chinadailyglobal.com",
+          "url": "https://global.chinadaily.com.cn/a/202612/24/WS6b2c5f38e4b03ebf851a414c.html"
         },
         {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/tag/munitions"
+          "title": "UN General Assembly appoints Pollard as caretaker secretary-general - People's Daily Online",
+          "url": "https://en.people.cn/n3/2026/1224/c90000-20532418.html"
         },
         {
-          "title": "Blast at explosives factory in Turkiye kills 12",
-          "url": "https://www.aljazeera.com/news/2024/12/24/blast-at-explosives-factory-in-turkiye-kills-12"
+          "title": "UN General Assembly appoints Pollard as caretaker secretary-general-Xinhua",
+          "url": "https://english.news.cn/20261224/a80ed781eb5a4e0dbce2dc0c1d9b3a5c/c.html"
         }
       ]
     },
     {
-      "query": "Wall Street falls chip curbs Nvidia consumer confidence December 22 2026",
+      "query": "Malaysia king orders resigned cabinet ministers remain December 2026",
       "results": [
         {
-          "title": "Stocks Hit by US Chip Curbs and Nvidia’s Downgrade: Markets Wrap - SWI swissinfo.ch",
-          "url": "https://www.swissinfo.ch/eng/stocks-hit-by-us-chip-curbs-and-nvidias-downgrade:-markets-wrap/92581178"
+          "title": "All 12 Umno ministers, deputies resign from Malaysian PM Anwar's govt",
+          "url": "https://thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt"
         },
         {
-          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+          "title": "King orders ministers to stay in government as UMNO's Johari agrees to remain in Cabinet",
+          "url": "https://news.theonlinecitizen.com/2026/12/24/king-orders-ministers-to-stay-in-government-as-umno-s-johari-agrees-to-remain-in-cabinet"
         },
         {
-          "title": "Wall Street Falls as Chip Export Curbs and Nvidia Downgrade Hit Tech Stocks",
-          "url": "https://bbrw.com/wall-street-falls-as-chip-export-curbs-and-nvidia-downgrade-hit-tech-stocks/"
+          "title": "Malaysia's king orders resigned coalition ministers to stay on - The Express Gazette",
+          "url": "https://www.express-gazette.com/world/malaysia-s-king-orders-resigned-coalition-ministers-to-stay-on-321173"
         },
         {
-          "title": "Dow Jones Holds Near 50,000 as Chip Sell-Off Hits Wall Street and Consumer Confidence Plunges to 92.2",
-          "url": "https://www.ibtimes.com.au/dow-near-50000-chip-selloff-consumer-confidence-1881583"
+          "title": "“Umno now part of Opposition bloc”",
+          "url": "https://worldofbuzz.com/umno-now-part-of-opposition-bloc-party-maintains-decision-to-leave-govt-as-12-cabinet-members-submit-resignation-letters/"
         },
         {
-          "title": "Global Markets Close 12/22/26: Chip Curbs Slam Nvidia, Oil Spikes",
-          "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+          "title": "Malaysia’s king orders resigned ministers to remain in office",
+          "url": "https://tob.news/malaysias-king-orders-resigned-ministers-to-remain-in-office/"
         },
         {
-          "title": "Chip Stocks Sink on Export Bill, Nvidia Credit Rating Cut",
-          "url": "https://www.hngn.com/articles/274213/20261222/chip-stocks-sink-export-bill-nvidia-credit-rating-cut.htm"
+          "title": "Malaysia’s king orders resigned ministers to stay on as UMNO rift deepens",
+          "url": "https://thursdaytimes.com/2026/12/24/news/international/malaysia-king-orders-resigned-ministers-to-stay-on-as-umno-rift-deepens/"
         },
         {
-          "title": "Stock market today: Nvidia, Tesla lead Nasdaq lower as bitcoin sinks, consumer confidence plummets",
-          "url": "https://finance.yahoo.com/news/live/stock-market-today-nasdaq-leads-stock-declines-as-bitcoin-sinks-consumer-confidence-plummets-151908240.html"
+          "title": "Malaysia's King Orders Resigning Ministers to Stay for Stability - News Usa Today",
+          "url": "https://news-usa.today/malaysias-king-orders-resigning-ministers-stay-stability/"
         },
         {
-          "title": "stock market today wall street falls as us consumers get more pessimistic about inflation tariffs",
-          "url": "https://www.barchart.com/story/news/31090636/stock-market-today-wall-street-falls-as-us-consumers-get-more-pessimistic-about-inflation-tariffs"
+          "title": "cabinet of malaysias pm muhyiddin yassin resigns says minister 298008",
+          "url": "https://www.tribuneindia.com/news/world/cabinet-of-malaysias-pm-muhyiddin-yassin-resigns-says-minister-298008"
         },
         {
-          "title": "Wall Street drops as Nvidia slumps on fresh US chip export curbs to China",
-          "url": "https://www.business-standard.com/amp/world-news/wall-street-drops-as-nvidia-slumps-on-fresh-us-chip-export-curbs-to-china-125041601258_1.html"
+          "title": "malaysia prime minister mohamad resigns amid upheaval",
+          "url": "https://www.pbs.org/newshour/world/malaysia-prime-minister-mohamad-resigns-amid-upheaval"
+        },
+        {
+          "title": "Malaysian PM resigns after failing to get majority support",
+          "url": "https://www.pressreader.com/india/business-standard/20210817/281835761772768"
         }
       ]
     },
     {
-      "query": "Nepalese UN peacekeepers killed Israeli artillery Syria December 2026",
+      "query": "Iran blames US drone strike Iraq killed Iranians December 2026",
       "results": [
         {
-          "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-          "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal"
+          "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/22/iran-blames-us-for-a-rare-drone-strike-in-iraq-killing-3-iranians-and-an-iraqi/"
         },
         {
-          "title": "Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal",
-          "url": "https://www.wsls.com/news/world/2026/12/23/bodies-of-4-nepalese-un-peacekeepers-killed-by-israeli-artillery-arrive-in-nepal/"
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
         },
         {
-          "title": "Israeli artillery hits a U.N. facility in Syria, killing 4 U.N. personnel",
-          "url": "https://www.nbcnews.com/world/syria/israeli-artillery-hits-un-facility-syria-killing-2-nepalese-peacekeepe-rcna615030"
+          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
         },
         {
-          "title": "Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal",
-          "url": "https://www.local10.com/news/world/2026/12/23/bodies-of-4-nepalese-un-peacekeepers-killed-by-israeli-artillery-arrive-in-nepal/"
+          "title": "Iran blames US for rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.scrippsnews.com/us-news/iran-war/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
         },
         {
-          "title": "Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal",
-          "url": "https://www.yahoo.com/news/world/articles/bodies-4-nepalese-un-peacekeepers-081120339.html"
-        },
-        {
-          "title": "Bodies of 4 Nepalese UN Peacekeepers Killed by Israeli Artillery Arrive in Nepal",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/bodies-of-4-nepalese-un-peacekeepers-killed-by-israeli-artillery-arrive-in-nepal"
-        },
-        {
-          "title": "Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal - Yahoo News Canada",
-          "url": "https://ca.news.yahoo.com/bodies-4-nepalese-un-peacekeepers-081154400.html"
-        },
-        {
-          "title": "January 2015 Shebaa Farms incident",
-          "url": "https://en.wikipedia.org/wiki/January_2015_Shebaa_Farms_incident"
-        },
-        {
-          "title": "Bodies Of Four Peacekeepers Israel Killed Arrive In Nepal: how 20 outlets framed it",
-          "url": "https://newscord.org/article/nepal-brings-home-bodies-of-four-peacekeepers-killed-by-israeli-strike--Story_20261223_BodiesofNepalipeaceka1cde1b2"
-        }
-      ]
-    },
-    {
-      "query": "Philippines Congress Sotto vice president Duterte expelled December 2026",
-      "results": [
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte - ABC News",
-          "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263"
-        },
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/"
-        },
-        {
-          "title": "Philippine Congress Swiftly Confirms Sotto as New Vice President After Expelling Duterte",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
-        },
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte - The Korea Times",
-          "url": "https://www.koreatimes.co.kr/world/20261223/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
-        },
-        {
-          "title": "Philippine Congress confirms Sotto as vice president after expelling Duterte - WHIO TV 7 and WHIO Radio",
-          "url": "https://www.whio.com/news/world/philippine-congress/NVUTDRC2YQ63FIFKBHSEGUOTOI/"
-        },
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte :: WRAL.com",
-          "url": "https://www.wral.com/news/ap/da28c-philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/"
-        },
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
-          "url": "https://thehill.com/homenews/ap/ap-international/ap-philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/"
-        },
-        {
-          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
-          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
-        },
-        {
-          "title": "Ex-comedian approved as vice president by Philippine Congress after Duterte ouster",
-          "url": "https://nbcnews.com/world/phillipines/philippines-ex-comedian-vice-president-congress-duterte-ouster-rcna616093"
-        },
-        {
-          "title": "17th Congress of the Philippines",
-          "url": "https://en.wikipedia.org/wiki/17th_Congress_of_the_Philippines"
-        }
-      ]
-    },
-    {
-      "query": "Japan freezes nuclear reactor restart reviews seismic data December 2026",
-      "results": [
-        {
-          "title": "Japan freezes nuclear reactor restart reviews over seismic data manipulation",
-          "url": "https://aa.com.tr/en/asia-pacific/japan-freezes-nuclear-reactor-restart-reviews-over-seismic-data-manipulation/4167966"
-        },
-        {
-          "title": "Japan suspends safety reviews for Hamaoka nuclear plant reactor restarts over seismic data manipulation",
-          "url": "https://tafs.uz/en/2026/12/23/japan-suspends-safety-reviews-for-hamaoka-nuclear-plant-reactor-restarts-over-seismic-data-manipulation"
-        },
-        {
-          "title": "TRT World - Japan suspends nuclear reactor restart reviews over seismic data manipulation",
-          "url": "https://www.trtworld.com/article/44dce4d2cb68"
-        },
-        {
-          "title": "Kashiwazaki-Kariwa Nuclear Power Plant",
-          "url": "https://en.wikipedia.org/wiki/Kashiwazaki-Kariwa_Nuclear_Power_Plant"
-        },
-        {
-          "title": "Japan freezes Hamaoka reactor restart reviews after seismic data manipulation · Matrix News",
-          "url": "https://web.matrixnews.in/news/xhdzcx4dgxjhm/japan-freezes-hamaoka-reactor-reviews-for-additional-inspections"
-        },
-        {
-          "title": "Japan Nuclear Regulator Plans Years of Hamaoka Inspections After Seismic Data Misconduct",
-          "url": "https://asiadaily.org/news/22533/"
-        },
-        {
-          "title": "Japan's nuclear watchdog halts safety reviews for Hamaoka reactors amid seismic data probe — Briev",
-          "url": "https://briev.ai/story/japan-s-nuclear-watchdog-halts-safety-reviews-for-hamaoka-40a830a1"
-        },
-        {
-          "title": "Japan suspends Hamaoka reactor reviews over data manipulation",
-          "url": "https://ua.news/en/dovkolo-svitu/iaponiia-prizupinila-perevirki-reaktoriv-cherez-manipuliatsiyi-danimi-anadolu-agency"
-        },
-        {
-          "title": "Japan freezes nuclear reactor restart reviews over seismic data manipulation",
-          "url": "https://www.usmuslims.com/japan-freezes-nuclear-reactor-restart-reviews-over-seismic-data-manipulation-388867h.htm"
-        }
-      ]
-    },
-    {
-      "query": "Beirut protests Hezbollah government December 22 2026",
-      "results": [
-        {
-          "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut - France 24",
-          "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+          "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/22/iran-iraq-us-drone-strike-hezbollah-militia/c322dd50-fdeb-11f1-80de-af242cb53285_story.html"
         },
         {
           "title": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon-3017490"
+          "url": "https://www.arabnews.com/middle-east/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi-3017316"
         },
         {
-          "title": "Hezbollah Steps up Anti-Government Protests in Lebanon",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/hezbollah-steps-up-anti-government-protests-in-lebanon"
+          "title": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi - WBBH",
+          "url": "https://www.gulfcoastnewsnow.com/article/iran-blames-us-iraq-drone-strike/74768384"
         },
         {
-          "title": "Hezbollah blocks roads across Beirut in widest anti-government protest yet",
-          "url": "http://www.jpost.com/middle-east/article-919089"
+          "title": "Iraq blames US-led coalition for deadly drone strike in Baghdad",
+          "url": "https://www.aljazeera.com/news/2024/1/4/iraq-blames-us-led-coalition-for-baghdad-deadly-drone-strike"
         },
         {
-          "title": "Bangkok Post - Hezbollah supporters block Beirut roads as protests expand",
-          "url": "https://bangkokpost.com/world/3377856/hezbollah-supporters-block-beirut-roads-as-protests-expand"
+          "title": "US denies killing Iranians in drone strikes in Iraq",
+          "url": "https://www.aljazeera.com/amp/news/2015/3/30/us-denies-killing-iranians-in-drone-strikes-in-iraq"
         },
         {
-          "title": "Hezbollah supporters block Beirut roads as protests expand",
-          "url": "https://www.france24.com/en/live-news/20261223-hezbollah-supporters-block-beirut-roads-as-protests-expand"
+          "title": "Iran says US drone kills 2 advisers in Iraq",
+          "url": "https://gulfnews.com/world/mena/iran-says-us-drone-kills-2-advisers-in-iraq-1.1482469"
+        }
+      ]
+    },
+    {
+      "query": "Bethlehem Christmas 2026 Pizzaballa celebrations West Bank",
+      "results": [
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.yahoo.com/news/world/articles/thousands-gather-christmas-bethlehem-cautious-102423002.html"
         },
         {
-          "title": "Hezbollah supporters block Beirut roads as protests expand - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
-          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-beirut-roads-protests-expand"
+          "title": "Thousands Gather for Christmas in Bethlehem With Cautious Hope",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope"
         },
         {
-          "title": "Lebanon: Hezbollah supporters block roads, light fires - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/lebanon-hezbollah-supporters-block-roads-100200269.html"
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.cbs17.com/news/ap-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
         },
         {
-          "title": "Hezbollah steps up anti-government protests in Lebanon - Regional Media News",
-          "url": "https://www.regionalmedianews.com/world/hezbollah-steps-up-anti-government-protests-in-lebanon/"
+          "title": "Crowds celebrate Christmas Eve in Bethlehem with cautious hope - WHIO TV 7 and WHIO Radio",
+          "url": "https://www.whio.com/news/world/thousands-gather/7LUZILXLME2HBKXZY7S2ZTVTDM/"
+        },
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.greenwichtime.com/news/world/article/thousands-gather-for-christmas-in-bethlehem-with-22596365.php"
+        },
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope - Seymour Tribune",
+          "url": "https://tribtown.com/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
+        },
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.click2houston.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
+        },
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.wsls.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
+        },
+        {
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.audacy.com/knss/news/world/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a"
+        },
+        {
+          "title": "Crowds celebrate Christmas Eve in Bethlehem with cautious hope - KIRO 7 News Seattle",
+          "url": "https://www.kiro7.com/news/world/thousands-gather/7LUZILXLME2HBKXZY7S2ZTVTDM/"
+        }
+      ]
+    },
+    {
+      "query": "Trump sign AI chip export control bill decision December 23 2026",
+      "results": [
+        {
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "title": "Trump says ‘We’ll see’ on AI chip export control bill",
+          "url": "https://www.staradvertiser.com/2026/12/23/breaking-news/trump-says-well-see-on-ai-chip-export-control-bill/"
+        },
+        {
+          "title": "Trump won't commit to signing AI chip export controls bill",
+          "url": "https://qz.com/trump-ai-chip-export-bill-signing-122326"
+        },
+        {
+          "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+        },
+        {
+          "title": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do.",
+          "url": "https://www.kharon.com/brief/chip-export-controls-congress-trump-china"
+        },
+        {
+          "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously - ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "title": "amo meeks challenge trump secretary lutnick plan to sell advanced ai chips to china",
+          "url": "https://amo.house.gov/press-release/amo-meeks-challenge-trump-secretary-lutnick-plan-to-sell-advanced-ai-chips-to-china"
+        },
+        {
+          "title": "Trump administration rescinds Biden AI chip export rule",
+          "url": "https://www.yahoo.com/news/trump-administration-rescinds-biden-ai-193352703.html"
+        },
+        {
+          "title": "house foreign affairs ranking member meeks criticizes trumps decision allow",
+          "url": "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-criticizes-trumps-decision-allow"
+        }
+      ]
+    },
+    {
+      "query": "Lebanon Hezbollah protests December 24 2026",
+      "results": [
+        {
+          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news - The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html"
+        },
+        {
+          "title": "Hezbollah steps up anti-government protests in Lebanon - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-steps-anti-government-protests-lebanon"
+        },
+        {
+          "title": "Lebanon’s army reopens Beirut’s roads after Hezbollah protests continue",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+        },
+        {
+          "title": "Hezbollah steps up anti-government protests in Lebanon",
+          "url": "https://ground.news/article/hezbollah-steps-up-anti-government-protests-in-lebanon_6c739b"
+        },
+        {
+          "title": "Hezbollah supporters block roads across Lebanon as protests enter 23rd day",
+          "url": "https://www.middleeastmonitor.com/20261223-hezbollah-supporters-block-roads-across-lebanon-as-protests-enter-23rd-day/"
         },
         {
           "title": "www.npr.org",
           "url": "https://www.npr.org/transcripts/6565630"
+        },
+        {
+          "title": "hezbollah protests target lebanons government",
+          "url": "https://www.npr.org/2006/12/01/6565630/hezbollah-protests-target-lebanons-government"
+        },
+        {
+          "title": "www.npr.org",
+          "url": "https://www.npr.org/transcripts/6952542"
+        },
+        {
+          "title": "Lebanon protests turn violent",
+          "url": "https://www.aljazeera.com/news/2011/1/25/lebanon-protests-turn-violent"
         }
       ]
     },
     {
-      "query": "Ukraine first domestic ballistic missile IMF $1.6 billion December 2026",
+      "query": "Sheikh Hasina return Bangladesh December 24 2026 security",
       "results": [
         {
-          "title": "Ukraine-Russia war latest: Kyiv launches attack with first locally-made ballistic missile ahead of Christmas ceasefire - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-041457436.html"
+          "title": "Bangladesh Suspends Indian Cargo Trains Ahead of Hasina’s Return",
+          "url": "https://www.thequint.com/news/breaking-news/bangladesh-halts-indian-cargo-trains-hasina-return"
         },
         {
-          "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy By Reuters",
-          "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875"
-        },
-        {
-          "title": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-gains-1-6-billion-deal-with-imf-as-war-spending-mounts"
-        },
-        {
-          "title": "Ukraine-Russia war latest: Kyiv launches first attack with homemade ballistic missile ahead of Christmas ceasefire - Newswav",
-          "url": "https://newswav.com/article/ukraine-russia-war-latest-kyiv-launches-first-attack-with-homemade-ballisti-A2612_4pY5nj"
-        },
-        {
-          "title": "Ukraine-Russia war latest: Kyiv launches attack with first locally-made ballistic missile ahead of Christmas ceasefire - Newswav",
-          "url": "https://newswav.com/article/ukraine-russia-war-latest-kyiv-launches-attack-with-first-locally-made-ball-A2612_qWpXxk"
-        },
-        {
-          "title": "IMF Clears $1.6 Billion for Ukraine, Greenlighting Second, Third Reviews",
-          "url": "https://www.kyivpost.com/post/93732"
-        },
-        {
-          "title": "Ukraine Claims First Successful Strike Using Domestically Produced Ballistic Missile - The Daily Spokesman",
-          "url": "https://dailyspokesman.net/2026/12/23/ukraine-claims-first-successful-strike-using-domestically-produced-ballistic-missile/"
-        },
-        {
-          "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
-          "url": "https://en.apa.az/finance/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-543860"
-        },
-        {
-          "title": "Ukraine: Kyiv launches first successful attack",
-          "url": "https://sureno.ai/news/2026-12-23/ukraine-russia-war-latest-kyiv-launches-first-attack-with-homemade-ballistic"
-        },
-        {
-          "title": "Zelenskyy Announces First Successful Strike With Ukrainian-Made Ballistic Missile - Memesita",
-          "url": "https://www.memesita.com/zelenskyy-announces-first-successful-strike-ukrainian-made-ballistic-missile/"
-        }
-      ]
-    },
-    {
-      "query": "Gaza Israeli strikes kill December 23 2026",
-      "results": [
-        {
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-          "url": "https://www.ksat.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
-        },
-        {
-          "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
-          "url": "https://www.rutlandherald.com/news/business/israeli-strikes-kill-8-in-gaza-as-army-reinforces-troops-in-west-bank-and-other/article_c5e90139-64f3-5ecc-85e8-e31809785fe7.html"
-        },
-        {
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-          "url": "https://wtop.com/national/2026/12/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
-        },
-        {
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news :: WRAL.com",
-          "url": "https://www.wral.com/news/ap/bec38-protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
-        },
-        {
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-          "url": "http://www.bozemandailychronicle.com/wire/business/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/article_c4bc572f-5675-5d45-888a-e7eaf66e2cda.html"
-        },
-        {
-          "title": "Israeli strikes kill three Palestinians in central Gaza",
-          "url": "https://www.siasat.com/israeli-strikes-kill-three-palestinians-in-central-gaza-3606673/"
-        },
-        {
-          "title": "Israeli Strikes Kill Four in Gaza as Ceasefire Holds; Hamas Rejects Disarmament Demand - World Today News",
-          "url": "https://world-today-news.com/israeli-strikes-kill-four-gaza-ceasefire-holds-hamas-rejects"
-        },
-        {
-          "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-          "url": "https://www.theheraldreview.com/business/article/protests-in-beirut-intensify-and-israeli-strikes-22594794.php"
-        },
-        {
-          "title": "israeli strikes across gaza kill 13 people",
-          "url": "https://www.newsonair.gov.in/israeli-strikes-across-gaza-kill-13-people"
-        }
-      ]
-    },
-    {
-      "query": "SpaceX Starship both stages recovered first full recovery December 2026",
-      "results": [
-        {
-          "title": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery - SpaceNews",
-          "url": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/"
-        },
-        {
-          "title": "SpaceX catches both Starship stages in historic rocket recovery",
-          "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery"
-        },
-        {
-          "title": "SpaceX Achieves First Full Orbital Rocket Catch on Starship Flight 16",
-          "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/"
-        },
-        {
-          "title": "SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket",
-          "url": "https://finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html"
-        },
-        {
-          "title": "SpaceX's Starship lands in Texas, completing 1st full recovery of orbital rocket - Nikkei Asia",
-          "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-s-starship-lands-in-texas-completing-1st-full-recovery-of-orbital-rocket"
-        },
-        {
-          "title": "SpaceX catches both stages of Starship rocket in South Texas",
-          "url": "https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas"
-        },
-        {
-          "title": "During Starship Test: Both Rocket Stages Recovered for the First Time",
-          "url": "https://www.bluewin.ch/en/news/during-starship-test-both-rocket-stages-recovered-for-the-first-time-li.3726093"
-        },
-        {
-          "title": "SpaceX achieves first full Starship system recovery in one flight - CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-23/SpaceX-achieves-first-full-Starship-system-recovery-in-one-flight-1T6wAz4Jk9a/p.html"
-        },
-        {
-          "title": "SpaceX reusable launch system development program",
-          "url": "https://en.wikipedia.org/wiki/SpaceX_reusable_launch_system_development_program"
-        }
-      ]
-    },
-    {
-      "query": "oil prices Brent December 23 2026",
-      "results": [
-        {
-          "title": "Crude Oil Prices Today: Brent Falls to $93.3 a Barrel",
-          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
-        },
-        {
-          "title": "Gasoline and oil prices today, December 23rd: Sharp increase",
-          "url": "https://news.laodong.vn/kinh-doanh/gia-xang-dau-hom-nay-2312-tang-manh-1821458.ldo"
-        },
-        {
-          "title": "Brent Crude Oil Price Today (December 23): Brent Falls Below $94, WTI Holds Above $84 As Iran Attacks Raise Supply Fears; Check Latest Brent Crude & WTI Oil Rates Today",
-          "url": "https://sundayguardianlive.com/trending/brent-crude-oil-price-today-december-23-brent-falls-below-94-wti-holds-above-84-as-iran-attacks-raise-supply-fears-check-latest-brent-crude-wti-oil-rates-today-339897/"
-        },
-        {
-          "title": "2023%E2%80%932025 world oil market chronology",
-          "url": "https://en.wikipedia.org/wiki/2023%E2%80%932025_world_oil_market_chronology"
-        },
-        {
-          "title": "2026%E2%80%932028 world oil market chronology",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%932028_world_oil_market_chronology"
-        },
-        {
-          "title": "Economic impact of the 2026 Iran war",
-          "url": "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war"
-        },
-        {
-          "title": "Oil Update 23 December: Brent Crude Futures Fall 2.7% in European Morning Trade",
-          "url": "https://edgeconsultancykw.com/oil-update-23-december-2026/"
-        },
-        {
-          "title": "Crude Oil (Brent) Today",
-          "url": "https://www.dealplexus.com/markets/crude-oil-price-today"
-        },
-        {
-          "title": "Global oil prices as of December 23 » News of Kyrgyzstan, Bishkek and Osh - latest events today",
-          "url": "https://open.kg/en/news/in-the-world/149645-mirovye-ceny-na-neft-na-23-dekabrja.html"
-        }
-      ]
-    },
-    {
-      "query": "Bangladesh Hasina return news December 23 2026",
-      "results": [
-        {
-          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
-          "url": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122201037_1.html"
-        },
-        {
-          "title": "Sheikh Hasina says return to Bangladesh could be delayed",
-          "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed"
-        },
-        {
-          "title": "Particle: Hasina Sets Dec. 25–27 Return Window as Bangladesh Tightens Security",
-          "url": "https://particle.news/story/hasina-sets-dec-2527-return-window-as-bangladesh-tightens-security"
-        },
-        {
-          "title": "Bangladesh Rules Out Sheikh Hasina’s Voluntary Return, Warns Convicted Awami League Leaders Of Arrest Upon Entry",
-          "url": "https://www.thedailyjagran.com/world/news/bangladesh-rules-out-sheikh-hasinas-voluntary-return-warns-convicted-awami-league-leaders-of-arrest-upon-entry-10341025"
-        },
-        {
-          "title": "Hasina announces possible return date as Bangladesh simmers — RT World News",
+          "title": "Sheikh Hasina sets Dec. 25–27 window to return to Bangladesh amid deadly violence",
           "url": "https://rt-english.com/news/650418-bangladesh-security-hasina-return/"
+        },
+        {
+          "title": "warrant issued for bangladesh ex pm",
+          "url": "https://www.aljazeera.com/amp/news/2007/4/22/warrant-issued-for-bangladesh-ex-pm"
         },
         {
           "title": "Hasina returns to Bangladesh",
           "url": "https://www.aljazeera.com/news/2007/5/7/hasina-returns-to-bangladesh"
         },
         {
-          "title": "Bangladesh leader vows to return",
-          "url": "https://www.aljazeera.com/news/2007/4/21/bangladesh-leader-vows-to-return"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2025/05/06/thousands-greet-bangladesh-ex-pm-zia-as-she-returns-home-amid-political-resurgence/175785"
-        },
-        {
           "title": "hasina vows to return blames yunus for terrorism and lawlessness in bangladesh",
           "url": "https://www.tribuneindia.com/news/world/hasina-vows-to-return-blames-yunus-for-terrorism-and-lawlessness-in-bangladesh"
         },
         {
+          "title": "Add Tribune As Your Trusted Source",
+          "url": "https://www.tribuneindia.com/news/world/hasina-vows-to-return-blames-yunus-for-terrorism-and-lawlessness-in-bangladesh/amp"
+        },
+        {
+          "title": "Ex-PM back in Bangladesh for polls",
+          "url": "https://www.aljazeera.com/news/2008/11/6/ex-pm-back-in-bangladesh-for-polls"
+        },
+        {
           "title": "hasina vows to return to bangladesh promises justice",
           "url": "https://www.tribuneindia.com/news/india/hasina-vows-to-return-to-bangladesh-promises-justice"
+        },
+        {
+          "title": "Bangladesh ex-PM barred from flight",
+          "url": "https://www.aljazeera.com/news/2007/4/23/bangladesh-ex-pm-barred-from-flight"
+        },
+        {
+          "title": "www.tribuneindia.com",
+          "url": "https://www.tribuneindia.com/news/world/sheikh-hasina-vows-return-to-bangladesh-promises-justice/amp"
+        }
+      ]
+    },
+    {
+      "query": "oil prices Brent December 24 2026 Christmas Eve",
+      "results": [
+        {
+          "title": "Brent Surges to $94 in Pre-Christmas Rally",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+        },
+        {
+          "title": "AI Trade Continues Recovery on Christmas Eve; Nasdaq 100 Futures Edge Higher, Anthropic Surges in Pre-Market Trading, Do…",
+          "url": "https://longbridge.com/en/news/309675556"
+        },
+        {
+          "title": "Brent crude near $90, WTI around $81: Will oil prices fall further as US stocks rise?",
+          "url": "https://www.zeebiz.com/markets/commodities/news-brent-crude-near-90-wti-around-81-will-oil-prices-fall-further-as-us-stocks-rise-407606"
+        },
+        {
+          "title": "Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices",
+          "url": "https://www.bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices"
+        },
+        {
+          "title": "Current price of oil as of Dec. 23, 2026",
+          "url": "https://www.inkl.com/news/current-price-of-oil-as-of-dec-23-2026"
+        },
+        {
+          "title": "Oil price today: Trump's Iran remarks pushes brent towards $90",
+          "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+        },
+        {
+          "title": "Oil Prices Today: Brent Slides to $90 After Trump Rules Out Iran Strike",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-90-trump-rules-out-iran-strike/"
+        },
+        {
+          "title": "oil prices edge higher amid positive market outlook ahead of christmas",
+          "url": "https://www.newsonair.gov.in/oil-prices-edge-higher-amid-positive-market-outlook-ahead-of-christmas"
+        },
+        {
+          "title": "December 24, 2024 5:45 PM December 24, 2024 5:45 PM",
+          "url": "https://www.newsonair.gov.in/author/site_admin/page/2215"
+        }
+      ]
+    },
+    {
+      "query": "Nepal declares dead missing floods China border December 2026",
+      "results": [
+        {
+          "title": "Death toll from Nepal flood disaster rises to 4,568",
+          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568"
+        },
+        {
+          "title": "Death toll from Nepal flood disaster rises to 4,568 - Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/death-toll-nepal-flood-disaster-085740628.html"
+        },
+        {
+          "title": "2026 Nepal–Tibet floods",
+          "url": "https://en.wikipedia.org/wiki/2026_Nepal_floods"
+        },
+        {
+          "title": "Glacial collapse floods kill 4,568 in Nepal near China border",
+          "url": "https://www.newsbytesapp.com/news/world/glacial-collapse-floods-kill-4568-in-nepal-near-china-border/tldr"
+        },
+        {
+          "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+          "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink"
+        },
+        {
+          "title": "Nepal Declares Hundreds Missing After Flood Dead, Raising Toll To 4,568: 7 outlets compared",
+          "url": "https://newscord.org/article/nepal-declares-hundreds-missing-after-flood-dead-raising-toll-to-4568--Story_20261224_Nepalflooddeathtollr016bb0c9"
+        },
+        {
+          "title": "world%2F9 killed 20 missing after floods on nepal china border 3622417",
+          "url": "https://www.deccanherald.com/amp/story/world%2F9-killed-20-missing-after-floods-on-nepal-china-border-3622417"
+        },
+        {
+          "title": "Add Tribune As Your Trusted Source",
+          "url": "https://www.tribuneindia.com/news/world/flash-flood-devastates-nepal-china-border-nine-dead19-missing-as-rescue-ops-continue/amp"
+        },
+        {
+          "title": "12 nepalis 6 chinese reported missing in flood along nepal china border",
+          "url": "https://www.tribuneindia.com/news/world/12-nepalis-6-chinese-reported-missing-in-flood-along-nepal-china-border"
+        }
+      ]
+    },
+    {
+      "query": "Serbia presidential election December 27 2026 candidates polls",
+      "results": [
+        {
+          "title": "2026 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+        },
+        {
+          "title": "1990 Serbian general election",
+          "url": "https://en.wikipedia.org/wiki/1990_Serbian_general_election"
+        },
+        {
+          "title": "2003 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2003_Serbian_presidential_election"
+        },
+        {
+          "title": "Serbia Presidential Election 2026: Candidates and Expectations",
+          "url": "https://www.actionnetwork.com/politics/serbia-presidential-election-2026-radomir-saicic"
+        },
+        {
+          "title": "Serbia Presidential Election First Round: 1st Place - Decrypt",
+          "url": "https://decrypt.co/predict/serbia-presidential-election-first-round-1st-place--pw2ez"
+        },
+        {
+          "title": "Serbia",
+          "url": "https://thewesternbalkans.com/serbia-presidential-candidates/"
+        },
+        {
+          "title": "Serbia presidential election 27 Dec 2026: candidates",
+          "url": "https://izbori26.rs/predsednicki/en/"
+        },
+        {
+          "title": "Serbia presidential election 2026: candidates and polls",
+          "url": "https://sondagio.com/en/serbia-presidential-election-2026/"
+        },
+        {
+          "title": "Serbia Presidential Election Simulator",
+          "url": "https://globalelectionsimulator.com/serbia-president/"
+        },
+        {
+          "title": "Serbia Elections Predictions & Real-Time Odds",
+          "url": "https://polymarket.com/predictions/serbia-elections"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-23",
-    "generated_at": "2026-12-23T11:24:15.106Z",
+    "id": "2026-12-24",
+    "generated_at": "2026-12-24T11:24:06.201Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 151,
+    "results_count": 149,
     "cited_count": 38
   }
 }
