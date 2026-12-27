@@ -1,380 +1,367 @@
 {
-  "date": "Saturday, December 26, 2026",
-  "edition": "TRUCE OVER, MISSILES BACK",
+  "date": "Sunday, December 27, 2026",
+  "edition": "COMMANDER DOWN",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
-      "label": "Ukraine",
-      "body": "NPR and RTÉ report Russian missiles hit Kyiv about an hour after the Christmas truce expired, killing at least one and injuring 13; the Kremlin said it had no 'concrete proposals' to extend the pause. [[TAG:danger:Truce over]]"
+      "label": "Lebanon",
+      "body": "RTÉ and Ynet report Hezbollah confirmed its military chief was killed in an Israeli strike south of Beirut, the closest to the capital since June's ceasefire. Reuters reports a wave of Israeli strikes on the Bekaa followed. [[TAG:danger:Major escalation]]"
     },
     {
       "label": "Cuba",
-      "body": "Al Jazeera and The Hill report a US Navy warship, verified by Reuters as the USS Hershel 'Woody' Williams, was filmed about 12 km off Cuba's coast as Trump weighs military action. [[TAG:danger:Pressure mounts]]"
-    },
-    {
-      "label": "Finland",
-      "body": "France 24 and the Kyiv Independent report Finland summoned Russia's ambassador after jets downed what President Stubb called a 'highly likely' Kh-101 cruise missile. [[TAG:warning:NATO airspace]]"
-    },
-    {
-      "label": "Africa",
-      "body": "Al Jazeera and CBC report Boko Haram killed 56 Chadian soldiers near Lake Chad, while US News reports Congo's Ebola death toll has passed 7,000. [[TAG:danger:Twin crises]]"
+      "body": "The Defense Post, citing AFP, reports at least 22 US refuelling tankers moved to Florida in a day as Trump weighs Cuba action; ABC News reports the Pentagon calls nearby naval activity 'training'. [[TAG:danger:Buildup]]"
     },
     {
       "label": "Serbia",
-      "body": "France 24 and AP report Serbians vote Sunday in a presidential election overshadowed by the Dec 12 blast; Radomir Saičić is the favourite. [[TAG:info:Votes Sunday]]"
+      "body": "The Boston Globe and Al Jazeera report Serbians are voting for president today, with student-backed Radomir Saičić favoured and Vučić's party boycotting. Results are due tonight. [[TAG:info:Polls close 8pm]]"
+    },
+    {
+      "label": "Israel",
+      "body": "Haaretz and PBS report PM Gadi Eisenkot vowed a crackdown after a Netanyahu-called Tel Aviv rally turned violent; injury counts differ. [[TAG:warning:Street unrest]]"
+    },
+    {
+      "label": "Sudan",
+      "body": "Sudan Tribune and Al Arabiya report the US demanded an 'immediate end' to fighting after RSF attacks Sudan says came from Ethiopia, which denies it. The UN Security Council meets Monday. [[TAG:warning:Regional spillover]]"
     }
   ],
   "sections": [
     {
-      "title": "Ukraine: Back to War",
-      "icon": "🛡️",
-      "summary": "Kyiv hit an hour after truce ends; Kremlin spurns extension; rival violation counts diverge wildly",
+      "title": "Lebanon: Israel Kills Hezbollah's Military Chief",
+      "icon": "🕊️",
+      "summary": "Strike near Beirut kills Hezbollah commander; Bekaa pounded; Aoun calls it dangerous escalation",
       "paragraphs": [
         {
           "heading": "The Strike",
-          "body": "NPR and RTÉ report Russian ballistic missiles hit Kyiv about an hour after the 48-hour truce expired, killing at least one person; Ukraine's emergency services said 13 were hospitalised. Mayor Vitali Klitschko said water supply was cut in large parts of the city. Yahoo News reports power cuts across Ukraine as strikes resumed. [[TAG:danger:Kyiv hit]]"
+          "body": "RTÉ and Ynet report Hezbollah confirmed its military chief, whom it named Muhammad Ali Sharaf ('Hajj Abu Issa'), was killed in a strike on an apartment in Dohat al-Hoss, just south of Beirut. Israel identified the target as chief of staff Bilal Abu Issa; outlets differ on the name. The Times of Israel calls it the first Beirut-area strike since the June ceasefire, and reports Israel had already killed his two predecessors. [[TAG:danger:Beirut red line crossed]]"
         },
         {
-          "heading": "No Extension",
-          "body": "France 24 reports the Kremlin said Putin had received no 'concrete proposals' to extend the pause, which Kyiv had sought through Jan 8. Violation claims vary wildly: France 24 cites Russia alleging more than 3,000 Ukrainian breaches, while other reports cite figures of about 5,900 claimed by Moscow and 7,400 by Kyiv. Ukraine says Russian strikes killed two in Donetsk during the pause. None of these counts is verified. [[TAG:warning:Counts conflict]]"
-        },
-        {
-          "heading": "Next Pauses",
-          "body": "Arab News reports two more 48-hour truces remain scheduled: Dec 31–Jan 2 and Jan 6–8 for Orthodox Christmas. [[TAG:info:Dec 31 next]]"
+          "heading": "The Bekaa",
+          "body": "Reuters, via Investing.com, reports Israel followed with more than 17 airstrikes on the Shaara Heights near Nabi Chit in the Bekaa. Daily Sabah reports President Joseph Aoun called the strikes a dangerous escalation and a breach of sovereignty, while saying Lebanon would pursue diplomacy. Khaleej Times reports a Hezbollah sit-in had earlier forced Beirut airport to cancel more than 30 flights. No Hezbollah military response had been reported. [[TAG:warning:Retaliation watch]]"
         }
       ],
-      "sources": "NPR, RTÉ, France 24, Yahoo News, Arab News",
+      "sources": "RTÉ, Ynet, Times of Israel, Khaleej Times, Investing.com/Reuters, Daily Sabah",
       "citations": [
-        {
-          "outlet": "NPR",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-        },
         {
           "outlet": "RTÉ",
-          "title": "Missiles strike Kyiv an hour after truce ends - mayor",
-          "url": "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/"
+          "title": "Senior Hezbollah commander killed in Israeli strike",
+          "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/"
         },
         {
-          "outlet": "France 24",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "url": "https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations"
+          "outlet": "Ynet",
+          "title": "Hezbollah confirms military chief killed in Israeli strike south of Beirut",
+          "url": "https://www.ynetnews.com/article/rkrwvz0z7x"
         },
         {
-          "outlet": "Yahoo News",
-          "title": "Power cuts in Ukraine as Russia resumes strikes after Christmas truce",
-          "url": "https://www.yahoo.com/news/world/articles/power-cuts-ukraine-russia-resumes-091828823.html"
+          "outlet": "Times of Israel",
+          "title": "IDF kills Hezbollah's latest military chief in first Beirut-area strike since June",
+          "url": "https://timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed"
         },
         {
-          "outlet": "Arab News",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "url": "https://www.arabnews.com/world/russian-missiles-target-kyiv-after-christmas-truce-ends-3017820"
+          "outlet": "Khaleej Times",
+          "title": "Israeli military kills Hezbollah's senior commander",
+          "url": "https://www.khaleejtimes.com/world/mena/israeli-military-kills-hezbollah-senior-commander-abu-issa"
+        },
+        {
+          "outlet": "Investing.com/Reuters",
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+          "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
+        },
+        {
+          "outlet": "Daily Sabah",
+          "title": "Israel strikes Bekaa Valley day after killing Hezbollah commander",
+          "url": "https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander"
         }
       ]
     },
     {
-      "title": "Americas: A Warship Off Cuba",
+      "title": "Israel and Gaza: Riots at Home, Deaths in Gaza",
+      "icon": "⚖️",
+      "summary": "Eisenkot vows crackdown after pro-Netanyahu riot; Gaza strikes kill 9–11 as ceasefire frays",
+      "paragraphs": [
+        {
+          "heading": "Tel Aviv",
+          "body": "Haaretz reports Prime Minister Gadi Eisenkot said police would take a hard line against rioters and inciters after a Saturday rally called by Netanyahu turned violent, and reports 73 hospitalised. PBS, carrying AP, reports more than five dozen police and protesters were injured, and that Netanyahu falsely accused Eisenkot of aligning with 'terror supporters'. The Times of Israel reports Eisenkot promised a 'comprehensive response'. [[TAG:warning:Counts differ]]"
+        },
+        {
+          "heading": "Gaza",
+          "body": "Dawn, carrying Reuters, reports Israeli strikes killed nine on Saturday, including a child; Philstar reports 11, including a senior Hamas military official, and the Manila Bulletin, carrying AP, at least 10. AP counts at least 87 killed since Eisenkot took office on Dec 10. Gaza's Health Ministry says 1,833 have been killed since the ceasefire. [[TAG:danger:Ceasefire fraying]]"
+        }
+      ],
+      "sources": "Haaretz, PBS, Times of Israel, Dawn/Reuters, Philstar, Manila Bulletin/AP",
+      "citations": [
+        {
+          "outlet": "Haaretz",
+          "title": "Eisenkot Vows Crackdown on Pro-Netanyahu Rioters After Night of Clashes",
+          "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/eisenkot-vows-crackdown-on-right-wing-protester-violence-after-night-of-clashes/000001a2-b68c-dba8-a5f6-bfde5bd70000"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Eisenkot vows 'tough stance' and 'comprehensive response' against violent rioters",
+          "url": "https://timesofisrael.com/liveblog-december-27-2026"
+        },
+        {
+          "outlet": "Dawn",
+          "title": "Israeli strikes kill child, eight others in Gaza",
+          "url": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza"
+        },
+        {
+          "outlet": "Philstar",
+          "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+          "url": "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"
+        },
+        {
+          "outlet": "Manila Bulletin",
+          "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+          "url": "https://mb.com.ph/2026/12/27/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news"
+        }
+      ]
+    },
+    {
+      "title": "Americas: The Cuba Buildup",
       "icon": "🌎",
-      "summary": "Reuters verifies US warship 12 km off Cuba; Trinidad pulls diplomats; bipartisan unease in Congress",
+      "summary": "Tankers stream to Florida; Pentagon cites training; WSJ says leadership strikes among options",
       "paragraphs": [
         {
-          "heading": "The Ship",
-          "body": "Yahoo News and Al Jazeera report Reuters verified video, filmed from a cruise ship, of the USS Hershel 'Woody' Williams about 12 km off Playa Covarrubias. Southern Command did not comment on its purpose. Reports differ on the vessel's type: The Hill calls it a large carrier, while Reuters calls it a warship. [[TAG:warning:Purpose unknown]]"
+          "heading": "Tankers and Ships",
+          "body": "The Defense Post, citing AFP flight data, reports at least 22 refuelling tankers moved to Florida in a day; other tracker counts range from seven to 19. The Spokesman-Review reports KC-135s from Fairchild flew to MacDill in Tampa. The Aviationist details the wider surge. No US agency has linked the moves to Cuba. ABC News reports the Pentagon says it is conducting 'training events' near Cuba after the USS Hershel 'Woody' Williams was filmed offshore. [[TAG:warning:No official link]]"
         },
         {
-          "heading": "The Context",
-          "body": "Al Jazeera reports the sighting follows Trump's statement that he will decide within weeks on military action, amid a US oil blockade of Cuba. It reports Trinidad and Tobago is withdrawing its diplomatic staff from Havana. The Hill reports lawmakers in both parties argue Cuba poses no imminent threat. No operation has been announced. [[TAG:danger:Strike fears]]"
+          "heading": "Options and Opposition",
+          "body": "CNBC reports the Wall Street Journal says Trump is weighing options including killing or capturing senior Cuban leaders or attacking military defences. The Hill reports a growing bipartisan group of lawmakers warns an attack without Congress would be unlawful. Cuba has updated its defence plans. No strike has been reported. [[TAG:danger:Decision within weeks]]"
         }
       ],
-      "sources": "Al Jazeera, Yahoo News, The Hill, Jerusalem Post, The Week",
+      "sources": "The Defense Post, Spokesman-Review, The Aviationist, ABC News, The Hill, CNBC",
       "citations": [
         {
-          "outlet": "Al Jazeera",
-          "title": "US warship spotted off Cuban coast as fears of a strike grow",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+          "outlet": "The Defense Post",
+          "title": "US Moves 22 Tanker Planes to Florida Amid Cuba Tensions: Report",
+          "url": "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+          "outlet": "Spokesman-Review",
+          "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+          "url": "https://www.spokesman.com/stories/2026/dec/26/air-force-tankers-land-in-florida-as-trump-weighs-/"
         },
         {
-          "outlet": "Yahoo News",
-          "title": "US warship spotted off Cuba as fears of military strike mount",
-          "url": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "US Navy warship spotted off the coast of Cuba",
-          "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
-        },
-        {
-          "outlet": "The Week",
-          "title": "Cuba turns powder keg as US deploys warship near coast",
-          "url": "https://www.theweek.in/news/world/2026/12/26/us-navy-warship-spotted-off-cuban-coast.html"
-        }
-      ]
-    },
-    {
-      "title": "Europe: Finland Demands Answers; Serbia Votes",
-      "icon": "🇪🇺",
-      "summary": "Finland summons Russian envoy over Kh-101 breach; NATO backs Helsinki; Serbia votes Sunday",
-      "paragraphs": [
-        {
-          "heading": "Finland",
-          "body": "France 24 reports Foreign Minister Elina Valtonen summoned Russia's ambassador over a 'serious and exceptional' airspace violation on Dec 23. The Kyiv Independent reports Stubb said the object was 'highly likely' an explosive-laden Kh-101 cruise missile but saw 'no reason to believe' it was a deliberate attack on Finland. CBS News reports NATO and the EU condemned the incident. The Border Guard expects to release more on Monday. [[TAG:warning:Under investigation]]"
-        },
-        {
-          "heading": "Serbia",
-          "body": "France 24, carrying AFP, reports Radomir Saičić of the Students' List is the favourite against Ivica Dačić and Bogoljub Karić; 6.4 million can vote. AP, via WJTV, reports the Dec 12 Prva Iskra blast, which killed 20, brought campaigning to a near halt. France 24 reports analysts see the vote as a referendum on the student movement and expect lower turnout than October's roughly 70%. The ruling SNS is not fielding a candidate. [[TAG:info:Sunday]]"
-        }
-      ],
-      "sources": "France 24, Kyiv Independent, CBS News, Times of Israel, AP/WJTV, Wikipedia",
-      "citations": [
-        {
-          "outlet": "France 24",
-          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
-        },
-        {
-          "outlet": "Kyiv Independent",
-          "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-          "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Finnish president says downed object was \"highly likely\" a Russian cruise missile",
-          "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Serbia's presidential election overshadowed by deadly blast",
-          "url": "https://www.france24.com/en/live-news/20261225-serbia-s-presidential-election-overshadowed-by-deadly-blast"
-        },
-        {
-          "outlet": "WJTV/AP",
-          "title": "Serbia’s presidential vote this weekend overshadowed by explosives factory blasts",
-          "url": "https://www.wjtv.com/news/international/ap-serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/"
-        }
-      ]
-    },
-    {
-      "title": "Africa: Soldiers, Ebola and a Stampede",
-      "icon": "🌍",
-      "summary": "Boko Haram kills 56 Chadian troops; Ebola deaths top 7,000; Calabar charity crush kills 19",
-      "paragraphs": [
-        {
-          "heading": "Chad",
-          "body": "Al Jazeera and CBC, citing Reuters and AP, report Chad's army said a Boko Haram assault on a patrol in the Lake Chad region near Niger killed 56 soldiers and wounded 145. Arab News reports the army claims more than 200 militants died; that is unverified. The African Union and France's Macron condemned the attack. [[TAG:danger:56 troops killed]]"
-        },
-        {
-          "heading": "Ebola",
-          "body": "US News, carrying Reuters, reports Congo's Health Ministry counts 7,021 deaths among 13,946 confirmed cases of the Bundibugyo strain, for which there is no approved vaccine. KSAT, carrying AP, reports more than 130 attacks on health facilities have hampered the response. The ECDC's figure is lower because it uses data to Dec 21. Reuters satellite analysis suggests undercounting. [[TAG:danger:Second-deadliest ever]]"
-        },
-        {
-          "heading": "Nigeria",
-          "body": "CBS News and ABC News report a crush at a Christmas food-handout event in Calabar killed at least 19, mostly women, and injured 12. The cause is under investigation; Amnesty International linked it to food insecurity. [[TAG:danger:19 dead]]"
-        }
-      ],
-      "sources": "Al Jazeera, CBC, Arab News, US News, KSAT/AP, ECDC, CBS News, ABC News",
-      "citations": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
-        },
-        {
-          "outlet": "CBC",
-          "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
-          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss"
-        },
-        {
-          "outlet": "Arab News",
-          "title": "Boko Haram attack on military patrol in Chad kills 56 soldiers: army",
-          "url": "https://arabnews.com/world/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers-army-3017788"
-        },
-        {
-          "outlet": "US News",
-          "title": "Congo Says Ebola Outbreak Death Toll Tops 7,000",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-death-toll-surpasses-7-000-government-data-shows"
-        },
-        {
-          "outlet": "KSAT/AP",
-          "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-          "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
-        },
-        {
-          "outlet": "ECDC",
-          "title": "Ebola disease outbreak caused by Bundibugyo virus",
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
-          "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+          "outlet": "The Aviationist",
+          "title": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions",
+          "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
         },
         {
           "outlet": "ABC News",
-          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-          "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452"
+          "title": "US Navy warship spotted near Cuba amid mounting tensions",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+          "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/amp/"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
         }
       ]
     },
     {
-      "title": "Middle East: Mines, Strikes and a Pause",
-      "icon": "🛢️",
-      "summary": "More tanker mine hits claimed; Saudi strike on Ras Issa; Hezbollah pause ends",
+      "title": "Ukraine and NATO's Edge",
+      "icon": "🛡️",
+      "summary": "Post-truce strikes kill 10 and cut power in six regions; Russian drone crashes in Poland",
       "paragraphs": [
         {
-          "heading": "Hormuz",
-          "body": "Al Jazeera's live blog reports Iran's navy said another 'non-compliant' tanker caught fire east of the strait after hitting a mine, and Foreign Minister Abbas Araghchi said Tehran is not in serious ceasefire talks with Washington. Business Standard reports the IRGC claims four tanker explosions. Iran's accounts are not independently verified. [[TAG:danger:Claims unverified]]"
+          "heading": "Ukraine",
+          "body": "The Kyiv Independent reports Russian attacks killed at least 10 and injured 36 over the past day, leaving parts of six regions without power; a Zelensky-attributed count gives four dead. KRDO, carrying CNN, reports Kyiv remains partly without water and Zelensky warned of more strikes before the New Year pause. LB.ua reports Zelensky said Russia fired more than 1,750 drones and 87 missiles in a week. [[TAG:danger:Energy war]]"
         },
         {
-          "heading": "Yemen",
-          "body": "Xinhua, citing Houthi media, reports Saudi strikes at Ras Issa port killed one and wounded 10; Middle East Eye, citing a preliminary Houthi toll, reports two dead. Reuters, via Middle East Eye, says a vessel unloading fuel was hit. The Saudi-led coalition denied targeting civilians. [[TAG:warning:Tolls differ]]"
-        },
-        {
-          "heading": "Lebanon",
-          "body": "RTÉ, The National and L'Orient Today report Hezbollah paused its anti-government protests for Dec 24–25 and said they would resume immediately after Christmas. PM Nawaf Salam called for tougher action against rioters after a Beirut Christmas tree was burned; organisers deny involvement. [[TAG:warning:Protests to resume]]"
+          "heading": "Poland",
+          "body": "The Japan Times and Anadolu report a likely Russian drone crossed into Poland for about 2.5 minutes and crashed near Hrubieszów, causing no injuries. Polish officials say Ukrainian jamming likely diverted it; intent is not established. It follows Finland's downing of a suspected Kh-101 missile. [[TAG:warning:Spillover]]"
         }
       ],
-      "sources": "Al Jazeera, Business Standard, Xinhua, Middle East Eye, RTÉ, The National, L'Orient Today",
+      "sources": "Kyiv Independent, LB.ua, KRDO/CNN, Japan Times, Anadolu, Arab News",
       "citations": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Iran war live: Iran’s navy says tanker ablaze near Hormuz after mine struck",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+          "outlet": "Kyiv Independent",
+          "title": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
         },
         {
-          "outlet": "Business Standard",
-          "title": "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines",
-          "url": "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html"
+          "outlet": "LB.ua",
+          "title": "Zelensky: Russia Launched More Than 1750 Drones and 87 Missiles at Ukraine in a Week",
+          "url": "https://en.lb.ua/news/2026/12/27/56442_zelensky_russia_launched_more.html"
         },
         {
-          "outlet": "Xinhua",
-          "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-          "url": "https://english.news.cn/20261226/76a27e19c64b44d9bdc26e6b59af9c81/c.html"
+          "outlet": "KRDO/CNN",
+          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
+          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"
         },
         {
-          "outlet": "Middle East Eye",
-          "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port"
+          "outlet": "The Japan Times",
+          "title": "Poland says Russian drone crashed on its territory",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/"
         },
         {
-          "outlet": "RTÉ",
-          "title": "Hezbollah suspends Lebanon protests for Christmas",
-          "url": "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/"
-        },
-        {
-          "outlet": "The National",
-          "title": "Hezbollah suspends protests for Christmas as fears of violence mount in Lebanon",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/24/hezbollah-suspends-protests-for-christmas-as-fears-of-violence-mount-in-lebanon/"
-        },
-        {
-          "outlet": "L'Orient Today",
-          "title": "Hezbollah confirms 2-day pause in protests for Christmas",
-          "url": "https://today.lorientlejour.com/article/1558799/hezbollah-confirms-2-day-pause-in-protests-for-christmas.html"
+          "outlet": "Anadolu",
+          "title": "Likely Russian drone violates Polish airspace near Hrubieszow, Tusk says",
+          "url": "https://www.aa.com.tr/en/europe/likely-russian-drone-violates-polish-airspace-near-hrubieszow-tusk-says/4172106"
         }
       ]
     },
     {
-      "title": "Disasters and Diplomacy Elsewhere",
-      "icon": "🌏",
-      "summary": "Brazil care-home fire kills 14; Ecuador El Niño landslides kill 17; Myanmar leader heads to China",
+      "title": "Ballots and Borders: Serbia and Bangladesh",
+      "icon": "🇪🇺",
+      "summary": "Serbia votes for president today; Hasina says she crosses at Benapole tomorrow; Dhaka objects",
       "paragraphs": [
         {
-          "heading": "Brazil",
-          "body": "Al Jazeera and LBC report a Christmas Day fire at the Lírio do Campo retirement home in Porto Belo, Santa Catarina, killed at least 14 and injured eight. Whether all victims were elderly is not confirmed. The cause is under forensic investigation, and the town declared seven days of mourning. [[TAG:danger:14 dead]]"
+          "heading": "Serbia",
+          "body": "The Boston Globe, carrying AP, reports Serbians are voting for a largely ceremonial president after a campaign overshadowed by the Prva Iskra blast that killed 20. Al Jazeera reports 6.45 million are registered across 8,307 polling stations, open 7am–8pm, and analysts expect turnout well below October's nearly 70%. Storm Media, carrying Reuters, reports Vučić's party is boycotting and urged supporters to stay home. Radomir Saičić is the favourite. [[TAG:info:Results tonight]]"
         },
-        {
-          "heading": "Ecuador",
-          "body": "Euronews and Al Jazeera report El Niño-linked landslides and floods killed at least 17 in Esmeraldas province, with an unspecified number missing. Euronews reports an emergency in eight provinces. Al Jazeera reports 88 deaths from adverse events since late August. [[TAG:danger:Toll may rise]]"
-        },
-        {
-          "heading": "Myanmar",
-          "body": "US News and The Standard, carrying Reuters, report Min Aung Hlaing will visit China Dec 27–29 for the Mekong-Lancang leaders' meeting in Guilin, co-chaired by Premier Li Qiang and Thailand's PM, ahead of a planned Feb 5–9 peace conference. [[TAG:info:Dec 27–29]]"
-        }
-      ],
-      "sources": "Al Jazeera, LBC, Euronews, SCMP, US News, The Standard",
-      "citations": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "At least 14 people killed in retirement home fire in southern Brazil",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
-        },
-        {
-          "outlet": "LBC",
-          "title": "Fire at retirement home kills at least 14 on Christmas Day in Brazil",
-          "url": "https://lbc.co.uk/article/brazil-porto-belo-fire-retirement-home-5HjdpwF_2"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-          "url": "https://euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
-        },
-        {
-          "outlet": "US News",
-          "title": "Myanmar's Military-Backed Leader to Visit China Ahead of Peace Conference",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
-          "url": "https://www.thestandard.com.hk/china/article/352360/Myanmars-military-backed-leader-to-visit-China-ahead-of-peace-conference"
-        }
-      ]
-    },
-    {
-      "title": "The Weekend Ahead",
-      "icon": "🔭",
-      "summary": "Serbia votes Sunday; Hasina's return now set for Dec 28 via Benapole; Finland update Monday",
-      "paragraphs": [
         {
           "heading": "Bangladesh",
-          "body": "ThePrint and Business Standard report the Awami League now says Sheikh Hasina will cross the Benapole land port on the morning of Dec 28, the latest of several shifting dates, and has called supporters to gather in Jashore's Sharsha. ThePrint notes it is unclear how she will travel without valid documents. News24 reports India's Border Security Force is on high alert. Dhaka has said she faces arrest. [[TAG:warning:Monday flashpoint]]"
-        },
-        {
-          "heading": "Calendar",
-          "body": "Sunday Dec 27: Serbia's presidential election (France 24); Min Aung Hlaing arrives in China. Monday Dec 28: Hasina's announced return; Finland's Border Guard update. Dec 31: next Ukraine truce begins. Jan 1: Catherine Pollard takes over the UN. [[TAG:info:Watch list]]"
+          "body": "Outlook India and IANS report the Awami League says Sheikh Hasina will enter through the Benapole land port on the morning of Dec 28, after repeated date changes, and has urged supporters to gather in Jessore. Outlook reports Dhaka insists she return via extradition and says she lacks travel documents. No government has confirmed the plan. [[TAG:warning:Tomorrow]]"
         }
       ],
-      "sources": "ThePrint, Business Standard, News24, France 24, Arab News",
+      "sources": "Boston Globe, Al Jazeera, Storm Media, Outlook India, IANS, Organiser",
       "citations": [
         {
-          "outlet": "ThePrint",
-          "title": "Sheikh Hasina to return to Bangladesh on 28 Dec via Benapole: Awami League",
-          "url": "https://theprint.in/diplomacy/fresh-date-yet-again-awami-league-now-says-hasina-to-return-to-bangladesh-on-28-dec-via-benapole/3136554/"
+          "outlet": "The Boston Globe",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.bostonglobe.com/2026/12/27/world/serbia-votes-presidential-election/"
         },
         {
-          "outlet": "Business Standard",
-          "title": "Awami League announces Sheikh Hasina's return to Bangladesh on Dec 28",
-          "url": "https://www.business-standard.com/amp/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html"
+          "outlet": "Al Jazeera",
+          "title": "What to expect as Serbia heads to key presidential election?",
+          "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
         },
         {
-          "outlet": "News24",
-          "title": "Sheikh Hasina’s Bangladesh return: BSF on high alert as Awami League announces December 28 date",
-          "url": "https://news24online.com/india/sheikh-hasinas-bangladesh-return-bsf-on-high-alert-as-awami-league-announces-december-28-date/966186"
+          "outlet": "Storm Media",
+          "title": "Serbia Votes for President as Ex-Leader Vucic's Party Boycotts Ballot",
+          "url": "https://world.storm.mg/articles/1194838"
         },
         {
-          "outlet": "France 24",
-          "title": "Serbia's presidential election overshadowed by deadly blast",
-          "url": "https://www.france24.com/en/live-news/20261225-serbia-s-presidential-election-overshadowed-by-deadly-blast"
+          "outlet": "Outlook India",
+          "title": "Another Date, Another Route: Sheikh Hasina To Return To Bangladesh On Dec 28 Via Benapole",
+          "url": "https://www.outlookindia.com/international/another-date-another-route-sheikh-hasina-to-return-to-bangladesh-on-dec-28-via-benapole"
+        },
+        {
+          "outlet": "IANS",
+          "title": "Sheikh Hasina will return to Bangladesh via Benapole on Dec 28: Awami League",
+          "url": "https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508"
+        }
+      ]
+    },
+    {
+      "title": "Sudan: Border War Fears",
+      "icon": "🌍",
+      "summary": "US demands end to fighting after RSF cross-border attacks; Ethiopia denies role; UNSC meets Monday",
+      "paragraphs": [
+        {
+          "heading": "The Attacks",
+          "body": "Al Arabiya and Asharq Al-Awsat report Sudan's army says RSF fighters crossed from Ethiopia on Dec 25 to attack positions around Gallabat in Gedaref, and drone strikes killed three. Türkiye Today reports Ethiopia denies backing the attacks and calls for a ceasefire. Sudan has called Ethiopia's alleged role a 'declaration of war', according to one aggregator; that wording is unverified. [[TAG:danger:Claims contested]]"
+        },
+        {
+          "heading": "Diplomacy",
+          "body": "Sudan Tribune reports the State Department's Africa bureau called for an immediate end to hostilities and urged neighbours to stop material support for the war. Sudan Tribune also reports Egypt condemned the breach. The UN Security Council holds an emergency session on Monday at Sudan's request. [[TAG:info:UNSC Monday]]"
+        }
+      ],
+      "sources": "Sudan Tribune, Al Arabiya, Asharq Al-Awsat, A News, Türkiye Today",
+      "citations": [
+        {
+          "outlet": "Sudan Tribune",
+          "title": "U.S. urges halt to Sudan border attacks, warns neighbours against backing war",
+          "url": "https://sudantribune.com/article/322773"
+        },
+        {
+          "outlet": "Al Arabiya",
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
+        },
+        {
+          "outlet": "Asharq Al-Awsat",
+          "title": "Three Dead as Sudan Army Says RSF Attacked from Ethiopia",
+          "url": "https://english.aawsat.com/arab-world/5356723-three-dead-sudan-army-says-rsf-attacked-ethiopia"
+        },
+        {
+          "outlet": "Türkiye Today",
+          "title": "US demands immediate end to Sudan fighting as Ethiopia denies backing RSF attacks",
+          "url": "https://www.turkiyetoday.com/world/us-demands-immediate-end-to-sudan-fighting-as-ethiopia-denies-backing-rsf-attacks-3235330"
+        },
+        {
+          "outlet": "Sudan Tribune",
+          "title": "Egypt condemns Sudan border breach, backs urgent regional meetings",
+          "url": "https://sudantribune.com/article/322727"
+        }
+      ]
+    },
+    {
+      "title": "Asia, Trade and the Week Ahead",
+      "icon": "🔭",
+      "summary": "China closes US trade probes without findings; Mekong summit opens in Guilin; Iran war grinds on",
+      "paragraphs": [
+        {
+          "heading": "China's Probes",
+          "body": "Reuters, via Investing.com, reports China's commerce ministry said it reached final conclusions in two investigations into US trade barriers, opened in March in reply to US Section 301 probes, but will announce findings 'in due course'. Seoul Economic Daily notes it comes days after the tariff truce was extended. [[TAG:info:Findings withheld]]"
+        },
+        {
+          "heading": "Mekong Summit",
+          "body": "China's Foreign Ministry says Premier Li Qiang and Thai PM Anutin Charnvirakul co-chair the fifth Lancang-Mekong leaders' meeting in Guilin from today. VietnamPlus reports Vietnam's PM arrived this morning. DVB reports Myanmar's Min Aung Hlaing attends ahead of a Feb 5–9 peace conference. [[TAG:info:Dec 27–29]]"
+        },
+        {
+          "heading": "Iran and the Calendar",
+          "body": "HNGN reports Washington rejects Iran's claim that 14 ships hit mines in two days. Ahead: Serbia's results tonight; Dec 28: Hasina's announced return, the UNSC Sudan session and Finland's update on the downed missile; Dec 31: next Ukraine truce; Jan 1: Pollard takes over the UN. [[TAG:info:Watch list]]"
+        }
+      ],
+      "sources": "Investing.com/Reuters, Seoul Economic Daily, China MFA, VietnamPlus, DVB, CNBC, HNGN",
+      "citations": [
+        {
+          "outlet": "Investing.com/Reuters",
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
+        },
+        {
+          "outlet": "Seoul Economic Daily",
+          "title": "China Wraps Up Counter-Probe Into U.S. Trade Barriers, Withholds Findings",
+          "url": "https://en.sedaily.com/world/2026/12/27/china-wraps-up-counter-probe-into-us-trade-barriers"
+        },
+        {
+          "outlet": "China MFA",
+          "title": "Li Qiang to Attend the Fifth Lancang-Mekong Cooperation Leaders’ Meeting",
+          "url": "https://www.mfa.gov.cn/mfa_eng/xw/wsrc/202612/t20261223_12084942.html"
+        },
+        {
+          "outlet": "VietnamPlus",
+          "title": "PM Le Minh Hung arrives in China for fifth Mekong-Lancang Cooperation Summit",
+          "url": "https://en.vietnamplus.vn/pm-le-minh-hung-arrives-in-china-for-fifth-mekong-lancang-cooperation-summit-post357906.vnp"
+        },
+        {
+          "outlet": "DVB",
+          "title": "Myanmar regime leader to visit China ahead of planned peace conference",
+          "url": "https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference"
+        },
+        {
+          "outlet": "HNGN",
+          "title": "Two Sailors Missing as US, Iran Clash Over Hormuz Mines",
+          "url": "https://www.hngn.com/articles/274237/20261225/us-rejects-irans-claim-that-14-ships-hit-hormuz-mines.htm"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 26 2026",
+      "query": "world news December 27 2026",
       "results": [
         {
-          "title": "World News and International Headlines : NPR",
-          "url": "https://www.npr.org/sections/world/"
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday"
+        },
+        {
+          "title": "Morning Briefing: Dec. 27, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
         },
         {
           "title": "World News Headlines - US News and World Report",
@@ -382,666 +369,686 @@
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-26th-110015694.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-26th-060032060.html"
+          "title": "Eisenkot vows 'tough stance' and 'comprehensive response' against violent rioters",
+          "url": "https://timesofisrael.com/liveblog-december-27-2026"
         },
         {
-          "title": "The Daily Briefing, December 26, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-26"
+          "title": "Hezbollah confirms its top military commander was killed in an Israeli strike south of Beirut",
+          "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
         },
         {
-          "title": "World in 24 Hours: Russian Missile Downed Over Finland, Kyiv Hit After Truce, Nigeria Stampede Kills 19",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
+          "title": "The Daily Briefing, December 27, 2026 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2026-12-27"
         },
         {
-          "title": "Daily World Briefing, Dec. 26-Xinhua",
-          "url": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"
-        },
-        {
-          "title": "Latest news bulletin",
-          "url": "https://kiosknews.app/article/dd93a98dca6c662b"
-        },
-        {
-          "title": "world news",
-          "url": "https://www.euronews.com/tag/world-news?p=16"
+          "title": "Morning Briefing: Dec. 27, 2026",
+          "url": "https://www.usmuslims.com/morning-briefing-dec-27-2026-389528h.htm"
         },
         {
           "title": "world news",
           "url": "https://www.euronews.com/tag/world-news?p=15"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=16"
         }
       ]
     },
     {
-      "query": "Ukraine Russia Christmas truce ends December 26 2026 fighting resumes",
+      "query": "Serbia presidential election December 27 2026 voting turnout",
       "results": [
         {
-          "title": "Power cuts in Ukraine as Russia resumes strikes after Christmas truce",
-          "url": "https://www.yahoo.com/news/world/articles/power-cuts-ukraine-russia-resumes-091828823.html"
+          "title": "Serbia Votes for President as Ex-Leader Vucic's Party Boycotts Ballot",
+          "url": "https://world.storm.mg/articles/1194838"
         },
         {
-          "title": "Russia resumes strikes on Ukraine’s military infrastructure after truce — RT Russia & Former Soviet Union",
-          "url": "https://rt-english.com/russia/650598-ukraine-strikes-kiev-ceasfire/"
+          "title": "2012 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2012_Serbian_presidential_election"
         },
         {
-          "title": "Russia Resumes Missile and Drone Attacks on Ukraine After 48‑Hour Christmas Truce Ends - World Today Journal",
-          "url": "https://world-today-journal.com/russia-resumes-missile-drone-attacks-ukraine-48-hour-christmas/"
+          "title": "1997 Serbian general election",
+          "url": "https://en.wikipedia.org/wiki/1997_Serbian_general_election"
         },
         {
-          "title": "Russia resumes strikes after ceasefire ends · blasterpost.com",
-          "url": "https://blasterpost.com/a/russia-resumes-strikes-after-ceasefire-ukraine"
+          "title": "What to expect as Serbia heads to key presidential election?",
+          "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
         },
         {
-          "title": "No respite in Ukraine fighting as shaky Russian truce ends",
-          "url": "https://www.aljazeera.com/news/2023/1/7/reports-of-clashes-between-ukraine-and-russia-falter"
+          "title": "2004 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2004_Serbian_presidential_election"
         },
         {
-          "title": "globalnews.ca",
-          "url": "https://globalnews.ca/news/9394876/russia-ukraine-ceasefire/amp"
+          "title": "2022 Serbian general election",
+          "url": "https://en.wikipedia.org/wiki/2022_Serbian_general_election"
         },
         {
-          "title": "russia ukraine ceasefire",
-          "url": "https://globalnews.ca/news/9394876/russia-ukraine-ceasefire"
+          "title": "2003 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/2003_Serbian_presidential_election"
         },
         {
-          "title": "Moscow ends self-proclaimed ceasefire, vows victory in Ukraine",
-          "url": "https://www.cbc.ca/lite/story/1.6707133"
+          "title": "1990 Serbian general election",
+          "url": "https://en.wikipedia.org/wiki/1990_Serbian_general_election"
         },
         {
-          "title": "www.cbc.ca",
-          "url": "https://www.cbc.ca/1.6707133"
+          "title": "1997 Serbian presidential election",
+          "url": "https://en.wikipedia.org/wiki/1997_Serbian_presidential_election"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts - The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/27/world/serbia-votes-presidential-election/"
         }
       ]
     },
     {
-      "query": "Sheikh Hasina return Bangladesh December 26 2026 Awami lockdown",
+      "query": "Ukraine Russia December 27 2026 attacks",
       "results": [
         {
-          "title": "Sheikh Hasina to return to Bangladesh through Benapole Land Port, says Awami League - Telangana Today",
-          "url": "https://telanganatoday.com/sheikh-hasina-to-return-to-bangladesh-through-benapole-land-port-says-awami-league"
+          "title": "Russian Attacks Cause Power Cuts Across Six Ukrainian Regions",
+          "url": "https://en.lb.ua/news/2026/12/27/56428_russian_attacks_cause_power_cuts.html"
         },
         {
-          "title": "Sheikh Hasina to return to Bangladesh on 28 Dec via Benapole: Awami League",
-          "url": "https://theprint.in/diplomacy/fresh-date-yet-again-awami-league-now-says-hasina-to-return-to-bangladesh-on-28-dec-via-benapole/3136554/"
+          "title": "Zelensky: Russia Launched More Than 1750 Drones and 87 Missiles at Ukraine in a Week",
+          "url": "https://en.lb.ua/news/2026/12/27/56442_zelensky_russia_launched_more.html"
         },
         {
-          "title": "Sheikh Hasina set to return to Bangladesh on Dec 28, Awami League calls supporters to gather at border - India TV News",
-          "url": "https://www.indiatvnews.com/news/world/sheikh-hasina-set-to-return-to-bangladesh-on-dec-28-awami-league-calls-supporters-to-gather-at-border-2026-12-25-1062865"
+          "title": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
         },
         {
-          "title": "Sheikh Hasina to return to Bangladesh on December 28 via land port, Awami League urges supporters to ensure her 'safe return'",
-          "url": "https://www.deccanherald.com/world/asia/sheikh-hasina-to-return-to-bangladesh-on-december-28-through-land-port-awami-league-urges-supporters-to-ensure-her-safe-return-4267576"
+          "title": "Russia attacks Ukraine with 229 drones, with strikes and falling debris reported at over 30 locations",
+          "url": "https://pravda.com.ua/eng/news/2026/12/27/8069577"
         },
         {
-          "title": "Awami League announces Sheikh Hasina's return to Bangladesh on Dec 28",
-          "url": "https://www.business-standard.com/amp/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html"
+          "title": "Russian attacks on Ukraine overnight into Dec. 27 / The New Voice of Ukraine",
+          "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
         },
         {
-          "title": "Sheikh Hasina’s Bangladesh return: BSF on high alert as Awami League announces December 28 date",
-          "url": "https://news24online.com/india/sheikh-hasinas-bangladesh-return-bsf-on-high-alert-as-awami-league-announces-december-28-date/966186"
+          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
+          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"
         },
         {
-          "title": "May 17, 2024 4:53 PM",
-          "url": "https://www.newsonair.gov.in/bangladesh-awami-league-celebrates-44th-home-coming-day-of-pm-sheikh-hasina"
+          "title": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+          "url": "https://my.ua/en/news/cluster/2026-12-27-russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power"
         },
         {
-          "title": "hasina vows to return blames yunus for terrorism and lawlessness in bangladesh",
-          "url": "https://www.tribuneindia.com/news/world/hasina-vows-to-return-blames-yunus-for-terrorism-and-lawlessness-in-bangladesh"
+          "title": "Russia damaged energy facilities in eight Ukrainian regions, Zelenskyy says",
+          "url": "https://glavnoe.in.ua/en/news-en/russia-damaged-energy-facilities-in-eight-ukrainian-regions-zelenskyy-says"
         },
         {
-          "title": "hasina vows to return to bangladesh promises justice",
-          "url": "https://www.tribuneindia.com/news/india/hasina-vows-to-return-to-bangladesh-promises-justice"
+          "title": "BREAKING NEWS: Russia launched a massive air strike on Ukraine overnight, with explosions occurring in several regions (photos)",
+          "url": "https://ukrainetoday.org/breaking-news-russia-launched-a-massive-air-strike-on-ukraine-overnight-with-explosions-occurring-in-several-regions-photos/"
         }
       ]
     },
     {
-      "query": "Serbia presidential election eve December 26 2026",
+      "query": "Cuba US warship tensions December 27 2026",
       "results": [
-        {
-          "title": "2026 Serbian presidential election",
-          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
-        },
-        {
-          "title": "Next Serbian presidential election",
-          "url": "https://en.wikipedia.org/wiki/Next_Serbian_presidential_election"
-        },
-        {
-          "title": "Serbia to Hold Early Presidential Elections on December 27, 2026",
-          "url": "https://112.ua/en/serbia-priznacila-dostrokovi-prezidentski-vibori-na-27-grudna-pisla-vidstavki-vucica-207216"
-        },
-        {
-          "title": "Serbia's presidential vote on Sunday overshadowed by explosives factory blasts - WSB-TV Channel 2 - Atlanta",
-          "url": "https://www.wsbtv.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY/"
-        },
-        {
-          "title": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
-          "url": "https://www.news4jax.com/business/2026/12/24/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/"
-        },
-        {
-          "title": "Serbia’s presidential vote this weekend overshadowed by explosives factory blasts",
-          "url": "https://www.wjtv.com/news/international/ap-serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/"
-        },
-        {
-          "title": "Serbia's presidential election overshadowed by deadly blast",
-          "url": "https://www.france24.com/en/live-news/20261225-serbia-s-presidential-election-overshadowed-by-deadly-blast"
-        },
-        {
-          "title": "Serbia Presidential Election Dec. 27: What to Know",
-          "url": "https://thebostonreport.com/2026/12/25/serbia-presidential-election-december-27-what-to-know/"
-        },
-        {
-          "title": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts - NewsBreak",
-          "url": "https://www.newsbreak.com/the-independent-517119/5090486762731-serbia-s-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts"
-        }
-      ]
-    },
-    {
-      "query": "Finland summons Russian ambassador Kh-101 cruise missile airspace",
-      "results": [
-        {
-          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace - France 24",
-          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
-        },
-        {
-          "title": "Finland demands explanations from russia over \"extraordinary\" airspace violation by Kh-101 missile",
-          "url": "https://ukranews.com/en/news/1196249-finland-demands-explanations-from-russia-over-extraordinary-airspace-violation-by-an-x-101-missile"
-        },
-        {
-          "title": "Finland says downed object 'highly likely' Russian cruise missile",
-          "url": "https://www.timesofisrael.com/finland-says-downed-object-highly-likely-russian-cruise-missile/"
-        },
-        {
-          "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-          "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
-        },
-        {
-          "title": "Finnish president says downed object was \"highly likely\" a Russian cruise missile - CBS News",
-          "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
-        },
-        {
-          "title": "NATO and EU back Finland after Russian missile breach",
-          "url": "https://ukrmedia.news/en/world/russian-kh101-missile-finland-nato-response/"
-        },
-        {
-          "title": "Finland Demands Answers After Downing Likely Russian Cruise Missile",
-          "url": "https://www.hngn.com/articles/274240/20261225/finland-demands-answers-after-downing-likely-russian-cruise-missile.htm"
-        },
-        {
-          "title": "Finland Says Downed Object Was Very Likely Russian Kh-101 Missile · Clash Report",
-          "url": "https://clashreport.com/world/articles/finland-says-downed-object-was-very-likely-a-russian-kh-101-cruise-missile-e2bensdfgr"
-        },
-        {
-          "title": "Finland summons Russian ambassador over suspected airspace violation",
-          "url": "https://www.yahoo.com/news/finland-summons-russian-ambassador-over-174743213.html"
-        }
-      ]
-    },
-    {
-      "query": "Congo Ebola outbreak deaths 7,000 December 2026",
-      "results": [
-        {
-          "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-          "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
-        },
-        {
-          "title": "Congo Says Ebola Outbreak Death Toll Tops 7,000",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-death-toll-surpasses-7-000-government-data-shows"
-        },
-        {
-          "title": "Ebola disease outbreak caused by Bundibugyo virus",
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
-        },
-        {
-          "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700",
-          "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
-        },
-        {
-          "title": "Ebola disease: Multi-country outbreak 2026",
-          "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
-        },
-        {
-          "title": "2025 Kasa%C3%AF Province Ebola outbreak",
-          "url": "https://en.wikipedia.org/wiki/2025_Kasa%C3%AF_Province_Ebola_outbreak"
-        },
-        {
-          "title": "Congo’s Fastest-Growing Ebola Outbreak Tops 7,000 Deaths as Violence Hinders Response",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/death-toll-in-congos-ebola-outbreak-surpasses-7-000-people"
-        },
-        {
-          "title": "2026 Central Africa Ebola epidemic",
-          "url": "https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic"
-        },
-        {
-          "title": "2024 Kwango province malaria outbreak",
-          "url": "https://en.wikipedia.org/wiki/2024_Kwango_province_malaria_outbreak"
-        },
-        {
-          "title": "Congo says Ebola outbreak death toll tops 7,000",
-          "url": "https://wtbx.com/2026/12/26/congo-ebola-death-toll-surpasses-7000-government-data-shows/"
-        }
-      ]
-    },
-    {
-      "query": "Chad Boko Haram attack 56 soldiers killed December 2026",
-      "results": [
-        {
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.yahoo.com/news/world/articles/chad-says-56-soldiers-killed-090828702.html"
-        },
-        {
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
-        },
-        {
-          "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
-          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss"
-        },
-        {
-          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-          "url": "https://www.yahoo.com/news/world/articles/boko-haram-attack-kills-56-104923326.html"
-        },
-        {
-          "title": "Arab News",
-          "url": "https://arabnews.com/world/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers-army-3017788"
-        },
-        {
-          "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-          "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
-        },
-        {
-          "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - KIRO 7 News Seattle",
-          "url": "https://www.kiro7.com/news/world/an-attack-by-boko/L3REF5O7RM3U5IHYEFGZORS6TU/"
-        },
-        {
-          "title": "Boko Haram kills 92 Chad troops",
-          "url": "https://www.pressreader.com/thailand/bangkok-post/20200326/281758451380369"
-        },
-        {
-          "title": "mil 150410 presstv02",
-          "url": "https://www.globalsecurity.org/military/library/news/2015/04/mil-150410-presstv02.htm"
-        }
-      ]
-    },
-    {
-      "query": "US warship spotted off Cuba December 2026",
-      "results": [
-        {
-          "title": "US warship spotted off Cuba as fears of military strike mount",
-          "url": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
-        },
-        {
-          "title": "US warship spotted near Cuba as military tensions escalate",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions"
-        },
         {
           "title": "US warship spotted off Cuban coast as fears of a strike grow",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
         },
         {
-          "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
-          "url": "http://www.jpost.com/international/article-919385"
+          "title": "US Navy warship spotted near Cuba amid mounting tensions - ABC News",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
         },
         {
-          "title": "US warship spotted off Cuba as fears of military strike mount - Yahoo News Australia",
-          "url": "https://au.news.yahoo.com/us-warship-spotted-off-cuba-011416091.html"
+          "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+          "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/amp/"
+        },
+        {
+          "title": "US warship seen off Cuba as fears of strike mount",
+          "url": "https://www.thenewdaily.com.au/news/world/2026/12/27/warship-seen-off-cuba"
         },
         {
           "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
         },
         {
-          "title": "US Navy warship spotted off the coast of Cuba",
-          "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
         },
         {
-          "title": "Cuba turns powder keg as US deploys warship near coast - The Week",
-          "url": "https://www.theweek.in/news/world/2026/12/26/us-navy-warship-spotted-off-cuban-coast.html"
+          "title": "U.S. sends warning shot to Cuba, raising fears of military action",
+          "url": "https://www.ms.now/news/mike-waltz-trump-cuba-us-military-action"
         },
         {
-          "title": "heres what russias warships cuba capable",
-          "url": "https://noticias.foxnews.com/world/heres-what-russias-warships-cuba-capable"
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/amp/news/world/2024/06/13/kremlin-says-no-need-for-us-to-worry-about-russian-warships-in-cuba/139634"
+        },
+        {
+          "title": "us cuba",
+          "url": "https://www.npr.org/1999/12/08/1067622/us-cuba"
         }
       ]
     },
     {
-      "query": "Kyiv missile attack after Christmas truce Russia rejects extension December 26",
+      "query": "Hezbollah top military commander killed Israeli strike south Beirut December 2026",
       "results": [
         {
-          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-          "url": "https://www.yahoo.com/news/world/articles/russia-attacks-kyiv-missiles-ceasefire-012937931.html"
+          "title": "Senior Hezbollah commander killed in Israeli strike",
+          "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/"
         },
         {
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "url": "https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations"
+          "title": "Hezbollah confirms military chief killed in Israeli strike south of Beirut",
+          "url": "https://www.ynetnews.com/article/rkrwvz0z7x"
         },
         {
-          "title": "Missiles strike Kyiv an hour after truce ends - mayor",
-          "url": "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/"
+          "title": "Israeli military kills Hezbollah's senior commander",
+          "url": "https://www.khaleejtimes.com/world/mena/israeli-military-kills-hezbollah-senior-commander-abu-issa"
+        },
+        {
+          "title": "Israeli military kills Hezbollah commander, group says",
+          "url": "https://cyprus-mail.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says"
+        },
+        {
+          "title": "IDF kills Hezbollah's latest military chief in first Beirut-area strike since June",
+          "url": "https://timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed"
+        },
+        {
+          "title": "Israel kills Hezbollah military commander in strike south of Beirut",
+          "url": "https://news.az/news/israel-kills-hezbollah-military-commander-in-strike-south-of-beirut"
+        },
+        {
+          "title": "September 20, 2024 9:59 PM",
+          "url": "https://www.newsonair.gov.in/israel-bombarded-southern-lebanon-with-extensive-air-strikes"
+        },
+        {
+          "title": "israel says top hezbollah commander fuad shukr killed in beirut airstrike",
+          "url": "https://www.newsonair.gov.in/israel-says-top-hezbollah-commander-fuad-shukr-killed-in-beirut-airstrike/"
+        },
+        {
+          "title": "Israeli military says it killed Hezbollah commander in Beirut airstrike in response to Golan Heights attack",
+          "url": "https://www.cbc.ca/lite/story/1.7279975"
+        },
+        {
+          "title": "www.cbc.ca",
+          "url": "https://www.cbc.ca/1.7279975"
+        }
+      ]
+    },
+    {
+      "query": "Netanyahu Tel Aviv rally December 26 2026 Eisenkot response rioters",
+      "results": [
+        {
+          "title": "Dozens hurt, 45 arrested after Netanyahu’s mass anti-government rally descends into riot",
+          "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
+        },
+        {
+          "title": "Eisenkot Vows Crackdown on Pro-Netanyahu Rioters After Night of Clashes - Israel News",
+          "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/eisenkot-vows-crackdown-on-right-wing-protester-violence-after-night-of-clashes/000001a2-b68c-dba8-a5f6-bfde5bd70000"
+        },
+        {
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent"
+        },
+        {
+          "title": "Israeli hostage deal protests",
+          "url": "https://en.wikipedia.org/wiki/Israeli_hostage_deal_protests"
+        },
+        {
+          "title": "Netanyahu Meets Ethiopian Soldier Damas Pakada After Tel Aviv Protests",
+          "url": "https://www.nbcnews.com/news/world/netanyahu-meets-ethiopian-idf-solider-damas-pakada-after-tel-aviv-n353101"
+        },
+        {
+          "title": "Thousands protest in Tel Aviv accusing Netanyahu of turning Israel into 'dictatorship'",
+          "url": "https://www.yahoo.com/news/thousands-protest-tel-aviv-accusing-002445328.html"
+        },
+        {
+          "title": "Israeli security forces rush Prime Minister Benjamin Netanyahu from stage after rockets were fired into Israel",
+          "url": "https://www.foxnews.com/world/netanyahu-whisked-away-from-campaign-rally-after-rockets-fire-from-gaza-strip"
+        },
+        {
+          "title": "Anti-Netanyahu rally draws huge crowd in Israeli city",
+          "url": "https://www.aljazeera.com/news/2015/3/8/anti-netanyahu-rally-draws-huge-crowd-in-israeli-city"
+        },
+        {
+          "title": "Tens of thousands of Israelis attend pre-election anti-Netanyahu rally in Tel Aviv",
+          "url": "https://www.foxnews.com/world/tens-of-thousands-of-israelis-attend-pre-election-anti-netanyahu-rally-in-tel-aviv.amp"
+        },
+        {
+          "title": "Israel hits Gaza after rockets disrupt Netanyahu rally",
+          "url": "https://newsinfo.inquirer.net/1163396/israel-hits-gaza-after-rockets-disrupt-netanyahu-rally/amp"
+        }
+      ]
+    },
+    {
+      "query": "US Air Force refueling tankers Florida Cuba December 2026",
+      "results": [
+        {
+          "title": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions - The Aviationist",
+          "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
+        },
+        {
+          "title": "US Build-Up Near Cuba: Sea Base and Tankers",
+          "url": "https://migflug.com/afterburner/us-military-build-up-near-cuba-sea-base-tankers-florida-2026/"
+        },
+        {
+          "title": "US Moves 22 Tanker Planes to Florida Amid Cuba Tensions: Report",
+          "url": "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"
+        },
+        {
+          "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+          "url": "https://www.spokesman.com/stories/2026/dec/26/air-force-tankers-land-in-florida-as-trump-weighs-/"
+        },
+        {
+          "title": "Air Force tankers descend on Florida as Cuba tensions mount",
+          "url": "https://www.yahoo.com/news/us/articles/air-force-tankers-descend-florida-103401700.html"
+        },
+        {
+          "title": "Why are Air Force tankers flying to Florida? Up to 19 tracked to MacDill, and no reason given",
+          "url": "https://www.nacionale.com/en/articles/why-are-air-force-tankers-flying-to-florida-macdill-cuba-what-we-know"
+        },
+        {
+          "title": "U.S. Air Force Repositions Dozens Of Refueling Tankers To Florida Amid Cuba Tensions",
+          "url": "https://vinnews.com/2026/12/26/u-s-air-force-repositions-dozens-of-refueling-tankers-to-florida-amid-cuba-tensions/"
+        },
+        {
+          "title": "U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise · Clash Report",
+          "url": "https://clashreport.com/defense/articles/up-to-19-u-s-air-force-tankers-tracked-to-florida-as-cuba-tensions-rise-j3ykvvkt8uk"
+        },
+        {
+          "title": "U.S. Buildup Near Cuba: What Trackers See vs. Official Denials · Clash Report",
+          "url": "https://clashreport.com/defense/articles/tankers-a-sea-base-and-a-hospital-ship-tracking-u-s-moves-near-cuba-ezngfkp5by"
+        }
+      ]
+    },
+    {
+      "query": "Sheikh Hasina Benapole December 28 return latest December 27 2026",
+      "results": [
+        {
+          "title": "Sheikh Hasina will return to Bangladesh via Benapole on Dec 28: Awami League",
+          "url": "https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508"
+        },
+        {
+          "title": "Another Date, Another Route: Sheikh Hasina To Return To Bangladesh On Dec 28 Via Benapole",
+          "url": "https://www.outlookindia.com/international/another-date-another-route-sheikh-hasina-to-return-to-bangladesh-on-dec-28-via-benapole"
+        },
+        {
+          "title": "Bangladesh: Sheikh Hasina to return via Benapole on December 28",
+          "url": "https://organiser.org/2026/12/26/434730/international/bangladesh-sheikh-hasina-to-return-via-benapole-on-dec-28-awami-league-supporters-flood-streets-amid-bnp-crackdown/"
+        },
+        {
+          "title": "Bangladesh: Sheikh Hasina to return via Benapole on December 28",
+          "url": "https://organiser.org/2026/12/25/434623/international/bangladesh-sheikh-hasina-to-return-via-benapole-on-december-28-awami-league-urges-mass-mobilisation-tear-propaganda/"
+        },
+        {
+          "title": "Particle: Hasina Announces December 28 Return via Benapole as Bangladesh and India Harden Border",
+          "url": "https://particle.news/story/hasina-announces-december-28-return-via-benapole-as-bangladesh-and-india-harden-border"
+        },
+        {
+          "title": "List of international prime ministerial trips made by Sheikh Hasina",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Sheikh_Hasina"
+        },
+        {
+          "title": "Battle of Begums",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Begums"
+        },
+        {
+          "title": "Controversies related to Sheikh Hasina",
+          "url": "https://en.wikipedia.org/wiki/Controversies_related_to_Sheikh_Hasina"
+        },
+        {
+          "title": "Sheikh Hasina to return to Bangladesh Dec 28 via Benapole",
+          "url": "https://www.nationpress.com/international/sheikh-hasina-announces-return-to-bangladesh"
+        }
+      ]
+    },
+    {
+      "query": "Israel airstrikes Bekaa Lebanon Hezbollah response December 27 2026",
+      "results": [
+        {
+          "title": "Eisenkot vows 'tough stance' and 'comprehensive response' against violent rioters",
+          "url": "https://timesofisrael.com/liveblog-december-27-2026"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander By Reuters",
+          "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013852/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/story/"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+          "url": "https://www.irishnews.com/news/world/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah-YN7O24O4N5HEDCSA77EGF55WW4/"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+          "url": "https://whbl.com/2026/12/27/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say/"
+        },
+        {
+          "title": "Israel strikes Bekaa Valley day after killing Hezbollah commander",
+          "url": "https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander"
+        },
+        {
+          "title": "Israel Kills Hezbollah’s Military Chief of Staff, Renews Evacuation Warnings and Strikes the Bekaa",
+          "url": "https://thisisbeirut.com.lb/news/politics/israel-kills-hezbollahs-military-chief-of-staff-renews-evacuation-warnings-and-strikes-the-bekaa"
+        },
+        {
+          "title": "Israeli airstrike kills 2 people deep inside Lebanon, Hezbollah responds with 60 rockets",
+          "url": "https://foxnews.com/world/israeli-airstrike-kills-2-people-deep-inside-lebanon-hezbollah-responds-60-rockets.amp"
+        },
+        {
+          "title": "Print Print    Close Close",
+          "url": "https://www.foxnews.com/world/israeli-airstrike-kills-2-people-deep-inside-lebanon-hezbollah-responds-60-rockets.print"
+        },
+        {
+          "title": "Israeli airstrikes hit northeast Lebanon killing 2 Hezbollah men",
+          "url": "https://www.pressreader.com/saudi-arabia/arab-news/20240327/281672554945945"
+        }
+      ]
+    },
+    {
+      "query": "China concludes investigations US trade barriers December 2026",
+      "results": [
+        {
+          "title": "China completes US trade barrier probes, holds back findings By Reuters",
+          "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
+        },
+        {
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://www.yahoo.com/news/politics/articles/china-completes-us-trade-barrier-101517582.html"
+        },
+        {
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://kfgo.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/"
+        },
+        {
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://wkzo.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/"
+        },
+        {
+          "title": "China Wraps Up Counter-Probe Into U.S. Trade Barriers, Withholds Findings - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/27/china-wraps-up-counter-probe-into-us-trade-barriers"
+        },
+        {
+          "title": "China completes US trade barrier probes, withholds findings — GazeWire",
+          "url": "https://gazewire.com/economy/trade-and-supply-chains/china-concludes-us-trade-barrier-investigations-without-releasing-findings"
+        },
+        {
+          "title": "China Withholds Conclusions of US Trade Probes, Keeping Tariff Options Open — Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/two-investigations-zero-findings-china-withholds-us-trade-probe-conclusions"
+        },
+        {
+          "title": "China completes U.S. trade barrier probes, holds back findings - US News Beep",
+          "url": "https://newsbeep.com/us/962766"
+        },
+        {
+          "title": "• Trade truce between China and US has been holding",
+          "url": "https://www.malaymail.com/news/money/2026/03/27/beijing-starts-two-probes-into-us-trade-practices-that-restrict-chinese-goods/214166"
+        }
+      ]
+    },
+    {
+      "query": "US calls immediate end hostilities Sudan December 2026",
+      "results": [
+        {
+          "title": "U.S. urges halt to Sudan border attacks, warns neighbours against backing war - Sudan Tribune",
+          "url": "https://sudantribune.com/article/322773"
+        },
+        {
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+        },
+        {
+          "title": "US Urges Sudan's Neighbours to Halt Material Support for War",
+          "url": "https://www.dawan.africa/news/us-urges-sudans-neighbours-to-halt-material-support-for-war"
+        },
+        {
+          "title": "US Demands ‘Immediate End’ to Sudan War as Border Crisis Flares",
+          "url": "https://menafn.com/1112168577/US-Demands-Immediate-End-to-Sudan-War-as-Border-Crisis-Flares"
+        },
+        {
+          "title": "US Secretary Of State, Rubio Calls For Immediate 90-Day Ceasefire In Sudan - ITV",
+          "url": "https://www.itvradiong.com/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan/"
+        },
+        {
+          "title": "US Calls for End to Sudan Hostilities, Halt in Regional Support: 7 outlets compared",
+          "url": "https://newscord.org/article/us-calls-for-end-to-sudan-hostilities-halt-in-regional-support--Story_20261227_4752e875"
+        },
+        {
+          "title": "US calls for immediate end to hostilities in Sudan amid tensions with Ethiopia",
+          "url": "https://www.anews.com.tr/world/2026/12/27/us-calls-for-immediate-end-to-hostilities-in-sudan-amid-tensions-with-ethiopia"
+        },
+        {
+          "title": "US demands immediate end to Sudan fighting as Ethiopia denies backing RSF attacks - Türkiye Today",
+          "url": "https://www.turkiyetoday.com/world/us-demands-immediate-end-to-sudan-fighting-as-ethiopia-denies-backing-rsf-attacks-3235330"
+        },
+        {
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://finwire.io/news/world-news/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+        }
+      ]
+    },
+    {
+      "query": "Russian drone Polish airspace December 27 2026",
+      "results": [
+        {
+          "title": "Poland says Russian drone crashed on its territory - The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/"
+        },
+        {
+          "title": "Poland says Russian drone crashed on its territory - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261227/poland-says-russian-drone-crashed-on-its-territory"
         },
         {
           "title": "Arab News",
-          "url": "https://www.arabnews.com/world/russian-missiles-target-kyiv-after-christmas-truce-ends-3017820"
+          "url": "https://www.arabnews.com/world/polish-army-says-airspace-breached-by-russian-drone-3017876"
         },
         {
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "url": "https://www.yahoo.com/news/world/articles/russian-missiles-target-kyiv-christmas-065851349.html"
+          "title": "Likely Russian drone violates Polish airspace near Hrubieszow, Tusk says",
+          "url": "https://www.aa.com.tr/en/europe/likely-russian-drone-violates-polish-airspace-near-hrubieszow-tusk-says/4172106"
         },
         {
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends : NPR",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+          "title": "Poland says Russian drone crashed on its territory",
+          "url": "https://www.yahoo.com/news/world/articles/poland-says-russian-drone-crashed-210331292.html"
         },
         {
-          "title": "Russian, Ukrainian forces exchange artillery fire despite Putin's truce order",
-          "url": "https://amp.cbc.ca/lite/story/1.6705680"
+          "title": "Russia-Ukraine War: Polish Army Says Russian Drone Breached Poland's Airspace, Blames Ukrainian Jamming, Weeks After Russian Missiles Crashed Inside Country",
+          "url": "https://sundayguardianlive.com/world/russia-ukraine-war-live-latest-news-polish-army-says-russian-drone-breached-polands-airspace-blames-ukrainian-jamming-weeks-after-russian-missiles-crashed-inside-country-europe-world-341713/"
         },
         {
-          "title": "Kremlin rejects Christmas ceasefire in Ukraine",
-          "url": "https://www.yahoo.com/news/articles/kremlin-rejects-christmas-ceasefire-ukraine-131039232.html"
+          "title": "September 10, 2025 7:11 PM",
+          "url": "https://www.newsonair.gov.in/poland-nato-shoot-down-russian-drones-violating-airspace-amid-ukraine-attack"
         },
         {
-          "title": "ukraine 230106 sputnik03",
-          "url": "https://www.globalsecurity.org/wmd/library/news/ukraine/2023/01/ukraine-230106-sputnik03.htm"
+          "title": "Polish and NATO forces scramble to shoot down Russian drones",
+          "url": "https://www.aljazeera.com/amp/news/2025/9/10/poland-downs-drones-during-airspace-intrusion-as-russia-strikes-ukraine"
+        },
+        {
+          "title": "poland russia drones airspace ukraine",
+          "url": "https://www.npr.org/2025/09/10/nx-s1-5536450/poland-russia-drones-airspace-ukraine"
+        },
+        {
+          "title": "russian drones shot down after entering polish airspace",
+          "url": "https://www.npr.org/2025/09/10/nx-s1-5536954/russian-drones-shot-down-after-entering-polish-airspace"
         }
       ]
     },
     {
-      "query": "Nigeria stampede charity event 19 killed December 2026",
-      "results": [
-        {
-          "title": "Stampede at Nigeria Christmas charity event kills 19",
-          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
-        },
-        {
-          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead - ABC News",
-          "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452"
-        },
-        {
-          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say - CBS News",
-          "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
-        },
-        {
-          "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-          "url": "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
-        },
-        {
-          "title": "At least 19 killed, 12 injured in Nigeria Christmas charity stampede - SABC News - Breaking news, special reports, world, business, sport coverage of all South African current events. Africa's news leader.",
-          "url": "https://sabcnews.com/sabcnews/at-least-19-killed-12-injured-in-nigeria-christmas-charity-stampede"
-        },
-        {
-          "title": "Christmas Charity Stampede in Nigeria’s Calabar Claims 19 Lives, Leaves 12 Injured Amid Rush for Essential Supplies",
-          "url": "https://thehawk.in/news/world/africa/christmas-charity-stampede-in-nigerias-calabar-claims-19-lives-leaves-12-injured-amid-rush-for-essential-supplies"
-        },
-        {
-          "title": "Christmas Charity Event Turns Tragic In Nigeria, 19 Killed In Stampede; Multiple Others Injured",
-          "url": "https://www.republicworld.com/global-news/christmas-charity-event-turns-tragic-in-nigeria-19-killed-in-stampede-multiple-others-injured-2026-12-26-144112"
-        },
-        {
-          "title": "At least 13 people killed in Nigeria stampedes at charity events",
-          "url": "https://www.aljazeera.com/news/2024/12/21/at-least-13-people-killed-in-nigeria-stampedes-at-charity-events"
-        },
-        {
-          "title": "www.euronews.com",
-          "url": "https://www.euronews.com/index.php/tag/stampede"
-        }
-      ]
-    },
-    {
-      "query": "Brazil retirement home fire 14 elderly killed December 2026",
-      "results": [
-        {
-          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-          "url": "https://www.yahoo.com/news/world/articles/least-14-elderly-killed-retirement-052345922.html"
-        },
-        {
-          "title": "At least 14 people killed in retirement home fire in southern Brazil",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
-        },
-        {
-          "title": "Fire at retirement home kills at least 14 on Christmas Day in Brazil",
-          "url": "https://lbc.co.uk/article/brazil-porto-belo-fire-retirement-home-5HjdpwF_2"
-        },
-        {
-          "title": "Fire at south Brazil retirement home kills at least 14 says, municipality says",
-          "url": "https://timesofisrael.com/liveblog_entry/fire-at-south-brazil-retirement-home-kills-at-least-14-says-municipality-says"
-        },
-        {
-          "title": "Brazil retirement home fire kills 14, injures 8",
-          "url": "https://www.samaa.tv/2087362907-brazil-retirement-home-fire-kills-14-injures-8"
-        },
-        {
-          "title": "TRT World - Deadly fire tears through retirement home in southern Brazil",
-          "url": "https://www.trtworld.com/article/be0c01dded26"
-        },
-        {
-          "title": "Jana%C3%BAba massacre",
-          "url": "https://en.wikipedia.org/wiki/Jana%C3%BAba_massacre"
-        },
-        {
-          "title": "Fire at South African retirement home kills at least 18",
-          "url": "https://www.nbcnews.com/id/wbna38517102"
-        },
-        {
-          "title": "fire kills least ten elderly people spanish retirement home rcna180294",
-          "url": "https://www.nbcnews.com/news/world/fire-kills-least-ten-elderly-people-spanish-retirement-home-rcna180294"
-        }
-      ]
-    },
-    {
-      "query": "Myanmar leader China visit regional summit December 27 2026",
-      "results": [
-        {
-          "title": "Myanmar's Military-Backed Leader to Visit China Ahead of Peace Conference",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
-        },
-        {
-          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
-          "url": "https://www.yahoo.com/news/articles/myanmars-military-backed-leader-visit-020441544.html"
-        },
-        {
-          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
-          "url": "https://www.thestandard.com.hk/china/article/352360/Myanmars-military-backed-leader-to-visit-China-ahead-of-peace-conference"
-        },
-        {
-          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
-          "url": "https://theprint.in/world/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference/3136738/"
-        },
-        {
-          "title": "Myanmar’s military-backed leader to visit China ahead of peace conference",
-          "url": "https://whtc.com/2026/12/25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference/"
-        },
-        {
-          "title": "Myanmar’s military-backed leader to visit China ahead of peace conference",
-          "url": "https://antigua.news/2026/12/26/myanmar-min-aung-hlaing-china-mekong-summit-peace-conference"
-        },
-        {
-          "title": "Myanmar leader to visit China ahead of peace conference",
-          "url": "https://www.ajupress.com/view/20261226120531869"
-        },
-        {
-          "title": "Min Aung Hlaing to Visit China Dec 27-29 for Regional Summit Ahead of Peace Conference - World Today Journal",
-          "url": "https://world-today-journal.com/min-aung-hlaing-visit-china-dec-27-29-regional-summit/"
-        },
-        {
-          "title": "myanmar 241105 globaltimes01",
-          "url": "https://www.globalsecurity.org/wmd/library/news/myanmar/2024/myanmar-241105-globaltimes01.htm"
-        }
-      ]
-    },
-    {
-      "query": "Saudi airstrikes Ras Issa port Yemen December 25 2026",
-      "results": [
-        {
-          "title": "One killed, 10 wounded in Saudi airstrikes on Yemen’s Ras Issa port - Telangana Today",
-          "url": "https://telanganatoday.com/one-killed-10-wounded-in-saudi-airstrikes-on-yemen-s-ras-issa-port"
-        },
-        {
-          "title": "Saudi airstrikes on Yemen's Ras Issa port kill one, wound 10",
-          "url": "https://www.siasat.com/saudi-airstrikes-on-yemens-ras-issa-port-kill-one-wound-10-3608436/"
-        },
-        {
-          "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-          "url": "https://www.thehawk.in/news/world/middle-east/1-killed-10-wounded-in-saudi-airstrikes-on-yemens-ras-issa-port-houthi-media"
-        },
-        {
-          "title": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike",
-          "url": "https://www.jpost.com/middle-east/article-919365"
-        },
-        {
-          "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-          "url": "https://www.thehansindia.com/news/international/1-killed-10-wounded-in-saudi-airstrikes-on-yemens-ras-issa-port-houthi-media-1155960"
-        },
-        {
-          "title": "Multiple casualties after Saudi airstrikes on Yemen fuel port",
-          "url": "https://www.24newshd.tv/26-Dec-2026/multiple-casualties-saudi-airstrikes-yemen-fuel-port"
-        },
-        {
-          "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port"
-        },
-        {
-          "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media - Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/25/1-killed-10-wounded-in-saudi-airstrikes-on-yemens-ras-issa-port-houthi-media/"
-        },
-        {
-          "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media-Xinhua",
-          "url": "https://english.news.cn/20261226/76a27e19c64b44d9bdc26e6b59af9c81/c.html"
-        }
-      ]
-    },
-    {
-      "query": "Ecuador landslides heavy rains 17 dead December 2026",
-      "results": [
-        {
-          "title": "17 Killed in Ecuador Landslides as Heavy Rains Cause Floods",
-          "url": "https://www.khaama.com/ecuador-landslides-heavy-rains-17-killed/"
-        },
-        {
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains"
-        },
-        {
-          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
-        },
-        {
-          "title": "El Nino linked flooding, landslides kills 17 in Ecuador",
-          "url": "https://www.nst.com.my/world/world/2026/12/1606425/el-nino-linked-flooding-landslides-kills-17-ecuador"
-        },
-        {
-          "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-          "url": "https://euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
-        },
-        {
-          "title": "El Nino rains trigger deadly landslides in Ecuador",
-          "url": "https://thesun.my/news/el-nino-rains-trigger-deadly-landslides-in-ecuador"
-        },
-        {
-          "title": "Ecuador landslides triggered by heavy rains kill 17",
-          "url": "https://www.thesenior.com.au/story/9414138/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
-        },
-        {
-          "title": "TRT World - Deadly landslides, floods batter Ecuador amid heavy rains",
-          "url": "https://www.trtworld.com/article/6646958630d6"
-        },
-        {
-          "title": "ecuador at least 16 dead after heavy rainfall causes landslide",
-          "url": "https://aljazeera.com/gallery/2023/3/27/ecuador-at-least-16-dead-after-heavy-rainfall-causes-landslide"
-        }
-      ]
-    },
-    {
-      "query": "Iran Hormuz news December 26 2026",
+      "query": "Iran Hormuz US news December 27 2026",
       "results": [
         {
           "title": "Strait of Hormuz news - Today’s latest updates - CBS News",
           "url": "https://www.cbsnews.com/tag/strait-of-hormuz/"
         },
         {
-          "title": "Hormuz News Today",
-          "url": "https://www.newsnow.co.uk/h/World+News/Middle+East/Iran/Strait+of+Hormuz"
+          "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
         },
         {
-          "title": "Shafaq News..Iran reports fires on two oil tankers near Hormuz",
-          "url": "https://shafaq.com/en/World/Iran-reports-fires-on-two-oil-tankers-near-Hormuz"
+          "title": "IRGC Navy claims 2 tankers hit mines in Strait of Hormuz - ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
         },
         {
-          "title": "Hormuz News Today",
-          "url": "https://www.newsnow.com/us/World/Middle+East/Iran/Strait+of+Hormuz"
+          "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+          "url": "https://www.yahoo.com/news/us/articles/iran-puts-us-navy-fleet-003548418.html"
         },
         {
-          "title": "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines",
-          "url": "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html"
+          "title": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
-          "title": "Iran war live: Iran’s navy says tanker ablaze near Hormuz after mine struck",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+          "title": "Iran threatens Gulf oil and AI sites; tankers hit Hormuz · Pollar",
+          "url": "https://pollar.news/en/event/hormuz-tankers-hit-iran-threatens"
         },
         {
-          "title": "Morning news brief",
-          "url": "https://www.npr.org/2026/04/06/nx-s1-5771649/morning-news-brief"
+          "title": "Two Sailors Missing as US, Iran Clash Over Hormuz Mines",
+          "url": "https://www.hngn.com/articles/274237/20261225/us-rejects-irans-claim-that-14-ships-hit-hormuz-mines.htm"
         },
         {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://euronews.com/video/2026/04/08/europe-today-trump-backs-down-on-iran-again-as-hormuz-set-to-reopen-after-temporary-deal"
+          "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
+          "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
         },
         {
-          "title": "morning news brief",
-          "url": "https://www.npr.org/2026/03/31/nx-s1-5759075/morning-news-brief"
+          "title": "president trump further extends deadline for iran to open strait of hormuz",
+          "url": "https://www.newsonair.gov.in/president-trump-further-extends-deadline-for-iran-to-open-strait-of-hormuz"
         }
       ]
     },
     {
-      "query": "Lebanon Hezbollah protests Christmas December 25 2026",
+      "query": "Mekong-Lancang leaders meeting Guilin Min Aung Hlaing Li Qiang December 2026",
       "results": [
         {
-          "title": "Hezbollah suspends Lebanon protests for Christmas",
-          "url": "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/"
+          "title": "Li Qiang to Attend the Fifth Lancang-Mekong Cooperation Leaders’ Meeting_Ministry of Foreign Affairs of the People's Republic of China",
+          "url": "https://www.mfa.gov.cn/mfa_eng/xw/wsrc/202612/t20261223_12084942.html"
         },
         {
-          "title": "Hezbollah Suspends Lebanon Protests for Christmas Holiday",
-          "url": "https://english.aawsat.com/arab-world/5356368-hezbollah-suspends-lebanon-protests-christmas-holiday"
+          "title": "X",
+          "url": "https://x.com/globaltimesnews/status/2135660509001404536"
         },
         {
-          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters"
+          "title": "Myanmar regime leader to visit China ahead of planned peace conference - DVB",
+          "url": "https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference"
         },
         {
-          "title": "Hezbollah suspends protests for Christmas as fears of violence mount in Lebanon",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/24/hezbollah-suspends-protests-for-christmas-as-fears-of-violence-mount-in-lebanon/"
+          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 23, 2026",
+          "url": "https://mw.china-embassy.gov.cn/eng/fyrth/202612/t20261223_12085118.htm"
         },
         {
-          "title": "Hezbollah confirms 2-day pause in protests for Christmas - L'Orient Today",
-          "url": "https://today.lorientlejour.com/article/1558799/hezbollah-confirms-2-day-pause-in-protests-for-christmas.html"
+          "title": "Li to attend Lancang-Mekong Cooperation Leaders' Meeting in Guilin - Chinadailyglobal.com",
+          "url": "https://global.chinadaily.com.cn/a/202612/23/WS6b2b8089e4b03ebf851a4010.html"
         },
         {
-          "title": "Hezbollah pauses protests, warns of resumption after Christmas",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/hezbollah-pauses-protests-warns-of-resumption-after-christmas"
+          "title": "PM Le Minh Hung arrives in China for fifth Mekong-Lancang Cooperation Summit",
+          "url": "https://en.vietnamplus.vn/pm-le-minh-hung-arrives-in-china-for-fifth-mekong-lancang-cooperation-summit-post357906.vnp"
         },
         {
-          "title": "Hezbollah announces Christmas pause on protests",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/hezbollah-announces-christmas-pause-on-protests"
+          "title": "Myanmar President Min Aung Hlaing Travels to China for Mekong Summit Amid Domestic Peace Efforts",
+          "url": "https://asiadaily.org/news/23984/"
         },
         {
-          "title": "Hezbollah suspends street protests in Lebanon for Christmas holiday",
-          "url": "https://www.middleeastmonitor.com/20261224-hezbollah-suspends-street-protests-in-lebanon-for-christmas-holiday/"
+          "title": "Myanmar’s Min Aung Hlaing heads to China for Mekong summit ahead of major",
+          "url": "https://business-news-today.com/myanmars-min-aung-hlaing-heads-to-china-for-mekong-summit-ahead-of-major-february-peace-conference/"
         },
         {
-          "title": "Lebanon mob attacks cleric’s office, burns Christmas tree",
-          "url": "https://gulfnews.com/world/mena/lebanon-mob-attacks-clerics-office-burns-christmas-tree-1.68554448"
+          "title": "Myanmar military leader to visit China amid ongoing war",
+          "url": "https://ukrmedia.news/en/world/myanmar-leader-china-visit/"
+        },
+        {
+          "title": "Myanmar Leader Min Aung Hlaing to Visit China for Mekong Summit · Clash Report",
+          "url": "https://clashreport.com/world/articles/myanmar-s-min-aung-hlaing-to-visit-china-ahead-of-planned-peace-conference-b3r86a6hn7g"
+        }
+      ]
+    },
+    {
+      "query": "Sudan Ethiopia border RSF Gedaref declaration of war Security Council December 2026",
+      "results": [
+        {
+          "title": "Egypt condemns Sudan border breach, backs urgent regional meetings - Sudan Tribune",
+          "url": "https://sudantribune.com/article/322727"
+        },
+        {
+          "title": "Sudan voices concern over RSF buildup on Ethiopian border - Sudan Tribune",
+          "url": "https://sudantribune.com/article/322370"
+        },
+        {
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
+        },
+        {
+          "title": "Three Dead as Sudan Army Says RSF Attacked from Ethiopia",
+          "url": "https://english.aawsat.com/arab-world/5356723-three-dead-sudan-army-says-rsf-attacked-ethiopia"
+        },
+        {
+          "title": "Sudan says RSF fighters crossed from Ethiopia in border attack",
+          "url": "https://news.az/news/sudan-says-rsf-fighters-crossed-from-ethiopia-in-border-attack"
+        },
+        {
+          "title": "Sudan army says RSF crossed from Ethiopia as UN Security Council schedules emergency meeting — Briev",
+          "url": "https://briev.ai/story/sudan-army-says-rsf-crossed-from-ethiopia-as-un-f5358a38"
+        },
+        {
+          "title": "UN Security Council Meets Thursday on Sudan Ethiopia Border Attacks - Time News",
+          "url": "https://time.news/security-council-meets-thursday-sudan-ethiopia-border-attacks/"
+        },
+        {
+          "title": "Ethiopia border fighting: Sudan says militia crossed",
+          "url": "https://africa.dailynewsegypt.com/gallabat-ethiopia-border-fighting/"
+        },
+        {
+          "title": "Sudan Confronts RSF After Ethiopia Border Drone Attacks on December 25 - World Today Journal",
+          "url": "https://world-today-journal.com/sudan-confronts-rsf-ethiopia-border-drone-attacks-december-25/"
+        }
+      ]
+    },
+    {
+      "query": "Gaza news December 27 2026",
+      "results": [
+        {
+          "title": "Israeli strikes kill child, eight others in Gaza - World - DAWN.COM",
+          "url": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza"
+        },
+        {
+          "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+          "url": "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"
+        },
+        {
+          "title": "Gaza Now",
+          "url": "https://en.wikipedia.org/wiki/Gaza_Now"
+        },
+        {
+          "title": "Despite of ceasefire, Israel kills four Palestinians in Gaza",
+          "url": "https://www.nation.com.pk/27-Dec-2026/despite-ceasefire-israel-kills-four-palestinians-gaza"
+        },
+        {
+          "title": "Manila Bulletin - Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+          "url": "https://mb.com.ph/2026/12/27/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news"
+        },
+        {
+          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+          "url": "https://anewz.tv/region/middle-east/28541/israeli-strikes-in-gaza-kill-eight-people-palestinian-offic/news"
+        },
+        {
+          "title": "December 2024 Nuseirat refugee camp attack",
+          "url": "https://en.wikipedia.org/wiki/December_2024_Nuseirat_refugee_camp_attack"
+        },
+        {
+          "title": "Israeli strike on Gaza kills child, wounds several others",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others"
+        },
+        {
+          "title": "Another blood-soaked weekend in Gaza sees Israel kill 14 people",
+          "url": "https://www.dailysabah.com/world/mid-east/another-blood-soaked-weekend-in-gaza-sees-israel-kill-14-people"
+        },
+        {
+          "title": "Israeli fire kills four in Gaza",
+          "url": "https://theshillongtimes.com/2026/12/27/israeli-fire-kills-four-in-gaza/"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-26",
-    "generated_at": "2026-12-26T11:24:04.970Z",
+    "id": "2026-12-27",
+    "generated_at": "2026-12-27T11:24:28.567Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 146,
+    "results_count": 151,
     "cited_count": 39
   }
 }
