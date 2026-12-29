@@ -1,560 +1,428 @@
 {
-  "date": "Monday, December 28, 2026",
-  "edition": "STRIKE ON HAVANA",
+  "date": "Tuesday, December 29, 2026",
+  "edition": "HAVANA CUTS TIES",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
       "label": "Cuba",
-      "body": "NBC News, CBS News and Al Jazeera report the US struck military targets in Havana; CBS says four warehouses housing Cuban drones were hit from outside Cuban airspace. Trump says no more strikes are planned unless Cuba retaliates. [[TAG:danger:US strikes Cuba]]"
+      "body": "UPI and NBC Miami report Cuba severed diplomatic ties with the US and ordered American diplomats out after the Havana strikes. The UN Security Council meets in emergency session today at Russia and China's request. [[TAG:danger:Ties severed]]"
     },
     {
-      "label": "Serbia",
-      "body": "RTÉ and AP report student-backed Radomir Saičić won Serbia's presidency with about 84–85% on a low turnout of about a third, as Vučić's party boycotted. [[TAG:success:Landslide]]"
-    },
-    {
-      "label": "Bangladesh",
-      "body": "Al Jazeera and Deccan Chronicle report Sheikh Hasina was refused entry at the Benapole border and vowed to try again next month. [[TAG:warning:Blocked at border]]"
-    },
-    {
-      "label": "Lebanon",
-      "body": "Al Jazeera and Xinhua report three blasts hit Beirut's southern suburbs; Israel denied striking, and a Hezbollah MP blamed a workshop fire. France 24 reports Hezbollah warned of 'dangerous consequences' for its commander's killing. [[TAG:warning:Cause disputed]]"
+      "label": "Trump",
+      "body": "NBC News reports Trump called the strikes 'Phase 1' and 'not the end', while CBS said officials planned no further strikes. France 24 reports Brazil, Canada and Mexico urged Washington to halt. [[TAG:warning:Mixed signals]]"
     },
     {
       "label": "Ukraine",
-      "body": "Asharq Al-Awsat and Yahoo News, citing TASS, report Sergei Lavrov said Russia will not agree to a permanent ceasefire. The next 48-hour pause starts Dec 31. [[TAG:danger:No peace]]"
+      "body": "KSAT, carrying AP, reports Russia and Ukraine plan a 700-for-700 prisoner swap from Dec 30, as Ukrinform reports Zelensky warning of a strike with about 70 missiles before the New Year pause. [[TAG:warning:Swap and threat]]"
+    },
+    {
+      "label": "Hormuz",
+      "body": "Iran International and Arab Times report the IRGC claims three more tankers hit mines, and Qatar's Nakilat says its LNG carrier Bu Samra was damaged. The IRGC claims are unverified. [[TAG:danger:Shipping war]]"
+    },
+    {
+      "label": "Bangladesh",
+      "body": "TimesLive, carrying Reuters, reports at least seven were killed in clashes near Gopalganj after Sheikh Hasina was turned back at the border. [[TAG:danger:Seven dead]]"
     }
   ],
   "sections": [
     {
-      "title": "Cuba: The US Strikes",
+      "title": "Cuba: Diplomatic Rupture",
       "icon": "🌎",
-      "summary": "F-35s hit Havana drone warehouses; Trump warns against retaliation; Russia and Iran condemn",
+      "summary": "Havana cuts ties and expels US diplomats; Trump says 'Phase 1'; UNSC meets today",
       "paragraphs": [
         {
-          "heading": "What Was Hit",
-          "body": "NBC News and Al Jazeera report Trump said US forces destroyed a military facility and naval shipyard in Havana's port, targeting what he called an offensive Cuban drone and missile programme. CBS News, citing officials, reports four warehouse units housing underwater and aerial drones were struck from outside Cuban airspace, the operation was limited and no further strikes are planned. ABC Australia reports Hegseth said F-35s carried out the strikes under SOUTHCOM. No independent damage assessment is available. [[TAG:danger:Limited strike]]"
+          "heading": "The Break",
+          "body": "UPI and NBC Miami report Foreign Minister Bruno Rodríguez announced Cuba is severing diplomatic relations, restored in 2015, and ordering US diplomats to leave; UPI reports Cuba will also stop accepting deportation flights. Yahoo News reports Díaz-Canel said Cuba poses no threat but will defend itself, and denied seeking talks. PBS reports the US Embassy told Americans to shelter in place and the FAA barred flights over Havana. [[TAG:danger:Relations ruptured]]"
         },
         {
-          "heading": "Casualties and Warnings",
-          "body": "Ynet reports Trump warned of a 'much more powerful and severe attack' if Cuba retaliates. Türkiye Today reports he said Cuban leaders 'want to talk'. Casualties are unconfirmed; one report cites a Díaz-Canel post saying one person was injured and a small fire broke out, which is not independently verified. SBS reports Havana vowed to resist and Russia and Iran condemned the 'aggression'. Cuba's Foreign Ministry called it a flagrant breach of international law. [[TAG:warning:Claims unverified]]"
+          "heading": "What Washington Says",
+          "body": "Fox News reports F-35s fired 32 standoff weapons at four Port of Havana warehouses without entering Cuban airspace. France 24 reports Trump said the objective 'has been accomplished'; NBC News reports he called it 'Phase 1' and 'not the end'. CBS earlier cited officials saying no further strikes were planned. Díaz-Canel says one person was injured; that is not independently verified. [[TAG:warning:Signals conflict]]"
+        },
+        {
+          "heading": "The UN",
+          "body": "Gulf News and SBS report the Security Council meets in emergency session today at the request of Russia and China; Cuba has also sought a General Assembly session. Reports say Guterres called the strikes a breach of international law. [[TAG:info:UNSC today]]"
         }
       ],
-      "sources": "NBC News, CBS News, Al Jazeera, ABC Australia, Ynet, Türkiye Today, SBS",
+      "sources": "UPI, NBC Miami, Yahoo News, Fox News, PBS, NBC News, France 24, Gulf News, SBS",
       "citations": [
         {
+          "outlet": "UPI",
+          "title": "Cuba severs diplomatic ties with U.S. after military attack",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991"
+        },
+        {
+          "outlet": "NBC Miami",
+          "title": "Cuba orders American diplomats to leave as it severs remaining ties with U.S.",
+          "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Cuba Severs Diplomatic Ties With The US And Declares It Does Not Pose ‘A Threat’ After American Attack",
+          "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-us-165255034.html"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
+          "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+        },
+        {
+          "outlet": "PBS",
+          "title": "What we know about the U.S. military strike on Cuba",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+        },
+        {
           "outlet": "NBC News",
-          "title": "Live updates: U.S. launches ‘precision’ strike against Cuba, Trump says",
+          "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
           "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
         },
         {
-          "outlet": "CBS News",
-          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+          "outlet": "France 24",
+          "title": "Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "US launches strike against Cuba, Trump says",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-        },
-        {
-          "outlet": "ABC Australia",
-          "title": "Live: US launches 'precision strike' against Cuba",
-          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-        },
-        {
-          "outlet": "Ynet",
-          "title": "US strikes Cuba; Trump reveals advance warning, vows crushing response if Havana retaliates",
-          "url": "https://www.ynetnews.com/article/bj00kafyzqg"
-        },
-        {
-          "outlet": "Türkiye Today",
-          "title": "Trump says no more Cuba strikes planned, claims Havana 'wants to talk'",
-          "url": "https://www.turkiyetoday.com/world/trump-says-no-more-cuba-strikes-planned-claims-havana-wants-to-talk-3235410"
+          "outlet": "Gulf News",
+          "title": "Russia, China call for emergency UN Security Council meeting on Cuba: Russian mission",
+          "url": "https://gulfnews.com/world/russia-china-call-for-emergency-un-security-council-meeting-on-cuba-russian-mission-1.500798855"
         },
         {
           "outlet": "SBS",
-          "title": "Cuba Expresses Will to Resist... Iran and Russia Condemn 'Aggression'",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913268"
+          "title": "China and Russia Convene Emergency UN Security Council Meeting on 29th, Denouncing \"Illegal U.S. Attack\"",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913609"
         }
       ]
     },
     {
-      "title": "Washington: Congress and Markets React",
-      "icon": "📈",
-      "summary": "Democrats and some Republicans challenge strike; war powers vote possible; oil barely moves",
+      "title": "The Region Pushes Back",
+      "icon": "🌐",
+      "summary": "Brazil, Canada, Mexico urge halt; Trump rebukes Sheinbaum; markets dip and dollar firms",
       "paragraphs": [
         {
-          "heading": "Congress",
-          "body": "The Washington Post reports House Democratic leader Hakeem Jeffries warned 'a war of aggression is not the answer' before the strike. Senators Kaine, Schiff and Gallego have filed a privileged war powers resolution. NBC News reports South Florida lawmakers celebrated the strikes and Rubio called them 'targeted and successful'; some Republicans, including Sen. Bill Cassidy, had questioned the threat. Nacionale notes Democrats take control of Congress on Jan 3, though a war powers measure faces a veto. [[TAG:warning:Legal fight ahead]]"
+          "heading": "Neighbours",
+          "body": "France 24 reports Brazil, Canada and Mexico jointly urged the US to avoid further strikes. Venezuelanalysis reports Lula called the bombing a blatant violation of international law. France 24 reports Mexico's Sheinbaum voiced firm opposition and Trump told her to 'take care of her own business'; Canada's Carney urged immediate talks. A report that Mexico cut ties with Canada and Brazil is unsupported. [[TAG:warning:Hemisphere split]]"
         },
         {
           "heading": "Markets",
-          "body": "Rigzone reports oil largely shrugged off the strikes since Cuba produces no oil. TASS reports Brent at about $91.96, up 1.3%. ABC News, carrying AP, reports US stock futures slipped and shares were mixed. Prices quoted vary by source and time. [[TAG:info:Muted reaction]]"
+          "body": "The Korea Times and Yahoo Finance, carrying Reuters, report world stocks slipped and the dollar gained; cruise stocks fell as Cuban airspace closed to US flights. FXStreet reports WTI near $80, supported by Hormuz attacks. Exact index moves differ by source. [[TAG:info:Modest selloff]]"
         }
       ],
-      "sources": "Washington Post, NBC News, Kaine office, Nacionale, Rigzone, ABC News, TASS",
-      "citations": [
-        {
-          "outlet": "The Washington Post",
-          "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
-          "url": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/"
-        },
-        {
-          "outlet": "Sen. Kaine",
-          "title": "Kaine, Schiff and Gallego introduce war powers resolution for Cuba",
-          "url": "https://www.kaine.senate.gov/press-releases/kaine-schiff-and-gallego-introduce-war-powers-resolution-for-cuba"
-        },
-        {
-          "outlet": "Nacionale",
-          "title": "Can the new Congress stop a US attack on Cuba? What Democrats can do after January 3",
-          "url": "https://www.nacionale.com/en/articles/can-new-congress-stop-trump-attack-on-cuba-january-war-powers-vote"
-        },
-        {
-          "outlet": "Rigzone",
-          "title": "Oil Prices Shrug Off Cuba Strikes",
-          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
-        },
-        {
-          "outlet": "TASS",
-          "title": "Brent crude prices on ICE accelerate gains following US strike on Cuba",
-          "url": "https://tass.com/economy/2242029"
-        }
-      ]
-    },
-    {
-      "title": "Serbia: Students Take the Presidency",
-      "icon": "🇪🇺",
-      "summary": "Saičić wins with ~85% on ~33% turnout; SNS boycott; caretaker government still in place",
-      "paragraphs": [
-        {
-          "heading": "The Result",
-          "body": "WSLS, carrying AP, reports the electoral commission's preliminary count gave Radomir Saičić 84.75% with 98.5% of polling stations counted; RTÉ reports turnout of about a third, versus 58% in 2022. Monitor CRTA estimated Dačić at 9.2% and Karić at 4.1%; other counts differ slightly. Yahoo News, carrying Reuters, reports Saičić vowed to be 'president for all'. [[TAG:success:84.75%]]"
-        },
-        {
-          "heading": "What It Means",
-          "body": "RTÉ reports Vučić's SNS boycotted the vote. AP reports the new parliamentary majority has yet to form a government, leaving a caretaker administration. The outcome extends the student movement's October win as investigators probe the Dec 12 blast. [[TAG:info:Government pending]]"
-        }
-      ],
-      "sources": "RTÉ, WSLS/AP, Yahoo News/Reuters, Xinhua",
-      "citations": [
-        {
-          "outlet": "RTÉ",
-          "title": "Saicic wins Serbian presidential election in low turnout",
-          "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"
-        },
-        {
-          "outlet": "WSLS/AP",
-          "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
-          "url": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-          "url": "https://www.yahoo.com/news/world/articles/student-movement-backed-saicic-wins-045303457.html"
-        },
-        {
-          "outlet": "Xinhua",
-          "title": "Radomir Saicic wins Serbia's presidential election: citizens' group \"Students Win Again!\"",
-          "url": "https://english.news.cn/20261228/d5e9abbdcc9f47558740ae84d5af152c/c.html"
-        }
-      ]
-    },
-    {
-      "title": "Lebanon: After the Assassination",
-      "icon": "🕊️",
-      "summary": "Hezbollah warns of 'dangerous consequences'; Beirut suburb blasts disputed; Israel denies role",
-      "paragraphs": [
-        {
-          "heading": "Hezbollah's Warning",
-          "body": "France 24 and Arab News report Hezbollah official Ali Damoush said the killing of its military chief would have 'dangerous consequences' and that 'all options' were on the table; the group also vowed to keep protesting the government's disarmament push. CNBC reports Israel followed with strikes on the Bekaa. No Hezbollah military retaliation has been reported. [[TAG:warning:Options open]]"
-        },
-        {
-          "heading": "Beirut Blasts",
-          "body": "Al Jazeera reports three explosions destroyed buildings in the Madi area of Beirut's southern suburbs early Monday. Xinhua reports Israel denied any airstrike, and IJR says the cause is unclear. Lebanese security sources told Reuters they suspected Israeli strikes, while a Hezbollah lawmaker blamed chemical reactions at a shoe workshop. [[TAG:danger:Cause disputed]]"
-        }
-      ],
-      "sources": "France 24, Arab News, Al Jazeera, Xinhua, IJR, CNBC",
+      "sources": "France 24, Venezuelanalysis, Korea Times, Yahoo Finance, FXStreet",
       "citations": [
         {
           "outlet": "France 24",
-          "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-          "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
+          "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
         },
         {
-          "outlet": "Arab News",
-          "title": "Hezbollah says commander's killing will have dangerous consequences, vows more protests",
-          "url": "https://www.arabnews.com/middle-east/hezbollah-says-commanders-killing-will-have-dangerous-consequences-vows-more-protests-3017897"
+          "outlet": "Venezuelanalysis",
+          "title": "Global Outrage over US Bombing of Cuba, Venezuela Silent",
+          "url": "https://venezuelanalysis.com/news/global-outrage-over-us-bombing-of-cuba-venezuela-silent/"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Three blasts rock Lebanon’s Beirut suburbs",
-          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+          "outlet": "Korea Times",
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "url": "https://www.koreatimes.co.kr/world/20261229/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba"
         },
         {
-          "outlet": "Xinhua",
-          "title": "3 explosions rock Beirut's southern suburbs, Israel denies airstrikes",
-          "url": "https://english.news.cn/20261228/0057b6dfe9c34f94b94f9c57a248d201/c.html"
+          "outlet": "Yahoo Finance",
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-hesitant-us-bill-curb-010655883.html"
         },
         {
-          "outlet": "IJR",
-          "title": "Three Explosions Rock Beirut Suburbs, Cause Unclear",
-          "url": "https://ijr.com/discover/three-explosions-rock-beirut-suburbs-cause-unclear-c32ac5db"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+          "outlet": "FXStreet",
+          "title": "WTI OIl steadies around $80 with Hormuz attacks limiting losses",
+          "url": "https://www.fxstreet.com/news/wti-oil-steadies-around-80-with-hormuz-attacks-limiting-losses-202612290841"
         }
       ]
     },
     {
-      "title": "South Asia and Africa: Borders Shut",
-      "icon": "🌍",
-      "summary": "Hasina turned back at Benapole; Sudan recalls Ethiopia envoy; Cameroon concert crush kills 21",
+      "title": "Ukraine: A Swap Before the Pause",
+      "icon": "🛡️",
+      "summary": "700-for-700 POW swap set for Dec 30–31; Kyiv warns of a 70-missile strike",
       "paragraphs": [
         {
-          "heading": "Bangladesh",
-          "body": "Nation Press reports Border Guard Bangladesh refused Sheikh Hasina entry at the zero point on the Petrapole–Benapole border. Al Jazeera quotes her saying the gates were locked and blocked with trucks and containers; officials have not confirmed that detail. Deccan Chronicle reports she vowed to try again next month. She faces a death sentence in absentia. [[TAG:warning:Standoff continues]]"
+          "heading": "The Exchange",
+          "body": "KSAT, carrying AP, reports Ukraine's negotiator David Arakhamia said lists are agreed for a 700-for-700 swap on Wednesday; TRT World reports Russian officials give a Dec 30–31 window. It follows 1,002-for-1,002 swaps on Dec 15–16 agreed in Abu Dhabi talks. Euronews reports Russian strikes killed three in Ukraine's northeast. [[TAG:success:1,400 to go home]]"
         },
         {
-          "heading": "Sudan and Ethiopia",
-          "body": "The Defense Post reports Sudan recalled its ambassador to Ethiopia and its defence minister accused Ethiopian aircraft of joining border attacks; the claim is unverified and Ethiopia denies the RSF operates from its soil. Radio Tamazuj reports Sudan shut the Gallabat–Metema crossing, and Gulf and regional states urged an end to cross-border support. The UN Security Council meets today. [[TAG:danger:UNSC today]]"
-        },
-        {
-          "heading": "Cameroon",
-          "body": "Al Jazeera and the Spokesman-Review report a crush at the entrance to a Tiakola concert at a military stadium in Yaoundé killed at least 21 and injured 31. Witnesses blamed slow ticket checks; organisers apologised and authorities detained them. [[TAG:danger:21 dead]]"
+          "heading": "The Threat",
+          "body": "Ukrinform and The Defense Post report Zelensky, citing military intelligence, said Russia is preparing a strike with about 70 missiles on energy, water and transport targets before the New Year pause. ANI reports he flagged delays in air-defence deliveries. Russia has not confirmed any such plan. Lavrov said this week Russia will not accept a permanent ceasefire. [[TAG:danger:Strike warning]]"
         }
       ],
-      "sources": "Al Jazeera, Deccan Chronicle, Nation Press, The Defense Post, Radio Tamazuj, Spokesman-Review",
+      "sources": "KSAT/AP, Euronews, TRT World, Ukrinform, The Defense Post, ANI",
       "citations": [
         {
-          "outlet": "Al Jazeera",
-          "title": "LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+          "outlet": "KSAT/AP",
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
         },
         {
-          "outlet": "Deccan Chronicle",
-          "title": "Hasina Denied Entry Into Bangladesh, Vows to Try Again",
-          "url": "https://www.deccanchronicle.com/world/neighbours/hasina-denied-entry-into-bangladesh-vows-to-try-again-2018022"
+          "outlet": "Euronews",
+          "title": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
+          "url": "https://euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
         },
         {
-          "outlet": "Nation Press",
-          "title": "Sheikh Hasina blocked at Benapole border, BGB denies her entry",
-          "url": "https://www.nationpress.com/national/bgb-blocks-sheikh-hasinas-return-at-benapole"
+          "outlet": "TRT World",
+          "title": "Russia and Ukraine agree to ‘700 for 700’ prisoner exchange: Russian lawmaker",
+          "url": "https://trtworld.com/article/62a8fe8c7ef4"
+        },
+        {
+          "outlet": "Ukrinform",
+          "title": "Russia preparing missile attack with about 70 missiles, Zelensky warns",
+          "url": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html"
         },
         {
           "outlet": "The Defense Post",
-          "title": "Sudan Recalls Envoy to Ethiopia, Says Ethiopian Aircraft Joined Border Attack",
-          "url": "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/"
+          "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
+          "url": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/"
         },
         {
-          "outlet": "Radio Tamazuj",
-          "title": "Sudan recalls ambassador to Ethiopia after border conflict",
-          "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
-        },
-        {
-          "outlet": "Spokesman-Review",
-          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-          "url": "https://www.spokesman.com/stories/2026/dec/27/at-least-21-dead-in-crowd-crush-at-rappers-concert/"
+          "outlet": "ANI",
+          "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies",
+          "url": "https://www.aninews.in/news/world/europe/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies20261229045019/"
         }
       ]
     },
     {
-      "title": "Ukraine, Iran and Germany",
-      "icon": "🛡️",
-      "summary": "Lavrov rules out permanent truce; Iran claims US drone downed; Leverkusen building collapse",
+      "title": "Gulf and Levant",
+      "icon": "🛢️",
+      "summary": "IRGC claims three more tanker mine hits; Qatari LNG ship damaged; Israel keeps up Lebanon strikes",
       "paragraphs": [
         {
-          "heading": "Ukraine",
-          "body": "Asharq Al-Awsat, citing TASS, reports Lavrov said Russia will not agree to a permanent ceasefire because Kyiv would use it to rearm. Yahoo News UK reports Zelensky warned of possible 'massive' Russian attacks before the New Year pause. Yahoo News reports Zelensky said Ukraine struck a missile-components plant in Russia's Bryansk region using only domestic missiles; that is not independently confirmed. [[TAG:danger:Truce limits]]"
+          "heading": "Hormuz",
+          "body": "Iran International and Tribune report the IRGC Navy claims three tankers caught fire after hitting mines, one near Oman's Khasab and two in the western strait, without naming them. Arab Times reports Qatar's Nakilat confirmed its LNG carrier Bu Samra was damaged by unidentified objects. Reports say CENTCOM destroyed a suspected Iranian mine-laying drone boat on Dec 28. IRGC claims are unverified. [[TAG:danger:Unverified claims]]"
         },
         {
-          "heading": "Iran",
-          "body": "A News reports Iran's army says it downed a US MQM-170 drone south of Qeshm Island using electronic warfare. A US defence official said the report was being looked at. The claim is unverified. [[TAG:warning:Unverified]]"
-        },
-        {
-          "heading": "Germany",
-          "body": "LBC reports a four-storey apartment block in Leverkusen collapsed after an explosion early Monday, killing one and injuring four. BNO News reports 11 people missing; officials say the cause is unclear. [[TAG:danger:Rescue underway]]"
+          "heading": "Lebanon",
+          "body": "ABC Australia and Yahoo News report Israel kept striking Lebanon after killing Hezbollah's military chief. PBS calls the killing the first attack near Beirut in months. Hezbollah has warned of consequences but no military retaliation has been reported. [[TAG:warning:Retaliation watch]]"
         }
       ],
-      "sources": "Asharq Al-Awsat, Yahoo News UK, A News, Mehr, LBC, BNO News",
+      "sources": "Iran International, Arab Times, Tribune, Press TV, ABC Australia, PBS, Yahoo News",
       "citations": [
         {
-          "outlet": "Asharq Al-Awsat",
-          "title": "Lavrov: Russia Won't Agree to a Permanent Ceasefire",
-          "url": "https://english.aawsat.com/world/5357597-lavrov-russia-wont-agree-permanent-ceasefire"
+          "outlet": "Iran International",
+          "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz",
+          "url": "https://www.iranintl.com/en/202612299619"
         },
         {
-          "outlet": "Yahoo News UK",
-          "title": "Ukraine-Russia war latest: Zelensky warns of possible ‘massive’ Russian attacks before New Year ceasefire",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-065457256.html"
+          "outlet": "Arab Times",
+          "title": "Three tankers hit by Iranian Mines; Qatar LNG vessel damaged",
+          "url": "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/"
+        },
+        {
+          "outlet": "Tribune",
+          "title": "Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz",
+          "url": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz"
+        },
+        {
+          "outlet": "ABC Australia",
+          "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+        },
+        {
+          "outlet": "PBS",
+          "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+          "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
         },
         {
           "outlet": "Yahoo News",
-          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-          "url": "https://www.yahoo.com/news/world/articles/ukraine-strikes-inside-russia-using-170655389.html"
+          "title": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
+          "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+        }
+      ]
+    },
+    {
+      "title": "South Asia and East Asia",
+      "icon": "🌏",
+      "summary": "Seven killed in Bangladesh after Hasina turned back; Seoul court opens chief justice impeachment",
+      "paragraphs": [
+        {
+          "heading": "Bangladesh",
+          "body": "TimesLive, carrying Reuters, reports Sheikh Hasina reached the zero line before Indian security forces escorted her back, and at least seven were killed and more than 60 injured in clashes near Gopalganj. Earlier reports said Bangladeshi border guards refused her entry. Nikkei Asia reported a separate seven-death clash on Dec 19. Reports say her son expects no new attempt until the government changes. [[TAG:danger:Seven dead]]"
         },
         {
-          "outlet": "A News",
-          "title": "Iranian army says it downed US drone near Strait of Hormuz",
-          "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+          "heading": "South Korea",
+          "body": "SBS and JKN report the Constitutional Court held the first preparatory hearing in the impeachment trial of Chief Justice Cho Hee-dae, asking the National Assembly to clarify six grounds; neither side's principals attended. Rallies for and against were held outside. [[TAG:info:Trial opens]]"
+        }
+      ],
+      "sources": "TimesLive, Nikkei Asia, SBS, JKN",
+      "citations": [
+        {
+          "outlet": "TimesLive",
+          "title": "Hasina barred from entering Bangladesh, seven killed in clashes",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
         },
         {
-          "outlet": "LBC",
-          "title": "One dead and four injured in Germany as apartment building collapses following explosion",
-          "url": "https://www.lbc.co.uk/article/leverkusen-apartment-collapse-explosion-5HjdpyK_2/"
+          "outlet": "Nikkei Asia",
+          "title": "7 killed as Bangladesh security forces clash with Hasina's supporters",
+          "url": "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters"
         },
         {
-          "outlet": "BNO News",
-          "title": "11 missing after apartment building collapses in Germany",
-          "url": "https://bnonews.com/index.php/2026/12/11-missing-after-apartment-building-collapses-in-germany/"
+          "outlet": "SBS",
+          "title": "First Preparatory Hearing Held for Chief Justice Cho Hee-dae's Impeachment Trial at Constitutional Court (December 29, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915029"
+        },
+        {
+          "outlet": "JKN",
+          "title": "First preparatory hearing held for Chief Justice Cho Hee-dae impeachment trial; court requests clarification on 6 grounds for impeachment",
+          "url": "https://news.jkn.co.kr/editions/english/post/1208515"
+        }
+      ]
+    },
+    {
+      "title": "Disasters: Storms and Collapses",
+      "icon": "🌍",
+      "summary": "Nor'easter kills at least 3 and cancels 1,750 flights; Istanbul building falls onto highway",
+      "paragraphs": [
+        {
+          "heading": "US Nor'easter",
+          "body": "ABC News and NPR, carrying AP, report a powerful storm killed at least three, including a Virginia couple hit by a falling tree, stranded drivers on I-81 and caused more than 1,750 flight cancellations. CNBC reports storms also hit the West Coast. New Jersey declared a statewide emergency. [[TAG:danger:At least 3 dead]]"
+        },
+        {
+          "heading": "Istanbul",
+          "body": "Africanews and NewsLantern report a building being demolished in Esenyurt collapsed onto the E-5 highway, damaging vehicles but causing no reported casualties. Reports differ on whether it was 11 or 16 storeys; two investigations are open. [[TAG:info:No casualties]]"
+        }
+      ],
+      "sources": "ABC News, NPR, CNBC, Africanews, NewsLantern",
+      "citations": [
+        {
+          "outlet": "ABC News",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://abcnews.com/US/wireStory/dead-powerful-storm-hits-east-coast-rain-snow-139211008"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
+          "url": "https://cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "11-storey building collapses onto busy Istanbul highway",
+          "url": "https://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/"
+        },
+        {
+          "outlet": "NewsLantern",
+          "title": "Building collapses onto Istanbul highway during botched demolition, no casualties reported",
+          "url": "https://newslantern.com/news/31009/2026-12-28/building-collapses-onto-istanbul-highway-during-botched-demolition-no"
         }
       ]
     },
     {
       "title": "The Week Ahead",
       "icon": "🔭",
-      "summary": "UNSC on Sudan today; Ukraine pause Dec 31; Pollard takes UN Jan 1; Congress changes Jan 3",
+      "summary": "UNSC on Cuba today; POW swap Dec 30–31; Ukraine pause Dec 31; Pollard Jan 1; Congress Jan 3",
       "paragraphs": [
         {
           "heading": "Calendar",
-          "body": "Today: UN Security Council emergency session on Sudan–Ethiopia (The Defense Post); Finland's update on the downed missile. Dec 31: second 48-hour Ukraine pause (Asharq Al-Awsat); Guterres's term ends. Jan 1: Catherine Pollard becomes caretaker UN chief. Jan 3: Democrats take control of Congress, opening a path to a Cuba war powers vote (Nacionale). Watch for any Cuban response to the strikes (CBS News). [[TAG:info:Watch list]]"
+          "body": "Today: UN Security Council emergency session on Cuba (Gulf News). Dec 30–31: 700-for-700 prisoner swap (KSAT). Dec 31: second 48-hour Ukraine pause begins (ANI); Guterres's term ends. Jan 1: Catherine Pollard takes over the UN. Jan 3: Democrats take control of Congress, with a Cuba war powers vote possible. Watch for any Cuban retaliation and further US action (France 24). [[TAG:info:Watch list]]"
         }
       ],
-      "sources": "The Defense Post, Asharq Al-Awsat, Nacionale, CBS News",
+      "sources": "Gulf News, KSAT/AP, ANI, France 24",
       "citations": [
         {
-          "outlet": "The Defense Post",
-          "title": "Sudan Recalls Envoy to Ethiopia, Says Ethiopian Aircraft Joined Border Attack",
-          "url": "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/"
+          "outlet": "Gulf News",
+          "title": "Russia, China call for emergency UN Security Council meeting on Cuba: Russian mission",
+          "url": "https://gulfnews.com/world/russia-china-call-for-emergency-un-security-council-meeting-on-cuba-russian-mission-1.500798855"
         },
         {
-          "outlet": "Asharq Al-Awsat",
-          "title": "Lavrov: Russia Won't Agree to a Permanent Ceasefire",
-          "url": "https://english.aawsat.com/world/5357597-lavrov-russia-wont-agree-permanent-ceasefire"
+          "outlet": "KSAT/AP",
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
         },
         {
-          "outlet": "Nacionale",
-          "title": "Can the new Congress stop a US attack on Cuba? What Democrats can do after January 3",
-          "url": "https://www.nacionale.com/en/articles/can-new-congress-stop-trump-attack-on-cuba-january-war-powers-vote"
+          "outlet": "ANI",
+          "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies",
+          "url": "https://www.aninews.in/news/world/europe/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies20261229045019/"
         },
         {
-          "outlet": "CBS News",
-          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+          "outlet": "France 24",
+          "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 28 2026",
+      "query": "world news December 29 2026",
       "results": [
+        {
+          "title": "Tuesday morning news: December 29, 2026",
+          "url": "https://wng.org/podcasts/tuesday-morning-news-december-29-2026-1798480037"
+        },
+        {
+          "title": "Today's Major News (December 29, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312"
+        },
+        {
+          "title": "The World and Everything in It: December 29, 2026",
+          "url": "https://wng.org/podcasts/the-world-and-everything-in-it-december-29-2026-1798480037"
+        },
+        {
+          "title": "Morning Briefing: Dec. 29, 2026",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+        },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning"
-        },
-        {
-          "title": "Morning Briefing: Dec. 28, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+          "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-29th-110015423.html"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-060033546.html"
+          "title": "Top 10 World News Today: US Strikes Cuba, Hasina Turned Back",
+          "url": "https://webfitnews.com/top-10-world-news-29-december-2026"
         },
         {
-          "title": "2026 in the Dominican Republic",
-          "url": "https://en.wikipedia.org/wiki/2026_in_the_Dominican_Republic"
-        },
-        {
-          "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-060033081.html"
-        },
-        {
-          "title": "The Daily Briefing, December 28, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-28"
-        },
-        {
-          "title": "Morning news brief : NPR",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief"
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
         }
       ]
     },
     {
-      "query": "Serbia presidential election results Saicic December 27 2026",
+      "query": "Cuba US strike aftermath December 29 2026",
       "results": [
         {
-          "title": "Saicic wins Serbian presidential election in low turnout",
-          "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"
+          "title": "2026 Cuban crisis",
+          "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
         },
         {
-          "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
-          "url": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+          "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
+          "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
         },
         {
-          "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-          "url": "https://www.yahoo.com/news/world/articles/student-movement-backed-saicic-wins-045303457.html"
-        },
-        {
-          "title": "Saicic claims victory in Serbia’s snap presidential election - World - TASS",
-          "url": "https://tass.com/world/2241867"
-        },
-        {
-          "title": "2017 Serbian presidential election",
-          "url": "https://en.wikipedia.org/wiki/2017_Serbian_presidential_election"
-        },
-        {
-          "title": "Radomir Saicic wins Serbia's presidential election: citizens' group \"Students Win Again!\" -Xinhua",
-          "url": "https://english.news.cn/20261228/d5e9abbdcc9f47558740ae84d5af152c/c.html"
-        },
-        {
-          "title": "Vucic Wins Serbian Presidential Election With Over 55% of Votes",
-          "url": "https://www.globalsecurity.org/military/library/news/2017/04/mil-170403-sputnik04.htm"
-        },
-        {
-          "title": "vucic serbia presidential election 1.4052372",
-          "url": "https://amp.cbc.ca/news/world/vucic-serbia-presidential-election-1.4052372"
-        },
-        {
-          "title": "Serbian PM Vucic wins presidential election - projection",
-          "url": "https://news.yahoo.com/serbian-pm-vucic-wins-presidential-election-projection-023425286.html"
-        }
-      ]
-    },
-    {
-      "query": "Sheikh Hasina Benapole return December 28 2026",
-      "results": [
-        {
-          "title": "'I will return today': Sheikh Hasina at Petrapole, Bangladesh parks trucks across her way home",
-          "url": "https://www.newsdrum.in/international/sheikh-hasina-petrapole-i-will-return-today-bangladesh-seals-benapole-12955969"
-        },
-        {
-          "title": "Sheikh Hasina's Return LIVE",
-          "url": "https://thefederal.com/category/news/hasina-return-bangladesh-petrapole-benapole-live-updates-latest-news-267661"
-        },
-        {
-          "title": "uae%2Fhasina returns home 2 1.396117",
-          "url": "https://gulfnews.com/amp/story/uae%2Fhasina-returns-home-2-1.396117"
-        },
-        {
-          "title": "May 17, 2024 4:53 PM",
-          "url": "https://www.newsonair.gov.in/bangladesh-awami-league-celebrates-44th-home-coming-day-of-pm-sheikh-hasina"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2024/08/09/sheikh-hasina-will-return-to-bangladesh-for-elections-her-son-says/146478"
-        },
-        {
-          "title": "dfat foi lex10971",
-          "url": "https://www.dfat.gov.au/sites/default/files/dfat-foi-lex10971.pdf"
-        },
-        {
-          "title": "bangladesh pm sheikh hasina begins two day visit to india",
-          "url": "https://newsonair.gov.in/bangladesh-pm-sheikh-hasina-begins-two-day-visit-to-india"
-        },
-        {
-          "title": "Add Tribune As Your Trusted Source",
-          "url": "https://www.tribuneindia.com/news/world/hasina-vows-to-return-blames-yunus-for-terrorism-and-lawlessness-in-bangladesh/amp"
-        },
-        {
-          "title": "Hasina returns to Bangladesh",
-          "url": "https://www.aljazeera.com/news/2007/5/7/hasina-returns-to-bangladesh"
-        }
-      ]
-    },
-    {
-      "query": "Hezbollah response Israel killing commander December 28 2026",
-      "results": [
-        {
-          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
-        },
-        {
-          "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region - France 24",
-          "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
-        },
-        {
-          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
-        },
-        {
-          "title": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/hezbollah-says-commanders-killing-will-have-dangerous-consequences-vows-more-protests-3017897"
-        },
-        {
-          "title": "israel assassinates a hezbollah commander",
-          "url": "https://www.npr.org/2025/11/24/nx-s1-5619150/israel-assassinates-a-hezbollah-commander"
-        },
-        {
-          "title": "Israel kills top Hezbollah commander in attack on Lebanon’s capital",
-          "url": "https://www.aljazeera.com/news/2025/11/23/israel-bombs-southern-suburbs-of-beirut"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2024/01/05/hezbollah-chief-warns-response-to-aruri-killing-inevitable/110868"
-        },
-        {
-          "title": "Hezbollah leader promises response to Israel’s strike killing top commander",
-          "url": "https://www.aljazeera.com/news/2025/11/28/hezbollah-leader-promises-response-to-israels-strike-killing-top-commander"
-        },
-        {
-          "title": "Hezbollah leader promises response to Israel’s strike killing top commander",
-          "url": "https://www.aljazeera.com/amp/news/2025/11/28/hezbollah-leader-promises-response-to-israels-strike-killing-top-commander"
-        }
-      ]
-    },
-    {
-      "query": "US military strikes Havana Cuba Trump offensive weapons December 2026",
-      "results": [
-        {
-          "title": "Live updates: U.S. launches ‘precision’ strike against Cuba, Trump says",
-          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        },
-        {
-          "title": "US launches strike against Cuba, Trump says",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-        },
-        {
-          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
-        },
-        {
-          "title": "Live: US launches 'precision strike' against Cuba - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+          "title": "What we know about the U.S. military strike on Cuba",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
         },
         {
           "title": "April 9 Cuban strike",
           "url": "https://en.wikipedia.org/wiki/April_9_Cuban_strike"
         },
         {
-          "title": "U.S. launches ‘precision’ military strike against Cuba, Trump says",
-          "url": "https://www.ms.now/news/cuba-us-military-strike-guantanamo-castro-trump"
+          "title": "Trump warns, ‘We’re not finished’ after U.S. strike on Cuba",
+          "url": "https://www.ms.now/liveblog/us-strikes-cuba-trump-live-updates"
         },
         {
-          "title": "Cuba Airstrikes: 4 Havana Warehouses Hit, No Further Strikes Planned · Clash Report",
-          "url": "https://clashreport.com/defense/articles/u-s-hit-4-havana-warehouses-at-2-a-m-no-further-strikes-planned-cbs-jvtj0hdzsy"
+          "title": "Cuba is left reeling in the aftermath of the Venezuela strike",
+          "url": "https://www.yahoo.com/news/articles/cuba-left-reeling-aftermath-venezuela-024033192.html"
         },
         {
-          "title": "Gerard Dion's Blog, page 3",
-          "url": "https://www.goodreads.com/author/show/14967546.Gerard_Dion/blog?page=3"
+          "title": "Cuba is left reeling in the aftermath of the Venezuela strike",
+          "url": "https://www.aol.com/articles/cuba-left-reeling-aftermath-venezuela-024033915.html"
+        },
+        {
+          "title": "Remains of 32 Cuban officers killed during strike on Venezuela repatriated as US threat lingers",
+          "url": "https://www.yahoo.com/news/articles/bodies-32-cuban-officers-killed-132539415.html"
         },
         {
           "title": "Cuba releases details of 32 officers killed in US strike on Venezuela as US defends attack",
@@ -563,481 +431,608 @@
       ]
     },
     {
-      "query": "Cuba strikes reaction Diaz-Canel casualties international condemnation December 28 2026",
+      "query": "UN Security Council Sudan Ethiopia emergency meeting December 28 2026 outcome",
       "results": [
         {
-          "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
-          "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+          "title": "Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting - allAfrica.com",
+          "url": "https://allafrica.com/stories/202612280219.html"
         },
         {
-          "title": "US strikes Cuba; Trump reveals advance warning, vows crushing response if Havana retaliates",
-          "url": "https://www.ynetnews.com/article/bj00kafyzqg"
+          "title": "#Daily_Brief: #UN Security Council to hold emergency meeting over #Sudan-#Ethiopia border tensions - Addis Standard",
+          "url": "https://addisstandard.com/brief/n-62469/"
         },
         {
-          "title": "Cuba Expresses Will to Resist... Iran and Russia Condemn 'Aggression'",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913268"
+          "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame - Sudan Tribune",
+          "url": "https://sudantribune.com/article/322825"
         },
         {
-          "title": "2026 Cuban crisis",
-          "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+          "title": "UN Security Council to hold emergency talks as Sudan accuses Ethiopia of enabling cross-border attacks",
+          "url": "https://www.malaymail.com/news/world/2026/12/26/un-security-council-to-hold-emergency-talks-as-sudan-accuses-ethiopia-of-enabling-cross-border-attacks/248509"
         },
         {
-          "title": "March 2024 Cuban protests",
-          "url": "https://en.wikipedia.org/wiki/March_2024_Cuban_protests"
+          "title": "UN Security Council to hold emergency meeting on Sudan-Ethiopia tensions",
+          "url": "https://horseedmedia.net/en/un-security-council-sudan-ethiopia-emergency-meeting/429389/"
         },
         {
-          "title": "Live: US launches 'precision strike' against Cuba - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+          "title": "Briefing on Tensions along the Sudan-Ethiopia Border : What's In Blue : Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php"
         },
         {
-          "title": "Trump says no more Cuba strikes planned, claims Havana 'wants to talk' - Türkiye Today",
-          "url": "https://www.turkiyetoday.com/world/trump-says-no-more-cuba-strikes-planned-claims-havana-wants-to-talk-3235410"
+          "title": "UN Security Council to hold emergency session on Sudan-Ethiopia border - Egyptian Gazette",
+          "url": "https://egyptian-gazette.com/world/un-security-council-to-hold-emergency-session-on-sudan-ethiopia-border/"
         },
         {
-          "title": "Cuba Strike: Rubio Defends U.S. Attack as Havana, Russia, Iran Condemn · Clash Report",
-          "url": "https://clashreport.com/world/articles/rubio-defends-u-s-strikes-on-cuba-as-havana-russia-and-iran-condemn-attack-ykmudigpkiq"
+          "title": "UN Security Council to meet on December 28 over escalation on the Sudan–Ethiopia border",
+          "url": "https://tafs.uz/en/2026/12/25/un-security-council-to-meet-on-december-28-over-escalation-on-the-sudan-ethiopia-border"
         },
         {
-          "title": "cuba 210113 pdo01",
-          "url": "https://www.globalsecurity.org/wmd/library/news/cuba/cuba-210113-pdo01.htm"
+          "title": "Sudan-Ethiopia tensions prompt an emergency UN Security Council meeting",
+          "url": "https://afreeque.com/en/news/un-security-council-to-hold-emergency-meeting-on-sudan-ethiopia-border"
         }
       ]
     },
     {
-      "query": "Lavrov Russia will not agree permanent ceasefire Ukraine December 2026",
+      "query": "Ukraine Russia December 29 2026",
       "results": [
         {
-          "title": "Lavrov: Russia Won't Agree to a Permanent Ceasefire",
-          "url": "https://english.aawsat.com/world/5357597-lavrov-russia-wont-agree-permanent-ceasefire"
+          "title": "Ukraine News Today",
+          "url": "https://en.wikipedia.org/wiki/Ukraine_News_Today"
         },
         {
-          "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - Yahoo News Singapore",
-          "url": "https://sg.news.yahoo.com/russia-wont-agree-permanent-ceasefire-040604858.html"
+          "title": "Ukrainian National News",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_National_News"
         },
         {
-          "title": "Russia won’t agree to a permanent ceasefire, says Lavrov",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/russia-won-t-agree-to-a-permanent-ceasefire-says-lavrov"
+          "title": "Ukraine News Today Live",
+          "url": "https://www.newsnow.co.uk/h/World+News/Europe/Eastern+Europe/Ukraine"
         },
-        {
-          "title": "Lavrov Rejects Permanent Ceasefire, Says Lasting Peace Would Threaten Zelenskyy's Political Survival",
-          "url": "https://openthemagazine.com/world/lavrov-says-lasting-peace-would-be-fatal-for-zelenskyy-rejects-permanent-ceasefire"
-        },
-        {
-          "title": "Lavrov rejects permanent ceasefire, Zelensky insists on extended truce",
-          "url": "https://112.ua/en/lavrov-vidkidae-postijne-pripinenna-vognu-v-ukraini-zelenskij-napolagae-na-trivalomu-peremiri-207514"
-        },
-        {
-          "title": "The Ukrainian Army Moscow Does Not Want to Face After a Ceasefire - Defence Matters",
-          "url": "https://defencematters.eu/lavrov-ceasefire-ukraine-military-recovery-european-security"
-        },
-        {
-          "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - NewsBreak",
-          "url": "https://www.newsbreak.com/reuters-555486/5094403286666-russia-won-t-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
-        },
-        {
-          "title": "Lavrov stated that Russia will not agree to a permanent cease-fire with Ukraine",
-          "url": "https://ua.news/en/war-vs-rf/lavrov-zaiaviv-shcho-rosiia-ne-pogoditsia-na-postiine-pripinennia-vogniu-z-ukrayinoiu"
-        },
-        {
-          "title": "Putin announces May 8-10 ceasefire, Ukraine wants truce now",
-          "url": "https://www.yahoo.com/news/russia-says-signal-start-direct-090203715.html"
-        }
-      ]
-    },
-    {
-      "query": "Iran downs US drone Qeshm Island December 2026",
-      "results": [
-        {
-          "title": "Iran says it shot down US drone near Qeshm Island",
-          "url": "https://en.axar.az/news/world/1162588.html"
-        },
-        {
-          "title": "Iran says army shot down US drone near Strait of Hormuz",
-          "url": "https://en.yenisafak.com/world/iran-says-army-shot-down-us-drone-near-strait-of-hormuz-3727134"
-        },
-        {
-          "title": "Iranian army reports downing US drone south of Qeshm Island - CE Report",
-          "url": "https://www.cereport.eu/news/politics/94854"
-        },
-        {
-          "title": "Iran downs U.S. MQM-170 drone near Qeshm Island - Mehr News Agency",
-          "url": "https://en.mehrnews.com/news/250186/Iran-downs-U-S-MQM-170-drone-near-Qeshm-Island"
-        },
-        {
-          "title": "Iranian Army Says It Downs US MQM-170 Drone South of Qeshm Island: how 10 outlets framed it",
-          "url": "https://newscord.org/article/iranian-army-says-it-downs-us-mqm-170-drone-south-of-qeshm-island--Story_20261228_YetanotherUSMQM170drbb714601"
-        },
-        {
-          "title": "Iran downs U.S. MQM-170 drone near Qeshm Island",
-          "url": "https://nournews.ir/en/news/374742/iran-downs-mqm-drone-near-qeshm-island"
-        },
-        {
-          "title": "Iranian Army downs US MQM-170 drone over Qeshm Island - ABNA English",
-          "url": "https://en.abna24.com/news/1906567/Iranian-Army-downs-US-MQM-170-drone-over-Qeshm-Island"
-        },
-        {
-          "title": "Iran says it downed US MQM-170 drone over Qeshm Island - Türkiye Today",
-          "url": "https://www.turkiyetoday.com/region/iran-says-it-downed-us-mqm-170-drone-over-qeshm-island-3234279"
-        },
-        {
-          "title": "Iranian army says it downed US drone near Strait of Hormuz",
-          "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
-        },
-        {
-          "title": "Iran Claims Downing US Drone South of Qeshm Island Amid Budget Proposal - Archynewsy",
-          "url": "https://www.archynewsy.com/iran-claims-downing-drone-south-qeshm-island-budget-proposal/"
-        }
-      ]
-    },
-    {
-      "query": "Congress reaction Cuba strike war powers Democrats Republicans December 28 2026",
-      "results": [
-        {
-          "title": "Live updates: U.S. launches ‘precision’ strike against Cuba, Trump says",
-          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        },
-        {
-          "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’ - The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/"
-        },
-        {
-          "title": "Cuba Military Action: Waltz Calls Havana ‘Shaky’ as Garcia Seeks War Powers Resolution",
-          "url": "https://aroundprague.cz/en/news/us/cuba-military-action-waltz-calls-havana-shaky-as-garcia-seeks-war-powers"
-        },
-        {
-          "title": "Can the new Congress stop a US attack on Cuba? What Democrats can do after January 3",
-          "url": "https://www.nacionale.com/en/articles/can-new-congress-stop-trump-attack-on-cuba-january-war-powers-vote"
-        },
-        {
-          "title": "Congress Revolts: Lawmakers Demand War Vote Before Cuba Strike",
-          "url": "https://dissenter.com/politics/congress-revolts-lawmakers-demand-war-vote-before-cuba-strike"
-        },
-        {
-          "title": "velazquez introduces cuba war powers resolution",
-          "url": "https://velazquez.house.gov/media-center/press-releases/velazquez-introduces-cuba-war-powers-resolution"
-        },
-        {
-          "title": "October 8, 2025",
-          "url": "https://www.schiff.senate.gov/?p=10920"
-        },
-        {
-          "title": "www.gallego.senate.gov",
-          "url": "https://www.gallego.senate.gov/?p=11066"
-        },
-        {
-          "title": "nx s1 5730203",
-          "url": "https://www.npr.org/transcripts/nx-s1-5730203"
-        },
-        {
-          "title": "kaine schiff and gallego introduce war powers resolution for cuba",
-          "url": "https://www.kaine.senate.gov/press-releases/kaine-schiff-and-gallego-introduce-war-powers-resolution-for-cuba"
-        }
-      ]
-    },
-    {
-      "query": "Cameroon concert crowd crush Tiakola killed December 2026",
-      "results": [
-        {
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
-        },
-        {
-          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-          "url": "https://www.spokesman.com/stories/2026/dec/27/at-least-21-dead-in-crowd-crush-at-rappers-concert/"
-        },
-        {
-          "title": "2026 in Cameroon",
-          "url": "https://en.wikipedia.org/wiki/2026_in_Cameroon"
-        },
-        {
-          "title": "Yaound%C3%A9 stadium disaster",
-          "url": "https://en.wikipedia.org/wiki/Yaound%C3%A9_stadium_disaster"
-        },
-        {
-          "title": "6 dead in crush at Cameroon soccer game",
-          "url": "https://www.pressreader.com/usa/sentinel-enterprise/20220125/281616718751801"
-        },
-        {
-          "title": "Cameroon Africa: Football Fans Crushed to Death in Mad Rush-(Video Footage)",
-          "url": "https://protestia.substack.com/p/cameroon-africa-football-fans-crushed"
-        },
-        {
-          "title": "At least eight killed in stampede at Cameroon AFCON match",
-          "url": "https://www.aljazeera.com/sports/2022/1/25/at-least-six-football-fans-killed-in-cameroon-stampede"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/sports/2022/01/25/casualties-reported-in-crush-at-africa-cup-of-nations-stadium/2037333"
-        },
-        {
-          "title": "africa cup of nations 8 dead in cameroon stadium stampede 1.1643066625258",
-          "url": "https://gulfnews.com/sport/football/africa-cup-of-nations-8-dead-in-cameroon-stadium-stampede-1.1643066625258"
-        }
-      ]
-    },
-    {
-      "query": "Sudan recalls ambassador Ethiopia aircraft border attacks December 2026",
-      "results": [
-        {
-          "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
-          "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762"
-        },
-        {
-          "title": "Sudan Recalls Envoy to Ethiopia, Says Ethiopian Aircraft Joined Border Attack",
-          "url": "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/"
-        },
-        {
-          "title": "Sudan recalls ambassador to Ethiopia after border conflict - Radio Tamazuj",
-          "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
-        },
-        {
-          "title": "Sudan recalls ambassador from Ethiopia, shuts border crossing over alleged RSF attack launched from its soil",
-          "url": "https://eastleighvoice.co.ke/sudan/438858/sudan-recalls-ambassador-from-ethiopia-shuts-border-crossing-over-alleged-rsf-attack-launched-from-its-soil"
-        },
-        {
-          "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory - WardheerNews",
-          "url": "https://wardheernews.com/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/"
-        },
-        {
-          "title": "Sudan recalls ambassador from Ethiopia and accuses its aircraft of attacks on eastern border",
-          "url": "https://tafs.uz/en/2026/12/28/sudan-recalls-ambassador-from-ethiopia-and-accuses-its-aircraft-of-attacks-on-eastern-border"
-        },
-        {
-          "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
-          "url": "https://www.anews.com.tr/world/2026/12/28/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory"
-        },
-        {
-          "title": "Sudan Recalls Ambassador to Ethiopia, Accuses Ethiopian Aircraft of Attacking Its Territory",
-          "url": "https://www.usmuslims.com/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-389612h.htm"
-        },
-        {
-          "title": "Sudan Recalls Ambassador to Ethiopia After Council Declares It Aggressor State - News USA Today",
-          "url": "https://news-usa.today/sudan-recalls-ambassador-ethiopia-council-declares-aggressor-state/"
-        }
-      ]
-    },
-    {
-      "query": "Germany apartment block collapse explosion December 2026",
-      "results": [
-        {
-          "title": "One dead and four injured in Germany as apartment building collapses following explosion",
-          "url": "https://www.lbc.co.uk/article/leverkusen-apartment-collapse-explosion-5HjdpyK_2/"
-        },
-        {
-          "title": "At least one dead after block of flats collapses in German city - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/least-one-dead-block-flats-092744442.html"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany",
-          "url": "https://tribune.com.pk/story/2647814/one-dead-four-injured-after-apartment-building-collapses-in-western-germany"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany",
-          "url": "https://www.nst.com.my/world/world/2026/12/1607799/one-dead-four-injured-after-apartment-building-collapses-western"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany",
-          "url": "https://whtc.com/2026/12/28/block-of-flats-collapses-in-germany-11-missing/"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany",
-          "url": "https://wifc.com/2026/12/28/block-of-flats-collapses-in-germany-11-missing/"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany",
-          "url": "https://www.devdiscourse.com/article/international/4026147-one-dead-four-injured-after-apartment-building-collapses-in-western-germany"
-        },
-        {
-          "title": "One dead, four injured after apartment building collapses in western Germany - NewsBreak",
-          "url": "https://www.newsbreak.com/reuters-555486/5094600260371-block-of-flats-collapses-in-germany-11-missing"
-        },
-        {
-          "title": "11 missing after apartment building collapses in Germany - BNO News",
-          "url": "https://bnonews.com/index.php/2026/12/11-missing-after-apartment-building-collapses-in-germany/"
-        }
-      ]
-    },
-    {
-      "query": "Hasina denied entry Petrapole Benapole blocked trucks December 28",
-      "results": [
-        {
-          "title": "Sheikh Hasina Petrapole Border Bid Blocked; India Alerts",
-          "url": "https://english.punjabkesari.com/world/sheikh-hasina-petrapole-border-blocked"
-        },
-        {
-          "title": "Hasina Denied Entry Into Bangladesh, Vows to Try Again",
-          "url": "https://www.deccanchronicle.com/world/neighbours/hasina-denied-entry-into-bangladesh-vows-to-try-again-2018022"
-        },
-        {
-          "title": "LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-        },
-        {
-          "title": "Sheikh Hasina blocked at Benapole border, BGB denies her entry",
-          "url": "https://www.nationpress.com/national/bgb-blocks-sheikh-hasinas-return-at-benapole"
-        },
-        {
-          "title": "Sheikh Hasina denied entry by BGB, vows to try again next month",
-          "url": "https://www.nationpress.com/international/hasina-stopped-at-border-vows-to-try-again"
-        },
-        {
-          "title": "Benapole Border Crossing",
-          "url": "https://en.wikipedia.org/wiki/Benapole_Border_Crossing"
-        },
-        {
-          "title": "Benapole",
-          "url": "https://en.wikipedia.org/wiki/Benapole"
-        },
-        {
-          "title": "Add Tribune As Your Trusted Source",
-          "url": "https://www.tribuneindia.com/news/india/monks-protest-at-indo-bangla-border-over-release-of-hindu-spiritual-leader/amp"
-        },
-        {
-          "title": "monks protest at indo bangla border over release of hindu spiritual leader 3299978",
-          "url": "https://www.deccanherald.com/india/west-bengal/monks-protest-at-indo-bangla-border-over-release-of-hindu-spiritual-leader-3299978"
-        }
-      ]
-    },
-    {
-      "query": "oil prices markets Cuba strike December 28 2026",
-      "results": [
-        {
-          "title": "World shares are mixed and US futures slip after US launches strikes on Cuba - ABC News",
-          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
-        },
-        {
-          "title": "US Strike on Cuba: How It Could Affect Oil, Gold?",
-          "url": "https://english.gujaratsamachar.com/news/international/us-strike-on-cuba-how-it-could-affect-oil-gold-31493735595"
-        },
-        {
-          "title": "Oil Prices Shrug Off Cuba Strikes",
-          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article"
-        },
-        {
-          "title": "Brent crude prices on ICE accelerate gains following US strike on Cuba - Business & Economy - TASS",
-          "url": "https://tass.com/economy/2242029"
-        },
-        {
-          "title": "$81.00 surpassed: WTI rallies as Trump confirms precision strike against Cuba",
-          "url": "https://www.tmgm.com/eng/analysis/market-news/article/wti-rallies-beyond-8100-as-trump-confirms-precision-strike-against-cuba-202612280747"
-        },
-        {
-          "title": "WTI rallies beyond $81.00 as Trump confirms precision strike against Cuba",
-          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/wti-rallies-beyond-8100-as-trump-confirms-precision-strike-against-cuba-202612280747"
-        },
-        {
-          "title": "US Strike on Cuba: What It Means for Oil, Shares, the Dollar and Gold (28 Dec 2026)",
-          "url": "https://compound.ie/news/us-strike-cuba-markets-oil-dollar-gold/"
-        },
-        {
-          "title": "Oil futures stabilise after spike from US strike on Cuba - NewsBreak",
-          "url": "https://www.newsbreak.com/reuters-555486/5094313321501-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
-        },
-        {
-          "title": "US Strike on Cuba: Oil Spikes, Bitcoin Slips Under $48K",
-          "url": "https://ancstockinvestments.com/blog/2026/12/28/us-strike-on-cuba-oil-bitcoin-stock-futures/"
-        },
-        {
-          "title": "Watch CBS News",
-          "url": "https://www.cbsnews.com/news/venezuelan-strife-jogs-energy-markets"
-        }
-      ]
-    },
-    {
-      "query": "Beirut southern suburbs blasts Israeli strikes December 28 2026",
-      "results": [
-        {
-          "title": "Israel launches fresh strikes on Beirut as explosions rock Hezbollah stronghold",
-          "url": "https://gulfnews.com/world/mena/israel-launches-fresh-strikes-on-beirut-as-explosions-rock-hezbollah-stronghold-1.500797761"
-        },
-        {
-          "title": "Three blasts rock Lebanon’s Beirut suburbs",
-          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
-        },
-        {
-          "title": "Three Explosions Rock Beirut Suburbs, Cause Unclear - IJR News",
-          "url": "https://ijr.com/discover/three-explosions-rock-beirut-suburbs-cause-unclear-c32ac5db"
-        },
-        {
-          "title": "Beirut Explosions: What We Know About the Blasts in Hezbollah’s Southern Suburbs",
-          "url": "https://aroundprague.cz/en/news/world/beirut-explosions-what-we-know-about-the-blasts-in-hezbollahs-southern-suburbs"
-        },
-        {
-          "title": "Three Explosions Strike Madi District in Beirut's Southern Suburbs After Fire in Shoe Workshop, Hezbollah Lawmaker Says - Newsy Today",
-          "url": "https://www.newsy-today.com/three-explosions-strike-madi-district-beiruts-southern-suburbs-fire/"
-        },
-        {
-          "title": "Israeli strikes hit Beirut's southern suburbs as Lebanese government pushes to curb Hezbollah",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/28/784231/israeli-strikes-hit-beiruts-southern-suburbs-as-lebanese-government-pushes-to-curb-hezbollah"
-        },
-        {
-          "title": "3 explosions rock Beirut's southern suburbs, Israel denies airstrikes-Xinhua",
-          "url": "https://english.news.cn/20261228/0057b6dfe9c34f94b94f9c57a248d201/c.html"
-        },
-        {
-          "title": "Three explosions rock Beirut’s southern suburbs - ABNA English",
-          "url": "https://en.abna24.com/news/1906579/Three-explosions-rock-Beirut-s-southern-suburbs"
-        },
-        {
-          "title": "Beirut suburbs pounded by Israeli strikes following rocket fire",
-          "url": "https://www.yahoo.com/news/articles/beirut-suburbs-pounded-israeli-strikes-135425437.html"
-        },
-        {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2026/03/24/israeli-strikes-hit-beirut-suburbs-as-two-hezbollah-members-captured-in-south/213622"
-        }
-      ]
-    },
-    {
-      "query": "Ukraine news December 28 2026 Zelensky",
-      "results": [
         {
           "title": "The Kyiv Independent — News from Ukraine, Eastern Europe",
           "url": "https://kyivindependent.com/"
         },
         {
-          "title": "2023 visit by Volodymyr Zelenskyy to the United Kingdom",
-          "url": "https://en.wikipedia.org/wiki/2023_visit_by_Volodymyr_Zelenskyy_to_the_United_Kingdom"
+          "title": "Russian invasion of Ukraine: Latest news, analysis and videos",
+          "url": "https://www.cnn.com/world/europe/ukraine"
         },
         {
-          "title": "Ukraine-Russia war latest: Zelensky warns of possible ‘massive’ Russian attacks before New Year ceasefire - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-065457256.html"
+          "title": "Russia-Ukraine war",
+          "url": "https://www.aljazeera.com/tag/ukraine-russia-crisis/"
         },
         {
-          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-          "url": "https://www.yahoo.com/news/world/articles/ukraine-strikes-inside-russia-using-170655389.html"
-        },
-        {
-          "title": "Full Episode",
-          "url": "https://www.pbs.org/newshour/tag/volodymyr-zelenskyy/page/32"
-        },
-        {
-          "title": "Ukraine's Zelenskiy says report he is ill is fake news by Russian hackers",
-          "url": "https://news.yahoo.com/ukraines-zelenskiy-says-report-ill-153624911.html"
+          "title": "War",
+          "url": "https://www.ukrinform.net/rubric-ato"
         },
         {
           "title": "Full Episode",
-          "url": "https://www.pbs.org/newshour/tag/volodymyr-zelenskyy/page/34"
+          "url": "https://www.pbs.org/newshour/tag/ukraine/page/52"
         },
         {
-          "title": "Watch CBS News",
-          "url": "https://www.cbsnews.com/video/ukraines-volodymyr-zelenskyy-addresses-un-as-russia-war-rages-on"
+          "title": "www.pbs.org",
+          "url": "https://www.pbs.org/newshour/classroom/tag/russia?page=4"
+        }
+      ]
+    },
+    {
+      "query": "Cuba severs diplomatic relations United States after strikes",
+      "results": [
+        {
+          "title": "Cuba severs diplomatic ties with US after overnight military strike in Havana",
+          "url": "https://www.tbsnews.net/worldbiz/usa/cuba-severs-diplomatic-ties-us-after-overnight-military-strike-havana-1645831"
         },
         {
-          "title": "Watch CBS News",
-          "url": "https://cbsnews.com/video/zelenskyy-to-address-european-leaders-day-after-call-with-trump"
+          "title": "Cuba severs US diplomatic ties amid Havana strikes By Investing.com",
+          "url": "https://uk.investing.com/news/economy-news/cuba-severs-us-diplomatic-ties-amid-havana-strikes-5052766"
+        },
+        {
+          "title": "Cuba Severs Diplomatic Ties With The US And Declares It Does Not Pose ‘A Threat’ After American Attack",
+          "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-us-165255034.html"
+        },
+        {
+          "title": "Cuba severs diplomatic ties with US after strikes on Havana shipyard",
+          "url": "https://www.jpost.com/international/article-919589"
+        },
+        {
+          "title": "Cuba severs diplomatic ties with U.S. after military attack - UPI.com",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991"
+        },
+        {
+          "title": "Cuba orders American diplomats to leave as it severs remaining ties with U.S.",
+          "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+        },
+        {
+          "title": "Cuba Severs Diplomatic Ties With U.S. After Trump's Strikes",
+          "url": "https://www.mediaite.com/media/news/cuban-foreign-minster-announces-severing-of-diplomatic-ties-with-u-s-in-response-to-strikes/"
+        },
+        {
+          "title": "Cuba%E2%80%93Soviet Union relations",
+          "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93Soviet_Union_relations"
+        },
+        {
+          "title": "2026 in Cuba",
+          "url": "https://en.wikipedia.org/wiki/2026_in_Cuba"
+        },
+        {
+          "title": "Cuba%E2%80%93United States relations",
+          "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations"
+        }
+      ]
+    },
+    {
+      "query": "UN Security Council emergency meeting Cuba strikes China Russia request December 2026",
+      "results": [
+        {
+          "title": "Russia, China call for emergency UN Security Council meeting on Cuba: Russian mission",
+          "url": "https://gulfnews.com/world/russia-china-call-for-emergency-un-security-council-meeting-on-cuba-russian-mission-1.500798855"
+        },
+        {
+          "title": "UN Security Council to hold emergency meeting on Cuba tomorrow — Russian mission",
+          "url": "https://www.timesofisrael.com/liveblog_entry/un-security-council-to-hold-emergency-meeting-on-cuba-tomorrow-russian-mission/"
+        },
+        {
+          "title": "UN Security Council to Meet Over US Military Strike on Cuba",
+          "url": "https://www.khaama.com/un-security-council-emergency-meeting-us-cuba-strike/"
+        },
+        {
+          "title": "China and Russia Convene Emergency UN Security Council Meeting on 29th, Denouncing \"Illegal U.S. Attack\"",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913609"
+        },
+        {
+          "title": "Attack on Cuba: latest news. Emergency meeting of the UN Security Council today; Trump: ‘We could see this through to the end’ - Il Sole 24 ORE",
+          "url": "https://en.ilsole24ore.com/art/trump-attacks-cuba-cbs-says-no-further-operations-are-planned-AJMYxeyC"
+        },
+        {
+          "title": "Russia and China call for an urgent meeting over Cuba",
+          "url": "https://www.democrata.es/en/international/russia-and-china-urge-the-security-council-to-hold-an-urgent-meeting-over-the-us-attack-on-cuba/"
+        },
+        {
+          "title": "UN Security Council Calls Emergency Meeting Over US Strikes on Cuba",
+          "url": "https://www.deccanchronicle.com/nation/world/un-security-council-calls-emergency-meeting-over-us-strikes-on-cuba-2018288"
+        },
+        {
+          "title": "The UN Security Council is holding an emergency meeting over US military strikes on Cuba",
+          "url": "https://unn.ua/en/news/the-un-security-council-is-holding-an-emergency-meeting-over-us-military-strikes-on-cuba"
+        },
+        {
+          "title": "UN Security Council to convene after Trump's strikes on Cuba",
+          "url": "https://www.israelnationalnews.com/news/439821"
+        },
+        {
+          "title": "UNSC to meet in emergency session on US bombing of Cuba",
+          "url": "https://www.siasat.com/unsc-to-meet-in-emergency-session-on-us-bombing-of-cuba-3609934/"
+        }
+      ]
+    },
+    {
+      "query": "Istanbul building collapse highway December 2026",
+      "results": [
+        {
+          "title": "11-storey building collapses onto busy Istanbul highway",
+          "url": "https://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/"
+        },
+        {
+          "title": "WATCH VIRAL VIDEO: 'What Just Happened?' Woman Tries To Film 11-Storey Building Demolition In Istanbul - But What Happens Next Leaves Her Screaming In Fear",
+          "url": "https://sundayguardianlive.com/trending/watch-viral-video-what-just-happened-woman-tries-to-film-11-storey-building-demolition-in-istanbul-but-what-happens-next-leaves-her-screaming-in-fear-342628/"
+        },
+        {
+          "title": "11-story building collapses onto busy E-5 highway during demolition in Istanbul",
+          "url": "https://tafs.uz/en/2026/12/29/11-story-building-collapses-onto-busy-e-5-highway-during-demolition-in-istanbul"
+        },
+        {
+          "title": "Building collapses onto Istanbul highway during botched demolition, no casualties reported - NewsLantern",
+          "url": "https://newslantern.com/news/31009/2026-12-28/building-collapses-onto-istanbul-highway-during-botched-demolition-no"
+        },
+        {
+          "title": "The 16-story building being demolished in Istanbul collapsed onto the E-5 highway.",
+          "url": "https://en.haberler.com/the-16-story-building-being-demolished-in-istanbul-2367524/"
+        },
+        {
+          "title": "11-storey building collapses onto busy Istanbul highway",
+          "url": "https://khanlist.com/story/11-storey-building-collapses-onto-busy-istanbul-highway-0c7c1627"
+        },
+        {
+          "title": "11-storey building collapses onto Istanbul highway during demolition",
+          "url": "https://splitangle.com/story/11-storey-building-collapses-onto-istanbul-highway-during-demolition"
+        },
+        {
+          "title": "16-Storey Building Collapses on Istanbul's D-100 Highway During Demolition - World Today Journal",
+          "url": "https://world-today-journal.com/16-storey-building-collapses-istanbuls-d-100-highway-during-demolition/"
+        },
+        {
+          "title": "Building Collapse During Demolition Closes E-5 Side Road in Esenyurt - World Today Journal",
+          "url": "https://world-today-journal.com/building-collapse-during-demolition-closes-e-5-side-road-esenyurt/"
+        }
+      ]
+    },
+    {
+      "query": "Bangladesh clashes seven dead after Hasina turned back December 2026",
+      "results": [
+        {
+          "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+          "url": "https://www.yahoo.com/news/world/articles/seven-killed-hasina-supporters-clash-234630550.html"
+        },
+        {
+          "title": "7 killed as Bangladesh security forces clash with Hasina's supporters - Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters"
+        },
+        {
+          "title": "Seven dead in Bangladesh clashes over Hasina's banned party",
+          "url": "https://www.nacionale.com/en/articles/what-happened-in-bangladesh-hasina-supporters-clash-police-gopalganj-madaripur-killed"
+        },
+        {
+          "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina - The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/bangladesh-hasina-violence-politics/115c85ac-fbbc-11f1-bec4-04625276562d_story.html"
+        },
+        {
+          "title": "Scores Hurt and Seven Killed as Bangladeshi Forces Clash With Hasina's Supporters - The Wire",
+          "url": "https://m.thewire.in/article/south-asia/scores-hurt-seven-killed-bangladesh-security-forces-hasina-supporters"
+        },
+        {
+          "title": "Hasina barred from entering Bangladesh, seven killed in clashes",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+        },
+        {
+          "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+          "url": "https://www.myhighplains.com/news/world/ap-5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina/"
+        },
+        {
+          "title": "Battle of Begums",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Begums"
+        },
+        {
+          "title": "bangladesh police clash with pro hasina activists at least three dead",
+          "url": "https://www.aljazeera.com/amp/news/2025/7/16/bangladesh-police-clash-with-pro-hasina-activists-at-least-three-dead"
+        }
+      ]
+    },
+    {
+      "query": "IRGC three more tankers hit sea mines Hormuz December 29 2026",
+      "results": [
+        {
+          "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz",
+          "url": "https://www.iranintl.com/en/202612299619"
+        },
+        {
+          "title": "Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz",
+          "url": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz"
+        },
+        {
+          "title": "WTI OIl steadies around $80 with Hormuz attacks limiting losses",
+          "url": "https://www.fxstreet.com/news/wti-oil-steadies-around-80-with-hormuz-attacks-limiting-losses-202612290841"
+        },
+        {
+          "title": "2026 Strait of Hormuz crisis",
+          "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        },
+        {
+          "title": "Three Tankers Hit Sea Mines in Strait of Hormuz, IRGC Says",
+          "url": "https://en.yenisafak.com/world/three-tankers-hit-sea-mines-in-strait-of-hormuz-irgc-says-3727275"
+        },
+        {
+          "title": "Three tankers hit by Iranian Mines; Qatar LNG vessel damaged",
+          "url": "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/"
+        },
+        {
+          "title": "Three tankers hit sea mines in the Strait of Hormuz, IRGC reports",
+          "url": "https://tafs.uz/en/2026/12/29/three-tankers-hit-sea-mines-in-the-strait-of-hormuz-irgc-reports"
+        },
+        {
+          "title": "Three oil tankers hit mines and explode in the Strait of Hormuz — TodayPress.tv",
+          "url": "https://todaypress.tv/en/world/three-oil-tankers-hit-mines-and-explode-in-the-strait-of-hormuz"
+        },
+        {
+          "title": "Three tankers hit sea mines in Strait of Hormuz; IRGC Navy challenges US claims of control",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/29/784330/irgc-navy-challenges-us-over-strait-of-hormuz-control-cites-tanker-explosions"
+        }
+      ]
+    },
+    {
+      "query": "East Coast storm deadly December 28 2026",
+      "results": [
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow - ABC News",
+          "url": "https://abcnews.com/US/wireStory/dead-powerful-storm-hits-east-coast-rain-snow-139211008"
+        },
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.kpbs.org/news/national/2026/12/28/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow"
+        },
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/several-dead-powerful-storm-hits-east-coast-rain-snow/"
+        },
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.toledoblade.com/news/nation/2026/12/28/several-dead-powerful-storm-hits-east-coast-with-rain-snow/stories/20261228099"
+        },
+        {
+          "title": "More than half a million people lose power as powerful storms slam East Coast - ABC News",
+          "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
+        },
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+        },
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.ypradio.org/npr-news/2026-12-28/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow"
+        },
+        {
+          "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
+          "url": "https://cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html"
+        },
+        {
+          "title": "December 2023 nor%27easter",
+          "url": "https://en.wikipedia.org/wiki/December_2023_nor%27easter"
+        }
+      ]
+    },
+    {
+      "query": "global stocks December 29 2026 Cuba oil",
+      "results": [
+        {
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261229/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba"
+        },
+        {
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-hesitant-us-bill-curb-010655883.html"
+        },
+        {
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/29/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba"
+        },
+        {
+          "title": "Why are stock futures down today? What the US strike on Cuba did to stocks, the dollar and oil",
+          "url": "https://www.nacionale.com/en/articles/why-are-stock-futures-down-today-december-28-us-strike-cuba-dollar-oil-markets"
+        },
+        {
+          "title": "US attack on Cuba pressures world stocks, lifts dollar - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261229/us-attack-on-cuba-pressures-world-stocks-lifts-dollar"
+        },
+        {
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013982/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba/story/"
+        },
+        {
+          "title": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains",
+          "url": "https://stocktwits.com/news-articles/markets/equity/oil-prices-rise-amid-cuba-attacks-strategic-petroleum-reserves-hit-historic-lows-energy-majors-head-for-third-week-of-gains/cNdw1bQRaaz"
+        },
+        {
+          "title": "Oil reserves in Cuba",
+          "url": "https://en.wikipedia.org/wiki/Oil_reserves_in_Cuba"
+        },
+        {
+          "title": "Stocks, oil prices slip as US strikes Cuba - AOL",
+          "url": "https://www.aol.com/articles/dow-slips-190-points-oil-160437000.html"
+        },
+        {
+          "title": "Cuba Petr%C3%B3leo Union",
+          "url": "https://en.wikipedia.org/wiki/Cuba_Petr%C3%B3leo_Union"
+        }
+      ]
+    },
+    {
+      "query": "Lebanon Hezbollah Israel December 29 2026",
+      "results": [
+        {
+          "title": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
+          "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+        },
+        {
+          "title": "Hezbollah",
+          "url": "https://www.aljazeera.com/tag/hezbollah/"
+        },
+        {
+          "title": "Israel attacks Lebanon",
+          "url": "https://www.aljazeera.com/tag/israel-lebanon/"
+        },
+        {
+          "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander - ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+        },
+        {
+          "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+          "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+        },
+        {
+          "title": "Israel/Lebanon News Today",
+          "url": "https://www.newsnow.com/us/World/Middle+East/Israel~Lebanon"
+        },
+        {
+          "title": "The Blogs: Lebanon Is Caught Between Israel And Hezbollah",
+          "url": "https://blogs.timesofisrael.com/lebanon-is-caught-between-israel-and-hezbollah/"
+        },
+        {
+          "title": "Three blasts rock Lebanon’s Beirut suburbs",
+          "url": "https://aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2024/04/27/three-dead-in-israeli-strikes-on-south-lebanon/131174"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2026/03/02/israel-hits-beirut-and-southern-lebanon-in-response-to-hezbollah-attack-expanding-iran-war/210960"
+        }
+      ]
+    },
+    {
+      "query": "Ukraine Russia prisoner exchange 700 December 30 2026",
+      "results": [
+        {
+          "title": "TRT World - Russia and Ukraine agree to ‘700 for 700’ prisoner exchange: Russian lawmaker",
+          "url": "https://trtworld.com/article/62a8fe8c7ef4"
+        },
+        {
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
+        },
+        {
+          "title": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
+          "url": "https://euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+        },
+        {
+          "title": "Russia and Ukraine to exchange 700 prisoners each ahead of New Year",
+          "url": "https://en.apa.az/europe/russia-and-ukraine-to-exchange-700-prisoners-each-ahead-of-new-year-545083"
+        },
+        {
+          "title": "Russia and Ukraine will exchange 1,400 prisoners",
+          "url": "https://democrata.es/en/international/russia-confirms-an-exchange-of-1-400-prisoners-with-ukraine-between-december-30-and-31"
+        },
+        {
+          "title": "Moscow announced a prisoner exchange under the “700 for 700” formula on December 30-31",
+          "url": "https://unn.ua/en/news/moscow-announced-a-prisoner-exchange-under-the-700-for-700-formula-on-december-30-31"
+        },
+        {
+          "title": "Ukraine and Russia set 700-for-700 prisoner swap for 30 December",
+          "url": "https://pollar.news/en/event/ukraine-russia-prisoner-swap-700-each"
+        },
+        {
+          "title": "Russia-Ukraine Prisoner Exchange: 700 Each Set for Release Dec. 30 · Clash Report",
+          "url": "https://clashreport.com/world/articles/ukraine-russia-agree-on-lists-to-swap-700-prisoners-each-before-new-year-dyj3cgpsgt"
+        },
+        {
+          "title": "Ukraine-Russia swap 200 prisoners",
+          "url": "https://gulfnews.com/world/asia/ukraine-russia-swap-200-prisoners-1.1577677223542"
+        }
+      ]
+    },
+    {
+      "query": "Lula Sheinbaum Carney criticize US strike Cuba",
+      "results": [
+        {
+          "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba - France 24",
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+        },
+        {
+          "title": "Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate - France 24",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+        },
+        {
+          "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
+          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+        },
+        {
+          "title": "World Leaders Widely Criticize U.S. Strikes on Cuba - The Washington Sun",
+          "url": "https://www.washingtonsun.com/whitehouse/world-criticize-strikes-cuba"
+        },
+        {
+          "title": "Global Outrage over US Bombing of Cuba, Venezuela Silent - Venezuelanalysis",
+          "url": "https://venezuelanalysis.com/news/global-outrage-over-us-bombing-of-cuba-venezuela-silent/"
+        },
+        {
+          "title": "Lula, Sheinbaum y Carney condenaron el ataque contra Cuba, mientras Milei y Colombia respaldaron a Trump Beloud",
+          "url": "https://www.beloud.com/news/154532712"
+        },
+        {
+          "title": "Mexico's Sheinbaum Rejects US Cuba Strike and Cuts Ties With Canadá and Brazil",
+          "url": "https://www.archyde.com/mexicos-sheinbaum-rejects-cuba-strike-cuts-ties-canada-brazil/"
+        },
+        {
+          "title": "Mexico's Claudia Sheinbaum criticizes US oil blockade on Cuba",
+          "url": "https://www.yahoo.com/news/articles/mexicos-claudia-sheinbaum-criticizes-us-112448669.html"
+        },
+        {
+          "title": "Mexico’s Sheinbaum laments US’ oil block on Cuba",
+          "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/2/10/mexicos-sheinbaum-laments-us-oil-block-on-cuba"
+        },
+        {
+          "title": "Brazil's Lula criticizes US strikes against alleged drug smugglers",
+          "url": "https://www.yahoo.com/news/articles/brazils-lula-criticizes-us-strikes-182527523.html"
+        }
+      ]
+    },
+    {
+      "query": "South Korea Chief Justice Cho Hee-dae impeachment trial hearing December 29",
+      "results": [
+        {
+          "title": "First Preparatory Hearing Held for Chief Justice Cho Hee-dae's Impeachment Trial at Constitutional Court (December 29, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915029"
+        },
+        {
+          "title": "First Preparatory Hearing Held for Chief Justice Impeachment Trial Amid Rallies Demanding Dismissal",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914600"
+        },
+        {
+          "title": "People Power Party Says Impeachment of Chief Justice Cho Hee-de Is a \"Confession\" of Using It as a Shield for Judicial Cases, Steps Up Public Campaign Against Ruling Party",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914951"
+        },
+        {
+          "title": "First Preparatory Hearing Held Today… \"Proceeding Without Justice Recusal\"",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913591"
+        },
+        {
+          "title": "Impeachment trial for Cho Hee-dae begins… Clash over legitimacy of prosecution and judicial testimony",
+          "url": "https://news.jkn.co.kr/editions/english/post/1205900"
+        },
+        {
+          "title": "First preparatory hearing held for Chief Justice Cho Hee-dae impeachment trial; court requests clarification on 6 grounds for impeachment",
+          "url": "https://news.jkn.co.kr/editions/english/post/1208515"
+        },
+        {
+          "title": "Cho Hee-dae impeachment trial first preparatory hearing on the 29th... key issues are martial law and the right to recommend appointments",
+          "url": "https://news.jkn.co.kr/editions/english/post/1198278"
+        },
+        {
+          "title": "First preparation hearing for Cho Hee-dae impeachment trial set for the 29th... proceeding without justice recusal",
+          "url": "https://news.jkn.co.kr/editions/english/post/1206388"
+        },
+        {
+          "title": "First preparatory hearing held for Chief Justice Cho Hee-dae impeachment trial; pro and anti-impeachment press conferences follow",
+          "url": "https://news.jkn.co.kr/editions/english/post/1207579"
+        }
+      ]
+    },
+    {
+      "query": "Zelensky warns 70 missiles Russian attack before New Year December 2026",
+      "results": [
+        {
+          "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies",
+          "url": "https://www.aninews.in/news/world/europe/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies20261229045019/"
+        },
+        {
+          "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
+          "url": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/"
+        },
+        {
+          "title": "Russia preparing missile attack with about 70 missiles, Zelensky warns",
+          "url": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html"
+        },
+        {
+          "title": "Zelensky warns of a Russian attack before New Year's Eve",
+          "url": "https://www.democrata.es/en/international/expansion-zelenski-warns-of-a-large-scale-russian-attack-before-the-new-year-truce/"
+        },
+        {
+          "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies",
+          "url": "https://www.dailyprabhat.com/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies/"
+        },
+        {
+          "title": "Zelensky Warns Russia May Launch Large-Scale Attack Before New Year Truce - Archynewsy",
+          "url": "https://www.archynewsy.com/zelensky-warns-russia-launch-large-scale-attack-year-truce/"
+        },
+        {
+          "title": "Ukraine New Year Ceasefire at Risk: 70 Missiles Warned — Latest",
+          "url": "https://worldnews.dealsdreamy.com/ukraine-new-year-ceasefire-zelensky-70-russian-missiles/"
+        },
+        {
+          "title": "Ukraine Warns Russia Is Preparing 70 Missile Strike Ahead of New Year Ceasefire",
+          "url": "https://tilt.now/news/story/2026-12-28-ukraine-warns-russia-is-preparing-70-missile-strike-ahead-of-8ljn9jafetnkuznzt6d7sqsb2"
+        },
+        {
+          "title": "Ukraine Warns Russia Prepares Massive Strike With About 70 Missiles · Clash Report",
+          "url": "https://clashreport.com/world/articles/ukraine-warns-russia-is-preparing-new-massive-strike-with-about-70-missiles-eu8egffm6lh"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-28",
-    "generated_at": "2026-12-28T11:24:29.520Z",
+    "id": "2026-12-29",
+    "generated_at": "2026-12-29T11:24:34.474Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 146,
-    "cited_count": 36
+    "results_count": 149,
+    "cited_count": 35
   }
 }
