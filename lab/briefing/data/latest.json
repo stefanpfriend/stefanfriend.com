@@ -1,505 +1,427 @@
 {
-  "date": "Wednesday, December 30, 2026",
-  "edition": "NO VOTE ON CUBA",
+  "date": "Thursday, December 31, 2026",
+  "edition": "IRAN BACK ON THE TABLE",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
-      "label": "UN",
-      "body": "Al Jazeera and CBC report the Security Council aired sharp criticism of the US strikes on Cuba but took no vote; Guterres called them a breach of international law while US envoy Mike Waltz defended them. [[TAG:warning:No action]]"
+      "label": "Iran",
+      "body": "CNBC and Axios report Trump met his national security team to weigh major new strikes on Iran, citing a New York Times report; no decision has been made. Oil jumped as much as 6%. Al Jazeera reports Araghchi said Iran is 'ready for war'. [[TAG:danger:Strike decision pending]]"
     },
     {
-      "label": "Washington",
-      "body": "The Washington Examiner reports Schumer said an hourlong Rubio briefing showed no 'shred' of imminent threat; NBC News reports Waltz would not call the threat imminent. [[TAG:warning:Legal questions]]"
+      "label": "Cuba",
+      "body": "ABC News and The Hill report Trump formally notified Congress of the Havana strikes, citing presidential authority; Fox News reports Cuba halted deportation flights and vowed resistance. [[TAG:warning:War powers clash]]"
     },
     {
       "label": "Ukraine",
-      "body": "Gulf News and Yahoo News UK report Russian missiles hit Kyiv hours before the New Year pause, as Reform reports a 700-for-700 prisoner swap began at the Belarus border. [[TAG:danger:Strikes and swap]]"
+      "body": "ABC News and CBS News report the New Year 48-hour ceasefire began as the sides completed a two-day 700-for-700 prisoner swap. US News reports new US-brokered talks are planned in Abu Dhabi in January. [[TAG:success:Truce and swap]]"
     },
     {
-      "label": "Taiwan",
-      "body": "Al Jazeera and NBC News report Taipei rejected 'erroneous' remarks after Trump said Taiwan is 'part of China'; the State Department says US policy is unchanged. [[TAG:warning:Policy confusion]]"
+      "label": "Trade",
+      "body": "The National reports Trump imposed a 15% tariff on refined copper from Jan 1, rising to 30%, and signed a law barring Chinese cars until at least 2042; copper surged. [[TAG:warning:New barriers]]"
     },
     {
-      "label": "UN handover",
-      "body": "OnlineKhabar and The Tribune report Guterres leaves UN headquarters on Dec 31; Catherine Pollard becomes caretaker secretary-general on Jan 1. [[TAG:info:Handover]]"
+      "label": "Year-end",
+      "body": "Xinhua and Anadolu report Guterres bade farewell to UN headquarters; Catherine Pollard becomes caretaker secretary-general tomorrow. WBTV reports Pacific islands were first to greet 2027. [[TAG:info:Handover]]"
     }
   ],
   "sections": [
     {
-      "title": "Cuba at the UN: Words, No Votes",
-      "icon": "🌐",
-      "summary": "Council members spar for hours; Guterres calls strikes unlawful; US shows drone-boat evidence",
+      "title": "Iran: Trump Weighs a Return to War",
+      "icon": "🛢️",
+      "summary": "Strike options weighed at Mar-a-Lago; oil set for biggest yearly gain since 2021",
       "paragraphs": [
         {
-          "heading": "The Session",
-          "body": "Al Jazeera and CBC report the Council met for about three and a half hours and ended without a resolution or vote, reflecting the US veto. ABC7 reports Guterres called the strikes a violation of international law and urged all sides to step back. Al Jazeera reports Russia, China and France were among the critics, while Colombia's envoy backed the US. [[TAG:warning:Council deadlocked]]"
+          "heading": "The Deliberations",
+          "body": "Axios reports Trump met his national security team at Mar-a-Lago to weigh fresh strikes; an official said he 'hasn't made a decision yet'. CNBC, citing the New York Times, reports US and Israeli officials say he is seriously considering a return to major strikes, days after saying he had 'no immediate plan'. Advisers are reportedly split over escalation and energy-price risks. Israel has reportedly put its military on high alert. [[TAG:danger:Decision pending]]"
         },
         {
-          "heading": "The US Case",
-          "body": "NBC News reports Ambassador Mike Waltz told the Council Trump 'did his duty', presenting maps and photos of drone boats he said were built to carry explosives, but declined to call the threat imminent, saying it 'was building'. CBS News reports Trump said the US is having 'extremely good talks' with Cuba; Havana has denied seeking talks. PBS reports American Airlines paused Cuba flights through New Year's Day. [[TAG:info:Talks claim disputed]]"
+          "heading": "Oil",
+          "body": "CNBC reports oil jumped about 6% and is heading for its biggest annual gain since 2021; Yahoo Finance's earlier figure was nearly 4%, with Brent near $87.43. Oilprice.com reports a 5.7% move. Houthi attacks on Saudi facilities added to supply worries. [[TAG:warning:Oil spikes]]"
+        },
+        {
+          "heading": "Tehran's Answer",
+          "body": "Al Jazeera reports Foreign Minister Abbas Araghchi said Iran is 'ready for war; more ready than ever'. The New Arab reports Tehran vowed retaliation and says more tankers caught fire in Hormuz; Iran's counts of 7 to 13 ships in recent nights are unverified. [[TAG:danger:Hormuz tense]]"
         }
       ],
-      "sources": "Al Jazeera, CBC, ABC7, PBS, NBC News, CBS News",
+      "sources": "CNBC, Axios, Oilprice.com, Yahoo Finance, The New Arab, Al Jazeera",
       "citations": [
         {
-          "outlet": "Al Jazeera",
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-        },
-        {
-          "outlet": "CBC",
-          "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-          "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232"
-        },
-        {
-          "outlet": "ABC7",
-          "title": "UN Security Council meeting over US strikes on Cuba",
-          "url": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
-        },
-        {
-          "outlet": "PBS",
-          "title": "The latest on U.S. strikes on Cuba",
-          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-        },
-        {
-          "outlet": "NBC News",
-          "title": "Trump ‘did his duty’ with Cuba strike, U.S. ambassador tells U.N.",
-          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-        }
-      ]
-    },
-    {
-      "title": "Washington and the Hemisphere",
-      "icon": "🌎",
-      "summary": "Schumer sees no imminent threat; war powers vote looms; leaders skip Mar-a-Lago",
-      "paragraphs": [
-        {
-          "heading": "Congress",
-          "body": "The Washington Examiner reports Senate Democratic leader Chuck Schumer said an hourlong Rubio briefing offered no 'shred' of evidence of an imminent threat. Reports say incoming Speaker Hakeem Jeffries plans to advance a Cuba war powers resolution after Democrats take the House on Jan 3. NBC News reports GOP leaders back the operation. [[TAG:warning:War powers fight]]"
-        },
-        {
-          "heading": "Mar-a-Lago",
-          "body": "Latin Times reports roughly half of 14 invited regional leaders skipped Trump's Shield of the Americas dinner the day after the strikes; CiberCuba reports Argentina's Milei applauded the attacks while others stayed silent. Attendance counts vary. A News reports Panama's Mulino cut in with 'That's not true!' when Trump joked Panama got its canal for $1. [[TAG:info:Allies divided]]"
-        }
-      ],
-      "sources": "Washington Examiner, NBC News, Latin Times, CiberCuba, Reality Tea, A News",
-      "citations": [
-        {
-          "outlet": "Washington Examiner",
-          "title": "Schumer says hourlong Cuba call showed no ‘shred’ of imminent threat",
-          "url": "https://www.washingtonexaminer.com/news/senate/4846048/schumer-hourlong-cuba-call-no-imminent-threat/"
-        },
-        {
-          "outlet": "NBC News",
-          "title": "U.S. launches military strike on Cuba",
-          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
-        },
-        {
-          "outlet": "Latin Times",
-          "title": "After Cuba Strikes, Half of Trump's Invited Regional Leaders Sit Out Mar-a-Lago Dinner",
-          "url": "https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628"
-        },
-        {
-          "outlet": "CiberCuba",
-          "title": "10 keys to understanding the Mar-a-Lago dinner, the Shield of the Americas, and what it means for Cuba",
-          "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349607-10-claves-entender-cena-mar-lago-escudo-americas"
-        },
-        {
-          "outlet": "A News",
-          "title": "Trump jokes Panama bought Canal for $1, Panamanian president pushes back",
-          "url": "https://www.anews.com.tr/world/2026/12/30/trump-jokes-panama-bought-canal-for-1-panamanian-president-pushes-back"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: Strikes, Swap and a Pause",
-      "icon": "🛡️",
-      "summary": "Kyiv hit before New Year truce; 700-for-700 swap begins; Italy delays arms",
-      "paragraphs": [
-        {
-          "heading": "Kyiv Hit Again",
-          "body": "Gulf News and Yahoo News UK report Russian missiles and drones hit Kyiv shortly after midnight, hours before the second 48-hour holiday pause. AOL reports one dead in Boryspil; another report says one killed and 14 injured. Casualty figures are early and vary. The pause runs from late Dec 31 to Jan 2. [[TAG:danger:Pre-truce strike]]"
-        },
-        {
-          "heading": "The Swap",
-          "body": "Reform reports a prisoner exchange began at the Novaya Huta crossing on the Belarus–Ukraine border, with a 350-for-350 first stage. The National reports Trump said 1,400 prisoners will be swapped over Dec 30–31 as the final part of a deal negotiated in Abu Dhabi. Completion has not been confirmed. [[TAG:success:Exchange underway]]"
-        },
-        {
-          "heading": "Italy",
-          "body": "US News, carrying Reuters, reports Italy's cabinet extended legal authority for Ukraine aid through 2027 but pledged to hold off new weapons until after national elections, a compromise between Meloni and Salvini. Ukrinform reports the decree removes the need for separate parliamentary votes. [[TAG:warning:Arms delayed]]"
-        }
-      ],
-      "sources": "Gulf News, Yahoo News UK, AOL, Reform, The National, US News, Ukrinform",
-      "citations": [
-        {
-          "outlet": "Gulf News",
-          "title": "Russia Launches Missile Strikes on Kyiv Hours Before New Year Ceasefire",
-          "url": "https://gulfnews.com/world/europe/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-1.500799968"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "url": "https://uk.news.yahoo.com/russia-attacks-kyiv-ahead-ceasefire-033600377.html"
-        },
-        {
-          "outlet": "AOL",
-          "title": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire",
-          "url": "https://www.aol.co.uk/articles/one-dead-russia-launches-ballistic-083945000.html"
-        },
-        {
-          "outlet": "Reform",
-          "title": "Prisoner Exchange Between Ukraine and Russia Begins at Novaya Huta",
-          "url": "https://reform.news/en/prisoner-exchange-between-ukraine-and-russia-begins-at-novaya-huta/"
-        },
-        {
-          "outlet": "The National",
-          "title": "Russia and Ukraine will swap 1,400 prisoners before New Year, says Trump",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/29/russia-and-ukraine-will-swap-1400-prisoners-before-new-year-says-trump/"
-        },
-        {
-          "outlet": "US News",
-          "title": "Italy to Hold off on Military Aid to Ukraine Until After 2027 Elections",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-29/italy-to-hold-off-on-military-aid-to-ukraine-until-after-2027-elections"
-        },
-        {
-          "outlet": "Ukrinform",
-          "title": "Italy extends authorization for aid to Ukraine through 2027",
-          "url": "https://www.ukrinform.net/rubric-economy/4200054-italy-extends-authorization-for-aid-to-ukraine-through-2027.html"
-        }
-      ]
-    },
-    {
-      "title": "Taiwan and the Chip Law",
-      "icon": "🌏",
-      "summary": "Taipei rejects Trump's 'part of China' remarks; chip bill becomes law Jan 1 without his signature",
-      "paragraphs": [
-        {
-          "heading": "The Remarks",
-          "body": "Al Jazeera and NBC News report Trump posted that Taiwan 'is considered by everyone to be a part of China', while saying he would let the AI chip export-control bill become law without signing it; it takes effect Jan 1. Taiwan's foreign ministry called the remarks 'erroneous' and President Lai said 'Taiwan is Taiwan'. The Boston Globe, carrying AP, reports the State Department says US policy is unchanged. [[TAG:warning:Policy confusion]]"
-        },
-        {
-          "heading": "The Worry",
-          "body": "Axios reports Trump privately warned lawmakers the chip bill could lead to a Chinese attack on Taiwan and even 'World War III'. CNBC analyses what the Cuba strike could signal for Beijing's Taiwan calculations; that is commentary. [[TAG:info:Analysis]]"
-        }
-      ],
-      "sources": "Al Jazeera, NBC News, Boston Globe, Axios, CNBC",
-      "citations": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
-        },
-        {
-          "outlet": "NBC News",
-          "title": "Trump calls Taiwan part of China and is met with pushback by the island",
-          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
-        },
-        {
-          "outlet": "The Boston Globe",
-          "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
-          "url": "https://www.bostonglobe.com/2026/12/29/business/trump-taiwan-china-chips/"
+          "outlet": "CNBC",
+          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
         },
         {
           "outlet": "Axios",
-          "title": "Exclusive: Trump warns chip bill could lead to World War III",
-          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
-        }
-      ]
-    },
-    {
-      "title": "Gulf, Levant and the Horn",
-      "icon": "🛢️",
-      "summary": "IRGC claims two more tanker blasts; Lebanon strikes go on; Sudan–Ethiopia crisis deepens",
-      "paragraphs": [
-        {
-          "heading": "Hormuz and Oil",
-          "body": "Anadolu and Oilprice.com report the IRGC Navy says two oil tankers it accused of smuggling on unauthorised routes exploded and caught fire near Musandam and in the western strait; it gave no names or casualties, and the claim is unverified. Invezz reports Brent fell toward $88 after an industry report showed a large US crude stock build. [[TAG:danger:Unverified claims]]"
-        },
-        {
-          "heading": "Lebanon and Gaza",
-          "body": "Xinhua explains that Israel's strikes in Lebanon and Gaza, including the killing of Hezbollah's military chief and a Hamas official in Gaza City, have complicated peace prospects. Israel's government calls them strikes on 'immediate threats'. [[TAG:warning:Escalation]]"
-        },
-        {
-          "heading": "Sudan and Ethiopia",
-          "body": "Al Jazeera reports thousands have fled fighting near Gallabat as Sudan accuses Ethiopia of enabling RSF attacks. The Hill, carrying AP, reports Ethiopia accuses Sudan's army of trying to drag it into the civil war and of shelling its border towns. Guterres has called for an immediate halt. [[TAG:danger:Regional risk]]"
-        }
-      ],
-      "sources": "Anadolu, Oilprice.com, Tasnim, Xinhua, Al Jazeera, The Hill/AP, Invezz",
-      "citations": [
-        {
-          "outlet": "Anadolu",
-          "title": "Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz",
-          "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197"
+          "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+          "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
         },
         {
           "outlet": "Oilprice.com",
-          "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+          "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
         },
         {
-          "outlet": "Invezz",
-          "title": "Brent and WTI fall after large US crude stock build",
-          "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+          "outlet": "Yahoo Finance",
+          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+          "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
         },
         {
-          "outlet": "Xinhua",
-          "title": "Explainer: What's behind Israel's latest strikes in Lebanon and Gaza?",
-          "url": "https://english.news.cn/20261229/3b64b18fa4d94df2801cb11b889eb39c/c.html"
+          "outlet": "The New Arab",
+          "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
+          "url": "https://www.newarab.com/news/trump-mulls-major-new-strikes-iran-tehran-vows-retaliation"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
-          "url": "https://thehill.com/homenews/ap/ap-international/ap-ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+          "title": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
         }
       ]
     },
     {
-      "title": "Disasters and the UN Handover",
-      "icon": "🌍",
-      "summary": "Ecuador boat capsizes amid El Niño floods; Guterres departs Dec 31; Pollard starts Jan 1",
+      "title": "Cuba: The Paper Trail",
+      "icon": "🌎",
+      "summary": "War powers letter cites Trump's own authority; Cuba halts deportation flights",
       "paragraphs": [
         {
-          "heading": "Ecuador",
-          "body": "ABC News, carrying AP, reports a boat carrying 11 people capsized off Esmeraldas after floods cut roads, killing at least six with three missing; Yahoo News reports children and pregnant women were among the victims. Ecuador is under a 90-day national emergency over El Niño rains. [[TAG:danger:6 dead]]"
+          "heading": "The Letter",
+          "body": "ABC News and The Hill report the White House sent Congress a two-page War Powers notification saying F-35 strikes hit facilities for Cuba's unmanned weapons, with no ground forces involved. It cites presidential authority, not congressional approval, and sets no end date for the heightened posture. Yahoo News reports Democratic senators filed a resolution to bar attacks without approval; Il Sole 24 Ore reports a House vote set for Jan 5, a date other outlets have not confirmed. [[TAG:warning:Legal fight]]"
         },
         {
-          "heading": "The UN",
-          "body": "OnlineKhabar and The Tribune report António Guterres leaves UN headquarters on Dec 31 as his decade-long tenure ends; he called it a 'decade of extremes'. The Star Kenya reports Guterres said Pollard's appointment shattered diplomacy's 'highest glass ceiling'. Pollard serves Jan 1–Feb 28 and cannot seek the permanent post. [[TAG:info:Jan 1 handover]]"
+          "heading": "Terms and Talks",
+          "body": "ABC News reports Trump said Rubio was 'dispatched to deliver our terms' and speaks with Cuban officials daily; Cuba says there is 'communication' but no negotiation. Fox News reports Havana halted US deportation flights and vowed resistance. Reports say Switzerland, protecting power from 1961 to 2015, offered to mediate if asked. [[TAG:info:Channel open]]"
         }
       ],
-      "sources": "ABC News, Yahoo News, OnlineKhabar, The Tribune, The Star Kenya",
+      "sources": "ABC News, The Hill, Yahoo News, Fox News, Il Sole 24 Ore, NBC News",
       "citations": [
         {
           "outlet": "ABC News",
-          "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-          "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961"
+          "title": "White House sends war powers notification on Cuba to Congress",
+          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Donald Trump defends Cuba strikes in formal letter to Congress",
+          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
         },
         {
           "outlet": "Yahoo News",
-          "title": "At Least 6 People Dead, 3 Missing After Boat Capsizes amid Heavy Rains Caused by El Niño",
-          "url": "https://www.yahoo.com/news/world/articles/least-6-people-dead-3-202422429.html"
+          "title": "Democratic senators file war powers resolution to check Trump on Cuba",
+          "url": "https://www.yahoo.com/news/articles/democratic-senators-file-war-powers-040147425.html"
         },
         {
-          "outlet": "OnlineKhabar",
-          "title": "António Guterres to leave UN headquarters on December 31 as decade-long tenure ends",
-          "url": "https://english.onlinekhabar.com/antonio-guterres-leave-un-headquarters.html"
+          "outlet": "Fox News",
+          "title": "Cuba threatens resistance against US military action, halts deportation flights",
+          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
         },
         {
-          "outlet": "The Tribune",
-          "title": "End of an era: Secretary General Antonio Guterres to depart UN headquarters on Dec 31 as tenure ends",
-          "url": "https://tribuneindia.com/news/usa-news/end-of-an-era-secretary-general-antonio-guterres-to-depart-un-headquarters-on-dec-31-as-tenure-ends"
+          "outlet": "Il Sole 24 Ore",
+          "title": "Attack on Cuba: latest news. On 5 January, the US House of Representatives is set to vote on a resolution to curb Trump’s war powers regarding Cuba",
+          "url": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"
         },
         {
-          "outlet": "The Star Kenya",
-          "title": "Highest glass ceiling in global diplomacy shattered, Guterres on Pollard’s appointment",
-          "url": "https://www.the-star.co.ke/news/2026-12-24-highest-glass-ceiling-in-global-diplomacy-shattered-guterres-on-pollards-appointment"
+          "outlet": "ABC News",
+          "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
         }
       ]
     },
     {
-      "title": "The Days Ahead",
-      "icon": "🔭",
-      "summary": "Swap finishes Dec 31; Ukraine pause begins; chip law and Pollard Jan 1; Congress shifts Jan 3",
+      "title": "Ukraine: A Pause and a Plan",
+      "icon": "🛡️",
+      "summary": "New Year ceasefire begins; 700-for-700 swap completed; Abu Dhabi talks planned for January",
       "paragraphs": [
         {
-          "heading": "Calendar",
-          "body": "Dec 31: second stage of the prisoner swap (The National); the New Year pause begins (Gulf News); Guterres departs (OnlineKhabar). Jan 1: the AI chip export-control law takes effect (NBC News) and Pollard takes over the UN. Jan 3: Democrats take control of Congress, with a Cuba war powers vote expected. Watch for Cuban retaliation or further US strikes. [[TAG:info:Watch list]]"
+          "heading": "Truce and Swap",
+          "body": "ABC News, carrying AP, reports the two-day New Year ceasefire began at midnight Moscow time and runs to 21:01 GMT on Jan 2; a third pause is proposed for Jan 6–8. CBS News reports the sides carried out the second day of a 700-for-700 exchange, 350 each per day. PBS describes a wider December total of more than 3,400; figures cover different periods. [[TAG:success:1,400 freed]]"
+        },
+        {
+          "heading": "Talks",
+          "body": "US News, carrying Reuters, and ANI report Kremlin aide Yuri Ushakov said, after a Trump–Putin call, that US envoys are working toward new trilateral talks in Abu Dhabi as early as January. Censor.net reports Ukraine's Davyd Arakhamia confirmed agreement in principle; no date is set. Ushakov said Putin wants a 'comprehensive' settlement, not a short ceasefire. [[TAG:info:January talks]]"
         }
       ],
-      "sources": "The National, Gulf News, NBC News, OnlineKhabar",
+      "sources": "ABC News/AP, CBS News, PBS, US News/Reuters, ANI, Censor.net",
+      "citations": [
+        {
+          "outlet": "ABC News",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+        },
+        {
+          "outlet": "PBS",
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "url": "https://pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+        },
+        {
+          "outlet": "US News",
+          "title": "US Working on New Round of Russia-Ukraine Peace Talks in January, Kremlin Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+        },
+        {
+          "outlet": "ANI",
+          "title": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide",
+          "url": "https://www.aninews.in/news/world/europe/new-round-of-trilateral-ukraine-peace-talks-to-be-held-in-abu-dhabi-in-january-kremlin-aide20261231091101/"
+        },
+        {
+          "outlet": "Censor.net",
+          "title": "Ukraine, US and Russia plan January peace talks in Abu Dhabi",
+          "url": "https://censor.net/en/news/4041448/trilateral-talks-expected-in-abu-dhabi-as-early-as-january-date-still-under-discussion-arakhamia"
+        }
+      ]
+    },
+    {
+      "title": "Trade Walls Go Up",
+      "icon": "📈",
+      "summary": "15% copper tariff from Jan 1; Chinese cars barred until 2042; AI chip export law takes effect",
+      "paragraphs": [
+        {
+          "heading": "Copper and Cars",
+          "body": "The National reports Trump's proclamation imposes a 15% duty on refined copper imports from Jan 1, rising to 30% a year later, after a national-security probe; London copper jumped as much as 9%. Seoul Economic Daily and AOL report he signed the Connected Vehicle Security Act, barring the import, manufacture and sale of China-linked vehicles until at least 2042, extending to heavy trucks and buses by 2032. Reports differ on whether signing was Dec 30 or 31. [[TAG:warning:China decoupling]]"
+        },
+        {
+          "heading": "Chips",
+          "body": "The AI chip export-control law, which Trump allowed to pass without his signature, also takes effect on Jan 1. Beijing has warned of countermeasures. [[TAG:info:Effective Jan 1]]"
+        }
+      ],
+      "sources": "The National, Seoul Economic Daily, TASS, AOL",
       "citations": [
         {
           "outlet": "The National",
-          "title": "Russia and Ukraine will swap 1,400 prisoners before New Year, says Trump",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/29/russia-and-ukraine-will-swap-1400-prisoners-before-new-year-says-trump/"
+          "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
         },
         {
-          "outlet": "Gulf News",
-          "title": "Russia Launches Missile Strikes on Kyiv Hours Before New Year Ceasefire",
-          "url": "https://gulfnews.com/world/europe/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-1.500799968"
+          "outlet": "Seoul Economic Daily",
+          "title": "Trump Signs Law Barring Chinese Cars From U.S. Until 2042",
+          "url": "https://en.sedaily.com/world/2026/12/31/trump-signs-law-barring-chinese-cars-from-us-until-2042"
         },
         {
-          "outlet": "NBC News",
-          "title": "Trump calls Taiwan part of China and is met with pushback by the island",
-          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+          "outlet": "TASS",
+          "title": "Trump signed law banning Chinese car imports until 2042",
+          "url": "https://tass.com/economy/2243809"
         },
         {
-          "outlet": "OnlineKhabar",
-          "title": "António Guterres to leave UN headquarters on December 31 as decade-long tenure ends",
-          "url": "https://english.onlinekhabar.com/antonio-guterres-leave-un-headquarters.html"
+          "outlet": "AOL",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.aol.co.uk/articles/trump-signs-bill-banning-chinese-102705000.html"
+        }
+      ]
+    },
+    {
+      "title": "Lebanon: Strikes Spread North",
+      "icon": "🕊️",
+      "summary": "Israeli drone hits bus in Tripoli, first northern strike since June; Hezbollah denies weapons claim",
+      "paragraphs": [
+        {
+          "heading": "Tripoli",
+          "body": "Al Jazeera reports an Israeli drone struck a bus in Tripoli, Lebanon's second city, the first attack in northern Lebanon since the June ceasefire. The Standard reports Israel said it hit a Hezbollah weapons shipment; the Lebanese army said no weapons were found and Hezbollah denied the claim. ABC Australia reports Israel has escalated since killing Hezbollah's military chief. [[TAG:danger:Escalation widens]]"
+        }
+      ],
+      "sources": "Al Jazeera, The Standard, ABC Australia",
+      "citations": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "url": "https://aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Israel says strike in Lebanon hit Hezbollah weapons, group denies claim",
+          "url": "https://www.standardmedia.co.ke/world/article/2001565147/israel-says-strike-in-lebanon-hit-hezbollah-weapons-group-denies-claim"
+        },
+        {
+          "outlet": "ABC Australia",
+          "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+        }
+      ]
+    },
+    {
+      "title": "Disasters and Atrocities",
+      "icon": "🌍",
+      "summary": "Kashmir avalanche feared to kill ~60; Mozambique church attack leaves 34 beheaded; Serbia toll 21",
+      "paragraphs": [
+        {
+          "heading": "Kashmir",
+          "body": "CNN and US News, carrying Reuters, report Chief Minister Omar Abdullah said about 60 are feared killed by an avalanche on a remote village during the region's worst winter storm in over 50 years; the toll is not confirmed. ThePrint reports heavy snow is hampering rescue. [[TAG:danger:~60 feared dead]]"
+        },
+        {
+          "heading": "Mozambique",
+          "body": "EWTN, citing Aid to the Church in Need, and IBTimes report at least 34 men abducted from a church service in Niassa province were found beheaded, with 16 missing. A security source told Reuters Islamic State claimed it; that is unverified, and police gave no official toll. [[TAG:danger:Massacre]]"
+        },
+        {
+          "heading": "Serbia and Ecuador",
+          "body": "Free Malaysia Today reports the Prva Iskra blast toll rose to 21; the cause is still under investigation. UPI reports an Ecuadorian Air Force plane overshot the runway at Cuenca and hit buildings; casualty figures vary. [[TAG:warning:Tolls rising]]"
+        }
+      ],
+      "sources": "CNN, US News, ThePrint, ACN via EWTN, IBTimes, Free Malaysia Today, UPI",
+      "citations": [
+        {
+          "outlet": "CNN",
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
+        },
+        {
+          "outlet": "US News",
+          "title": "Around 60 Feared Killed in Avalanche in Indian Kashmir, Official Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says"
+        },
+        {
+          "outlet": "ThePrint",
+          "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "url": "https://theprint.in/world/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/3141015/"
+        },
+        {
+          "outlet": "EWTN",
+          "title": "Mozambique: 34 kidnapped Christians found beheaded following attack on church",
+          "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
+        },
+        {
+          "outlet": "IBTimes UK",
+          "title": "Mozambique Church Attack Leaves at Least 34 Dead as Gunmen Abduct 50 Men During Prayers",
+          "url": "https://www.ibtimes.co.uk/mozambique-church-attack-men-found-beheaded-1841763"
+        },
+        {
+          "outlet": "Free Malaysia Today",
+          "title": "Serbia factory blast death toll climbs to 21",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
+        },
+        {
+          "outlet": "UPI",
+          "title": "Military plane in Ecuador slams into buildings while landing",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101"
+        }
+      ]
+    },
+    {
+      "title": "The Year Turns",
+      "icon": "🔭",
+      "summary": "Guterres departs, Pollard starts Jan 1; Pacific greets 2027; S&P 500 up about 8% for the year",
+      "paragraphs": [
+        {
+          "heading": "UN Handover",
+          "body": "Xinhua and Anadolu report Guterres bade farewell to staff, laid a wreath for fallen UN personnel and left headquarters; Xinhua says he works from Lisbon on his final day. The Hill reports Catherine Pollard serves as caretaker for the first two months of 2027. [[TAG:info:Jan 1]]"
+        },
+        {
+          "heading": "New Year and Markets",
+          "body": "WBTV, carrying AP, reports South Pacific islands were first to welcome 2027 and Sydney planned its largest-ever fireworks. HistoryOfMarket data show the S&P 500 up about 8% for 2026 through Dec 29; CNBC described an average year marked by Nvidia, Tesla and bitcoin turmoil. The final close is pending. [[TAG:info:Modest year]]"
+        },
+        {
+          "heading": "Watch List",
+          "body": "Jan 1: chip and copper measures take effect; Pollard takes over. Jan 2: Ukraine pause ends. Jan 3: Democrats take Congress. Jan 6–8: proposed Orthodox Christmas pause. January: Abu Dhabi talks and any Trump decision on Iran. [[TAG:info:2027 opens]]"
+        }
+      ],
+      "sources": "Xinhua, Anadolu, The Hill, WBTV, HistoryOfMarket, CNBC",
+      "citations": [
+        {
+          "outlet": "Xinhua",
+          "title": "Guterres bids farewell to UN Headquarters as 10-year tenure draws to close",
+          "url": "https://english.news.cn/20261231/6f95c4140b6f41e49ef253b053d94342/c.html"
+        },
+        {
+          "outlet": "Anadolu",
+          "title": "Antonio Guterres bids farewell to UN Headquarters as secretary-general tenure nears end",
+          "url": "https://aa.com.tr/en/world/antonio-guterres-bids-farewell-to-un-headquarters-as-secretary-general-tenure-nears-end/4176318"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Watch: Guterres delivers farewell address after decade leading UN",
+          "url": "https://thehill.com/policy/international/6308580-watch-live-antonio-guterres-united-nations-farewell/amp"
+        },
+        {
+          "outlet": "WBTV",
+          "title": "South Pacific islands first to welcome 2027, as fireworks set to light up Auckland and Sydney",
+          "url": "https://www.wbtv.com/2026/12/31/south-pacific-islands-first-welcome-2027-fireworks-set-light-up-auckland-sydney/"
+        },
+        {
+          "outlet": "HistoryOfMarket",
+          "title": "S&P 500 year-to-date (YTD) return in 2026",
+          "url": "https://historyofmarket.com/sp500/performance/"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 30 2026",
+      "query": "world news December 31 2026",
       "results": [
         {
-          "title": "Wednesday morning news: December 30, 2026",
-          "url": "https://wng.org/podcasts/wednesday-morning-news-december-30-2026-1798571029"
+          "title": "Today's Major News (December 31, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008918163"
         },
         {
-          "title": "The World and Everything in It: December 30, 2026",
-          "url": "https://wng.org/podcasts/the-world-and-everything-in-it-december-30-2026-1798571028"
+          "title": "Thursday morning news: December 31, 2026",
+          "url": "https://wng.org/podcasts/thursday-morning-news-december-31-2026-1798653993"
         },
         {
-          "title": "Today's Major News (December 30, 2026)",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916336"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-31st-110015011.html"
         },
         {
-          "title": "Morning Briefing: Dec. 30, 2026",
-          "url": "https://aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+          "title": "World News Headlines - US News and World Report",
+          "url": "https://www.usnews.com/news/world"
         },
         {
-          "title": "The World Today (TV news programme)",
-          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
+          "title": "Latest news bulletin",
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-31st-060032936.html"
         },
         {
-          "title": "world news headlines today December 30 2026 international politics economy conflicts climate",
-          "url": "https://topheadlines.today/world-news-headlines-today-december-30-2026-international-politics-economy-conflicts-climate"
+          "title": "Video. Latest news bulletin",
+          "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning"
         },
         {
-          "title": "major world news international headlines December 30 2026 today global conflicts diplomacy economy",
-          "url": "https://topheadlines.today/major-world-news-international-headlines-december-30-2026-today-global-conflicts-diplomacy-economy"
+          "title": "Latest news bulletin",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-31st-060032893.html"
         },
         {
-          "title": "News on 30 December 2026",
-          "url": "https://dailydigest.com/archive/2026/12/30/"
+          "title": "The Daily Briefing, December 31, 2026 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2026-12-31"
         },
         {
-          "title": "Morning Briefing: Dec. 30, 2026",
-          "url": "https://www.usmuslims.com/morning-briefing-dec-30-2026-390071h.htm"
+          "title": "Latest news bulletin",
+          "url": "https://kiosknews.app/article/a30b9289e7fdb5a9"
         }
       ]
     },
     {
-      "query": "UN Security Council Cuba emergency meeting December 29 2026 US strikes debate",
+      "query": "Cuba US December 31 2026 latest",
       "results": [
         {
-          "title": "UN Security Council meeting over US strikes on Cuba - ABC7 New York",
-          "url": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
+          "title": "Cuba news - Today’s latest updates - CBS News",
+          "url": "https://www.cbsnews.com/tag/cuba/"
         },
-        {
-          "title": "UN Security Council meeting over US strikes on Cuba - ABC7 Los Angeles",
-          "url": "https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/"
-        },
-        {
-          "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-          "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232"
-        },
-        {
-          "title": "The Latest: UN to Hold Emergency Meeting Over US Attack on Cuba",
-          "url": "https://www.usnews.com/news/us/articles/2026-12-29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba"
-        },
-        {
-          "title": "The latest on U.S. strikes on Cuba",
-          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-        },
-        {
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-        },
-        {
-          "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-        },
-        {
-          "title": "US clashes with Venezuela and allies at emergency UN meeting on US strikes in Caribbean",
-          "url": "https://www.yahoo.com/news/articles/venezuela-asks-un-security-council-002816257.html"
-        },
-        {
-          "title": "Welcome to the United Nations",
-          "url": "https://dppa.dfs.un.org/en/node/212823"
-        }
-      ]
-    },
-    {
-      "query": "Russia Ukraine prisoner exchange December 30 2026",
-      "results": [
-        {
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
-        },
-        {
-          "title": "Russia and Ukraine will swap 1,400 prisoners before New Year, says Trump",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/29/russia-and-ukraine-will-swap-1400-prisoners-before-new-year-says-trump/"
-        },
-        {
-          "title": "Russia and Ukraine set to swap 700 more POWs this week",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
-        },
-        {
-          "title": "Prisoner Exchange Between Ukraine and Russia Begins at Novaya Huta",
-          "url": "https://reform.news/en/prisoner-exchange-between-ukraine-and-russia-begins-at-novaya-huta/"
-        },
-        {
-          "title": "Prisoner exchange between Russia and Ukraine continues — TodayPress.tv",
-          "url": "https://todaypress.tv/en/world/prisoner-exchange-between-russia-and-ukraine-continues"
-        },
-        {
-          "title": "Russia, Ukraine to Swap Hundreds of Prisoners Amid Ceasefire Unease",
-          "url": "https://internewscast.com/news/us/russia-ukraine-to-swap-hundreds-of-prisoners-amid-ceasefire-unease/"
-        },
-        {
-          "title": "russia and ukraine exchange 185 prisoners of war each following istanbul peace talks",
-          "url": "https://www.newsonair.gov.in/russia-and-ukraine-exchange-185-prisoners-of-war-each-following-istanbul-peace-talks"
-        },
-        {
-          "title": "Russia and Ukraine exchange 205 prisoners of war each",
-          "url": "https://www.yahoo.com/news/russia-ukraine-exchange-205-prisoners-133821869.html"
-        },
-        {
-          "title": "March 5, 2026 10:02 PM",
-          "url": "https://www.newsonair.gov.in/russias-foreign-ministry-says-russia-ukraine-exchanged-200-prisoners-of-war-each"
-        }
-      ]
-    },
-    {
-      "query": "Cuba US news December 30 2026",
-      "results": [
         {
           "title": "Cuba news - Today’s latest updates - CBS Miami",
           "url": "https://www.cbsnews.com/miami/tag/cuba/"
         },
         {
-          "title": "Cuba news - Today’s latest updates - CBS News",
-          "url": "https://www.cbsnews.com/tag/cuba/"
+          "title": "Cuba Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
         },
         {
           "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
           "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
         },
         {
-          "title": "Trump ‘did his duty’ with Cuba strike, U.S. ambassador tells U.N.",
-          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+          "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba - ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
         },
         {
-          "title": "The latest on U.S. strikes on Cuba",
-          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+          "title": "Cuba",
+          "url": "https://www.aljazeera.com/where/cuba/"
         },
         {
-          "title": "U.S. launches military strike on Cuba",
-          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
-        },
-        {
-          "title": "Live updates on U.S. military action in Cuba: What's next and how is South Florida reacting?",
-          "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+          "title": "Trump sends formal war powers notification on Cuba to Congress",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
         },
         {
           "title": "us cuba",
@@ -512,518 +434,604 @@
       ]
     },
     {
-      "query": "Trump Taiwan part of China remarks Taiwan response chips December 2026",
+      "query": "Ukraine Russia New Year ceasefire December 31 2026 prisoner exchange completed",
       "results": [
         {
-          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - ABC News",
+          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
         },
         {
-          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions : NPR",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
         },
         {
-          "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/29/business/trump-taiwan-china-chips/"
+          "title": "Russia and Ukraine enter New Year ceasefire and aim to swap more prisoners",
+          "url": "https://news.stv.tv/world/russia-and-ukraine-enter-new-year-ceasefire-and-aim-to-swap-more-prisoners"
         },
         {
-          "title": "Taiwan pushes back against Trump's repeated suggestions the island is part of China",
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/taiwan-pushes-back-donald-trumps-repeated-suggestions-island-part/"
+          "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
         },
         {
-          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+          "title": "Ukraine and Russia begin New Year ceasefire after prisoner swap and night of deadly airstrikes - CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
         },
         {
-          "title": "Exclusive: Trump warns chip bill could lead to World War III",
-          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "url": "https://pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
         },
         {
-          "title": "Trump calls Taiwan part of China and is met with pushback by the island",
-          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+          "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
         },
         {
-          "title": "Trump Says Taiwan Is Part Of China, Drawing Second Rebuke From Taipei",
-          "url": "https://www.dailywire.com/news/trump-says-taiwan-is-part-of-china-drawing-second-rebuke-from-taipei"
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - WJCL",
+          "url": "https://www.wjcl.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447"
         },
         {
-          "title": "New Screener Features: See news and add color-coded flags",
-          "url": "https://finviz.com/news/318351/trump-rips-into-taiwan-after-supreme-court-tariff-blow"
+          "title": "russia and ukraine accuse each other of breaking one day easter ceasefire",
+          "url": "https://www.newsonair.gov.in/russia-and-ukraine-accuse-each-other-of-breaking-one-day-easter-ceasefire"
         },
         {
-          "title": "forrel usa",
-          "url": "https://www.globalsecurity.org/military/world/taiwan/forrel-usa.htm"
+          "title": "Zelenskyy says Ukraine working on new prisoner exchange with Russia",
+          "url": "https://www.aljazeera.com/news/2025/11/16/zelenskyy-says-ukraine-working-on-new-prisoner-exchange-with-russia"
         }
       ]
     },
     {
-      "query": "Russia strikes Kyiv December 30 2026 before New Year truce",
+      "query": "Guterres farewell last day December 31 2026 Pollard",
       "results": [
         {
-          "title": "Russia Launches Missile Strikes on Kyiv Hours Before New Year Ceasefire",
-          "url": "https://gulfnews.com/world/europe/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-1.500799968"
+          "title": "Antonio Guterres bids farewell to UN Headquarters as secretary-general tenure nears end",
+          "url": "https://aa.com.tr/en/world/antonio-guterres-bids-farewell-to-un-headquarters-as-secretary-general-tenure-nears-end/4176318"
         },
         {
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire - Yahoo News UK",
-          "url": "https://uk.news.yahoo.com/russia-attacks-kyiv-ahead-ceasefire-033600377.html"
+          "title": "U.N. Secretary-General Antonio Guterres Delivers Farewell Remarks",
+          "url": "https://www.c-span.org/event/united-nations/un-secretary-general-antonio-guterres-delivers-farewell-remarks/450883"
         },
         {
-          "title": "Russia Attacks Kyiv Ahead of New Year Ceasefire - World En.tempo.co",
-          "url": "https://en.tempo.co/read/2126609/russia-attacks-kyiv-ahead-of-new-year-ceasefire"
+          "title": "Watch: Guterres delivers farewell address after decade leading UN",
+          "url": "https://thehill.com/policy/international/6308580-watch-live-antonio-guterres-united-nations-farewell/amp"
         },
         {
-          "title": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire - AOL",
-          "url": "https://www.aol.co.uk/articles/one-dead-russia-launches-ballistic-083945000.html"
+          "title": "Antonio Guterres bids farewell as UN Secretary-General, concludes decade-long tenure amid global turmoil - Public TV English",
+          "url": "https://english.publictv.in/antonio-guterres-bids-farewell-as-un-secretary-general-concludes-decade-long-tenure-amid-global-turmoil/"
         },
         {
-          "title": "Russian Forces Launch Fresh Air Strikes on Kyiv Ahead of New Year Ceasefire",
-          "url": "https://tldrdailynews.com/news/world/conflict/russian-forces-launch-fresh-air-strikes-on-kyiv-ahead-of-new-year-ceasefire-yqbtwsldr3"
+          "title": "Guterres bids farewell to UN Headquarters as 10-year tenure draws to close-Xinhua",
+          "url": "https://english.news.cn/20261231/6f95c4140b6f41e49ef253b053d94342/c.html"
         },
         {
-          "title": "Russia launches missile strikes on Kyiv hours before New Year ceasefire - Türkiye Today",
-          "url": "https://www.turkiyetoday.com/world/russia-launches-missile-strikes-on-kyiv-hours-before-new-year-ceasefire-3235534"
+          "title": "UN chief Ban Ki-moon bids colleagues, staff farewell",
+          "url": "https://newsinfo.inquirer.net/858142/un-chief-ban-ki-moon-bids-colleagues-staff-farewell/amp"
         },
         {
-          "title": "Russian Forces Strike Kyiv With Ballistic Missiles Hours Before New Year Ceasefire - Newsy Today",
-          "url": "https://www.newsy-today.com/russian-forces-strike-kyiv-ballistic-missiles-hours-year-ceasefire/"
+          "title": "dam.media.un.org",
+          "url": "https://dam.media.un.org/asset-management/2AM9LOL8RDX5"
         },
         {
-          "title": "Russia Strikes At Kyiv As Zelenskyy Calls For 30-Day 'Complete Silencing' Of Arms",
-          "url": "https://www.globalsecurity.org/wmd/library/news/ukraine/2025/05/ukraine-250504-rferl01.htm"
+          "title": "dam.media.un.org",
+          "url": "https://dam.media.un.org/asset-management/2AM9LOL8RVFU"
         },
         {
-          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
-          "url": "https://euronews.com/2026/04/04/eight-dead-in-massive-russian-attack-while-kyiv-signals-readiness-for-easter-ceasefire"
+          "title": "UN chief Ban Ki-moon bids colleagues, staff farewell | Inquirer News",
+          "url": "https://newsinfo.inquirer.net/858142/un-chief-ban-ki-moon-bids-colleagues-staff-farewell"
         }
       ]
     },
     {
-      "query": "Trump extremely good talks with Cuba after airstrikes Schumer imminent threat",
+      "query": "Trump weighing new strikes Iran oil prices December 30 2026",
       "results": [
         {
-          "title": "Schumer Says an Hourlong Call Turned Up No Imminent Threat From Cuba",
-          "url": "https://theallenanalysis.substack.com/p/schumer-says-an-hourlong-call-turned"
+          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
         },
         {
-          "title": "Schumer says hourlong Cuba call showed no ‘shred’ of imminent threat",
-          "url": "https://www.washingtonexaminer.com/news/senate/4846048/schumer-hourlong-cuba-call-no-imminent-threat/"
+          "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
         },
         {
-          "title": "U.S. launches military strike on Cuba",
-          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+          "title": "Oil jumps more than 5% on report Trump is considering renewed major strikes on Iran",
+          "url": "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/"
         },
         {
-          "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
-          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+          "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
         },
         {
-          "title": "Live updates on U.S. military action in Cuba: What's next and how is South Florida reacting?",
-          "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+          "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Yahoo News Malaysia",
+          "url": "https://malaysia.news.yahoo.com/oil-prices-rise-more-2-015302131.html"
         },
         {
-          "title": "schumer floor remarks on president trumps impending talks with kim jong un and the need to protect special counsel muellers investigation",
-          "url": "https://www.democrats.senate.gov/newsroom/speeches/schumer-floor-remarks-on-president-trumps-impending-talks-with-kim-jong-un-and-the-need-to-protect-special-counsel-muellers-investigation"
+          "title": "Oil jumps nearly 4% on reports U.S. is weighing new strikes on Iran",
+          "url": "https://sana.sy/en/economic/2372725/"
         },
         {
-          "title": "Trump threatens Cuba: Negotiate \"BEFORE IT IS TOO LATE\"",
-          "url": "https://www.axios.com/2026/01/11/trump-cuba-threat-maduro-venezuela-oil"
+          "title": "Oil Prices Jump Nearly 4% on Iran Strike Fears",
+          "url": "https://newsalert.com.pk/oil-prices-rise-us-iran-strikes/"
         },
         {
-          "title": "Cuba reject's Trump's call for negotiations on human rights",
-          "url": "https://www.foxnews.com/us/cuba-rejects-trumps-call-for-negotiations-on-human-rights.amp"
+          "title": "Markets Jump as NYT Reports Trump Weighing Strikes on Iran",
+          "url": "https://briefs.co/news/oil-jumps-after-nyt-reports-trump-weighing-new-strikes-on-iran"
         },
         {
-          "title": "Trump warns Cuba 'is in last moments of life' as 5 words point to imminent US takeover",
-          "url": "https://www.aol.com/articles/trump-warns-cuba-last-moments-160700725.html"
+          "title": "Oil prices jump as Trump reportedly weighs Iran strikes - NewsBeep",
+          "url": "https://www.newsbeep.com/865057/"
         }
       ]
     },
     {
-      "query": "Iran IRGC two tankers explosions Hormuz December 30 2026",
+      "query": "Kashmir avalanche 60 killed December 2026",
       "results": [
         {
-          "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/world/more-than-60-feared-killed-by-avalanche-in-indian-kashmir-3018403"
         },
         {
-          "title": "Iran's Revolutionary Guard Claims 3 Tankers Exploded After Hitting Mines in Strait of Hormuz",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915593"
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
         },
         {
-          "title": "Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz",
-          "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197"
+          "title": "Around 60 Feared Killed in Avalanche in Indian Kashmir, Official Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says"
         },
         {
-          "title": "Explosions aboard 2 oil tankers in Strait of Hormuz - IRGC Navy",
-          "url": "https://report.az/en/region/explosions-occur-aboard-two-oil-tankers-in-strait-of-hormuz-irgc-navy-says"
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says - The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
         },
         {
-          "title": "Several Tankers Explode, Catch Fire Near Strait of Hormuz - IRGC",
-          "url": "https://sputnikglobe.com/20261230/several-tankers-explode-catch-fire-near-strait-of-hormuz---irgc-1125326322.html"
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://edition.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
         },
         {
-          "title": "Iran’s Revolutionary Guard Navy Claims Two Tanker Explosions Near Hormuz",
-          "url": "https://econotimes.com/Iran-s-Revolutionary-Guard-Navy-Claims-Two-Tanker-Explosions-Near-Hormuz-1790715"
+          "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says - AOL",
+          "url": "https://www.aol.co.uk/articles/least-60-feared-killed-avalanche-083720000.html"
         },
         {
-          "title": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait - Defense news - Tasnim News Agency",
-          "url": "https://www.tasnimnews.ir/en/news/2026/12/30/3784614/irgc-reports-explosion-of-two-tankers-smuggling-oil-through-hormuz-strait"
+          "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "url": "https://theprint.in/world/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/3141015/"
         },
         {
-          "title": "Two Oil Tankers Catch Fire in Explosions East and West of Strait of Hormuz - WANA",
-          "url": "https://wanaen.com/two-oil-tankers-catch-fire-in-explosions-east-and-west-of-strait-of-hormuz/"
+          "title": "Massive avalanche in Kashmir kills 2 Polish skiers, 21 foreigners rescued",
+          "url": "https://www.foxnews.com/world/massive-avalanche-kashmir-kills-2-polish-skiers-21-foreigners-rescued.amp"
         },
         {
-          "title": "Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz",
-          "url": "https://www.anews.com.tr/middle-east/2026/12/30/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz"
-        },
-        {
-          "title": "Two Oil Tankers Explode in Strait of Hormuz as IRGC Issues Warning",
-          "url": "https://en.didpress.com/42896/"
+          "title": "snow falls kashmir avalanche siachen glacier kills six one missing flna1c7630265",
+          "url": "https://www.nbcnews.com/news/photo/snow-falls-kashmir-avalanche-siachen-glacier-kills-six-one-missing-flna1c7630265"
         }
       ]
     },
     {
-      "query": "Panama Mulino rejects Trump Panama Canal $1 remark December 2026",
+      "query": "Trump copper tariff 15% Chinese cars ban law December 2026",
       "results": [
         {
-          "title": "2024 in Panama",
-          "url": "https://en.wikipedia.org/wiki/2024_in_Panama"
+          "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
         },
         {
-          "title": "2025 in Panama",
-          "url": "https://en.wikipedia.org/wiki/2025_in_Panama"
+          "title": "Trump signed law banning Chinese car imports until 2042 - Business & Economy - TASS",
+          "url": "https://tass.com/economy/2243809"
         },
         {
-          "title": "Trump spoke again about the Panama Canal, but Panama's president made it clear that the matter was closed",
-          "url": "https://unn.ua/en/news/trump-spoke-again-about-the-panama-canal-but-panamas-president-made-it-clear-that-the-matter-was-closed"
+          "title": "Trump Signs Law Barring Chinese Cars From U.S. Until 2042 - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/31/trump-signs-law-barring-chinese-cars-from-us-until-2042"
         },
         {
-          "title": "What did Donald Trump say about the Panama Canal?",
-          "url": "https://wegotthiscovered.com/news/trump-says-panama-got-its-canal-for-1-in-perhaps-the-greatest-real-estate-deal-in-history-then-panamas-president-cuts-in-thats-not-true/"
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042 - AOL",
+          "url": "https://www.aol.co.uk/articles/trump-signs-bill-banning-chinese-102705000.html"
         },
         {
-          "title": "Trump jokes Panama bought the canal for $1 — Panamanian president rejects the claim",
-          "url": "https://tafs.uz/en/2026/12/30/trump-jokes-panama-bought-the-canal-for-1-panamanian-president-rejects-the-claim"
+          "title": "Trump signs law banning Chinese cars from the US market until at least 2042 - NewsLantern",
+          "url": "https://newslantern.com/news/31668/2026-12-31/trump-signs-law-banning-chinese-cars-from-the-us-market-until-at"
         },
         {
-          "title": "Donald Trump Claims Panama Bought Canal for $1, President Fires Back - Reality Tea",
-          "url": "https://www.realitytea.com/2026/12/30/donald-trump-panama-canal-one-dollar-claim/"
+          "title": "Connected Vehicle Security Act",
+          "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
         },
         {
-          "title": "Panama president blurts out ‘that is not true’ after Trump’s claim in awkward moment - NewsBreak",
-          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5098085491195-panama-president-blurts-out-that-is-not-true-after-trump-s-claim-in-awkward-moment"
+          "title": "Trump imposes 15% tariff on copper and restricts Chinese cars",
+          "url": "https://ua.news/en/dovkolo-svitu/tramp-vviv-15-mito-na-mid-i-zaboroniv-kitaiski-avto-the-national"
         },
         {
-          "title": "Panama President Pushes Back on Trump's Canal Remark - Whatfinger Business & Money",
-          "url": "https://money.whatfinger.com/2026/12/29/panama-president-pushes-back-on-trumps-canal-remark"
+          "title": "Trump Signs Legislation to Ban Chinese Cars From US Market - Memesita",
+          "url": "https://www.memesita.com/trump-signs-legislation-ban-chinese-cars-market/"
         },
         {
-          "title": "Trump jokes Panama bought Canal for $1, Panamanian president pushes back",
-          "url": "https://www.anews.com.tr/world/2026/12/30/trump-jokes-panama-bought-canal-for-1-panamanian-president-pushes-back"
+          "title": "Trump Signs Bill Banning Chinese Cars Through at Least 2042 to Protect Security - Time News",
+          "url": "https://time.news/trump-signs-bill-banning-chinese-cars-through-least-2042"
         }
       ]
     },
     {
-      "query": "Guterres final days Pollard caretaker January 1 2027",
+      "query": "Ecuador military aircraft crash buildings airport December 2026",
       "results": [
         {
-          "title": "António Guterres to leave UN headquarters on December 31 as decade-long tenure ends - OnlineKhabar English News",
-          "url": "https://english.onlinekhabar.com/antonio-guterres-leave-un-headquarters.html"
+          "title": "Ecuador Military Aircraft Crashes Into Buildings During Landing, Fatalities Reported",
+          "url": "https://openthemagazine.com/world/ecuador-military-aircraft-crashes-into-buildings-during-landing-fatalities-reported"
         },
         {
-          "title": "Catherine Pollard",
-          "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
+          "title": "Military plane in Ecuador slams into buildings while landing",
+          "url": "https://www.yahoo.com/news/world/articles/military-plane-ecuador-slams-buildings-014124623.html"
         },
         {
-          "title": "Highest glass ceiling in global diplomacy shattered, Guterres on Pollard’s appointment",
-          "url": "https://www.the-star.co.ke/news/2026-12-24-highest-glass-ceiling-in-global-diplomacy-shattered-guterres-on-pollards-appointment"
+          "title": "Military plane in Ecuador slams into buildings while landing - UPI.com",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101"
         },
         {
-          "title": "End of an era: Secretary General Antonio Guterres to depart UN headquarters on Dec 31 as tenure ends - The Tribune",
-          "url": "https://tribuneindia.com/news/usa-news/end-of-an-era-secretary-general-antonio-guterres-to-depart-un-headquarters-on-dec-31-as-tenure-ends"
+          "title": "Ecuador Military Plane Crashes in Cuenca",
+          "url": "https://www.riotimesonline.com/ecuador-military-plane-crash-cuenca-airport/"
         },
         {
-          "title": "Catherine Pollard, Fifty-Nine Days, and the Unseen Pillars of the United Nations: A Reflection on the Architecture of Power",
-          "url": "https://iol.co.za/opinion/2026-12-29-catherine-pollard-fifty-nine-days-and-the-unseen-pillars-of-the-united-nations-a-reflection-on-the-architecture-of-power/"
+          "title": "Ecuador Military Plane Crashes Into Buildings, Sparks Massive Fire on Video",
+          "url": "https://www.tmz.com/2026/12/30/ecuador-military-plane-crash-video/"
         },
         {
-          "title": "Catherine Pollard Recommended as Caretaker UN Secretary-General",
-          "url": "https://annetteschroeder.com/article/catherine-pollard-recommended-as-caretaker-un-secretary-general-resolution-2846-explained"
+          "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+          "url": "https://www.wzdm.com/2026/12/30/dramatic-video-shows-military-plane-slamming-into-buildings-near-ecuador-airport/"
         },
         {
-          "title": "2026 United Nations Secretary-General selection",
-          "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+          "title": "Ecuador Military Plane Crash: 2 Dead as Aircraft Hits Buildings - Dainik Jagran English",
+          "url": "https://english.dainikjagranmpcg.com/international/ecuador-military-plane-crashes-into-buildings-during-landing-2-dead/article-55563"
         },
         {
-          "title": "Security Council Fails to Name Permanent Successor as Pollard Becomes Caretaker UN Leader",
-          "url": "https://www.archyde.com/security-council-fails-name-permanent-successor-pollard-becomes-caretaker/"
+          "title": "2016 Ecuadorian Army Arava crash",
+          "url": "https://en.wikipedia.org/wiki/2016_Ecuadorian_Army_Arava_crash"
         },
         {
-          "title": "Guterres Leaves UN Top Post Dec 31, Caretaker Starts Jan 1 - Archynewsy",
-          "url": "https://www.archynewsy.com/guterres-leaves-top-post-dec-31-caretaker-starts-jan/"
+          "title": "2026 Colombian Air Force Lockheed C-130 crash",
+          "url": "https://en.wikipedia.org/wiki/2026_Colombian_Air_Force_Lockheed_C-130_crash"
+        },
+        {
+          "title": "2026 Bolivian Air Force Lockheed C-130 crash",
+          "url": "https://en.wikipedia.org/wiki/2026_Bolivian_Air_Force_Lockheed_C-130_crash"
         }
       ]
     },
     {
-      "query": "Italy cabinet decree Ukraine aid 2027 December 2026",
+      "query": "Trump war powers notification Cuba Congress Rubio terms Switzerland mediation",
       "results": [
         {
-          "title": "Italy extends authorization for aid to Ukraine through 2027",
-          "url": "https://www.ukrinform.net/rubric-economy/4200054-italy-extends-authorization-for-aid-to-ukraine-through-2027.html"
+          "title": "Cuba threatens resistance against US military action, halts deportation flights",
+          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
         },
         {
-          "title": "Italy to Hold off on Military Aid to Ukraine Until After 2027 Elections",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-29/italy-to-hold-off-on-military-aid-to-ukraine-until-after-2027-elections"
+          "title": "White House sends war powers notification on Cuba to Congress - ABC News",
+          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
         },
         {
-          "title": "Italy Set to Approve Ukraine Aid Decree, May Hold off Military Supplies",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-28/italy-set-to-approve-ukraine-aid-decree-may-hold-off-military-supplies"
+          "title": "Attack on Cuba: latest news. On 5 January, the US House of Representatives is set to vote on a resolution to curb Trump’s war powers regarding Cuba - Il Sole 24 ORE",
+          "url": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"
         },
         {
-          "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
-          "url": "https://www.thestar.com.my/news/world/2026/12/29/italy-to-hold-off-on-military-aid-to-ukraine-until-after-2027-elections"
+          "title": "Donald Trump defends Cuba strikes in formal letter to Congress",
+          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
         },
         {
-          "title": "Italy to extend military, financial assistance to Ukraine through 2027 - CE Report",
-          "url": "https://www.cereport.eu/news/politics/94928"
+          "title": "Trump formally informs Congress of attack on Cuba",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-formally-informs-congress-attack-050516445.html"
         },
         {
-          "title": "Italy Extends Assistance to Ukraine but Delays Arms Deliveries - Bytes Europe",
-          "url": "https://www.byteseu.com/2615773/"
+          "title": "Trump Sends War Powers Notification on Cuba Strikes Amid Legal and Intelligence Disputes",
+          "url": "https://tldrdailynews.com/news/nation/politics/trump-sends-war-powers-notification-on-cuba-strikes-amid-legal-and-intelligence-disputes-ufmzk3tkbs"
         },
         {
-          "title": "Italy Approves Ukraine Aid Decree for 2027 but Delays New Weapons · Clash Report",
-          "url": "https://clashreport.com/world/articles/italy-approves-new-ukraine-aid-decree-but-holds-off-on-new-weapons-uu5kjqxsyl"
+          "title": "Trump's War Powers Letter on Cuba Cites Presidential Authority, Not Congressional Approval",
+          "url": "https://unbiasedheadlines.com/article/trumps-war-powers-letter-on-cuba-cites-presidential-authority-not-congressional"
         },
         {
-          "title": "Italian Parliament approves assistance to Ukraine in 2025",
-          "url": "https://www.yahoo.com/news/italian-parliament-approves-assistance-ukraine-174613701.html"
+          "title": "Trump sends formal war powers notification on Cuba to Congress · Gigantum.net",
+          "url": "https://gigantum.net/article/news/politics/7fdac2a31bacc0"
         },
         {
-          "title": "Rome paves way for continued Ukraine military aid in 2026",
-          "url": "https://www.yahoo.com/news/articles/rome-paves-way-continued-ukraine-175530712.html"
+          "title": "Democratic senators file war powers resolution to check Trump on Cuba",
+          "url": "https://www.yahoo.com/news/articles/democratic-senators-file-war-powers-040147425.html"
         }
       ]
     },
     {
-      "query": "Gaza Lebanon news December 30 2026",
+      "query": "Mozambique church attack Islamic State kidnapped December 2026",
       "results": [
         {
-          "title": "Israel-Gaza-Lebanon live updates: NGOs report 'horrifying' Gaza conditions",
-          "url": "https://digital.abcaudio.com/news/israel-gaza-lebanon-live-updates-ngos-report-horrifying-gaza-conditions"
+          "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas - America Magazine",
+          "url": "https://www.americamagazine.org/from-our-archives/2026/12/29/mozambique-islamic-militants-behead-kidnap-christians-christmas/"
         },
         {
-          "title": "Gaza Now",
-          "url": "https://en.wikipedia.org/wiki/Gaza_Now"
+          "title": "At Least 34 Men Beheaded After Church Attack in Mozambique",
+          "url": "https://www.khaama.com/mozambique-church-attack-34-men-beheaded/"
         },
         {
-          "title": "Israel and Gaza live map: news today",
-          "url": "https://israelpalestine.liveuamap.com/"
+          "title": "Mozambique: 34 kidnapped Christians found beheaded following attack on church",
+          "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
         },
         {
-          "title": "Today's top news: Middle East, Iran, Lebanon, Occupied Palestinian Territory, Sudan, Afghanistan, Haiti",
-          "url": "https://www.unocha.org/news/todays-top-news-middle-east-iran-lebanon-occupied-palestinian-territory-sudan-afghanistan"
+          "title": "34 Christians found beheaded after being abducted during pre-Christmas service",
+          "url": "https://local12.com/news/nation-world/34-christians-found-beheaded-after-being-abducted-during-cincinnati-pre-christmas-service-mozambique-christians-beheaded-after-church-kidnapping-niassa-province-attack-militants-islamic-state-violence"
+        },
+        {
+          "title": "34 Christians Found Beheaded After Mozambique Church Attack, Catholic Charity Says - The Media Line",
+          "url": "https://themedialine.org/headlines/34-christians-found-beheaded-after-mozambique-church-attack-catholic-charity-says/"
+        },
+        {
+          "title": "Mozambique Church Attack Leaves at Least 34 Dead as Gunmen Abduct 50 Men During Prayers",
+          "url": "https://www.ibtimes.co.uk/mozambique-church-attack-men-found-beheaded-1841763"
+        },
+        {
+          "title": "At Least 34 Men Found Beheaded After Mozambique Church Abduction",
+          "url": "https://ground.news/article/in-mozambique-christians-beheaded-kidnapped-before-christmas_0a3183"
+        },
+        {
+          "title": "Timeline of the Islamic State (2026)",
+          "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Islamic_State_(2026)"
+        },
+        {
+          "title": "2020 Mozambique attacks",
+          "url": "https://en.wikipedia.org/wiki/2020_Mozambique_attacks"
+        }
+      ]
+    },
+    {
+      "query": "US Russia restart peace talks new year Ukraine Abu Dhabi January 2027",
+      "results": [
+        {
+          "title": "Ukraine, US and Russia plan January peace talks in Abu Dhabi",
+          "url": "https://censor.net/en/news/4041448/trilateral-talks-expected-in-abu-dhabi-as-early-as-january-date-still-under-discussion-arakhamia"
+        },
+        {
+          "title": "A new round of Russian-Ukrainian talks is possible in Abu Dhabi in January",
+          "url": "https://nashaniva.com/en/412798"
+        },
+        {
+          "title": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide",
+          "url": "https://www.aninews.in/news/world/europe/new-round-of-trilateral-ukraine-peace-talks-to-be-held-in-abu-dhabi-in-january-kremlin-aide20261231091101/"
+        },
+        {
+          "title": "US Working on New Round of Russia-Ukraine Peace Talks in January, Kremlin Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+        },
+        {
+          "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
+        },
+        {
+          "title": "US plans new Russia-Ukraine peace talks in Abu Dhabi",
+          "url": "https://www.newsbytesapp.com/news/world/us-plans-new-russia-ukraine-peace-talks-in-abu-dhabi/tldr"
+        },
+        {
+          "title": "Ukraine, US, and Russia agree to continue talks in Abu Dhabi in January",
+          "url": "https://112.ua/en/ukraina-ssa-ta-rosia-domovilisa-pro-novu-zustric-u-abu-dabi-peregovori-prodovzatsa-v-sicni-208155"
+        },
+        {
+          "title": "Kremlin reveals US plans for fresh Russia-Ukraine peace talks in January",
+          "url": "https://www.thenews.com.pk/latest/1429703-kremlin-reveals-us-plans-for-fresh-russia-ukraine-peace-talks-in-january"
+        },
+        {
+          "title": "Russia, Ukraine and US prepare for new round of peace talks in Abu Dhabi",
+          "url": "https://www.azernews.az/region/270210.html"
+        },
+        {
+          "title": "US-Coordinated Russia-Ukraine Peace Talks Planned for Abu Dhabi in January",
+          "url": "https://ph.headtopics.com/news/us-coordinated-russia-ukraine-peace-talks-planned-for-abu-91159307"
+        }
+      ]
+    },
+    {
+      "query": "Serbia blast death toll 21 Saicic December 2026",
+      "results": [
+        {
+          "title": "Serbia factory blast death toll climbs to 21",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
+        },
+        {
+          "title": "Student movement declares victory of candidate Radomir Saicic in Serbia’s presidential election",
+          "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572"
+        },
+        {
+          "title": "Death toll from Serbia's factory blasts climbs to 21",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/31/death-toll-from-serbias-factory-blasts-climbs-to-21/"
+        },
+        {
+          "title": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry - World - TASS",
+          "url": "https://tass.com/world/2243765"
+        },
+        {
+          "title": "Exclusive-Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+          "url": "https://www.yahoo.com/news/articles/exclusive-serbias-presidential-frontrunner-says-191039134.html"
+        },
+        {
+          "title": "Too soon to blame Russia for deadly Serbia factory blast, says presidential frontrunner Radomir Saicic - Goa Chronicle",
+          "url": "https://goachronicle.com/too-soon-to-blame-russia-for-deadly-serbia-factory-blast-says-presidential-frontrunner-radomir-saicic/"
+        },
+        {
+          "title": "Serbia's Saicic says blast cause unknown, too soon to blame Russia",
+          "url": "https://piqmarkets.com/story/serbia-s-saicic-says-blast-cause-unknown-too-soon-to-blame-russia"
+        },
+        {
+          "title": "Floods death toll in Serbia rises to 51--PM Vucic | Inquirer News",
+          "url": "https://newsinfo.inquirer.net/606782/floods-death-toll-in-serbia-rises-to-51-pm-vucic"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2024/11/18/serbia-train-station-accident-death-toll-rises-to-15/157213"
+        }
+      ]
+    },
+    {
+      "query": "New Year 2027 celebrations Sydney fireworks Auckland",
+      "results": [
+        {
+          "title": "South Pacific islands first to welcome 2027, as fireworks set to light up Auckland and Sydney",
+          "url": "https://www.wbtv.com/2026/12/31/south-pacific-islands-first-welcome-2027-fireworks-set-light-up-auckland-sydney/"
+        },
+        {
+          "title": "new year 2026 celebrations",
+          "url": "https://globalnews.ca/news/11595147/new-year-2026-celebrations"
+        },
+        {
+          "title": "kiribati and australia welcome new year 2026 with colourful fireworks",
+          "url": "https://www.newsonair.gov.in/kiribati-and-australia-welcome-new-year-2026-with-colourful-fireworks"
+        },
+        {
+          "title": "as it happened this is how people around the world are welcoming 2024 1.1704019847297",
+          "url": "https://gulfnews.com/amp/world/as-it-happened-this-is-how-people-around-the-world-are-welcoming-2024-1.1704019847297"
+        },
+        {
+          "title": "Watch CBS News",
+          "url": "https://www.cbsnews.com/news/new-year-2026-celebrations-around-world-photos-fireworks"
+        },
+        {
+          "title": "New Year's Eve: New Zealand's Auckland kicks off 2026 celebrations with fireworks",
+          "url": "https://gulfnews.com/world/oceania/new-years-eve-new-zealands-auckland-kicks-off-2026-celebrations-with-fireworks-1.500395190"
+        },
+        {
+          "title": "Watch CBS News",
+          "url": "https://www.cbsnews.com/texas/news/new-year-2026-celebrations-around-world-photos-fireworks"
+        },
+        {
+          "title": "World welcomes the New Year with fireworks and prayers",
+          "url": "https://www.aljazeera.com/news/2023/12/31/world-starts-welcoming-the-new-year-with-fireworks-and-prayers"
+        },
+        {
+          "title": "auckland and sydney welcome 2025 with big celebrations",
+          "url": "https://www.aljazeera.com/program/newsfeed/2024/12/31/auckland-and-sydney-welcome-2025-with-big-celebrations"
+        },
+        {
+          "title": "Auckland and Sydney welcome 2025 with big celebrations",
+          "url": "https://www.aljazeera.com/amp/video/newsfeed/2024/12/31/auckland-and-sydney-welcome-2025-with-big-celebrations"
+        }
+      ]
+    },
+    {
+      "query": "Iran reaction report Trump new strikes December 31 2026 Hormuz",
+      "results": [
+        {
+          "title": "Trump mulls new Iran strikes as more tankers hit in Hormuz",
+          "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz"
+        },
+        {
+          "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
+          "url": "https://www.newarab.com/news/trump-mulls-major-new-strikes-iran-tehran-vows-retaliation"
+        },
+        {
+          "title": "Inside Trump’s deceptive war on Iran - Washington Post",
+          "url": "https://washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran"
+        },
+        {
+          "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+          "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        },
+        {
+          "title": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+        },
+        {
+          "title": "Trump Weighs New Round of Major Strikes on Iran as Hormuz Attacks Rise · Clash Report",
+          "url": "https://clashreport.com/world/articles/trump-weighs-new-round-of-major-strikes-on-iran-nyt-reports-h5yfjhwcg7u"
+        },
+        {
+          "title": "Trump considers renewed large-scale military strikes on Iran",
+          "url": "https://rt-english.com/news/650862-trump-iran-renew-strikes/"
+        },
+        {
+          "title": "President Trump Delays Hormuz Ultimatum For New Talks With Iran",
+          "url": "https://radio.foxnews.com/?p=289533"
+        },
+        {
+          "title": "Trump threatens Iran: 48-hour ultimatum on Strait of Hormuz",
+          "url": "https://gulfnews.com/world/americas/trump-threatens-iran-48-hour-ultimatum-on-strait-of-hormuz-1.500482447"
+        }
+      ]
+    },
+    {
+      "query": "Lebanon Hezbollah Israel December 31 2026",
+      "results": [
+        {
+          "title": "Israel/Lebanon News Today",
+          "url": "https://www.newsnow.co.uk/h/World+News/Middle+East/Israel~Lebanon"
+        },
+        {
+          "title": "Israel attacks Lebanon",
+          "url": "https://www.aljazeera.com/tag/israel-lebanon/"
         },
         {
           "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander - ABC News",
           "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
         },
         {
-          "title": "Israeli Attacks Kill Palestinians in Gaza; Raids Escalate in West Bank, Lebanon",
-          "url": "https://kayhan.ir/en/news/157036/israeli-attacks-kill-palestinians-in-gaza-raids-escalate-in-west-bank-lebanon"
+          "title": "Israel says strike in Lebanon hit Hezbollah weapons, group denies claim - The Standard",
+          "url": "https://www.standardmedia.co.ke/world/article/2001565147/israel-says-strike-in-lebanon-hit-hezbollah-weapons-group-denies-claim"
         },
         {
-          "title": "Explainer: What's behind Israel's latest strikes in Lebanon and Gaza?-Xinhua",
-          "url": "https://english.news.cn/20261229/3b64b18fa4d94df2801cb11b889eb39c/c.html"
+          "title": "Conflict With Hezbollah in Lebanon",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/political-instability-lebanon"
         },
         {
-          "title": "Explainer: What's behind Israel's latest strikes in Lebanon and Gaza?-Xinhua",
-          "url": "https://english.news.cn/20261229/ed331aa126e3431ba9b974ae2fdfddc2/c.html"
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "url": "https://aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
         },
         {
-          "title": "Full Episode",
-          "url": "https://www.pbs.org/newshour/tag/lebanon/page/26"
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2024/04/27/three-dead-in-israeli-strikes-on-south-lebanon/131174"
+        },
+        {
+          "title": "www.malaymail.com",
+          "url": "https://www.malaymail.com/news/world/2026/03/02/israel-hits-beirut-and-southern-lebanon-in-response-to-hezbollah-attack-expanding-iran-war/210960"
+        },
+        {
+          "title": "mideast violence",
+          "url": "https://www.npr.org/2001/07/01/1125198/mideast-violence"
         }
       ]
     },
     {
-      "query": "Shield of the Americas Mar-a-Lago summit December 29 2026 leaders",
+      "query": "stocks 2026 annual performance S&P 500 year end December 31",
       "results": [
         {
-          "title": "Shield of the Americas leaders set to meet at Mar-a-Lago tonight",
-          "url": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/"
+          "title": "The Pyramid of S&P 500 Returns: 153 Years of Market Performance",
+          "url": "https://www.visualcapitalist.com/153-years-of-s-and-p-500-returns/"
         },
         {
-          "title": "President Trump will host the leaders of the Shield of the Americas at Mar-a-Lago on December 29th.",
-          "url": "https://en.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349233-presidente-trump-recibira-lideres-escudo-americas"
+          "title": "S&P 500 2026 Year-End Review & the 2027 Outlook - Babypips.com",
+          "url": "https://www.babypips.com/analysis/sp-500-2026-year-end-review"
         },
         {
-          "title": "Full Transcript of President Trump Hosts Shield of Americas Security Summit at Mar-a-Lago",
-          "url": "https://singjupost.com/full-transcript-of-president-trump-hosts-shield-of-americas-security-summit-at-mar-a-lago/"
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
         },
         {
-          "title": "Trump to host Shield of the Americas leaders at Mar-a-Lago",
-          "url": "https://antigua.news/2026/12/29/trump-shield-of-the-americas-mar-a-lago-caribbean-leaders"
+          "title": "S&P 500 Historical Annual Returns (1927-2026)",
+          "url": "https://www.macrotrends.net/2526/sp-500-historical-annual-returns"
         },
         {
-          "title": "After Cuba Strikes, Half of Trump's Invited Regional Leaders Sit Out Mar-a-Lago Dinner",
-          "url": "https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628"
+          "title": "S&P 500 this year: up 7.4%, on pace for weakest in 4 years",
+          "url": "https://www.openingbelldailynews.com/p/sp-500-2026-returns-dec-22-2026"
         },
         {
-          "title": "Shield of the Americas",
-          "url": "https://en.wikipedia.org/wiki/Shield_of_the_Americas"
+          "title": "S&P 500 year-to-date (YTD) return in 2026",
+          "url": "https://historyofmarket.com/sp500/performance/"
         },
         {
-          "title": "10 keys to understanding the Mar-a-Lago dinner, the Shield of the Americas, and what it means for Cuba",
-          "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349607-10-claves-entender-cena-mar-lago-escudo-americas"
+          "title": "S&P 500 in 2026: Monthly Returns, Highs, Lows & Drawdowns (+8.4%)",
+          "url": "https://historyofmarket.com/sp500/years/2026/"
         },
         {
-          "title": "Shield of the Americas Summit",
-          "url": "https://en.wikipedia.org/wiki/Shield_of_the_Americas_Summit"
+          "title": "S&P 500 Ends 2026 5.4% Below Record; History Says Hold, Not Sell — BigGo Finance",
+          "url": "https://finance.biggo.com/news/ed348d84-a4f9-4a1a-9304-92346602544d"
         },
         {
-          "title": "President Trump to Host Leaders of the Shield of the Americas at Mar-a-Lago on December 29",
-          "url": "https://www.cubaheadlines.com/articles/349233"
-        }
-      ]
-    },
-    {
-      "query": "oil prices stocks December 30 2026 year end",
-      "results": [
-        {
-          "title": "Oil Prices Today: Brent Falls to $88.5, WTI Drops",
-          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-30-2026-crude-falls-nearly-1percent-to-88-5-per-barrel-amid-attacks-on-saudi"
-        },
-        {
-          "title": "Gasoline and oil prices today, December 30th: World prices decrease, domestic prices forecast to increase sharply",
-          "url": "https://news.laodong.vn/kinh-doanh/gia-xang-dau-hom-nay-3012-the-gioi-giam-trong-nuoc-du-bao-tang-manh-1825079.ldo"
-        },
-        {
-          "title": "Brent oil - Price - Chart - Historical Data - News",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-        },
-        {
-          "title": "Brent and WTI fall after large US crude stock build",
-          "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
-        },
-        {
-          "title": "Daily Gold Trading Report - Wednesday, December 30, 2026",
-          "url": "https://investorideas.com/news/2026/mining/12301-daily-gold-trading-report-wednesday-december-30-2026.asp"
-        },
-        {
-          "title": "OMC Stocks Strait of Hormuz: IOC, BPCL, HPCL on 30 Dec",
-          "url": "https://univest.in/blogs/omc-stocks-strait-of-hormuz-ioc-bpcl-hpcl-share-price-december-2026-crude-eases-30-december"
-        },
-        {
-          "title": "Brent Crude Oil Price, December 30, 2026: $88.35 as US Stockpile Jump Overrides Houthi Threat",
-          "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
-        },
-        {
-          "title": "Oil prices fall, with WTI down 1.17% and Brent down 1.37% · Matrix News",
-          "url": "https://web.matrixnews.in/news/2vrdgtgoxp5os/oil-prices-fall-with-wti-down-1-17-percent-and-brent-down-1-37-percent"
-        },
-        {
-          "title": "Wednesday, December 17, 2025 | 12:48 PM ISTहिंदी में पढें",
-          "url": "https://www.business-standard.com/topic/oil-prices"
-        }
-      ]
-    },
-    {
-      "query": "Ecuador boat capsized six dead El Nino December 2026",
-      "results": [
-        {
-          "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region - ABC News",
-          "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961"
-        },
-        {
-          "title": "At Least 6 People Dead, 3 Missing After Boat Capsizes amid Heavy Rains Caused by El Niño",
-          "url": "https://www.yahoo.com/news/world/articles/least-6-people-dead-3-202422429.html"
-        },
-        {
-          "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-          "url": "https://www.bhpioneer.com/national_news/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to/article_6c11b1f1-b988-5cf4-95f7-fe6a4fb47657.html"
-        },
-        {
-          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-          "url": "https://www.yahoo.com/news/weather-news/articles/boat-accident-ecuador-kills-least-231119598.html"
-        },
-        {
-          "title": "Boat capsizes off Ecuador's coast: six dead, three missing",
-          "url": "https://tafs.uz/en/2026/12/28/boat-capsizes-off-ecuadors-coast-six-dead-three-missing"
-        },
-        {
-          "title": "At least six killed as boat capsizes off Ecuador's El Nino-hit Esmeraldas coast - Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/28/at-least-six-killed-as-boat-capsizes-off-ecuadors-el-nino-hit-esmeraldas-coast"
-        },
-        {
-          "title": "At Least Six Dead And Three Missing After Boat Capsizes Off Ecuador Coast Amid El Nino Rains",
-          "url": "https://qncnews.com/2026/12/29/at-least-six-dead-and-three-missing-after-boat-capsizes-off-ecuador-coast-amid-el-nino-rains"
-        },
-        {
-          "title": "Three dead in Ecuador after tourist boat capsizes",
-          "url": "https://gulfnews.com/amp/story/world%2Famericas%2Fthree-dead-in-ecuador-after-tourist-boat-capsizes-1.1672026384510"
-        },
-        {
-          "title": "Three dead in Ecuador after tourist boat capsizes",
-          "url": "https://gulfnews.com/world/americas/three-dead-in-ecuador-after-tourist-boat-capsizes-1.1672026384510"
-        },
-        {
-          "title": "Three dead in Ecuador after tourist boat capsizes | Inquirer News",
-          "url": "https://newsinfo.inquirer.net/?p=1709147"
-        }
-      ]
-    },
-    {
-      "query": "Sudan Ethiopia border tensions December 30 2026",
-      "results": [
-        {
-          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
-        },
-        {
-          "title": "Sudan accuses Ethiopia of allowing RSF fighters to launch cross-border attacks",
-          "url": "https://www.tbsnews.net/videos/sudan-accuses-ethiopia-allowing-rsf-fighters-launch-cross-border-attacks-1646471"
-        },
-        {
-          "title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
-          "url": "https://www.yahoo.com/news/world/articles/ethiopia-accuses-sudan-army-trying-102020363.html"
-        },
-        {
-          "title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
-          "url": "https://thehill.com/homenews/ap/ap-international/ap-ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
-        },
-        {
-          "title": "What’s happening along the Sudan-Ethiopia border?",
-          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
-        },
-        {
-          "title": "Sudan-Ethiopia Border Crisis Escalates as UN Warns of Regional Spillover",
-          "url": "https://tldrdailynews.com/news/world/geopolitics/sudan-ethiopia-border-crisis-escalates-as-un-warns-of-regional-spillover-4y0k2mfmw1"
-        },
-        {
-          "title": "UN warns of alarming Sudan-Ethiopia border conflict escalation",
-          "url": "https://www.theukpulse.co.uk/news/africa/un-warns-of-alarming-escalation-as-thousands-flee-sudan-ethiopia-border-fighting"
-        },
-        {
-          "title": "Ethiopia warns Sudan over military build-up amid border tensions",
-          "url": "https://www.aljazeera.com/amp/news/2021/1/12/ethiopia-warns-sudan-over-border-dispute"
-        },
-        {
-          "title": "Rising tension as Ethiopia and Sudan deadlocked on border dispute",
-          "url": "https://www.aljazeera.com/news/2021/2/1/rising-tension-ethiopia-sudan-deadlocked-border-dispute-fashaga"
+          "title": "ETF Stories to Rule in 2026",
+          "url": "https://www.nasdaq.com/articles/etf-stories-rule-2026"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-30",
-    "generated_at": "2026-12-30T11:24:31.487Z",
+    "id": "2026-12-31",
+    "generated_at": "2026-12-31T11:24:21.319Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 143,
-    "cited_count": 34
+    "results_count": 148,
+    "cited_count": 38
   }
 }
