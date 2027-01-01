@@ -1,399 +1,795 @@
 {
-  "date": "Thursday, December 31, 2026",
-  "edition": "IRAN BACK ON THE TABLE",
+  "date": "Friday, January 1, 2027",
+  "edition": "NEW YEAR, OLD WARS",
   "tldr_label": "Today in 60 seconds",
   "tldr_bullets": [
     {
       "label": "Iran",
-      "body": "CNBC and Axios report Trump met his national security team to weigh major new strikes on Iran, citing a New York Times report; no decision has been made. Oil jumped as much as 6%. Al Jazeera reports Araghchi said Iran is 'ready for war'. [[TAG:danger:Strike decision pending]]"
+      "body": "Axios and The Week report Trump says new Iran strikes are 'not imminent' and no decision is made, while warning Tehran is 'misbehaving'. ANI reports Iran will host five regional foreign ministers for security talks. [[TAG:danger:Decision within days]]"
     },
     {
-      "label": "Cuba",
-      "body": "ABC News and The Hill report Trump formally notified Congress of the Havana strikes, citing presidential authority; Fox News reports Cuba halted deportation flights and vowed resistance. [[TAG:warning:War powers clash]]"
+      "label": "UN",
+      "body": "UN News and PBS report Catherine Pollard takes office today as caretaker secretary-general, the first woman to lead the UN, for a two-month term. [[TAG:success:Historic first]]"
     },
     {
       "label": "Ukraine",
-      "body": "ABC News and CBS News report the New Year 48-hour ceasefire began as the sides completed a two-day 700-for-700 prisoner swap. US News reports new US-brokered talks are planned in Abu Dhabi in January. [[TAG:success:Truce and swap]]"
+      "body": "RTÉ and RFE/RL report the New Year truce largely held, though Kyiv says Russian violations killed six civilians and Moscow alleges 420 Ukrainian breaches; a fourth swap stage returned 350 Ukrainians. [[TAG:warning:Mostly holding]]"
     },
     {
       "label": "Trade",
-      "body": "The National reports Trump imposed a 15% tariff on refined copper from Jan 1, rising to 30%, and signed a law barring Chinese cars until at least 2042; copper surged. [[TAG:warning:New barriers]]"
+      "body": "Al Jazeera and Fox Business report Trump raised tariffs on Canadian cars and parts from 25% to 35%; Carney called it 'entirely unjustified'. AI chip export curbs also become law. [[TAG:warning:Trade war widens]]"
     },
     {
-      "label": "Year-end",
-      "body": "Xinhua and Anadolu report Guterres bade farewell to UN headquarters; Catherine Pollard becomes caretaker secretary-general tomorrow. WBTV reports Pacific islands were first to greet 2027. [[TAG:info:Handover]]"
+      "label": "Vatican",
+      "body": "AP, via ABC News, and US News report Pope Leo XIV used the World Day of Peace to warn against a world dominated by the 'worship of power'. [[TAG:info:Peace message]]"
     }
   ],
   "sections": [
     {
-      "title": "Iran: Trump Weighs a Return to War",
+      "title": "Iran: Waiting on Trump",
       "icon": "🛢️",
-      "summary": "Strike options weighed at Mar-a-Lago; oil set for biggest yearly gain since 2021",
+      "summary": "Trump says strikes not imminent; officials say decision within days; Tehran hosts regional talks",
       "paragraphs": [
         {
-          "heading": "The Deliberations",
-          "body": "Axios reports Trump met his national security team at Mar-a-Lago to weigh fresh strikes; an official said he 'hasn't made a decision yet'. CNBC, citing the New York Times, reports US and Israeli officials say he is seriously considering a return to major strikes, days after saying he had 'no immediate plan'. Advisers are reportedly split over escalation and energy-price risks. Israel has reportedly put its military on high alert. [[TAG:danger:Decision pending]]"
+          "heading": "Washington",
+          "body": "Axios reports Trump said 'we haven't made a decision' on new strikes; The Week reports he called action 'not imminent' but kept the military option open and said Iran is 'misbehaving'. JFeed, citing i24NEWS, reports officials expect a decision within days; an estimate of Jan 3 is unconfirmed. Democrats say they will move to limit war powers once the new Congress sits. [[TAG:danger:Decision pending]]"
         },
         {
-          "heading": "Oil",
-          "body": "CNBC reports oil jumped about 6% and is heading for its biggest annual gain since 2021; Yahoo Finance's earlier figure was nearly 4%, with Brent near $87.43. Oilprice.com reports a 5.7% move. Houthi attacks on Saudi facilities added to supply worries. [[TAG:warning:Oil spikes]]"
+          "heading": "Tehran",
+          "body": "Ynet reports Iran warned it is ready for war and that retaliation would be broader than before. ANI reports the foreign ministers of Saudi Arabia, Turkey, Egypt, Pakistan and Qatar are expected in Tehran for regional security talks, reportedly on Sunday. [[TAG:info:Regional diplomacy]]"
         },
         {
-          "heading": "Tehran's Answer",
-          "body": "Al Jazeera reports Foreign Minister Abbas Araghchi said Iran is 'ready for war; more ready than ever'. The New Arab reports Tehran vowed retaliation and says more tankers caught fire in Hormuz; Iran's counts of 7 to 13 ships in recent nights are unverified. [[TAG:danger:Hormuz tense]]"
+          "heading": "Hormuz",
+          "body": "Al Jazeera and Middle East Eye report Iran's navy says two more tankers hit mines east of the strait; Iranian media put the two-night total at 13. No vessels have been named and the claims are unverified; a tracker notes Trump has accused Iran of faking incidents to lift oil prices. [[TAG:warning:Unverified]]"
         }
       ],
-      "sources": "CNBC, Axios, Oilprice.com, Yahoo Finance, The New Arab, Al Jazeera",
+      "sources": "Axios, The Week, Ynet, JFeed, ANI, Arab News, Al Jazeera, Middle East Eye",
       "citations": [
-        {
-          "outlet": "CNBC",
-          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
         {
           "outlet": "Axios",
-          "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-          "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+          "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
         },
         {
-          "outlet": "Oilprice.com",
-          "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+          "outlet": "The Week",
+          "title": "Trump says fresh strikes on Iran are not imminent but keeps military option open",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
         },
         {
-          "outlet": "Yahoo Finance",
-          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-          "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+          "outlet": "Ynet",
+          "title": "Trump says Iran attack not imminent, Tehran warns it is ready for war",
+          "url": "https://www.ynetnews.com/article/h1teo5eg7l"
         },
         {
-          "outlet": "The New Arab",
-          "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
-          "url": "https://www.newarab.com/news/trump-mulls-major-new-strikes-iran-tehran-vows-retaliation"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
-        }
-      ]
-    },
-    {
-      "title": "Cuba: The Paper Trail",
-      "icon": "🌎",
-      "summary": "War powers letter cites Trump's own authority; Cuba halts deportation flights",
-      "paragraphs": [
-        {
-          "heading": "The Letter",
-          "body": "ABC News and The Hill report the White House sent Congress a two-page War Powers notification saying F-35 strikes hit facilities for Cuba's unmanned weapons, with no ground forces involved. It cites presidential authority, not congressional approval, and sets no end date for the heightened posture. Yahoo News reports Democratic senators filed a resolution to bar attacks without approval; Il Sole 24 Ore reports a House vote set for Jan 5, a date other outlets have not confirmed. [[TAG:warning:Legal fight]]"
-        },
-        {
-          "heading": "Terms and Talks",
-          "body": "ABC News reports Trump said Rubio was 'dispatched to deliver our terms' and speaks with Cuban officials daily; Cuba says there is 'communication' but no negotiation. Fox News reports Havana halted US deportation flights and vowed resistance. Reports say Switzerland, protecting power from 1961 to 2015, offered to mediate if asked. [[TAG:info:Channel open]]"
-        }
-      ],
-      "sources": "ABC News, The Hill, Yahoo News, Fox News, Il Sole 24 Ore, NBC News",
-      "citations": [
-        {
-          "outlet": "ABC News",
-          "title": "White House sends war powers notification on Cuba to Congress",
-          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Donald Trump defends Cuba strikes in formal letter to Congress",
-          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
-        },
-        {
-          "outlet": "Yahoo News",
-          "title": "Democratic senators file war powers resolution to check Trump on Cuba",
-          "url": "https://www.yahoo.com/news/articles/democratic-senators-file-war-powers-040147425.html"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Cuba threatens resistance against US military action, halts deportation flights",
-          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
-        },
-        {
-          "outlet": "Il Sole 24 Ore",
-          "title": "Attack on Cuba: latest news. On 5 January, the US House of Representatives is set to vote on a resolution to curb Trump’s war powers regarding Cuba",
-          "url": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
-          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: A Pause and a Plan",
-      "icon": "🛡️",
-      "summary": "New Year ceasefire begins; 700-for-700 swap completed; Abu Dhabi talks planned for January",
-      "paragraphs": [
-        {
-          "heading": "Truce and Swap",
-          "body": "ABC News, carrying AP, reports the two-day New Year ceasefire began at midnight Moscow time and runs to 21:01 GMT on Jan 2; a third pause is proposed for Jan 6–8. CBS News reports the sides carried out the second day of a 700-for-700 exchange, 350 each per day. PBS describes a wider December total of more than 3,400; figures cover different periods. [[TAG:success:1,400 freed]]"
-        },
-        {
-          "heading": "Talks",
-          "body": "US News, carrying Reuters, and ANI report Kremlin aide Yuri Ushakov said, after a Trump–Putin call, that US envoys are working toward new trilateral talks in Abu Dhabi as early as January. Censor.net reports Ukraine's Davyd Arakhamia confirmed agreement in principle; no date is set. Ushakov said Putin wants a 'comprehensive' settlement, not a short ceasefire. [[TAG:info:January talks]]"
-        }
-      ],
-      "sources": "ABC News/AP, CBS News, PBS, US News/Reuters, ANI, Censor.net",
-      "citations": [
-        {
-          "outlet": "ABC News",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
-        },
-        {
-          "outlet": "PBS",
-          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-          "url": "https://pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
-        },
-        {
-          "outlet": "US News",
-          "title": "US Working on New Round of Russia-Ukraine Peace Talks in January, Kremlin Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+          "outlet": "JFeed",
+          "title": "Trump to Decide on Iran Strike Within Days, Officials Say",
+          "url": "https://www.jfeed.com/middleeast/trump-iran-strike-decision-within-days"
         },
         {
           "outlet": "ANI",
-          "title": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide",
-          "url": "https://www.aninews.in/news/world/europe/new-round-of-trilateral-ukraine-peace-talks-to-be-held-in-abu-dhabi-in-january-kremlin-aide20261231091101/"
+          "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+          "url": "https://www.aninews.in/news/world/middle-east/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected20270101091751/"
         },
         {
-          "outlet": "Censor.net",
-          "title": "Ukraine, US and Russia plan January peace talks in Abu Dhabi",
-          "url": "https://censor.net/en/news/4041448/trilateral-talks-expected-in-abu-dhabi-as-early-as-january-date-still-under-discussion-arakhamia"
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        },
+        {
+          "outlet": "Middle East Eye",
+          "title": "Two tankers hit mines east of Hormuz, Iranian navy says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says"
         }
       ]
     },
     {
-      "title": "Trade Walls Go Up",
-      "icon": "📈",
-      "summary": "15% copper tariff from Jan 1; Chinese cars barred until 2042; AI chip export law takes effect",
+      "title": "UN: Madame Secretary-General",
+      "icon": "🌐",
+      "summary": "Pollard takes office Jan 1 for two months; first caretaker since 1961; permanent race continues",
       "paragraphs": [
         {
-          "heading": "Copper and Cars",
-          "body": "The National reports Trump's proclamation imposes a 15% duty on refined copper imports from Jan 1, rising to 30% a year later, after a national-security probe; London copper jumped as much as 9%. Seoul Economic Daily and AOL report he signed the Connected Vehicle Security Act, barring the import, manufacture and sale of China-linked vehicles until at least 2042, extending to heavy trucks and buses by 2032. Reports differ on whether signing was Dec 30 or 31. [[TAG:warning:China decoupling]]"
+          "heading": "The Handover",
+          "body": "UN News and UNRIC report Catherine Pollard, a Guyanese UN official since 1989, serves as caretaker secretary-general from Jan 1 to Feb 28 and is barred from the permanent post. PBS, carrying AP, reports she is the first woman to lead the UN in its 81 years. CNN notes the last caretaker took office in 1961 after Dag Hammarskjöld's death. [[TAG:success:First woman]]"
         },
         {
-          "heading": "Chips",
-          "body": "The AI chip export-control law, which Trump allowed to pass without his signature, also takes effect on Jan 1. Beijing has warned of countermeasures. [[TAG:info:Effective Jan 1]]"
+          "heading": "In Tray",
+          "body": "UN Thailand profiles Pollard as a management specialist. She inherits open Security Council crises over the US strikes on Cuba, the Sudan–Ethiopia border and Iran, while the Council keeps straw-polling for a permanent chief. [[TAG:info:Crowded agenda]]"
         }
       ],
-      "sources": "The National, Seoul Economic Daily, TASS, AOL",
+      "sources": "UN News, UNRIC, PBS, CNN, UN Thailand",
       "citations": [
         {
-          "outlet": "The National",
-          "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
-          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+          "outlet": "UN News",
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
         },
         {
-          "outlet": "Seoul Economic Daily",
-          "title": "Trump Signs Law Barring Chinese Cars From U.S. Until 2042",
-          "url": "https://en.sedaily.com/world/2026/12/31/trump-signs-law-barring-chinese-cars-from-us-until-2042"
+          "outlet": "UNRIC",
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://unric.org/en/catherine-pollard-un-caretaker-secretary-general/"
         },
         {
-          "outlet": "TASS",
-          "title": "Trump signed law banning Chinese car imports until 2042",
-          "url": "https://tass.com/economy/2243809"
+          "outlet": "PBS",
+          "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
         },
         {
-          "outlet": "AOL",
-          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.aol.co.uk/articles/trump-signs-bill-banning-chinese-102705000.html"
+          "outlet": "CNN",
+          "title": "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
+          "url": "https://edition.cnn.com/2026/12/23/world/un-secretary-general-caretaker-named-intl"
+        },
+        {
+          "outlet": "UN Thailand",
+          "title": "Meet the UN's new Caretaker Secretary-General, Catherine Pollard",
+          "url": "https://thailand.un.org/en/328135-meet-uns-new-caretaker-secretary-general-catherine-pollard"
         }
       ]
     },
     {
-      "title": "Lebanon: Strikes Spread North",
-      "icon": "🕊️",
-      "summary": "Israeli drone hits bus in Tripoli, first northern strike since June; Hezbollah denies weapons claim",
+      "title": "Ukraine: The Quiet Holds, Mostly",
+      "icon": "🛡️",
+      "summary": "Truce largely holds amid rival claims; 350 more Ukrainians freed; pause ends tonight",
       "paragraphs": [
         {
-          "heading": "Tripoli",
-          "body": "Al Jazeera reports an Israeli drone struck a bus in Tripoli, Lebanon's second city, the first attack in northern Lebanon since the June ceasefire. The Standard reports Israel said it hit a Hezbollah weapons shipment; the Lebanese army said no weapons were found and Hezbollah denied the claim. ABC Australia reports Israel has escalated since killing Hezbollah's military chief. [[TAG:danger:Escalation widens]]"
+          "heading": "The Truce",
+          "body": "RTÉ and Arab News report the 48-hour New Year ceasefire largely held. LBC reports Ukraine's army says Russian violations killed six civilians and wounded 15; RFE/RL reports Russia's Defence Ministry alleges 420 Ukrainian violations. Neither count is verified. CNN reports Zelensky urged Ukrainians to 'feel the silence'. The pause ends at 21:01 GMT tonight. [[TAG:warning:Claims conflict]]"
+        },
+        {
+          "heading": "Prisoners",
+          "body": "RFE/RL reports Zelensky said another 350 Ukrainian defenders returned home in the fourth stage of an exchange that began Dec 15. New US-brokered talks in Abu Dhabi are planned for January; a third pause is proposed for Jan 6–8. [[TAG:success:350 home]]"
         }
       ],
-      "sources": "Al Jazeera, The Standard, ABC Australia",
+      "sources": "RTÉ, RFE/RL, LBC, CNN, Arab News",
+      "citations": [
+        {
+          "outlet": "RTÉ",
+          "title": "Russia-Ukraine New Year truce appears to hold",
+          "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+        },
+        {
+          "outlet": "RFE/RL",
+          "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+        },
+        {
+          "outlet": "LBC",
+          "title": "Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured in attacks",
+          "url": "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"
+        },
+        {
+          "outlet": "CNN",
+          "title": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds",
+          "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+        },
+        {
+          "outlet": "Arab News",
+          "title": "Russia-Ukraine New Year truce appears to hold",
+          "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
+        }
+      ]
+    },
+    {
+      "title": "Trade and Tech: New Rules for a New Year",
+      "icon": "📈",
+      "summary": "Canada auto tariffs rise to 35%; US AI chip export law takes effect; New York AI safety law starts",
+      "paragraphs": [
+        {
+          "heading": "Canada",
+          "body": "Al Jazeera and Fox Business report Trump raised tariffs on the non-US content of Canadian passenger vehicles and core parts from 25% to 35%, below the 50% he threatened in August. Carney called it 'entirely unjustified' and a breach of the USMCA, and vowed action if implemented. Corp-Intl reports no Federal Register notice had appeared by Jan 1 morning, so the start date is unclear. [[TAG:warning:Start date unclear]]"
+        },
+        {
+          "heading": "Chips and AI",
+          "body": "Chip Dispatch reports the AI chip export-control law took effect without Trump's signature; some reports give Jan 2. Storm Media, citing Bloomberg, reports Chinese advisers expect an early warning rather than sweeping retaliation; Beijing's suspended rare-earth curbs lapse on Jan 10. TechJack Solutions reports New York's RAISE Act now requires large frontier AI developers to publish safety frameworks and report critical incidents within 72 hours. [[TAG:info:New rules]]"
+        }
+      ],
+      "sources": "Al Jazeera, Fox Business, TipRanks, Corp-Intl, Storm Media, Chip Dispatch, TechJack Solutions",
       "citations": [
         {
           "outlet": "Al Jazeera",
-          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-          "url": "https://aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
         },
         {
-          "outlet": "The Standard",
-          "title": "Israel says strike in Lebanon hit Hezbollah weapons, group denies claim",
-          "url": "https://www.standardmedia.co.ke/world/article/2001565147/israel-says-strike-in-lebanon-hit-hezbollah-weapons-group-denies-claim"
+          "outlet": "Fox Business",
+          "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        },
+        {
+          "outlet": "Corp-Intl",
+          "title": "Trump Canada auto tariffs: the 35% proclamation explained",
+          "url": "https://corp-intl.com/news/trump-canada-auto-tariffs-35-percent-proclamation"
+        },
+        {
+          "outlet": "Storm Media",
+          "title": "China Holds Back Big Punches as US Chip Curbs Become Law, Advisers Say",
+          "url": "https://world.storm.mg/articles/1196227"
+        },
+        {
+          "outlet": "Chip Dispatch",
+          "title": "AI Chip Export Controls Become Law Without Trump's Signature",
+          "url": "https://chipdispatch.com/articles/congress-sends-ai-chip-export-bill-to-law-without-trump-s-signature"
+        },
+        {
+          "outlet": "TechJack Solutions",
+          "title": "New York RAISE Act Takes Effect January 1 as Frontier AI Developers Face Registration Deadline",
+          "url": "https://techjacksolutions.com/ai-brief/new-york-raise-act-effective-january-2027-frontier-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Gaza and Kashmir: The Year's First Dead",
+      "icon": "🌏",
+      "summary": "Israeli strikes kill 12 in Gaza; Kashmir avalanche toll put at 31 to 65",
+      "paragraphs": [
+        {
+          "heading": "Gaza",
+          "body": "Al-Monitor and Cyprus Mail, carrying Reuters, report Palestinian officials said Israeli strikes killed 12, including seven in shelling of a Gaza City family home. The Israeli military did not comment. Daily Sabah reports the strikes continue despite the October 2025 ceasefire. Other tallies range from 10 to 13. [[TAG:danger:Ceasefire eroding]]"
+        },
+        {
+          "heading": "Kashmir",
+          "body": "ABC Australia reports at least 65 feared dead after an avalanche buried GG Sheikh village in the Gurez Valley; IOL reports 31 confirmed and Euronews highlights conflicting tolls. Bloomberg reports hostile weather is slowing rescue. The region is in its worst snowfall in decades. [[TAG:danger:Tolls conflict]]"
+        }
+      ],
+      "sources": "Al-Monitor, Cyprus Mail, Daily Sabah, ABC Australia, Euronews, Bloomberg, IOL",
+      "citations": [
+        {
+          "outlet": "Al-Monitor",
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+          "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+        },
+        {
+          "outlet": "Cyprus Mail",
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+          "url": "https://cyprus-mail.com/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say"
+        },
+        {
+          "outlet": "Daily Sabah",
+          "title": "Israeli strikes kill 12 Palestinians in Gaza on New Year's Day",
+          "url": "https://www.dailysabah.com/world/mid-east/israeli-strikes-kill-12-palestinians-in-gaza-on-new-years-day"
         },
         {
           "outlet": "ABC Australia",
-          "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander",
-          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+          "title": "At least 65 dead in Indian Kashmir avalanche amid worst snowfall in decades",
+          "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+          "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/india-rescue-teams-hostile-weather-kashmir-avalanche-death-toll"
+        },
+        {
+          "outlet": "IOL",
+          "title": "India: Kashmir avalanche kills 31 as rescuers search for missing villagers",
+          "url": "https://iol.co.za/news/world/2027-01-01-india-kashmir-avalanche-kills-31-as-rescuers-search-for-missing-villagers/"
         }
       ]
     },
     {
-      "title": "Disasters and Atrocities",
+      "title": "Weather and Faith",
       "icon": "🌍",
-      "summary": "Kashmir avalanche feared to kill ~60; Mozambique church attack leaves 34 beheaded; Serbia toll 21",
+      "summary": "Altadena tornado, Rose Parade delayed, Storm Éric halts trains; Pope's peace plea",
       "paragraphs": [
         {
-          "heading": "Kashmir",
-          "body": "CNN and US News, carrying Reuters, report Chief Minister Omar Abdullah said about 60 are feared killed by an avalanche on a remote village during the region's worst winter storm in over 50 years; the toll is not confirmed. ThePrint reports heavy snow is hampering rescue. [[TAG:danger:~60 feared dead]]"
+          "heading": "Storms",
+          "body": "CBS Los Angeles and KTLA report the National Weather Service confirmed an EF0 tornado in Altadena that flipped an RV; its occupant escaped unhurt. CNN reports the most dangerous storm of a weeklong atmospheric-river threat and the first postponement of the Rose Parade for weather. France 24 reports Storm Éric halted trains across Normandy and Brittany and disrupted Paris-area lines on New Year's Day. [[TAG:warning:Severe weather]]"
         },
         {
-          "heading": "Mozambique",
-          "body": "EWTN, citing Aid to the Church in Need, and IBTimes report at least 34 men abducted from a church service in Niassa province were found beheaded, with 16 missing. A security source told Reuters Islamic State claimed it; that is unverified, and police gave no official toll. [[TAG:danger:Massacre]]"
-        },
-        {
-          "heading": "Serbia and Ecuador",
-          "body": "Free Malaysia Today reports the Prva Iskra blast toll rose to 21; the cause is still under investigation. UPI reports an Ecuadorian Air Force plane overshot the runway at Cuenca and hit buildings; casualty figures vary. [[TAG:warning:Tolls rising]]"
+          "heading": "The Pope",
+          "body": "ABC News, carrying AP, and US News, carrying Reuters, report Pope Leo XIV marked the 60th World Day of Peace by warning that neither dominance nor technology can satisfy humanity's longing for peace, condemning the 'worship of power'. His written message called for a ban on lethal autonomous weapons. [[TAG:info:Peace plea]]"
         }
       ],
-      "sources": "CNN, US News, ThePrint, ACN via EWTN, IBTimes, Free Malaysia Today, UPI",
+      "sources": "CBS Los Angeles, KTLA, CNN, France 24, ABC News, US News",
       "citations": [
         {
+          "outlet": "CBS Los Angeles",
+          "title": "Tornado hits Altadena as storm hits Southern California, NWS confirms",
+          "url": "https://www.cbsnews.com/losangeles/news/possible-tornado-altadena-national-weather-service-investigating/"
+        },
+        {
+          "outlet": "KTLA",
+          "title": "Tornado strikes Los Angeles suburb, NWS confirms; RV flips with man inside",
+          "url": "https://ktla.com/news/local-news/possible-tornado-strikes-altadena/"
+        },
+        {
           "outlet": "CNN",
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-          "url": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
+          "title": "Live updates: Most dangerous storm of weeklong threat moving into Southern California",
+          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
+          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+          "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
         },
         {
           "outlet": "US News",
-          "title": "Around 60 Feared Killed in Avalanche in Indian Kashmir, Official Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says"
-        },
-        {
-          "outlet": "ThePrint",
-          "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-          "url": "https://theprint.in/world/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/3141015/"
-        },
-        {
-          "outlet": "EWTN",
-          "title": "Mozambique: 34 kidnapped Christians found beheaded following attack on church",
-          "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
-        },
-        {
-          "outlet": "IBTimes UK",
-          "title": "Mozambique Church Attack Leaves at Least 34 Dead as Gunmen Abduct 50 Men During Prayers",
-          "url": "https://www.ibtimes.co.uk/mozambique-church-attack-men-found-beheaded-1841763"
-        },
-        {
-          "outlet": "Free Malaysia Today",
-          "title": "Serbia factory blast death toll climbs to 21",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
-        },
-        {
-          "outlet": "UPI",
-          "title": "Military plane in Ecuador slams into buildings while landing",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101"
+          "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+          "url": "https://www.usnews.com/news/world/articles/2027-01-01/pope-warns-against-worship-of-power-in-new-year-homily"
         }
       ]
     },
     {
-      "title": "The Year Turns",
+      "title": "The Week Ahead",
       "icon": "🔭",
-      "summary": "Guterres departs, Pollard starts Jan 1; Pacific greets 2027; S&P 500 up about 8% for the year",
+      "summary": "Ukraine pause ends tonight; Congress convenes Jan 3 with Democrats in charge; Tehran talks Sunday",
       "paragraphs": [
         {
-          "heading": "UN Handover",
-          "body": "Xinhua and Anadolu report Guterres bade farewell to staff, laid a wreath for fallen UN personnel and left headquarters; Xinhua says he works from Lisbon on his final day. The Hill reports Catherine Pollard serves as caretaker for the first two months of 2027. [[TAG:info:Jan 1]]"
+          "heading": "Congress",
+          "body": "Polivion reports the 120th Congress convenes at noon ET on Sunday, Jan 3, with the House electing a Speaker first. Kalshi reports Democrats nominated Hakeem Jeffries, near-certain to win. Congress Countdown puts Democrats at about 260 House seats and 56 Senate seats; counts vary slightly. War powers votes on Cuba and Iran are expected early. [[TAG:info:Power shift]]"
         },
         {
-          "heading": "New Year and Markets",
-          "body": "WBTV, carrying AP, reports South Pacific islands were first to welcome 2027 and Sydney planned its largest-ever fireworks. HistoryOfMarket data show the S&P 500 up about 8% for 2026 through Dec 29; CNBC described an average year marked by Nvidia, Tesla and bitcoin turmoil. The final close is pending. [[TAG:info:Modest year]]"
-        },
-        {
-          "heading": "Watch List",
-          "body": "Jan 1: chip and copper measures take effect; Pollard takes over. Jan 2: Ukraine pause ends. Jan 3: Democrats take Congress. Jan 6–8: proposed Orthodox Christmas pause. January: Abu Dhabi talks and any Trump decision on Iran. [[TAG:info:2027 opens]]"
+          "heading": "Calendar",
+          "body": "Tonight: Ukraine's New Year pause ends (RTÉ). Jan 3: Congress sworn in; regional foreign ministers in Tehran (ANI). Jan 6–8: proposed Orthodox Christmas pause. Jan 10: China's suspended rare-earth curbs lapse. January: Abu Dhabi peace talks and Trump's Iran decision. [[TAG:info:Watch list]]"
         }
       ],
-      "sources": "Xinhua, Anadolu, The Hill, WBTV, HistoryOfMarket, CNBC",
+      "sources": "Polivion, Kalshi, Congress Countdown, RTÉ, ANI",
       "citations": [
         {
-          "outlet": "Xinhua",
-          "title": "Guterres bids farewell to UN Headquarters as 10-year tenure draws to close",
-          "url": "https://english.news.cn/20261231/6f95c4140b6f41e49ef253b053d94342/c.html"
+          "outlet": "Polivion",
+          "title": "120th Congress Convenes, Jan 3, 2027 — Swearing-In and the Speaker Election",
+          "url": "https://polivion.com/events/120th-congress-convenes/"
         },
         {
-          "outlet": "Anadolu",
-          "title": "Antonio Guterres bids farewell to UN Headquarters as secretary-general tenure nears end",
-          "url": "https://aa.com.tr/en/world/antonio-guterres-bids-farewell-to-un-headquarters-as-secretary-general-tenure-nears-end/4176318"
+          "outlet": "Kalshi",
+          "title": "Speaker of the House vote 2027: date, candidates and odds",
+          "url": "https://news.kalshi.com/p/speaker-of-the-house"
         },
         {
-          "outlet": "The Hill",
-          "title": "Watch: Guterres delivers farewell address after decade leading UN",
-          "url": "https://thehill.com/policy/international/6308580-watch-live-antonio-guterres-united-nations-farewell/amp"
+          "outlet": "Congress Countdown",
+          "title": "120th Congress (2027–2029): Party Control, Leaders & New Members",
+          "url": "https://www.congresscountdown.com/congress/120"
         },
         {
-          "outlet": "WBTV",
-          "title": "South Pacific islands first to welcome 2027, as fireworks set to light up Auckland and Sydney",
-          "url": "https://www.wbtv.com/2026/12/31/south-pacific-islands-first-welcome-2027-fireworks-set-light-up-auckland-sydney/"
+          "outlet": "RTÉ",
+          "title": "Russia-Ukraine New Year truce appears to hold",
+          "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
         },
         {
-          "outlet": "HistoryOfMarket",
-          "title": "S&P 500 year-to-date (YTD) return in 2026",
-          "url": "https://historyofmarket.com/sp500/performance/"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-          "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
+          "outlet": "ANI",
+          "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+          "url": "https://www.aninews.in/news/world/middle-east/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected20270101091751/"
         }
       ]
     }
   ],
   "searches": [
     {
-      "query": "world news December 31 2026",
+      "query": "world news January 1 2027",
       "results": [
         {
-          "title": "Today's Major News (December 31, 2026)",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008918163"
+          "title": "Friday morning news: January 1, 2027",
+          "url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287"
         },
         {
-          "title": "Thursday morning news: December 31, 2026",
-          "url": "https://wng.org/podcasts/thursday-morning-news-december-31-2026-1798653993"
-        },
-        {
-          "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-31st-110015011.html"
-        },
-        {
-          "title": "World News Headlines - US News and World Report",
-          "url": "https://www.usnews.com/news/world"
+          "title": "Morning Briefing: Main News Headlines (January 1, 2027)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-31st-060032936.html"
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-january-1st-110015045.html"
+        },
+        {
+          "title": "The World Today (TV news programme)",
+          "url": "https://en.wikipedia.org/wiki/The_World_Today_(TV_news_programme)"
         },
         {
           "title": "Video. Latest news bulletin",
-          "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning"
+          "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning"
         },
         {
           "title": "Latest news bulletin",
-          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-31st-060032893.html"
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-january-1st-110015913.html"
         },
         {
-          "title": "The Daily Briefing, December 31, 2026 — KioskNews",
-          "url": "https://kiosknews.app/briefing/2026-12-31"
+          "title": "World News Roundup January 1, 2027: New Year Celebrations, Trump Tariffs - Dainik Jagran English",
+          "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
         },
         {
-          "title": "Latest news bulletin",
-          "url": "https://kiosknews.app/article/a30b9289e7fdb5a9"
+          "title": "The Daily Briefing, January 1, 2027 — KioskNews",
+          "url": "https://kiosknews.app/briefing/2027-01-01"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=15"
+        },
+        {
+          "title": "world news",
+          "url": "https://www.euronews.com/tag/world-news?p=12"
         }
       ]
     },
     {
-      "query": "Cuba US December 31 2026 latest",
+      "query": "Catherine Pollard first day caretaker UN Secretary-General January 1 2027",
+      "results": [
+        {
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://unric.org/en/catherine-pollard-un-caretaker-secretary-general/"
+        },
+        {
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
+        },
+        {
+          "title": "Meet the UN's new Caretaker Secretary-General, Catherine Pollard",
+          "url": "https://thailand.un.org/en/328135-meet-uns-new-caretaker-secretary-general-catherine-pollard"
+        },
+        {
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general"
+        },
+        {
+          "title": "UN / UNITED NATIONS CARETAKER SECRETARY-GENERAL",
+          "url": "https://media.un.org/unifeed/en/asset/d370/d3709891"
+        },
+        {
+          "title": "UN / CARETAKER SECRETARY-GENERAL APPOINTMENT",
+          "url": "https://media.un.org/unifeed/en/asset/d371/d3711416"
+        },
+        {
+          "title": "Catherine Pollard",
+          "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
+        },
+        {
+          "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
+        },
+        {
+          "title": "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
+          "url": "https://edition.cnn.com/2026/12/23/world/un-secretary-general-caretaker-named-intl"
+        }
+      ]
+    },
+    {
+      "query": "Trump Iran strikes decision January 1 2027",
+      "results": [
+        {
+          "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        },
+        {
+          "title": "Trump weighing resumption of major military strikes on Iran: Report",
+          "url": "https://www.wate.com/hill-politics/trump-weighing-resumption-of-major-military-strikes-on-iran-report/"
+        },
+        {
+          "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+          "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        },
+        {
+          "title": "Trump says Iran attack not imminent, Tehran warns it is ready for war",
+          "url": "https://www.ynetnews.com/article/h1teo5eg7l"
+        },
+        {
+          "title": "Trump Says No Decision Yet on Renewed Iran Strikes - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2027/01/01/trump-says-no-decision-yet-on-renewed-iran-strikes"
+        },
+        {
+          "title": "Trump: 'Nothing imminent' on Iran strikes as Tehran seeks regional talks",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+        },
+        {
+          "title": "Trump says 'nothing imminent' on Iran strikes but warns Tehran is 'misbehaving'",
+          "url": "https://www.israelnationalnews.com/news/440161"
+        },
+        {
+          "title": "Trump Says Nothing Imminent on Further Iran Strikes - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2027/01/01/trump-says-nothing-imminent-on-further-iran-strikes"
+        },
+        {
+          "title": "Trump to Decide on Iran Strike Within Days, Officials Say",
+          "url": "https://www.jfeed.com/middleeast/trump-iran-strike-decision-within-days"
+        },
+        {
+          "title": "Trump says fresh strikes on Iran are not imminent but keeps military option open  - The Week",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
+        }
+      ]
+    },
+    {
+      "query": "Ukraine Russia New Year ceasefire January 1 2027 violations Zelensky address",
+      "results": [
+        {
+          "title": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds",
+          "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+        },
+        {
+          "title": "Russia-Ukraine New Year truce appears to hold",
+          "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+        },
+        {
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
+        },
+        {
+          "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+        },
+        {
+          "title": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - KQ2",
+          "url": "https://www.kq2.com/cnn/cnn-world/2026/12/31/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
+        },
+        {
+          "title": "Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured in attacks",
+          "url": "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"
+        },
+        {
+          "title": "Zelensky urges Ukrainians to resist Russia in New Year address · Matrix News",
+          "url": "https://web.matrixnews.in/news/hv44q25vxe5ky/zelensky-urges-ukrainians-to-resist-russia-in-new-year-address"
+        },
+        {
+          "title": "Zelensky sent Trump list of all 'ceasefires' violated by Russia",
+          "url": "https://www.yahoo.com/news/zelensky-sent-trump-list-ceasefires-093810124.html"
+        },
+        {
+          "title": "Add Tribune As Your Trusted Source",
+          "url": "https://www.tribuneindia.com/news/world/zelenskyy-condemns-russia-for-violating-easter-ceasefire-with-387-shellings/amp"
+        }
+      ]
+    },
+    {
+      "query": "Trump Canada auto tariffs 35% Carney January 2027",
+      "results": [
+        {
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+          "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead"
+        },
+        {
+          "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        },
+        {
+          "title": "Trump Raises Canada Auto Tariffs to 35%; Carney Calls the Move “Entirely Unjustified” - TipRanks.com",
+          "url": "https://www.tipranks.com/news/trump-raises-canada-auto-tariffs-to-35-carney-calls-the-move-entirely-unjustified"
+        },
+        {
+          "title": "Canada%E2%80%93China trade war",
+          "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93China_trade_war"
+        },
+        {
+          "title": "Trump Canada auto tariffs: the 35% proclamation explained",
+          "url": "https://corp-intl.com/news/trump-canada-auto-tariffs-35-percent-proclamation"
+        },
+        {
+          "title": "More US Tariff Hikes In 2027 Trump Escalates Canada Trade War With 35% Auto Duties; Carney Vows To Fight Back",
+          "url": "https://www.thedailyjagran.com/world/news/us-canada-trade-war-donald-trump-35-per-cent-auto-duties-mark-carney-vows-fight-back-us-tariffs-2027-10342104"
+        },
+        {
+          "title": "www.cbc.ca",
+          "url": "https://www.cbc.ca/1.7598349"
+        },
+        {
+          "title": "Trump announces 35% tariffs on Canada, set to begin Aug. 1",
+          "url": "https://globalnews.ca/video/11284292/trump-announces-35-tariffs-on-canada-set-to-begin-aug-1"
+        }
+      ]
+    },
+    {
+      "query": "Pope Leo New Year message 2027 World Day of Peace worship of power",
+      "results": [
+        {
+          "title": "Pope in New Year's message urges peace for world dominated by 'worship of power' - ABC News",
+          "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+        },
+        {
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://www.yahoo.com/news/world/articles/pope-years-message-urges-peace-102143830.html"
+        },
+        {
+          "title": "Pope in New Year’s message urges peace, salvation for world dominated by ‘worship of power’ - The Boston Globe",
+          "url": "https://www.bostonglobe.com/2027/01/01/world/pope-urges-peace-salvation-in-new-years-message/"
+        },
+        {
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power' - Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/pope-years-message-urges-peace-102218980.html"
+        },
+        {
+          "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+          "url": "https://www.usnews.com/news/world/articles/2027-01-01/pope-warns-against-worship-of-power-in-new-year-homily"
+        },
+        {
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://infonews.ca/news/8022021/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of-power/"
+        },
+        {
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://www.greenwichtime.com/news/world/article/pope-in-new-year-s-message-urges-peace-and-22605542.php"
+        },
+        {
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://www.beaumontenterprise.com/news/world/article/pope-in-new-year-s-message-urges-peace-and-22605542.php"
+        },
+        {
+          "title": "Pope Leo XIV opens 2026 urging world to reject violence in powerful New Year's Day message",
+          "url": "https://www.foxnews.com/world/pope-leo-xiv-opens-2026-urging-world-reject-violence-powerful-new-years-day-message.amp"
+        }
+      ]
+    },
+    {
+      "query": "California storms El Nino tornado Altadena January 1 2027",
+      "results": [
+        {
+          "title": "California storms live updates: Severe weather expected to peak overnight Thursday, creating potentially ‘extreme, life-threatening’ conditions",
+          "url": "https://www.yahoo.com/news/weather-news/live/california-storms-live-updates-rose-parade-postponed-as-heavy-rain-and-snow-pound-the-west-coast-093743811.html"
+        },
+        {
+          "title": "Live weather updates: Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California - ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+        },
+        {
+          "title": "Live updates: Most dangerous storm of weeklong threat moving into Southern California",
+          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+        },
+        {
+          "title": "Tornado hits Altadena as storm hits Southern California, NWS confirms - CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/possible-tornado-altadena-national-weather-service-investigating/"
+        },
+        {
+          "title": "Tornado strikes Los Angeles suburb, NWS confirms; RV flips with man inside",
+          "url": "https://ktla.com/news/local-news/possible-tornado-strikes-altadena/"
+        },
+        {
+          "title": "Mudslide prompts evacuation orders for 14 Camarillo homes as storms batter SoCal - ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20216355/"
+        },
+        {
+          "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+          "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss"
+        },
+        {
+          "title": "Tornado touched down in Altadena, NWS confirms - ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20215122/"
+        },
+        {
+          "title": "Tornado confirmed in Altadena after 75 mph winds reported",
+          "url": "https://www.abc10.com/article/weather/severe-weather/tornado-confirmed-in-altadena-after-75-mph-winds-reported/103-54af1bec-1bdf-4bf0-a633-635225b4c0b5"
+        }
+      ]
+    },
+    {
+      "query": "Iran regional talks January 3 Tehran host neighbors",
+      "results": [
+        {
+          "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+          "url": "https://www.aninews.in/news/world/middle-east/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected20270101091751/"
+        },
+        {
+          "title": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466"
+        },
+        {
+          "title": "Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+          "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        },
+        {
+          "title": "Iran to host Pakistan, Saudi Arabia for security talks",
+          "url": "https://www.samaa.tv/2087363201-iran-to-host-pakistan-saudi-arabia-3-other-countries-for-security-talks"
+        },
+        {
+          "title": "Iran Hosts Five Foreign Ministers for Regional Security Talks — GazeWire",
+          "url": "https://gazewire.com/politics/foreign-policy/iran-to-host-five-foreign-ministers-for-security-discussions"
+        },
+        {
+          "title": "Iran to host regional summit with Saudi Arabia, Turkey, Egypt, Pakistan and Qatar",
+          "url": "https://newsminimalist.com/articles/iran-to-host-regional-summit-with-saudi-arabia-turkey-egypt-pakistan-and-qatar-7626f74f"
+        },
+        {
+          "title": "Iran Plans to Host Five Regional Foreign Ministers for Security Talks: 13 outlets compared",
+          "url": "https://newscord.org/article/iran-plans-to-host-five-regional-foreign-ministers-for-security-talks--Story_20270101_FMsofsixregionalstatb4443a4b"
+        },
+        {
+          "title": "Tehran to host six-country talks on regional security, ‘homegrown’ cooperation",
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784582/tehran-to-host-six-country-talks-on-regional-security-homegrown-cooperation-spokesman"
+        },
+        {
+          "title": "Iraqi FM: Baghdad will host new round of Tehran-riyadh talks",
+          "url": "https://www.pressreader.com/iran/iran-daily/20220425/281560884352476"
+        }
+      ]
+    },
+    {
+      "query": "Gaza Israeli strikes kill 12 January 1 2027",
+      "results": [
+        {
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+        },
+        {
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say - World - Aaj English TV",
+          "url": "https://english.aaj.tv/news/330487276/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say"
+        },
+        {
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+          "url": "https://cyprus-mail.com/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say"
+        },
+        {
+          "title": "Israeli strikes kill 12 Palestinians in Gaza on New Year's Day",
+          "url": "https://www.dailysabah.com/world/mid-east/israeli-strikes-kill-12-palestinians-in-gaza-on-new-years-day"
+        },
+        {
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+          "url": "https://whbl.com/2027/01/01/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say/"
+        },
+        {
+          "title": "Israeli strikes kill 12 in Gaza, Palestinian health officials say - Dubai Eye 103.8 - News, Talk & Sports",
+          "url": "https://www.dubaieye1038.com/news/international/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say/"
+        },
+        {
+          "title": "Israeli Strikes Kill at Least 12 in Gaza",
+          "url": "https://perspecta.news/story/israeli-strikes-kill-at-least-12-in-gaza-8f523aca-dd16-4a93-96c6-649aef7ebc02"
+        },
+        {
+          "title": "12 killed in three strikes on Gaza, Palestinian officials say Beloud",
+          "url": "https://www.beloud.com/news/155049307"
+        },
+        {
+          "title": "Israeli strikes kill 12 in Gaza, Palestinian health officials say",
+          "url": "https://khanlist.com/story/israeli-strikes-kill-12-in-gaza-palestinian-health-d824d863"
+        },
+        {
+          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say - Regional Media News",
+          "url": "https://www.regionalmedianews.com/world/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say/"
+        }
+      ]
+    },
+    {
+      "query": "Kashmir avalanche death toll 65 rescue January 2027",
+      "results": [
+        {
+          "title": "India: Kashmir avalanche kills 31 as rescuers search for missing villagers",
+          "url": "https://iol.co.za/news/world/2027-01-01-india-kashmir-avalanche-kills-31-as-rescuers-search-for-missing-villagers/"
+        },
+        {
+          "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+          "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+        },
+        {
+          "title": "Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/india-rescue-teams-hostile-weather-kashmir-avalanche-death-toll"
+        },
+        {
+          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+          "url": "https://www.clickorlando.com/news/world/2027/01/01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/"
+        },
+        {
+          "title": "At least 65 dead in Indian Kashmir avalanche amid worst snowfall in decades - ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"
+        },
+        {
+          "title": "Kashmir avalanche kills at least 41 as rescuers bring 107 to safety in Gurez Valley - The Watchers",
+          "url": "https://watchers.news/2027/01/01/gurez-valley-avalanche-kashmir/"
+        },
+        {
+          "title": "Dozens dead, scores of others missing after avalanche in Kashmir - anews",
+          "url": "https://www.anews.com.tr/world/2027/01/01/dozens-dead-scores-of-others-missing-after-avalanche-in-kashmir"
+        },
+        {
+          "title": "Kashmir avalanche death toll climbs to 24",
+          "url": "https://www.aljazeera.com/news/2017/1/27/kashmir-avalanche-death-toll-climbs-to-24"
+        },
+        {
+          "title": "Massive avalanche in Kashmir kills 2 Polish skiers, 21 foreigners rescued",
+          "url": "https://www.foxnews.com/world/massive-avalanche-kashmir-kills-2-polish-skiers-21-foreigners-rescued.amp"
+        }
+      ]
+    },
+    {
+      "query": "Cuba US news January 1 2027",
       "results": [
         {
           "title": "Cuba news - Today’s latest updates - CBS News",
@@ -404,24 +800,16 @@
           "url": "https://www.cbsnews.com/miami/tag/cuba/"
         },
         {
-          "title": "Cuba Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-        },
-        {
-          "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
-          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        },
-        {
-          "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba - ABC News",
-          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+          "title": "US Embassy in Cuba encourages Americans to leave island",
+          "url": "https://local10.com/news/world/2026/12/31/us-embassy-in-cuba-encourages-americans-to-leave-island"
         },
         {
           "title": "Cuba",
-          "url": "https://www.aljazeera.com/where/cuba/"
+          "url": "https://www.foxnews.com/category/world/world-regions/cuba"
         },
         {
-          "title": "Trump sends formal war powers notification on Cuba to Congress",
-          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+          "title": "Cuba Sitrep: live US and Cuba military tracker map",
+          "url": "https://cubasitrep.com/"
         },
         {
           "title": "us cuba",
@@ -430,608 +818,239 @@
         {
           "title": "u s cuba relations",
           "url": "https://www.nbcnews.com/u-s-cuba-relations"
+        },
+        {
+          "title": "obama cuba new day cuba u s relations n542811",
+          "url": "https://www.nbcnews.com/politics/white-house/obama-cuba-new-day-cuba-u-s-relations-n542811"
+        },
+        {
+          "title": "us envoy cuba we did make progress talks n292251",
+          "url": "https://www.nbcnews.com/storyline/u-s--cuba-relations/us-envoy-cuba-we-did-make-progress-talks-n292251"
         }
       ]
     },
     {
-      "query": "Ukraine Russia New Year ceasefire December 31 2026 prisoner exchange completed",
+      "query": "Storm Eric France New Year's Day trains suspended",
       "results": [
         {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - ABC News",
-          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+          "title": "Storm Eric to disrupt New Year's Day rail travel across swathes of France - France 24",
+          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france"
         },
         {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+          "title": "Storm Éric slams France, snarling new year travel with wind, rain and snow",
+          "url": "https://infonews.ca/news/8022049/storm-eric-slams-france-snarling-new-year-travel-with-wind-rain-and-snow/"
         },
         {
-          "title": "Russia and Ukraine enter New Year ceasefire and aim to swap more prisoners",
-          "url": "https://news.stv.tv/world/russia-and-ukraine-enter-new-year-ceasefire-and-aim-to-swap-more-prisoners"
+          "title": "Storm Eric prompts new year’s day train suspensions across France as Paris and western regions face orange alerts",
+          "url": "https://www.thenews.com.pk/latest/1429779-storm-eric-prompts-new-years-day-train-suspensions-across-france-as-paris-and-western-regions-face-orange-alerts"
         },
         {
-          "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+          "title": "Storm Eric Triggers New Year’s Day Train Suspensions Across France - Travel And Tour World",
+          "url": "https://www.travelandtourworld.com/news/article/storm-eric-triggers-new-years-day-train-suspensions-across-france/"
         },
         {
-          "title": "Ukraine and Russia begin New Year ceasefire after prisoner swap and night of deadly airstrikes - CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+          "title": "Normandy in France Halts All Rail Services for Storm Éric - Travel And Tour World",
+          "url": "https://www.travelandtourworld.com/news/article/normandy-in-france-halts-all-rail-services-for-storm-eric/"
         },
         {
-          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-          "url": "https://pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+          "title": "France: Storm Éric Halts Trains in Normandy and Brittany on New Year’s Day; TGV Nord Strike Set for Jan. 2–3",
+          "url": "https://nonrevtravelnews.com/2026/12/31/france-storm-eric-halts-trains-in-normandy-and-brittany-on-new-years-day-tgv-nord-strike-set-for-jan-2-3/"
         },
         {
-          "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - WJCL",
-          "url": "https://www.wjcl.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447"
-        },
-        {
-          "title": "russia and ukraine accuse each other of breaking one day easter ceasefire",
-          "url": "https://www.newsonair.gov.in/russia-and-ukraine-accuse-each-other-of-breaking-one-day-easter-ceasefire"
-        },
-        {
-          "title": "Zelenskyy says Ukraine working on new prisoner exchange with Russia",
-          "url": "https://www.aljazeera.com/news/2025/11/16/zelenskyy-says-ukraine-working-on-new-prisoner-exchange-with-russia"
-        }
-      ]
-    },
-    {
-      "query": "Guterres farewell last day December 31 2026 Pollard",
-      "results": [
-        {
-          "title": "Antonio Guterres bids farewell to UN Headquarters as secretary-general tenure nears end",
-          "url": "https://aa.com.tr/en/world/antonio-guterres-bids-farewell-to-un-headquarters-as-secretary-general-tenure-nears-end/4176318"
-        },
-        {
-          "title": "U.N. Secretary-General Antonio Guterres Delivers Farewell Remarks",
-          "url": "https://www.c-span.org/event/united-nations/un-secretary-general-antonio-guterres-delivers-farewell-remarks/450883"
-        },
-        {
-          "title": "Watch: Guterres delivers farewell address after decade leading UN",
-          "url": "https://thehill.com/policy/international/6308580-watch-live-antonio-guterres-united-nations-farewell/amp"
-        },
-        {
-          "title": "Antonio Guterres bids farewell as UN Secretary-General, concludes decade-long tenure amid global turmoil - Public TV English",
-          "url": "https://english.publictv.in/antonio-guterres-bids-farewell-as-un-secretary-general-concludes-decade-long-tenure-amid-global-turmoil/"
-        },
-        {
-          "title": "Guterres bids farewell to UN Headquarters as 10-year tenure draws to close-Xinhua",
-          "url": "https://english.news.cn/20261231/6f95c4140b6f41e49ef253b053d94342/c.html"
-        },
-        {
-          "title": "UN chief Ban Ki-moon bids colleagues, staff farewell",
-          "url": "https://newsinfo.inquirer.net/858142/un-chief-ban-ki-moon-bids-colleagues-staff-farewell/amp"
-        },
-        {
-          "title": "dam.media.un.org",
-          "url": "https://dam.media.un.org/asset-management/2AM9LOL8RDX5"
-        },
-        {
-          "title": "dam.media.un.org",
-          "url": "https://dam.media.un.org/asset-management/2AM9LOL8RVFU"
-        },
-        {
-          "title": "UN chief Ban Ki-moon bids colleagues, staff farewell | Inquirer News",
-          "url": "https://newsinfo.inquirer.net/858142/un-chief-ban-ki-moon-bids-colleagues-staff-farewell"
-        }
-      ]
-    },
-    {
-      "query": "Trump weighing new strikes Iran oil prices December 30 2026",
-      "results": [
-        {
-          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
-        {
-          "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
-        },
-        {
-          "title": "Oil jumps more than 5% on report Trump is considering renewed major strikes on Iran",
-          "url": "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/"
-        },
-        {
-          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-          "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
-        },
-        {
-          "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Yahoo News Malaysia",
-          "url": "https://malaysia.news.yahoo.com/oil-prices-rise-more-2-015302131.html"
-        },
-        {
-          "title": "Oil jumps nearly 4% on reports U.S. is weighing new strikes on Iran",
-          "url": "https://sana.sy/en/economic/2372725/"
-        },
-        {
-          "title": "Oil Prices Jump Nearly 4% on Iran Strike Fears",
-          "url": "https://newsalert.com.pk/oil-prices-rise-us-iran-strikes/"
-        },
-        {
-          "title": "Markets Jump as NYT Reports Trump Weighing Strikes on Iran",
-          "url": "https://briefs.co/news/oil-jumps-after-nyt-reports-trump-weighing-new-strikes-on-iran"
-        },
-        {
-          "title": "Oil prices jump as Trump reportedly weighs Iran strikes - NewsBeep",
-          "url": "https://www.newsbeep.com/865057/"
-        }
-      ]
-    },
-    {
-      "query": "Kashmir avalanche 60 killed December 2026",
-      "results": [
-        {
-          "title": "Arab News",
-          "url": "https://www.arabnews.com/world/more-than-60-feared-killed-by-avalanche-in-indian-kashmir-3018403"
-        },
-        {
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-          "url": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
-        },
-        {
-          "title": "Around 60 Feared Killed in Avalanche in Indian Kashmir, Official Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says"
-        },
-        {
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says - The Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
-        },
-        {
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-          "url": "https://edition.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
-        },
-        {
-          "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says - AOL",
-          "url": "https://www.aol.co.uk/articles/least-60-feared-killed-avalanche-083720000.html"
-        },
-        {
-          "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-          "url": "https://theprint.in/world/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/3141015/"
-        },
-        {
-          "title": "Massive avalanche in Kashmir kills 2 Polish skiers, 21 foreigners rescued",
-          "url": "https://www.foxnews.com/world/massive-avalanche-kashmir-kills-2-polish-skiers-21-foreigners-rescued.amp"
-        },
-        {
-          "title": "snow falls kashmir avalanche siachen glacier kills six one missing flna1c7630265",
-          "url": "https://www.nbcnews.com/news/photo/snow-falls-kashmir-avalanche-siachen-glacier-kills-six-one-missing-flna1c7630265"
-        }
-      ]
-    },
-    {
-      "query": "Trump copper tariff 15% Chinese cars ban law December 2026",
-      "results": [
-        {
-          "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
-          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
-        },
-        {
-          "title": "Trump signed law banning Chinese car imports until 2042 - Business & Economy - TASS",
-          "url": "https://tass.com/economy/2243809"
-        },
-        {
-          "title": "Trump Signs Law Barring Chinese Cars From U.S. Until 2042 - Seoul Economic Daily",
-          "url": "https://en.sedaily.com/world/2026/12/31/trump-signs-law-barring-chinese-cars-from-us-until-2042"
-        },
-        {
-          "title": "Trump signs bill banning Chinese car sales in US until at least 2042 - AOL",
-          "url": "https://www.aol.co.uk/articles/trump-signs-bill-banning-chinese-102705000.html"
-        },
-        {
-          "title": "Trump signs law banning Chinese cars from the US market until at least 2042 - NewsLantern",
-          "url": "https://newslantern.com/news/31668/2026-12-31/trump-signs-law-banning-chinese-cars-from-the-us-market-until-at"
-        },
-        {
-          "title": "Connected Vehicle Security Act",
-          "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
-        },
-        {
-          "title": "Trump imposes 15% tariff on copper and restricts Chinese cars",
-          "url": "https://ua.news/en/dovkolo-svitu/tramp-vviv-15-mito-na-mid-i-zaboroniv-kitaiski-avto-the-national"
-        },
-        {
-          "title": "Trump Signs Legislation to Ban Chinese Cars From US Market - Memesita",
-          "url": "https://www.memesita.com/trump-signs-legislation-ban-chinese-cars-market/"
-        },
-        {
-          "title": "Trump Signs Bill Banning Chinese Cars Through at Least 2042 to Protect Security - Time News",
-          "url": "https://time.news/trump-signs-bill-banning-chinese-cars-through-least-2042"
-        }
-      ]
-    },
-    {
-      "query": "Ecuador military aircraft crash buildings airport December 2026",
-      "results": [
-        {
-          "title": "Ecuador Military Aircraft Crashes Into Buildings During Landing, Fatalities Reported",
-          "url": "https://openthemagazine.com/world/ecuador-military-aircraft-crashes-into-buildings-during-landing-fatalities-reported"
-        },
-        {
-          "title": "Military plane in Ecuador slams into buildings while landing",
-          "url": "https://www.yahoo.com/news/world/articles/military-plane-ecuador-slams-buildings-014124623.html"
-        },
-        {
-          "title": "Military plane in Ecuador slams into buildings while landing - UPI.com",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101"
-        },
-        {
-          "title": "Ecuador Military Plane Crashes in Cuenca",
-          "url": "https://www.riotimesonline.com/ecuador-military-plane-crash-cuenca-airport/"
-        },
-        {
-          "title": "Ecuador Military Plane Crashes Into Buildings, Sparks Massive Fire on Video",
-          "url": "https://www.tmz.com/2026/12/30/ecuador-military-plane-crash-video/"
-        },
-        {
-          "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-          "url": "https://www.wzdm.com/2026/12/30/dramatic-video-shows-military-plane-slamming-into-buildings-near-ecuador-airport/"
-        },
-        {
-          "title": "Ecuador Military Plane Crash: 2 Dead as Aircraft Hits Buildings - Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/international/ecuador-military-plane-crashes-into-buildings-during-landing-2-dead/article-55563"
-        },
-        {
-          "title": "2016 Ecuadorian Army Arava crash",
-          "url": "https://en.wikipedia.org/wiki/2016_Ecuadorian_Army_Arava_crash"
-        },
-        {
-          "title": "2026 Colombian Air Force Lockheed C-130 crash",
-          "url": "https://en.wikipedia.org/wiki/2026_Colombian_Air_Force_Lockheed_C-130_crash"
-        },
-        {
-          "title": "2026 Bolivian Air Force Lockheed C-130 crash",
-          "url": "https://en.wikipedia.org/wiki/2026_Bolivian_Air_Force_Lockheed_C-130_crash"
-        }
-      ]
-    },
-    {
-      "query": "Trump war powers notification Cuba Congress Rubio terms Switzerland mediation",
-      "results": [
-        {
-          "title": "Cuba threatens resistance against US military action, halts deportation flights",
-          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
-        },
-        {
-          "title": "White House sends war powers notification on Cuba to Congress - ABC News",
-          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
-        },
-        {
-          "title": "Attack on Cuba: latest news. On 5 January, the US House of Representatives is set to vote on a resolution to curb Trump’s war powers regarding Cuba - Il Sole 24 ORE",
-          "url": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"
-        },
-        {
-          "title": "Donald Trump defends Cuba strikes in formal letter to Congress",
-          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
-        },
-        {
-          "title": "Trump formally informs Congress of attack on Cuba",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-formally-informs-congress-attack-050516445.html"
-        },
-        {
-          "title": "Trump Sends War Powers Notification on Cuba Strikes Amid Legal and Intelligence Disputes",
-          "url": "https://tldrdailynews.com/news/nation/politics/trump-sends-war-powers-notification-on-cuba-strikes-amid-legal-and-intelligence-disputes-ufmzk3tkbs"
-        },
-        {
-          "title": "Trump's War Powers Letter on Cuba Cites Presidential Authority, Not Congressional Approval",
-          "url": "https://unbiasedheadlines.com/article/trumps-war-powers-letter-on-cuba-cites-presidential-authority-not-congressional"
-        },
-        {
-          "title": "Trump sends formal war powers notification on Cuba to Congress · Gigantum.net",
-          "url": "https://gigantum.net/article/news/politics/7fdac2a31bacc0"
-        },
-        {
-          "title": "Democratic senators file war powers resolution to check Trump on Cuba",
-          "url": "https://www.yahoo.com/news/articles/democratic-senators-file-war-powers-040147425.html"
-        }
-      ]
-    },
-    {
-      "query": "Mozambique church attack Islamic State kidnapped December 2026",
-      "results": [
-        {
-          "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas - America Magazine",
-          "url": "https://www.americamagazine.org/from-our-archives/2026/12/29/mozambique-islamic-militants-behead-kidnap-christians-christmas/"
-        },
-        {
-          "title": "At Least 34 Men Beheaded After Church Attack in Mozambique",
-          "url": "https://www.khaama.com/mozambique-church-attack-34-men-beheaded/"
-        },
-        {
-          "title": "Mozambique: 34 kidnapped Christians found beheaded following attack on church",
-          "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
-        },
-        {
-          "title": "34 Christians found beheaded after being abducted during pre-Christmas service",
-          "url": "https://local12.com/news/nation-world/34-christians-found-beheaded-after-being-abducted-during-cincinnati-pre-christmas-service-mozambique-christians-beheaded-after-church-kidnapping-niassa-province-attack-militants-islamic-state-violence"
-        },
-        {
-          "title": "34 Christians Found Beheaded After Mozambique Church Attack, Catholic Charity Says - The Media Line",
-          "url": "https://themedialine.org/headlines/34-christians-found-beheaded-after-mozambique-church-attack-catholic-charity-says/"
-        },
-        {
-          "title": "Mozambique Church Attack Leaves at Least 34 Dead as Gunmen Abduct 50 Men During Prayers",
-          "url": "https://www.ibtimes.co.uk/mozambique-church-attack-men-found-beheaded-1841763"
-        },
-        {
-          "title": "At Least 34 Men Found Beheaded After Mozambique Church Abduction",
-          "url": "https://ground.news/article/in-mozambique-christians-beheaded-kidnapped-before-christmas_0a3183"
-        },
-        {
-          "title": "Timeline of the Islamic State (2026)",
-          "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Islamic_State_(2026)"
-        },
-        {
-          "title": "2020 Mozambique attacks",
-          "url": "https://en.wikipedia.org/wiki/2020_Mozambique_attacks"
-        }
-      ]
-    },
-    {
-      "query": "US Russia restart peace talks new year Ukraine Abu Dhabi January 2027",
-      "results": [
-        {
-          "title": "Ukraine, US and Russia plan January peace talks in Abu Dhabi",
-          "url": "https://censor.net/en/news/4041448/trilateral-talks-expected-in-abu-dhabi-as-early-as-january-date-still-under-discussion-arakhamia"
-        },
-        {
-          "title": "A new round of Russian-Ukrainian talks is possible in Abu Dhabi in January",
-          "url": "https://nashaniva.com/en/412798"
-        },
-        {
-          "title": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide",
-          "url": "https://www.aninews.in/news/world/europe/new-round-of-trilateral-ukraine-peace-talks-to-be-held-in-abu-dhabi-in-january-kremlin-aide20261231091101/"
-        },
-        {
-          "title": "US Working on New Round of Russia-Ukraine Peace Talks in January, Kremlin Says",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
-        },
-        {
-          "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
-          "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
-        },
-        {
-          "title": "US plans new Russia-Ukraine peace talks in Abu Dhabi",
-          "url": "https://www.newsbytesapp.com/news/world/us-plans-new-russia-ukraine-peace-talks-in-abu-dhabi/tldr"
-        },
-        {
-          "title": "Ukraine, US, and Russia agree to continue talks in Abu Dhabi in January",
-          "url": "https://112.ua/en/ukraina-ssa-ta-rosia-domovilisa-pro-novu-zustric-u-abu-dabi-peregovori-prodovzatsa-v-sicni-208155"
-        },
-        {
-          "title": "Kremlin reveals US plans for fresh Russia-Ukraine peace talks in January",
-          "url": "https://www.thenews.com.pk/latest/1429703-kremlin-reveals-us-plans-for-fresh-russia-ukraine-peace-talks-in-january"
-        },
-        {
-          "title": "Russia, Ukraine and US prepare for new round of peace talks in Abu Dhabi",
-          "url": "https://www.azernews.az/region/270210.html"
-        },
-        {
-          "title": "US-Coordinated Russia-Ukraine Peace Talks Planned for Abu Dhabi in January",
-          "url": "https://ph.headtopics.com/news/us-coordinated-russia-ukraine-peace-talks-planned-for-abu-91159307"
-        }
-      ]
-    },
-    {
-      "query": "Serbia blast death toll 21 Saicic December 2026",
-      "results": [
-        {
-          "title": "Serbia factory blast death toll climbs to 21",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
-        },
-        {
-          "title": "Student movement declares victory of candidate Radomir Saicic in Serbia’s presidential election",
-          "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572"
-        },
-        {
-          "title": "Death toll from Serbia's factory blasts climbs to 21",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/31/death-toll-from-serbias-factory-blasts-climbs-to-21/"
-        },
-        {
-          "title": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry - World - TASS",
-          "url": "https://tass.com/world/2243765"
-        },
-        {
-          "title": "Exclusive-Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-          "url": "https://www.yahoo.com/news/articles/exclusive-serbias-presidential-frontrunner-says-191039134.html"
-        },
-        {
-          "title": "Too soon to blame Russia for deadly Serbia factory blast, says presidential frontrunner Radomir Saicic - Goa Chronicle",
-          "url": "https://goachronicle.com/too-soon-to-blame-russia-for-deadly-serbia-factory-blast-says-presidential-frontrunner-radomir-saicic/"
-        },
-        {
-          "title": "Serbia's Saicic says blast cause unknown, too soon to blame Russia",
-          "url": "https://piqmarkets.com/story/serbia-s-saicic-says-blast-cause-unknown-too-soon-to-blame-russia"
-        },
-        {
-          "title": "Floods death toll in Serbia rises to 51--PM Vucic | Inquirer News",
-          "url": "https://newsinfo.inquirer.net/606782/floods-death-toll-in-serbia-rises-to-51-pm-vucic"
+          "title": "2026 Gelida train derailment",
+          "url": "https://en.wikipedia.org/wiki/2026_Gelida_train_derailment"
         },
         {
           "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2024/11/18/serbia-train-station-accident-death-toll-rises-to-15/157213"
+          "url": "https://www.malaymail.com/news/world/2023/12/31/eurostar-to-resume-normal-services-today-after-cancellations/109936"
+        },
+        {
+          "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
+          "url": "https://www.euronews.com/2021/10/21/strong-winds-cause-damage-disruptions-in-western-europe"
         }
       ]
     },
     {
-      "query": "New Year 2027 celebrations Sydney fireworks Auckland",
+      "query": "New York AI safety law takes effect January 1 2027 RAISE Act",
       "results": [
         {
-          "title": "South Pacific islands first to welcome 2027, as fireworks set to light up Auckland and Sydney",
-          "url": "https://www.wbtv.com/2026/12/31/south-pacific-islands-first-welcome-2027-fireworks-set-light-up-auckland-sydney/"
+          "title": "New York Enacts RAISE Act for AI Transparency Amid Federal Preemption Debate",
+          "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2025/12/new-york-raise-act-ai-safety-rules-developers"
         },
         {
-          "title": "new year 2026 celebrations",
-          "url": "https://globalnews.ca/news/11595147/new-year-2026-celebrations"
+          "title": "Responsible AI Safety and Education Act",
+          "url": "https://en.wikipedia.org/wiki/Responsible_AI_Safety_and_Education_Act"
         },
         {
-          "title": "kiribati and australia welcome new year 2026 with colourful fireworks",
-          "url": "https://www.newsonair.gov.in/kiribati-and-australia-welcome-new-year-2026-with-colourful-fireworks"
+          "title": "New York RAISE Act: Amendments and Jan 1, 2027 Start",
+          "url": "https://www.pryv.ai/guides/new-york-raise-act-2027"
         },
         {
-          "title": "as it happened this is how people around the world are welcoming 2024 1.1704019847297",
-          "url": "https://gulfnews.com/amp/world/as-it-happened-this-is-how-people-around-the-world-are-welcoming-2024-1.1704019847297"
+          "title": "New York RAISE Act Takes Effect January 1 as Frontier AI Developers Face Registration Deadline",
+          "url": "https://techjacksolutions.com/ai-brief/new-york-raise-act-effective-january-2027-frontier-ai/"
         },
         {
-          "title": "Watch CBS News",
-          "url": "https://www.cbsnews.com/news/new-year-2026-celebrations-around-world-photos-fireworks"
+          "title": "New York RAISE Act: Frontier AI Law, Effective 2027",
+          "url": "https://aicomplianceatlas.com/law/new-york-raise-act"
         },
         {
-          "title": "New Year's Eve: New Zealand's Auckland kicks off 2026 celebrations with fireworks",
-          "url": "https://gulfnews.com/world/oceania/new-years-eve-new-zealands-auckland-kicks-off-2026-celebrations-with-fireworks-1.500395190"
+          "title": "New York RAISE Act Explained: Who It Covers and When It Starts",
+          "url": "https://www.vaquill.ai/blog/new-york-raise-act-explained"
         },
         {
-          "title": "Watch CBS News",
-          "url": "https://www.cbsnews.com/texas/news/new-year-2026-celebrations-around-world-photos-fireworks"
+          "title": "New York RAISE Act: Requirements, enforcement, and practical guidance",
+          "url": "https://magist.io/regulations/ny-raise-act"
         },
         {
-          "title": "World welcomes the New Year with fireworks and prayers",
-          "url": "https://www.aljazeera.com/news/2023/12/31/world-starts-welcoming-the-new-year-with-fireworks-and-prayers"
+          "title": "RAISE Act: New York frontier AI law and the DFS DIGIT office",
+          "url": "https://www.bankingnewsai.com/ai-regulation/documents/ny-raise-act"
         },
         {
-          "title": "auckland and sydney welcome 2025 with big celebrations",
-          "url": "https://www.aljazeera.com/program/newsfeed/2024/12/31/auckland-and-sydney-welcome-2025-with-big-celebrations"
+          "title": "New York AI Laws: RAISE Act, AI Companions and More (2027)",
+          "url": "https://www.recordinglaw.com/us-laws/ai-laws/new-york-ai-laws/"
         },
         {
-          "title": "Auckland and Sydney welcome 2025 with big celebrations",
-          "url": "https://www.aljazeera.com/amp/video/newsfeed/2024/12/31/auckland-and-sydney-welcome-2025-with-big-celebrations"
+          "title": "New York AI safety law January 1 2027: $3M fines, who must comply",
+          "url": "https://www.el-balad.com/17081784"
         }
       ]
     },
     {
-      "query": "Iran reaction report Trump new strikes December 31 2026 Hormuz",
+      "query": "China response AI chip export control law takes effect January 2027",
       "results": [
         {
-          "title": "Trump mulls new Iran strikes as more tankers hit in Hormuz",
-          "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz"
+          "title": "China plans early-warning response to US chip law, advisers say",
+          "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say"
         },
         {
-          "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
-          "url": "https://www.newarab.com/news/trump-mulls-major-new-strikes-iran-tehran-vows-retaliation"
+          "title": "China Holds Back Big Punches as US Chip Curbs Become Law, Advisers Say",
+          "url": "https://world.storm.mg/articles/1196227"
         },
         {
-          "title": "Inside Trump’s deceptive war on Iran - Washington Post",
-          "url": "https://washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran"
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.yahoo.com/news/politics/articles/china-threatens-measures-against-us-112110567.html"
         },
         {
-          "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-          "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+          "title": "Particle: U.S. Export Controls on Advanced AI Chips Set to Take Effect Jan. 2, 2027",
+          "url": "https://particle.news/story/us-export-controls-on-advanced-ai-chips-set-to-take-effect-jan-2-2027"
         },
         {
-          "title": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+          "title": "Particle: U.S. Chip Export Controls Set to Take Effect as China Signals Measured Response",
+          "url": "https://particle.news/story/us-chip-export-controls-set-to-take-effect-as-china-signals-measured-response"
         },
         {
-          "title": "Trump Weighs New Round of Major Strikes on Iran as Hormuz Attacks Rise · Clash Report",
-          "url": "https://clashreport.com/world/articles/trump-weighs-new-round-of-major-strikes-on-iran-nyt-reports-h5yfjhwcg7u"
+          "title": "U.S. Semiconductor Export Controls Become Law in New Year... \"China Expected to Retaliate in Stages\" - The Asia Business Daily",
+          "url": "https://view.asiae.co.kr/en/article/2026123110004752431"
         },
         {
-          "title": "Trump considers renewed large-scale military strikes on Iran",
-          "url": "https://rt-english.com/news/650862-trump-iran-renew-strikes/"
+          "title": "US AI Chip Export Law Takes Effect January 1, 2027",
+          "url": "https://geekiki.com/blog/lei-eua-export-controls-modernization-act-2027-nvidia-b200-amd-mi350x-china?lang=en"
         },
         {
-          "title": "President Trump Delays Hormuz Ultimatum For New Talks With Iran",
-          "url": "https://radio.foxnews.com/?p=289533"
+          "title": "Nvidia's China AI Chip Curbs Become Federal Law on 1 January — Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law"
         },
         {
-          "title": "Trump threatens Iran: 48-hour ultimatum on Strait of Hormuz",
-          "url": "https://gulfnews.com/world/americas/trump-threatens-iran-48-hour-ultimatum-on-strait-of-hormuz-1.500482447"
+          "title": "AI Chip Export Law Takes Effect With $1.2M Fines — Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+        },
+        {
+          "title": "AI Chip Export Controls Become Law Without Trump's Signature — Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/congress-sends-ai-chip-export-bill-to-law-without-trump-s-signature"
         }
       ]
     },
     {
-      "query": "Lebanon Hezbollah Israel December 31 2026",
+      "query": "Hormuz tankers hit January 1 2027 Iran warns immediate response",
       "results": [
         {
-          "title": "Israel/Lebanon News Today",
-          "url": "https://www.newsnow.co.uk/h/World+News/Middle+East/Israel~Lebanon"
+          "title": "Iran claims tankers hit mines and caught fire near Strait of Hormuz; warns shipping firms",
+          "url": "https://www.aninews.in/news/world/middle-east/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms20261230131428/"
         },
         {
-          "title": "Israel attacks Lebanon",
-          "url": "https://www.aljazeera.com/tag/israel-lebanon/"
+          "title": "Iran claims tankers hit mines and caught fire near Strait of Hormuz; warns shipping firms - The Tribune",
+          "url": "https://www.tribuneindia.com/news/world/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms"
         },
         {
-          "title": "Israel escalates strikes on Lebanon after killing Hezbollah commander - ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+          "title": "Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
         },
         {
-          "title": "Israel says strike in Lebanon hit Hezbollah weapons, group denies claim - The Standard",
-          "url": "https://www.standardmedia.co.ke/world/article/2001565147/israel-says-strike-in-lebanon-hit-hezbollah-weapons-group-denies-claim"
+          "title": "Two tankers hit mines east of Hormuz, Iranian navy says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says"
         },
         {
-          "title": "Conflict With Hezbollah in Lebanon",
-          "url": "https://www.cfr.org/global-conflict-tracker/conflict/political-instability-lebanon"
+          "title": "Seven oil tankers reportedly hit mines in the Strait of Hormuz",
+          "url": "https://afreeque.com/en/news/seven-oil-tankers-reportedly-hit-mines-in-the-strait-of-hormuz"
         },
         {
-          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-          "url": "https://aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+          "title": "Seven tankers hit sea mines in Hormuz Strait overnight; Iran’s Navy warns of further explosions",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784506/seven-tankers-hit-sea-mines-in-hormuz-strait-irans-navy-warns-of-further-explosions"
         },
         {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2024/04/27/three-dead-in-israeli-strikes-on-south-lebanon/131174"
+          "title": "Iran Says Two Tankers Hit Mines in Strait of Hormuz; Total Hit Over Two Nights Reaches 13 - World Today Journal",
+          "url": "https://world-today-journal.com/iran-tankers-hit-mines-strait-hormuz-total-hit-nights/"
         },
         {
-          "title": "www.malaymail.com",
-          "url": "https://www.malaymail.com/news/world/2026/03/02/israel-hits-beirut-and-southern-lebanon-in-response-to-hezbollah-attack-expanding-iran-war/210960"
+          "title": "Strait of Hormuz: Iran says 7 tankers hit mines, catch fire",
+          "url": "https://www.nationpress.com/international/iran-says-7-tankers-hit-hormuz-mines"
         },
         {
-          "title": "mideast violence",
-          "url": "https://www.npr.org/2001/07/01/1125198/mideast-violence"
+          "title": "Strait of Hormuz Live Traffic Tracker — Real-Time Shipping & Oil Crisis Monitor",
+          "url": "https://hormuzstraitmonitor.com/"
         }
       ]
     },
     {
-      "query": "stocks 2026 annual performance S&P 500 year end December 31",
+      "query": "Congress sworn in January 3 2027 Democrats majority Jeffries Speaker",
       "results": [
         {
-          "title": "The Pyramid of S&P 500 Returns: 153 Years of Market Performance",
-          "url": "https://www.visualcapitalist.com/153-years-of-s-and-p-500-returns/"
+          "title": "119th United States Congress",
+          "url": "https://en.wikipedia.org/wiki/119th_United_States_Congress"
         },
         {
-          "title": "S&P 500 2026 Year-End Review & the 2027 Outlook - Babypips.com",
-          "url": "https://www.babypips.com/analysis/sp-500-2026-year-end-review"
+          "title": "Speaker of the House vote 2027: date, candidates and odds",
+          "url": "https://news.kalshi.com/p/speaker-of-the-house"
         },
         {
-          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-          "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
+          "title": "120th Congress Convenes, Jan 3, 2027 — Swearing-In and the Speaker Election",
+          "url": "https://polivion.com/events/120th-congress-convenes/"
         },
         {
-          "title": "S&P 500 Historical Annual Returns (1927-2026)",
-          "url": "https://www.macrotrends.net/2526/sp-500-historical-annual-returns"
+          "title": "120th Congress (2027–2029): Party Control, Leaders & New Members",
+          "url": "https://www.congresscountdown.com/congress/120"
         },
         {
-          "title": "S&P 500 this year: up 7.4%, on pace for weakest in 4 years",
-          "url": "https://www.openingbelldailynews.com/p/sp-500-2026-returns-dec-22-2026"
+          "title": "Congress 2027 Swearing-In Dates: What to Know",
+          "url": "https://smartnewshq.com/news/congress-2027-swearing-in-dates/"
         },
         {
-          "title": "S&P 500 year-to-date (YTD) return in 2026",
-          "url": "https://historyofmarket.com/sp500/performance/"
+          "title": "120th Congress Tracker: Leaders, Committee Chairs and Key Dates",
+          "url": "https://foundrypublicaffairs.com/resources/120th-congress/"
         },
         {
-          "title": "S&P 500 in 2026: Monthly Returns, Highs, Lows & Drawdowns (+8.4%)",
-          "url": "https://historyofmarket.com/sp500/years/2026/"
+          "title": "120th Congress Swearing-In Jan. 3, 2027: What to Expect",
+          "url": "https://thebostonreport.com/washington-dc-news/new-congress-january-2027/"
         },
         {
-          "title": "S&P 500 Ends 2026 5.4% Below Record; History Says Hold, Not Sell — BigGo Finance",
-          "url": "https://finance.biggo.com/news/ed348d84-a4f9-4a1a-9304-92346602544d"
+          "title": "New Congress sworn in Jan. 3 at noon ET: speaker vote, how to watch",
+          "url": "https://www.el-balad.com/17080406"
         },
         {
-          "title": "ETF Stories to Rule in 2026",
-          "url": "https://www.nasdaq.com/articles/etf-stories-rule-2026"
+          "title": "When Does the New Congress Take Office? Jan. 3, 2027 at Noon",
+          "url": "https://newsnationonline.com/usa/when-does-new-congress-take-office-2027/"
         }
       ]
     }
   ],
   "fetched": [],
   "meta": {
-    "id": "2026-12-31",
-    "generated_at": "2026-12-31T11:24:21.319Z",
+    "id": "2027-01-01",
+    "generated_at": "2027-01-01T11:24:28.933Z",
     "model": "claude-opus-5-5",
     "via": "claude-code-routine",
     "searches": 16,
-    "results_count": 148,
-    "cited_count": 38
+    "results_count": 149,
+    "cited_count": 39
   }
 }
