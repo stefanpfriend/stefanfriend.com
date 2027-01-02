@@ -16,7 +16,9 @@ what it does.
    you go:
    - After **every** search, add `{ "query": <the exact query>, "results": [ { "title", "url" }, … ] }`
      to a `searches` list, with **every** result link exactly as returned, including ones
-     you didn't use. Don't skip or tidy up searches.
+     you didn't use. A search usually returns 9–10 links: log all of them, in order.
+     Never trim, shorten, sample or "keep only relevant" results, even to save space;
+     the public page promises nothing is filtered out. Don't skip or tidy up searches.
    - If you open a page (web fetch), add `{ "title", "url" }` to a `fetched` list.
 3. **Write the JSON.** Write one object matching `SCHEMA_EXAMPLE` in `lib.mjs` to a temp
    file outside the repo (for example `/tmp/briefing-raw.json`), including `searches`
